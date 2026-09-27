@@ -1,0 +1,30 @@
+{
+  "catalog_version": "0.4",
+  "snapshot_file": "curriculum_atlas.v0.4.json.xz",
+  "compression": "xz",
+  "storage": "multipart",
+  "compressed_bytes": 71732,
+  "compressed_sha256": "5d18721d6d7eb865859269d0f71e7cbc4709614ad54361a8e64cb30ed51ea3e1",
+  "decompressed_sha256": "a72584b487cea3f419f681247dc0dd77db57477372b2858514c491455a6d7db9",
+  "decompressed_bytes": 1292959,
+  "packaged_on": "2026-09-27",
+  "source_checked_on": "2026-09-26",
+  "preservation_only": true,
+  "counts": {"courses":366,"books":196,"materials":36,"sources":169,"module_recipes":14,"coverage":12,"book_works":180,"book_coverage":366,"research_log":118,"instructor_guidance":33,"reading_map":40},
+  "coverage_counts": {"Not researched in this enrichment":275,"Named references verified (cited offering)":64,"Explicitly no textbook (cited offering)":3,"Restricted / retrieval unresolved":14,"Inspected — no book established":10},
+  "not_claimed": ["All 366 courses enriched","Book content processed","Agent integrations implemented","Expert performance measured"],
+  "parts": [
+    {"file":"catalog.xz.000","bytes":6000,"sha256":"85f71c5996159fdab445365a1f646b6badcb2993152158e87cd9d37d9138c785","blob_sha":"7c3e81ff9db8d3a4abb8048d62031a577df5b141"},
+    {"file":"catalog.xz.001","bytes":6000,"sha256":"ab5b9d40eae85a4f2cdaf33327b30426e204bbce090d3782dd350f275eef6814","blob_sha":"91c2db316592b293cb0262f4b0edb1ec7cb0cd2f"},
+    {"file":"catalog.xz.002","bytes":6000,"sha256":"6528912eff1c2948f1ab027c78d993e67cf149e2d69cb370e22c47615ddfd116","blob_sha":"8db74916d0cd67a64f03a7ae609fff58830b5b60"},
+    {"file":"catalog.xz.003","bytes":6000,"sha256":"fba4c7752a969222943ced9735ac36e3d8fb36047d90cc6f4fe1df1e0867c9b4","blob_sha":"0e0852c5167aa71572f90f7c5068ae44937d9ad0"},
+    {"file":"catalog.xz.004","bytes":6000,"sha256":"a89f24c58197cef699f10c333a878e37a41faf131364e4138a5ee73b99fd9fcb","blob_sha":"e0011a83861d05dd6d1fc9f5c48cf426a005faa8"},
+    {"file":"catalog.xz.005","bytes":6000,"sha256":"6e1c5e1f324507b6b8e3fc2a5d025907f334e9f701eeb045330eee36b8e0f462","blob_sha":"8df2c177dd76fb8adbbf3eaf64e9ae528c99a0dd"},
+    {"file":"catalog.xz.006","bytes":6000,"sha256":"91e672916e20b30e18408ac722ed050e884d1984efa75e7d05b7dc6a18341fe0","blob_sha":"b381e85c273585716d5d97187c974144e8db2dce"},
+    {"file":"catalog.xz.007","bytes":6000,"sha256":"30402b51ecfbac48cd0ada663fdbd996632644ec223073d34c0ab151d0636abc","blob_sha":"7a67d376512870ffc40844f5259aa841778e26a5"},
+    {"file":"catalog.xz.008","bytes":6000,"sha256":"bf667e9d930e26d662e1307bce711ceb8a48beffd0b50d64332f1c38716a2461","blob_sha":"930588bb7efe48dea028a245a451cc5665a3e567"},
+    {"file":"catalog.xz.009","bytes":6000,"sha256":"e961486269f03a911c88e49d212c7ee3b1708439985a1d5ba4c512f7b46a171e","blob_sha":"ed0c8995c22e870f689226952a9cf18ae7f83775"},
+    {"file":"catalog.xz.010","bytes":6000,"sha256":"00123018585b1a085743cff462bb13bae042a16e1f18b01ba5989f5fa627fa14","blob_sha":"0c7cfa580211a0415c62bf0235d836f248b90752"},
+    {"file":"catalog.xz.011","bytes":5732,"sha256":"134c5eaf3ac62f9785372871a85bd93b8d36b66d598b61812c7415f80b5bf0d9","blob_sha":"6a6010e5b3901d8d53ad0c9a407902a5a127e816"}
+  ]
+}
