@@ -1,0 +1,45 @@
+# Preserved curriculum data
+
+This directory stores the **complete, byte-exact canonical JSON** from the completed release 0.4 dataset, compressed as XZ and split into numbered binary parts for transfer through the available GitHub connection. It is not a summary or a selection of rows.
+
+## Read or export it
+
+From the repository root, with Python 3.10 or newer:
+
+```sh
+python3 scripts/catalog.py verify
+python3 scripts/catalog.py status
+python3 scripts/catalog.py courses --school Stanford
+python3 scripts/catalog.py courses --domain 'Design'
+python3 scripts/catalog.py export --out exports/v0.4
+```
+
+No third-party packages, API keys, network access, or model calls are required. The exporter refuses to overwrite a nonempty directory. It writes the exact original JSON, metadata JSON, and 11 CSV tables. CSVs include every field present in each collection; nested lists/objects are encoded as JSON cells. Potential spreadsheet formulas are escaped in CSVs only. Use the canonical JSON for lossless import.
+
+`manifest.json` fixes the part order, sizes, SHA-256 digests, original decompressed size, and expected collection counts. The script checks those values and selected record relationships before exposing the data. These checks verify preservation, not the correctness of university sources or agent performance.
+
+## Collections
+
+| Collection | Records | Contents |
+|---|---:|---|
+| courses | 366 | Course IDs, schools, titles, offering versions, degree roles, source URLs, book links, limitations |
+| books | 196 | Course-reference relationships, authors, assigned editions, assignment roles, scope, evidence, acquisition state |
+| materials | 36 | Teaching-resource access and missing-material notes |
+| sources | 169 | Official source/lookup entries and retrieval limitations |
+| module_recipes | 14 | Historical proposed combinations, not built agents |
+| coverage | 12 | School-level coverage notes |
+| book_works | 180 | Work grouping with deduplication caveats |
+| book_coverage | 366 | Saved per-course research status |
+| research_log | 118 | Recorded lookup actions, outcomes, and notes |
+| instructor_guidance | 33 | Published methods alongside separately identified agent proposals |
+| reading_map | 40 | Selected topic-to-assigned-section relationships |
+
+Metadata is preserved in addition to these tables. Legacy evidence-reference strings are opaque provenance tokens from earlier research sessions, not reusable citations in a new chat; the actual source URLs and offering versions are retained.
+
+## Limits of this snapshot
+
+Release 0.4 source checks are dated 26 September 2026. Archiving on 27 September does not re-verify them. Named references cover 64 courses; 275 have no recorded book lookup; 14 are restricted/unresolved; 10 were inspected without establishing a named book; 3 explicitly use no textbook. Optional references do not become required purchases.
+
+Existing assignment-related fields and earlier agent-method proposals are retained for history, but current scope is governed by `docs/decisions.md`. No books have been acquired or processed. No unmerged all-366 research claims were added as verified data.
+
+The original styled Excel files and historical delivery ZIPs are supplied separately in the downloadable progress backup. They are not represented as committed here. This repository contains their latest cumulative canonical dataset and an offline export path.
