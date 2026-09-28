@@ -1,0 +1,81 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Dartmouth College",
+  "term": "Fall 2026",
+  "term_code": "202609",
+  "checked_on": "2026-09-27",
+  "source_url": "https://courses.dartmouth.edu/",
+  "api_endpoints": [
+    "https://courses.dartmouth.edu/api/?page=fose&route=search&srcdb=202609",
+    "https://courses.dartmouth.edu/api/?page=fose&route=details&srcdb=202609"
+  ],
+  "sections": 1566,
+  "unique_course_codes": 1321,
+  "courses_with_materials_recorded": 515,
+  "courses_with_empty_public_materials_field": 806,
+  "courses_with_ambiguous_catalog_course_identity": 1,
+  "materials_scope": "Public timetable Required Materials field; blank values are not a finding of no materials; private course LMS and other instructor sources were not audited.",
+  "section_records_are_term_specific": true,
+  "catalog_records_are_not_term_schedules": true,
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "dartmouth.json.xz",
+      "institution": "Dartmouth College",
+      "records": 1321,
+      "primary_area_counts": {
+        "arts-design-media": 208,
+        "business-economics-management": 59,
+        "communication-journalism": 7,
+        "computing-data-information": 64,
+        "education-learning": 40,
+        "engineering-applied-technology": 77,
+        "environment-earth-climate": 57,
+        "health-medicine": 57,
+        "humanities-history-languages": 240,
+        "interdisciplinary-general": 8,
+        "law-policy-governance": 52,
+        "mathematics-statistics": 32,
+        "military-security": 2,
+        "natural-physical-sciences": 150,
+        "other-academic-subject": 61,
+        "philosophy-religion-ethics": 33,
+        "psychology-cognitive-science": 41,
+        "social-sciences": 49,
+        "sports-wellness": 84
+      },
+      "expertise_tag_counts": {
+        "ai-data": 35,
+        "business-strategy": 65,
+        "design-hci": 3,
+        "electrical-embedded": 15,
+        "finance-accounting": 12,
+        "law-compliance": 37,
+        "marketing-product": 14,
+        "math-foundations": 44,
+        "mechanical-manufacturing": 9,
+        "operations-management": 3,
+        "robotics-controls": 9,
+        "software-systems": 13
+      },
+      "classification_status_counts": {
+        "candidate": 729,
+        "needs-review": 592
+      },
+      "review_needed": 297,
+      "unmapped_area_count": 592,
+      "compressed_bytes": 61604,
+      "compressed_sha256": "8178b178958c73c9bf936e8d3728e0df2cb8a9f0ebab6614c905ba9dd1529761",
+      "exact_identity_matches": 868,
+      "code_only_matches": 172,
+      "unique_prefix_area_mappings": 64
+    }
+  ],
+  "cross_catalog_classification_source": "Dartmouth annual ORC course code and subject-prefix mapping; unmatched identities are left visible for review",
+  "cross_catalog_link_counts": {
+    "exact_identity_matches": 868,
+    "code_only_matches": 172,
+    "unique_prefix_area_mappings": 64
+  }
+}

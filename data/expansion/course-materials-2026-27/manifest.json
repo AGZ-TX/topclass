@@ -1,0 +1,300 @@
+{
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-27",
+  "course_identity_entries": 82819,
+  "status_counts": {
+    "ambiguous": 1767,
+    "explicit-no-textbook-stated": 185,
+    "found": 667,
+    "has-saved-reference-records": 64,
+    "not-researched": 3409,
+    "searched-no-book-evidence": 42035,
+    "searched-no-public-material": 1882,
+    "source-access-limited": 32810
+  },
+  "institutions": {
+    "Berkeley": {
+      "course_identity_entries": 3,
+      "status_counts": {
+        "has-saved-reference-records": 2,
+        "searched-no-book-evidence": 1
+      },
+      "entries_with_material_records": 2,
+      "entries_with_named_resource_evidence": 2
+    },
+    "Brown": {
+      "course_identity_entries": 27,
+      "status_counts": {
+        "explicit-no-textbook-stated": 1,
+        "has-saved-reference-records": 4,
+        "not-researched": 21,
+        "source-access-limited": 1
+      },
+      "entries_with_material_records": 4,
+      "entries_with_named_resource_evidence": 4
+    },
+    "Brown University": {
+      "course_identity_entries": 2754,
+      "status_counts": {
+        "ambiguous": 583,
+        "source-access-limited": 2171
+      },
+      "entries_with_material_records": 0,
+      "entries_with_named_resource_evidence": 0
+    },
+    "Carnegie Mellon": {
+      "course_identity_entries": 50,
+      "status_counts": {
+        "explicit-no-textbook-stated": 1,
+        "has-saved-reference-records": 6,
+        "not-researched": 39,
+        "searched-no-book-evidence": 2,
+        "source-access-limited": 2
+      },
+      "entries_with_material_records": 6,
+      "entries_with_named_resource_evidence": 6
+    },
+    "Carnegie Mellon University": {
+      "course_identity_entries": 5670,
+      "status_counts": {
+        "ambiguous": 21,
+        "found": 48,
+        "not-researched": 1519,
+        "searched-no-book-evidence": 4014,
+        "searched-no-public-material": 42,
+        "source-access-limited": 26
+      },
+      "entries_with_material_records": 259,
+      "entries_with_named_resource_evidence": 17
+    },
+    "Columbia": {
+      "course_identity_entries": 27,
+      "status_counts": {
+        "has-saved-reference-records": 1,
+        "not-researched": 24,
+        "searched-no-book-evidence": 1,
+        "source-access-limited": 1
+      },
+      "entries_with_material_records": 1,
+      "entries_with_named_resource_evidence": 1
+    },
+    "Columbia University": {
+      "course_identity_entries": 3567,
+      "status_counts": {
+        "found": 137,
+        "not-researched": 238,
+        "searched-no-book-evidence": 2256,
+        "searched-no-public-material": 936
+      },
+      "entries_with_material_records": 175,
+      "entries_with_named_resource_evidence": 17
+    },
+    "Cornell": {
+      "course_identity_entries": 17,
+      "status_counts": {
+        "has-saved-reference-records": 4,
+        "not-researched": 9,
+        "searched-no-book-evidence": 3,
+        "source-access-limited": 1
+      },
+      "entries_with_material_records": 4,
+      "entries_with_named_resource_evidence": 4
+    },
+    "Cornell University": {
+      "course_identity_entries": 4454,
+      "status_counts": {
+        "ambiguous": 1,
+        "found": 1,
+        "source-access-limited": 4452
+      },
+      "entries_with_material_records": 705,
+      "entries_with_named_resource_evidence": 1
+    },
+    "Dartmouth": {
+      "course_identity_entries": 68,
+      "status_counts": {
+        "has-saved-reference-records": 3,
+        "not-researched": 63,
+        "source-access-limited": 2
+      },
+      "entries_with_material_records": 3,
+      "entries_with_named_resource_evidence": 3
+    },
+    "Dartmouth College": {
+      "course_identity_entries": 5208,
+      "status_counts": {
+        "ambiguous": 1,
+        "explicit-no-textbook-stated": 176,
+        "found": 356,
+        "searched-no-book-evidence": 3614,
+        "searched-no-public-material": 904,
+        "source-access-limited": 157
+      },
+      "entries_with_material_records": 929,
+      "entries_with_named_resource_evidence": 136
+    },
+    "Harvard": {
+      "course_identity_entries": 33,
+      "status_counts": {
+        "has-saved-reference-records": 1,
+        "not-researched": 32
+      },
+      "entries_with_material_records": 1,
+      "entries_with_named_resource_evidence": 1
+    },
+    "Harvard University": {
+      "course_identity_entries": 8753,
+      "status_counts": {
+        "found": 32,
+        "source-access-limited": 8721
+      },
+      "entries_with_material_records": 341,
+      "entries_with_named_resource_evidence": 32
+    },
+    "MIT": {
+      "course_identity_entries": 67,
+      "status_counts": {
+        "has-saved-reference-records": 27,
+        "not-researched": 37,
+        "searched-no-book-evidence": 2,
+        "source-access-limited": 1
+      },
+      "entries_with_material_records": 27,
+      "entries_with_named_resource_evidence": 27
+    },
+    "Massachusetts Institute of Technology": {
+      "course_identity_entries": 6004,
+      "status_counts": {
+        "explicit-no-textbook-stated": 1,
+        "found": 6,
+        "searched-no-book-evidence": 5997
+      },
+      "entries_with_material_records": 218,
+      "entries_with_named_resource_evidence": 5
+    },
+    "Penn": {
+      "course_identity_entries": 16,
+      "status_counts": {
+        "has-saved-reference-records": 3,
+        "not-researched": 8,
+        "source-access-limited": 5
+      },
+      "entries_with_material_records": 3,
+      "entries_with_named_resource_evidence": 3
+    },
+    "Princeton": {
+      "course_identity_entries": 26,
+      "status_counts": {
+        "has-saved-reference-records": 6,
+        "not-researched": 20
+      },
+      "entries_with_material_records": 6,
+      "entries_with_named_resource_evidence": 6
+    },
+    "Princeton University": {
+      "course_identity_entries": 51,
+      "status_counts": {
+        "explicit-no-textbook-stated": 1,
+        "found": 11,
+        "source-access-limited": 39
+      },
+      "entries_with_material_records": 12,
+      "entries_with_named_resource_evidence": 11
+    },
+    "Stanford": {
+      "course_identity_entries": 6,
+      "status_counts": {
+        "explicit-no-textbook-stated": 1,
+        "has-saved-reference-records": 2,
+        "not-researched": 1,
+        "searched-no-book-evidence": 1,
+        "source-access-limited": 1
+      },
+      "entries_with_material_records": 2,
+      "entries_with_named_resource_evidence": 2
+    },
+    "Stanford University": {
+      "course_identity_entries": 15911,
+      "status_counts": {
+        "ambiguous": 876,
+        "found": 38,
+        "not-researched": 158,
+        "searched-no-book-evidence": 14839
+      },
+      "entries_with_material_records": 914,
+      "entries_with_named_resource_evidence": 38
+    },
+    "UC Berkeley": {
+      "course_identity_entries": 10797,
+      "status_counts": {
+        "ambiguous": 285,
+        "found": 13,
+        "not-researched": 219,
+        "searched-no-book-evidence": 10278,
+        "source-access-limited": 2
+      },
+      "entries_with_material_records": 298,
+      "entries_with_named_resource_evidence": 13
+    },
+    "University of Pennsylvania": {
+      "course_identity_entries": 13200,
+      "status_counts": {
+        "explicit-no-textbook-stated": 1,
+        "found": 19,
+        "source-access-limited": 13180
+      },
+      "entries_with_material_records": 39,
+      "entries_with_named_resource_evidence": 19
+    },
+    "Yale": {
+      "course_identity_entries": 26,
+      "status_counts": {
+        "has-saved-reference-records": 5,
+        "not-researched": 21
+      },
+      "entries_with_material_records": 5,
+      "entries_with_named_resource_evidence": 5
+    },
+    "Yale University": {
+      "course_identity_entries": 6084,
+      "status_counts": {
+        "explicit-no-textbook-stated": 3,
+        "found": 6,
+        "not-researched": 1000,
+        "searched-no-book-evidence": 1027,
+        "source-access-limited": 4048
+      },
+      "entries_with_material_records": 33,
+      "entries_with_named_resource_evidence": 4
+    }
+  },
+  "entries_with_material_records": 3987,
+  "entries_with_specific_or_descriptive_resource_evidence": 357,
+  "entries_with_unidentified_material_evidence": 3713,
+  "material_record_count": 5033,
+  "recurrent_resource_candidate_groups": 105,
+  "repeated_resource_groups_across_distinct_courses": 103,
+  "same_course_identity_resource_groups": 2,
+  "knowledge_corpus_processed": false,
+  "knowledge_recurrence_count": 0,
+  "scope_note": "Course materials are recorded only where an official source exposed an explicit citation or a course-keyed search status. Unresearched and access-limited rows remain visible; they do not mean a course has no materials.",
+  "status_guide": {
+    "found": "An official source exposed a named resource or an explicit materials statement; this does not establish a complete term reading list.",
+    "searched-no-public-material": "The recorded public course-material source was checked but yielded no named resource; this is not a no-material finding.",
+    "searched-no-book-evidence": "The stated catalog-description or reference scope was checked and no book citation was identified; syllabi or other sources may still contain materials.",
+    "source-access-limited": "A relevant per-course source was inaccessible or required authentication.",
+    "ambiguous": "The source evidence could not be resolved to a course or a specific resource.",
+    "not-researched": "No per-course materials source has been checked in this expansion pass.",
+    "has-saved-reference-records": "The v0.4 baseline contains one or more saved course-to-reference records; this does not establish current adoption.",
+    "explicit-no-textbook-stated": "An official source explicitly says no textbook is required; other readings or materials may still be used."
+  },
+  "files": [
+    {
+      "file": "course-materials.json.xz",
+      "collection": "entries",
+      "records": 82819,
+      "compressed_bytes": 5766016,
+      "compressed_sha256": "c4f73a0e62581c4ff7795e5702f391c88c3b640ff3ad0c5dcb9c346c7b561ad7"
+    }
+  ]
+}

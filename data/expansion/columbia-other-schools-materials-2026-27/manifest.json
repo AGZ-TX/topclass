@@ -1,0 +1,38 @@
+{
+  "institution": "Columbia University",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-27",
+  "source_catalog_file": "data/expansion/columbia-other-schools-catalog-2026-27/columbia-other-schools.json.xz",
+  "source_catalog_sha256": "4ce1f734a71908dc7ff3536713ced91617da241f70cbc8f5843036fe25a178c9",
+  "total_course_keys": 2630,
+  "unique_course_keys": 2630,
+  "status_counts": {
+    "found": 136,
+    "not-researched": 238,
+    "searched-no-book-evidence": 2256
+  },
+  "courses_with_description_text": 2392,
+  "courses_without_description_text": 238,
+  "named_material_records": 25,
+  "named_material_records_including_urls": 33,
+  "unique_recurrence_eligible_material_identity_keys": 24,
+  "generic_material_statement_records": 140,
+  "course_resource_url_records": 8,
+  "gsapp_title_only_course_rows": 117,
+  "gsapp_term_offering_rows": 148,
+  "syllabi_systematically_searched": 0,
+  "new_web_requests": 0,
+  "books_downloaded": false,
+  "material_deduplication_scope": "Named-source keys use exact normalized titles as recurrence candidates; author, edition, and ISBN are preserved only when present in catalog text. Generic statements and URLs are recurrence-ineligible.",
+  "catalog_material_check_scope": "Only imported official 2026-27 course-description text was scanned. Catalog descriptions do not establish complete assigned readings or current-section materials.",
+  "gap_note": "Syllabi, CourseWorks/LMS pages, linked sites, bookstore lists, and current section materials were not accessed. GSAPP records have no description text; syllabus links remain unopened.",
+  "files": [
+    {
+      "file": "columbia-other-schools-materials.json.xz",
+      "records": 2630,
+      "compressed_bytes": 123272,
+      "compressed_sha256": "532194b50c63a46a848a73592ae5412e1c880bdd086098f10fd4010cd3cf359d",
+      "collection": "materials"
+    }
+  ]
+}

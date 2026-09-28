@@ -1,0 +1,28 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Dartmouth College",
+  "catalog_name": "Dartmouth Organization, Regulations, and Courses (ORC) 2026-27",
+  "catalog_url": "https://dartmouth.smartcatalogiq.com/en/current/orc/",
+  "checked_on": "2026-09-27",
+  "catalog_scope": "Course pages linked from the ORC undergraduate and graduate departments/programs; catalog listings are not term schedules",
+  "source_course_pages": 4843,
+  "deduplicated_course_records": 4781,
+  "course_page_parse_review_needed": 4,
+  "course_pages_listed_in_tree_but_unavailable": 2,
+  "source_directory_pages_fetched": 1,
+  "source_indexes": [
+    "https://dartmouth.smartcatalogiq.com/en/current/orc/departments-programs-undergraduate",
+    "https://dartmouth.smartcatalogiq.com/en/current/orc/departments-programs-graduate",
+    "https://dartmouth.smartcatalogiq.com/Institutions/Dartmouth/json/current/orc.json"
+  ],
+  "catalog_role_mapping": "Course requirement roles are not assigned globally; program-specific elective/core roles remain unmapped.",
+  "files": [
+    {
+      "file": "dartmouth.json.xz",
+      "records": 4781,
+      "compressed_bytes": 871052,
+      "compressed_sha256": "fb7705acf264325ca7b031c1e6623d6943fbd201a5a9429585c482c370d93ea6",
+      "collection": "courses"
+    }
+  ]
+}

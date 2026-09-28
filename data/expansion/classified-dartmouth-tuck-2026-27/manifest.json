@@ -1,0 +1,52 @@
+{
+  "institution": "Dartmouth College",
+  "school": "Tuck School of Business",
+  "program": "Tuck MBA",
+  "checked_on": "2026-09-27",
+  "source_urls": [
+    "https://tuck.dartmouth.edu/mba/academic-experience/required-curriculum/core-courses",
+    "https://tuck.dartmouth.edu/mba/academic-experience/elective-curriculum/elective-courses"
+  ],
+  "source_core_course_cards": 17,
+  "source_elective_course_cards": 105,
+  "deduplicated_course_records": 115,
+  "public_course_detail_pages_checked": 115,
+  "course_material_status_counts": {
+    "searched-no-public-material": 115
+  },
+  "catalog_scope": "Public Tuck core curriculum and representative elective-card list. The elective source calls its list representative; neither page is a complete term schedule.",
+  "materials_scope": "All 115 public Tuck course-detail pages were checked. They exposed course descriptions and metadata but no explicit book/reading list; Fall 2026 Courses@Dartmouth materials fields are captured separately where courses appear in that timetable.",
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "dartmouth-tuck.json.xz",
+      "institution": "Dartmouth College",
+      "records": 115,
+      "primary_area_counts": {
+        "business-economics-management": 101,
+        "communication-journalism": 4,
+        "health-medicine": 5,
+        "philosophy-religion-ethics": 5
+      },
+      "expertise_tag_counts": {
+        "ai-data": 11,
+        "business-strategy": 74,
+        "finance-accounting": 32,
+        "law-compliance": 10,
+        "marketing-product": 27,
+        "math-foundations": 4,
+        "mechanical-manufacturing": 6,
+        "operations-management": 8,
+        "software-systems": 2
+      },
+      "classification_status_counts": {
+        "candidate": 115
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 6908,
+      "compressed_sha256": "0c45af68cf7d54f25a01b369db14c9051f4fd793a897eace49998ce63c93a6e2"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "institution": "Cornell University",
+  "catalog_year": "2026-27",
+  "term": "Fall 2026",
+  "checked_on": "2026-09-27",
+  "course_rows": 4454,
+  "unique_course_keys": 4454,
+  "status_counts": {
+    "access-limited": 3748,
+    "ambiguous": 705,
+    "found": 1
+  },
+  "material_items": 3,
+  "public_store_material_items": 3,
+  "course_keys_with_materials": 1,
+  "catalog_description_statements_without_individual_resource": 813,
+  "store_source_state": {
+    "status": "access-limited",
+    "failure": {
+      "message": "Cornell Store API error 400: Script Execution Usage Limit Exceeded",
+      "url": "https://www.cornellstore.com/sca-dev-2025-1-0/extensions/CampusStores/AdoptionSearchExtension/1.2.6/services/AdoptionSearch.Service.ss?searchAdoptions=true&school=206&term=66&ccId=841891%2C841894%2C841897%2C842002%2C842007%2C842016%2C842018%2C842025%2C851600%2C834872%2C869999%2C827643%2C841528%2C844258%2C843404%2C846098%2C880600%2C828355%2C828356%2C828357%2C846198%2C842505%2C842506%2C843178%2C843180%2C843182%2C843184%2C827520%2C840812%2C834947%2C834948%2C834950%2C840658%2C827436%2C827439%2C827442%2C827445%2C827448%2C827451%2C827456%2C827458%2C827461%2C827464%2C827468%2C827472%2C827474%2C836636%2C836643%2C836650%2C836656%2C827408%2C833984%2C833990%2C833995%2C834100%2C835114%2C835122%2C835128%2C829301%2C829307",
+      "http_status": 400,
+      "retry_after": null,
+      "adoption_batch": 1
+    },
+    "school_id": "206",
+    "term_id": "66",
+    "school_source_url": "https://www.cornellstore.com/sca-dev-2025-1-0/extensions/CampusStores/AdoptionSearchExtension/1.2.6/services/AdoptionSearch.Service.ss?searchAdoptionParameters=true",
+    "term_source_url": "https://www.cornellstore.com/sca-dev-2025-1-0/extensions/CampusStores/AdoptionSearchExtension/1.2.6/services/AdoptionSearch.Service.ss?searchAdoptionParameters=true&isAllowed=true&school=206",
+    "department_source_url": "https://www.cornellstore.com/sca-dev-2025-1-0/extensions/CampusStores/AdoptionSearchExtension/1.2.6/services/AdoptionSearch.Service.ss?searchAdoptionParameters=true&isAllowed=true&school=206&term=66",
+    "department_options": 192,
+    "course_identities_with_store_course_option": 4454,
+    "course_identities_with_section_options": 4454,
+    "course_section_options": 16308,
+    "courses_without_store_catalog_option": 0,
+    "adoption_batches": 0,
+    "adoption_sections_returned": 0,
+    "http_requests": 4435,
+    "cache_hits": 199,
+    "max_ids_per_adoption_request": 60,
+    "minimum_request_spacing_seconds": 1.0,
+    "adoption_batch_size": 60,
+    "adoption_batch_attempts": 1,
+    "failed_batch_section_ids": 60,
+    "section_item_responses_received": 0,
+    "failed_batch_retries": 0,
+    "total_course_section_options": 16308,
+    "offline_sample_cache_hits": 8,
+    "offline_sample_network_requests": 0
+  },
+  "sources": [
+    {
+      "source_title": "Cornell Class Roster API, Fall 2026",
+      "url": "https://classes.cornell.edu/",
+      "scope": "Term-specific course identity and description; roster course section materials fields were not used as evidence of absence."
+    },
+    {
+      "source_title": "Cornell Store, View Textbooks by Course",
+      "url": "https://www.cornellstore.com/adoption-search",
+      "api_endpoint": "https://www.cornellstore.com/sca-dev-2025-1-0/extensions/CampusStores/AdoptionSearchExtension/1.2.6/services/AdoptionSearch.Service.ss",
+      "scope": "Public Fall 2026 course-section materials listings; null or absent item records remain ambiguous."
+    },
+    {
+      "source_title": "Cornell University Textbooks",
+      "url": "https://courses.cornell.edu/general-information/textbooks/",
+      "scope": "Explains public course-by-course booklists, CAMP/Canvas delivery, and that required/optional lists are provided for enrolled courses."
+    },
+    {
+      "source_title": "Cornell University Library Course Reserves",
+      "url": "https://www.library.cornell.edu/study/course-reserves/",
+      "scope": "Physical reserves may be listed publicly; digital reserves can be accessed through Canvas and may be unavailable to this unauthenticated research pass."
+    }
+  ],
+  "source_limitations": [
+    "The Store UI says a null item list can mean either no materials are listed or none are required; it is represented as ambiguous, never as no-textbook evidence.",
+    "Cornell says undergraduate CAMP and participating graduate Instant Access resources are delivered in Canvas. Private course pages/materials are not represented as public evidence.",
+    "A Fall 2026 roster identity is not proof that the bookstore has an adoption for every section; unmatched Store selectors remain catalog-only.",
+    "Catalog description references describe intended subject matter; only explicit item citations, ISBNs, or URLs are entered as catalog-identified resources.",
+    "The public adoption endpoint returned HTTP 400 \"Script Execution Usage Limit Exceeded\" on its first 60-section item lookup batch. No section item records were returned and the batch was not retried."
+  ],
+  "no_material_inference": true,
+  "source_download_policy": "Bibliographic metadata and evidence excerpts only; no books or copyrighted course packets downloaded.",
+  "source_inventory_manifest": "data/expansion/cornell-roster-2026-27/manifest.json",
+  "source_inventory_course_rows": 4454,
+  "roster_last_updated": "2026-09-26T19:07:29-0400",
+  "files": [
+    {
+      "file": "cornell-materials.json.xz",
+      "collection": "materials",
+      "records": 4454,
+      "compressed_bytes": 384412,
+      "compressed_sha256": "030ed4219b4778f088c0bd7864949a18c99593c076b137ca8b212793fc72c754"
+    }
+  ],
+  "actual_materials_search_status_counts": {
+    "ambiguous": 1,
+    "found": 1,
+    "source-access-limited": 4452
+  },
+  "section_material_status_counts": {
+    "listed": 1,
+    "null-or-not-listed": 22,
+    "source-access-limited": 16285
+  },
+  "request_policy": "No Cornell Store API rate limit was located in the official public documentation checked. Requests were issued sequentially with a 1.0-second minimum spacing and successful responses were cached. The first adoption batch failed with HTTP 400 Script Execution Usage Limit Exceeded; it was not retried.",
+  "course_keys_with_catalog_statements": 704,
+  "sampled_course_material_evidence": {
+    "checked_on": "2026-09-27",
+    "course_keys": [
+      "cornell:AAS:2620",
+      "cornell:CS:1110"
+    ],
+    "successful_cached_section_count": 23,
+    "cached_response_batches": 1,
+    "offline_cache_hits": 8,
+    "network_requests_issued_during_recovery": 0,
+    "source_api_url": "https://www.cornellstore.com/sca-dev-2025-1-0/extensions/CampusStores/AdoptionSearchExtension/1.2.6/services/AdoptionSearch.Service.ss?searchAdoptions=true&school=206&term=66&ccId=834872%2C841076%2C841079%2C841082%2C841085%2C841088%2C841091%2C841094%2C841096%2C841198%2C841200%2C841202%2C841205%2C841207%2C841209%2C841212%2C841214%2C841217%2C841219%2C841221%2C841224%2C841226%2C841229",
+    "interpretation": "AAS 2620 has three source-listed required books. CS 1110 returned items:null for all 22 sections and remains ambiguous. These separate samples do not remove the full-inventory HTTP 400 coverage gap."
+  }
+}

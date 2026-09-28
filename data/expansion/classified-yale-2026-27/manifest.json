@@ -1,0 +1,1235 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Yale University",
+  "catalog_name": "Yale College Programs of Study, GSAS Programs and Policies, and School of Nursing 2026-27 course listings",
+  "catalog_urls": [
+    "https://catalog.yale.edu/ycps/courses/",
+    "https://catalog.yale.edu/gsas/degree-granting-departments-programs/",
+    "https://catalog.yale.edu/nursing/courses/"
+  ],
+  "checked_on": "2026-09-27",
+  "source_subject_pages": 194,
+  "source_course_blocks": 4174,
+  "deduplicated_course_records": 4050,
+  "duplicate_or_crosslisted_blocks_merged": 124,
+  "course_page_parse_review_needed": 55,
+  "term_labels_are_not_section_schedules": true,
+  "coverage_note": "Imports Yale College, GSAS degree-granting department pages, and School of Nursing course listings. Other Yale professional-school public bulletins are not represented unless cross-listed on these pages.",
+  "source_pages": [
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/acct/",
+      "department": "Accounting (ACCT)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 1
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/afam/",
+      "department": "Black Studies (BLST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 5
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/afst/",
+      "department": "African Studies (AFST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 18
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/akkd/",
+      "department": "Akkadian (AKKD)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 2
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/amst/",
+      "department": "American Studies (AMST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 58
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/amth/",
+      "department": "Applied Mathematics (AMTH)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 14
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/anth/",
+      "department": "Anthropology (ANTH)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 72
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/aphy/",
+      "department": "Applied Physics (APHY)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 18
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/arbc/",
+      "department": "Arabic (ARBC)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 15
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/arcg/",
+      "department": "Archaeological Studies (ARCG)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 29
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/arch/",
+      "department": "Architecture (ARCH)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 29
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/armn/",
+      "department": "Armenian (ARMN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/art/",
+      "department": "Art (ART)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 57
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/asl/",
+      "department": "American Sign Language (ASL)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 5
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/astr/",
+      "department": "Astronomy & Astrophysics (ASTR)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 21
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/beng/",
+      "department": "Biomedical Engineering (BENG)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 35
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/biol/",
+      "department": "Biology (BIOL)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 4
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/brst/",
+      "department": "British Studies (BRST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/burm/",
+      "department": "Burmese (BURM)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 2
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/ceng/",
+      "department": "Chemical Engineering (CENG)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 15
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/cgsc/",
+      "department": "Cognitive Science (CGSC)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 28
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/chem/",
+      "department": "Chemistry (CHEM)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 43
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/chld/",
+      "department": "Child Study (CHLD)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 4
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/chns/",
+      "department": "Chinese (CHNS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 27
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/clcv/",
+      "department": "Classical Civilization (CLCV)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 12
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/clss/",
+      "department": "Classics (CLSS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 1
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/courses.pdf",
+      "department": "Download Page (PDF)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/cpar/",
+      "department": "Computing and the Arts (CPAR)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/cpsc/",
+      "department": "Computer Science (CPSC)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 69
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/csec/",
+      "department": "Computer Science and Economics (CSEC)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 1
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/czec/",
+      "department": "Czech (CZEC)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 2
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/devn/",
+      "department": "The DeVane Lecture Course (DEVN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/drst/",
+      "department": "Directed Studies (DRST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 3
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/dutc/",
+      "department": "Dutch (DUTC)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 1
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/e_eb/",
+      "department": "Ecology & Evolutionary Biology (EEB)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/eall/",
+      "department": "East Asian Languages and Literatures (EALL)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 22
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/east/",
+      "department": "East Asian Studies (EAST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 37
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/econ/",
+      "department": "Economics (ECON)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 73
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/edst/",
+      "department": "Education Studies (EDST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 41
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/eeng/",
+      "department": "Electrical Engineering (ECE)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/egyp/",
+      "department": "Egyptian (EGYP)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 7
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/enas/",
+      "department": "Engineering & Applied Science (ENAS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 13
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/engl/",
+      "department": "English Language and Literature (ENGL)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 115
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/enrg/",
+      "department": "Energy Studies (ENRG)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 1
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/enve/",
+      "department": "Environmental Engineering (ENVE)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 15
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/ep_e/",
+      "department": "Ethics, Politics, & Economics (EP&E)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 34
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/eps/",
+      "department": "Earth and Planetary Sciences (EPS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 24
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/er_m/",
+      "department": "Ethnicity, Race, & Migration (ER&M)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 48
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/evst/",
+      "department": "Environmental Studies (EVST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 54
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/film/",
+      "department": "Film and Media Studies (FILM)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 36
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/fnsh/",
+      "department": "Finnish (FNSH)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 1
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/fren/",
+      "department": "French (FREN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 36
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/glbl/",
+      "department": "Global Affairs (GLBL)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 56
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/gman/",
+      "department": "German Studies (GMAN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 19
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/grek/",
+      "department": "Ancient Greek (GREK)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 12
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/hebr/",
+      "department": "Hebrew (HEBR)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 11
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/hgrn/",
+      "department": "Hungarian (HGRN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/hist/",
+      "department": "History (HIST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 153
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/hlth/",
+      "department": "Global Health Studies (HLTH)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 3
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/hmrt/",
+      "department": "Human Rights Studies (HMRT)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/hndi/",
+      "department": "Hindi (HNDI)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 5
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/hsar/",
+      "department": "History of Art (HSAR)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 34
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/hshm/",
+      "department": "History of Science, Medicine, and Public Health (HSHM)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 31
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/hums/",
+      "department": "Humanities (HUMS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 89
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/indn/",
+      "department": "Indonesian (INDN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 8
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/ital/",
+      "department": "Italian Studies (ITAL)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 17
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/japn/",
+      "department": "Japanese (JAPN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 6
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/jdst/",
+      "department": "Jewish Studies (JDST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 22
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/khmr/",
+      "department": "Khmer (KHMR)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 2
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/kren/",
+      "department": "Korean (KREN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 12
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/last/",
+      "department": "Latin American Studies (LAST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 21
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/latn/",
+      "department": "Latin (LATN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 11
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/ling/",
+      "department": "Linguistics (LING)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 46
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/litr/",
+      "department": "Comparative Literature (CPLT)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/math/",
+      "department": "Mathematics (MATH)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 46
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/mb_b/",
+      "department": "Molecular Biophysics and Biochemistry (MB&B)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 27
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/mcdb/",
+      "department": "Molecular, Cellular, and Developmental Biology (MCDB)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 49
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/meng/",
+      "department": "Mechanical Engineering (MENG)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 30
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/mgrk/",
+      "department": "Modern Greek/Hellenic Studies (MGRK)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 2
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/mmes/",
+      "department": "Modern Middle East Studies (MMES)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 16
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/mtbt/",
+      "department": "Modern Tibetan (MTBT)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/musi/",
+      "department": "Music (MUSI)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 67
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/navy/",
+      "department": "Naval Science (NAVY)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 7
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/nelc/",
+      "department": "Near Eastern Languages and Civilizations (NELC)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 24
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/nsci/",
+      "department": "Neuroscience (NSCI)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 19
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/ottm/",
+      "department": "Ottoman (OTTM)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 5
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/pers/",
+      "department": "Persian (PERS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 5
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/phil/",
+      "department": "Philosophy (PHIL)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 54
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/phys/",
+      "department": "Physics (PHYS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 39
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/plsc/",
+      "department": "Political Science (PLSC)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 105
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/plsh/",
+      "department": "Polish (PLSH)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 6
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/pnjb/",
+      "department": "Punjabi (PNJB)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 2
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/port/",
+      "department": "Portuguese (PORT)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 10
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/psyc/",
+      "department": "Psychology (PSYC)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 48
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/rlst/",
+      "department": "Religious Studies (RLST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 35
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/romn/",
+      "department": "Romanian (ROMN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/rsee/",
+      "department": "Russian, East European, and Eurasian Studies (RSEE)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 11
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/russ/",
+      "department": "Russian (RUSS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 22
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/s_ds/",
+      "department": "Statistics and Data Science (S&DS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 31
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/sast/",
+      "department": "South Asian Studies (SAST)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 18
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/sbcr/",
+      "department": "Bosnian-Serbian-Croatian (SBCR)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 2
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/scie/",
+      "department": "Science (SCIE)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 3
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/skrt/",
+      "department": "Sanskrit (SKRT)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 3
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/slav/",
+      "department": "Slavic Languages and Literatures (SLAV)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 3
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/snhl/",
+      "department": "Sinhala (SNHL)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 3
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/socy/",
+      "department": "Sociology (SOCY)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 40
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/span/",
+      "department": "Spanish (SPAN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 26
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/spec/",
+      "department": "Special Divisional Major (SPEC)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/stcy/",
+      "department": "Study of the City (STCY)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/swah/",
+      "department": "Kiswahili (SWAH)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 4
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/taml/",
+      "department": "Tamil (TAML)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 1
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/tbtn/",
+      "department": "Tibetan (TBTN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 3
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/thst/",
+      "department": "Theater, Dance, and Performance Studies (TDPS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/tksh/",
+      "department": "Turkish (TKSH)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 5
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/twi/",
+      "department": "Twi (TWI)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/ukrn/",
+      "department": "Ukrainian (UKRN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 3
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/urbn/",
+      "department": "Urban Studies (URBN)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 16
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/usaf/",
+      "department": "Aerospace Studies (USAF)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 9
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/viet/",
+      "department": "Vietnamese (VIET)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 6
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/wgss/",
+      "department": "Women's Gender and Sexuality Studies (WGSS)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 37
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/wlof/",
+      "department": "Wolof (WLOF)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/yoru/",
+      "department": "Yoruba (YORU)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 4
+    },
+    {
+      "url": "https://catalog.yale.edu/ycps/courses/zulu/",
+      "department": "Zulu (ZULU)",
+      "catalog_scope": "Yale College",
+      "course_blocks": 3
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/african-studies/",
+      "department": "African Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 20
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/american-studies/",
+      "department": "American Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 30
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/anthropology/",
+      "department": "Anthropology",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 48
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/applied-mathematics/",
+      "department": "Applied and Computational Mathematics",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 17
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/applied-physics/",
+      "department": "Applied Physics",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 19
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/archaeological-studies/",
+      "department": "Archaeological Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 24
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/architecture/",
+      "department": "Architecture",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/astronomy/",
+      "department": "Astronomy",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 11
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/biomedical-engineering/",
+      "department": "Biomedical Engineering",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/black-studies/",
+      "department": "Black Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 12
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/cell-biology/",
+      "department": "Cell Biology",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 12
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/cellular-molecular-physiology/",
+      "department": "Cellular and Molecular Physiology",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 11
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/chemical-environmental-engineering/",
+      "department": "Chemical and Environmental Engineering",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/chemistry/",
+      "department": "Chemistry",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 42
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/classics/",
+      "department": "Classics",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 20
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/comparative-literature/",
+      "department": "Comparative Literature",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 21
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/computational-biology-biomedical-informatics/",
+      "department": "Computational Biology and Biomedical Informatics",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 22
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/computer-science/",
+      "department": "Computer Science",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 58
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/degree-granting-departments-programs.pdf",
+      "department": "Download Page (PDF)",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/early-modern-studies/",
+      "department": "Early Modern Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 7
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/earth-planetary-sciences/",
+      "department": "Earth and Planetary Sciences",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 22
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/east-asian-languages-literatures/",
+      "department": "East Asian Languages and Literatures",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 17
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/east-asian-studies/",
+      "department": "East Asian Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 8
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/ecology-evolutionary-biology/",
+      "department": "Ecology and Evolutionary Biology",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 11
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/economics/",
+      "department": "Economics",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 52
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/electrical-computer-engineering/",
+      "department": "Electrical and Computer Engineering",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/engineering-applied-science/",
+      "department": "Engineering &​ Applied Science",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 144
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/english-language-literature/",
+      "department": "English Language and Literature",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 20
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/environment/",
+      "department": "Environment",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 1
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/european-russian-studies/",
+      "department": "European and Russian Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 3
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/film-media-studies/",
+      "department": "Film and Media Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 13
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/french/",
+      "department": "French",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 16
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/genetics/",
+      "department": "Genetics",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 13
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/germanic-languages-literatures/",
+      "department": "Germanic Languages and Literatures",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 9
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/history-art/",
+      "department": "History of Art",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 26
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/history-science-medicine/",
+      "department": "History of Science and Medicine",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 15
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/history/",
+      "department": "History",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 60
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/immunobiology/",
+      "department": "Immunobiology",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 9
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/interdepartmental-neuroscience-program/",
+      "department": "Interdepartmental Neuroscience Program",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 15
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/international-development-economics/",
+      "department": "International and Development Economics",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/investigative-medicine/",
+      "department": "Investigative Medicine",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 4
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/italian-studies/",
+      "department": "Italian Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/jewish-studies/",
+      "department": "Jewish Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 33
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/law/",
+      "department": "Law",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/linguistics/",
+      "department": "Linguistics",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 39
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/management/",
+      "department": "Management",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 31
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/materials-science/",
+      "department": "Materials Science",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/mathematics/",
+      "department": "Mathematics",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 21
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/mechanical-engineering/",
+      "department": "Mechanical Engineering",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/medieval-studies/",
+      "department": "Medieval Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 15
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/microbiology/",
+      "department": "Microbiology",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 9
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/molecular-biophysics-biochemistry/",
+      "department": "Molecular Biophysics and Biochemistry",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 30
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/molecular-cellular-developmental-biology/",
+      "department": "Molecular, Cellular, and Developmental Biology",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 34
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/music/",
+      "department": "Music",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 13
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/near-eastern-languages-civilizations/",
+      "department": "Near Eastern Languages and Civilizations",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 91
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/nursing/",
+      "department": "Nursing",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 7
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/pathology-molecular-medicine/",
+      "department": "Pathology and Molecular Medicine",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 10
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/pharmacology/",
+      "department": "Pharmacology",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 14
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/philosophy/",
+      "department": "Philosophy",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 23
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/physics/",
+      "department": "Physics",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 30
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/political-science/",
+      "department": "Political Science",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 48
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/psychology/",
+      "department": "Psychology",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 57
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/public-health/",
+      "department": "Public Health",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 0
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/religious-studies/",
+      "department": "Religious Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 27
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/slavic-languages-literatures/",
+      "department": "Slavic Languages and Literatures",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 7
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/sociology/",
+      "department": "Sociology",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 14
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/spanish-portuguese/",
+      "department": "Spanish and Portuguese",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 11
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/statistics/",
+      "department": "Statistics and Data Science",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 45
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/translational-biomedicine/",
+      "department": "Translational Biomedicine",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 9
+    },
+    {
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/womens-gender-sexuality-studies/",
+      "department": "Women’s, Gender, and Sexuality Studies",
+      "catalog_scope": "Graduate School of Arts and Sciences",
+      "course_blocks": 15
+    },
+    {
+      "url": "https://catalog.yale.edu/nursing/courses/",
+      "department": "School of Nursing",
+      "catalog_scope": "School of Nursing",
+      "course_blocks": 154
+    }
+  ],
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "yale.json.xz",
+      "institution": "Yale University",
+      "records": 4050,
+      "primary_area_counts": {
+        "architecture-built-environment": 45,
+        "arts-design-media": 246,
+        "business-economics-management": 192,
+        "computing-data-information": 225,
+        "education-learning": 45,
+        "engineering-applied-technology": 203,
+        "environment-earth-climate": 112,
+        "health-medicine": 266,
+        "humanities-history-languages": 1454,
+        "interdisciplinary-general": 2,
+        "law-policy-governance": 209,
+        "mathematics-statistics": 81,
+        "military-security": 7,
+        "natural-physical-sciences": 445,
+        "philosophy-religion-ethics": 140,
+        "psychology-cognitive-science": 104,
+        "social-sciences": 274
+      },
+      "expertise_tag_counts": {
+        "ai-data": 183,
+        "business-strategy": 95,
+        "design-hci": 8,
+        "electrical-embedded": 43,
+        "finance-accounting": 95,
+        "law-compliance": 224,
+        "marketing-product": 19,
+        "math-foundations": 254,
+        "mechanical-manufacturing": 68,
+        "operations-management": 5,
+        "robotics-controls": 16,
+        "security-privacy": 15,
+        "software-systems": 35
+      },
+      "classification_status_counts": {
+        "candidate": 3995,
+        "needs-review": 55
+      },
+      "review_needed": 55,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 149776,
+      "compressed_sha256": "6b2d3ba185d5cdaf630dc208d662ac8aac44e74b9d6aa5412ef3762cba320556"
+    }
+  ]
+}

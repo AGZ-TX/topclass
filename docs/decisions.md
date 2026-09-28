@@ -16,7 +16,8 @@ Do not skip the second job by writing supposed textbook-derived instructions fro
 
 ## Current decisions
 
-- Keep the 366-course sample. Deeper catalogs and more schools can be added later.
+- Preserve the v0.4 sample and its C001-C366 identifiers. The user's 27 September 2026 direction supersedes the earlier sample-only scope: expand the catalog map to every academic subject at the same 12 universities.
+- Do not add universities as part of this expansion unless requested.
 - Do not require full coverage of every degree before trying the concept.
 - Prefer task fit and documented educational provenance. Do not invent a universal ranking of courses or institutions.
 - If the preferred course has no usable source, consider documented alternatives. Preserve why it was replaced, what matches, and what remains uncovered.
@@ -35,6 +36,16 @@ Do not skip the second job by writing supposed textbook-derived instructions fro
 
 Earlier discussion gave too much priority to assignments, benchmarking, and automatically turning a syllabus into professional procedures. Those are not the present requirements. The historical dataset is preserved without silently rewriting its earlier proposals.
 
-## Expected first small trial, when material is supplied
+## Catalog expansion rules
 
-Choose a narrow professional task and one or a few representative sources. Map the source regions, inspect difficult content, refine grounded knowledge records, and review whether the resulting reference package is useful. Do not call an unrun prompt a completed pipeline.
+- Keep annual catalog entries, term-specific scheduled offerings, and class sections as separate facts. A catalog listing is not proof that a course runs in a particular term.
+- A course is not globally an elective. Record elective/core roles only against a named degree program and its official requirement group; until then use an explicit unmapped status.
+- Preserve official course codes, cross-list aliases, department labels, catalog year, effective dates, and source URLs. Deduplicate exact duplicate rows and shared course identities only when the source identifiers and content support it.
+- Use a broad academic area plus open-ended, cross-cutting expertise tags. Rule-matched labels are candidates for review, not university classifications or claims of verified course outcomes.
+- Deduplicate books for acquisition by verified bibliographic identity and edition. Keep course-to-resource links and assignment roles separate. A shared ISBN is a candidate until title, author, and edition identity is checked.
+- Count recurrent knowledge only from reviewed, source-anchored knowledge records made from supplied material. Repeated course titles, catalog labels, or book citations are not evidence that the underlying knowledge was extracted or used.
+- Report catalog scope and access gaps by school. Do not claim complete 12-university coverage while sources remain uncollected or inaccessible.
+
+## Separate knowledge-processing work
+
+Course expansion does not replace the source-first knowledge pipeline. No books have been processed. When material is supplied, map the actual source regions, revisit gaps in the original, and then draft useful reference resources with source lineage.

@@ -1,0 +1,38 @@
+{
+  "catalog_year": "2026-27",
+  "catalogs": [
+    {
+      "key": "berkeley-undergraduate",
+      "file": "berkeley-undergraduate.json.xz",
+      "records": 11008,
+      "compressed_bytes": 1195476,
+      "compressed_sha256": "c302efaa087dc8a2b281fec3edf1d10baa2a484a13524938356d9fae746f383b",
+      "catalog_name": "UC Berkeley Undergraduate Catalog 2026-2027",
+      "effective_date": "2027-05-24",
+      "checked_on": "2026-09-27",
+      "source_url": "https://undergraduate.catalog.berkeley.edu/courses"
+    },
+    {
+      "key": "berkeley-graduate",
+      "file": "berkeley-graduate.json.xz",
+      "records": 11008,
+      "compressed_bytes": 1194144,
+      "compressed_sha256": "a462dd2585304dd837d71976b4b013582ddef04133706b51cb2bf588440182f2",
+      "catalog_name": "UC Berkeley Graduate Catalog 2026-2027",
+      "effective_date": "2027-05-24",
+      "checked_on": "2026-09-27",
+      "source_url": "https://graduate.catalog.berkeley.edu/courses"
+    },
+    {
+      "key": "stanford",
+      "file": "stanford.json.xz",
+      "records": 15911,
+      "compressed_bytes": 2969256,
+      "compressed_sha256": "a8a9e072b1eacf3abc0c27a1a99ebd96e92b707743e195e5be335f51c8ef9976",
+      "catalog_name": "AY26-27 Stanford Bulletin",
+      "effective_date": "2026-08-01",
+      "checked_on": "2026-09-27",
+      "source_url": "https://bulletin.stanford.edu/courses"
+    }
+  ]
+}

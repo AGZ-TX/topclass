@@ -1,0 +1,36 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Harvard University",
+  "source_catalog": "Public cross-school course search offerings imported from my.harvard.edu; no further course-page or syllabus retrieval was performed.",
+  "input_catalog": "data/expansion/harvard-offerings-2026-27/harvard.json.xz",
+  "input_course_identities": 8753,
+  "source_catalog_snapshot_date": "2026-09-27",
+  "course_rows": 8753,
+  "unique_course_keys": 8753,
+  "status_counts": {
+    "found": 34,
+    "searched-no-book-evidence": 2957,
+    "source-access-limited": 5762
+  },
+  "descriptions_present": 7651,
+  "descriptions_truncated_or_at_500_chars": 4687,
+  "descriptions_missing": 1102,
+  "truncated_descriptions_with_named_evidence": 27,
+  "no_textbook_statements": 0,
+  "material_records": 59,
+  "recurrence_eligible_named_resources": 52,
+  "generic_catalog_statements": 364,
+  "actual_syllabus_or_bookstore_source_limited_rows": 8753,
+  "checked_on": "2026-09-27",
+  "access_limitation": "The existing Harvard import records that Harvard Syllabus Explorer's course API returned HTTP 401 without authentication. This ledger uses only descriptions already imported from the public course-search feed. It does not retry that API, fetch restricted content, or claim a course-by-course syllabus/adoption audit.",
+  "status_rule": "found means an individually named book, reading, or learning resource was captured in the public course description. searched-no-book-evidence means the imported description text was complete and scanned but no individually named resource was identified; it does not mean no materials are used. source-access-limited means the description was missing or truncated. No per-course searched-no-public-material claim was made.",
+  "materials_scope": "Course-description statements are separate from individually named resources. Generic syllabus/access/no-textbook/unnamed-reading statements are not books and are never recurrence-eligible.",
+  "files": [
+    {
+      "file": "materials-ledger.json.xz",
+      "records": 8753,
+      "compressed_bytes": 458620,
+      "compressed_sha256": "605712754a0132b227279eba23c3df632a52de711b2c15d7c8183e202a2f5acd"
+    }
+  ]
+}

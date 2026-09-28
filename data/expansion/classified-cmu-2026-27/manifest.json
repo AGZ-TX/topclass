@@ -1,0 +1,247 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Carnegie Mellon University",
+  "catalog_name": "Carnegie Mellon University Undergraduate Catalog",
+  "catalog_url": "https://coursecatalog.web.cmu.edu/",
+  "checked_on": "2026-09-27",
+  "catalog_scope": "Published undergraduate catalog course descriptions; not term-specific schedules",
+  "source_department_pages": 36,
+  "source_course_blocks": 4051,
+  "deduplicated_course_records": 4051,
+  "duplicate_page_records_merged": 0,
+  "pages": [
+    {
+      "department_page": "Athletics, Physical Education and Recreation Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/aboutcmu/athletics/courses/",
+      "course_blocks": 32
+    },
+    {
+      "department_page": "ROTC Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/aboutcmu/rotc/courses/",
+      "course_blocks": 22
+    },
+    {
+      "department_page": "BXA Intercollege Program Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/intercollegeprograms/bxaintercollege/courses/",
+      "course_blocks": 8
+    },
+    {
+      "department_page": "Carnegie Mellon University-​Wide Studies Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/intercollegeprograms/courses/",
+      "course_blocks": 24
+    },
+    {
+      "department_page": "CIT Interdisciplinary Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/courses/",
+      "course_blocks": 18
+    },
+    {
+      "department_page": "Department of Biomedical Engineering Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofbiomedicalengineering/courses/",
+      "course_blocks": 82
+    },
+    {
+      "department_page": "Department of Chemical Engineering Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofchemicalengineering/courses/",
+      "course_blocks": 51
+    },
+    {
+      "department_page": "Department of Civil and Environmental Engineering Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofcivilandenvironmentalengineering/courses/",
+      "course_blocks": 50
+    },
+    {
+      "department_page": "Department of Electrical and Computer Engineering Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofelectricalandcomputerengineering/courses/",
+      "course_blocks": 189
+    },
+    {
+      "department_page": "Department of Engineering and Public Policy Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofengineeringandpublicpolicy/courses/",
+      "course_blocks": 50
+    },
+    {
+      "department_page": "Department of Mechanical Engineering Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofmechanicalengineering/courses/",
+      "course_blocks": 131
+    },
+    {
+      "department_page": "College of Fine Arts Interdisciplinary Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeoffinearts/courses/",
+      "course_blocks": 32
+    },
+    {
+      "department_page": "School of Architecture Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeoffinearts/schoolofarchitecture/courses/",
+      "course_blocks": 202
+    },
+    {
+      "department_page": "School of Art Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeoffinearts/schoolofart/courses/",
+      "course_blocks": 141
+    },
+    {
+      "department_page": "School of Design Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeoffinearts/schoolofdesign/courses/",
+      "course_blocks": 146
+    },
+    {
+      "department_page": "School of Drama Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeoffinearts/schoolofdrama/courses/",
+      "course_blocks": 348
+    },
+    {
+      "department_page": "School of Music Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/collegeoffinearts/schoolofmusic/courses/",
+      "course_blocks": 272
+    },
+    {
+      "department_page": "Carnegie Mellon Institute for Strategy and Technology Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/carnegiemelloninstituteforstrategyandtechnology/courses/",
+      "course_blocks": 81
+    },
+    {
+      "department_page": "Dietrich College Interdisciplinary Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/courses/",
+      "course_blocks": 43
+    },
+    {
+      "department_page": "Department of English Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/departmentofenglish/courses/",
+      "course_blocks": 227
+    },
+    {
+      "department_page": "Department of History Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/departmentofhistory/courses/",
+      "course_blocks": 178
+    },
+    {
+      "department_page": "Department of Languages, Cultures and Applied Linguistics Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/departmentoflanguagesculturesappliedlinguistics/courses/",
+      "course_blocks": 235
+    },
+    {
+      "department_page": "Department of Philosophy Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/departmentofphilosophy/courses/",
+      "course_blocks": 89
+    },
+    {
+      "department_page": "Department of Psychology Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/departmentofpsychology/courses/",
+      "course_blocks": 86
+    },
+    {
+      "department_page": "Department of Social and Decision Sciences Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/departmentofsocialanddecisionsciences/courses/",
+      "course_blocks": 57
+    },
+    {
+      "department_page": "Department of Statistics and Data Science Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/departmentofstatistics/courses/",
+      "course_blocks": 62
+    },
+    {
+      "department_page": "Information Systems Program Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/informationsystems/courses/",
+      "course_blocks": 69
+    },
+    {
+      "department_page": "Heinz College of Information Systems and Public Policy Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/heinzcollegeofinformationsystemsandpublicpolicy/courses/",
+      "course_blocks": 59
+    },
+    {
+      "department_page": "MCS Interdisciplinary Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/melloncollegeofscience/courses/",
+      "course_blocks": 13
+    },
+    {
+      "department_page": "Department of Biological Sciences Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/melloncollegeofscience/departmentofbiologicalsciences/courses/",
+      "course_blocks": 89
+    },
+    {
+      "department_page": "Department of Chemistry Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/melloncollegeofscience/departmentofchemistry/courses/",
+      "course_blocks": 92
+    },
+    {
+      "department_page": "Department of Mathematical Sciences Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/melloncollegeofscience/departmentofmathematicalsciences/courses/",
+      "course_blocks": 104
+    },
+    {
+      "department_page": "Department of Physics Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/melloncollegeofscience/departmentofphysics/courses/",
+      "course_blocks": 73
+    },
+    {
+      "department_page": "School of Computer Science Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/courses/",
+      "course_blocks": 529
+    },
+    {
+      "department_page": "Undergraduate Business Administration Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/tepper/undergraduatebusinessadministrationprogram/courses/",
+      "course_blocks": 122
+    },
+    {
+      "department_page": "Undergraduate Economics Courses",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/tepper/undergraduateeconomicsprogram/courses/",
+      "course_blocks": 45
+    }
+  ],
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "cmu.json.xz",
+      "institution": "Carnegie Mellon University",
+      "records": 4051,
+      "primary_area_counts": {
+        "architecture-built-environment": 202,
+        "arts-design-media": 952,
+        "business-economics-management": 253,
+        "communication-journalism": 2,
+        "computing-data-information": 908,
+        "education-learning": 34,
+        "engineering-applied-technology": 365,
+        "environment-earth-climate": 6,
+        "health-medicine": 3,
+        "humanities-history-languages": 644,
+        "interdisciplinary-general": 64,
+        "law-policy-governance": 1,
+        "mathematics-statistics": 104,
+        "military-security": 22,
+        "natural-physical-sciences": 256,
+        "philosophy-religion-ethics": 89,
+        "psychology-cognitive-science": 86,
+        "social-sciences": 57,
+        "sports-wellness": 3
+      },
+      "expertise_tag_counts": {
+        "ai-data": 396,
+        "business-strategy": 288,
+        "design-hci": 85,
+        "electrical-embedded": 118,
+        "finance-accounting": 84,
+        "law-compliance": 210,
+        "marketing-product": 74,
+        "math-foundations": 271,
+        "mechanical-manufacturing": 133,
+        "mobile-development": 3,
+        "operations-management": 46,
+        "robotics-controls": 111,
+        "security-privacy": 47,
+        "software-systems": 116
+      },
+      "classification_status_counts": {
+        "candidate": 4051
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 131456,
+      "compressed_sha256": "c657e08080064890ebc535878b3cd86c6f1737148732f6c3797d20bfdfb90f16"
+    }
+  ]
+}
