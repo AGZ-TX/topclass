@@ -5,8 +5,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.materials_ledger import (is_nonresource_statement, material_entry, read_source_rows,
-                                      is_resource_record, recurrence, status_for_material_text)
+from scripts.materials_ledger import (book_metrics, is_book_material, is_nonresource_statement,
+                                      material_entry, read_source_rows, is_resource_record,
+                                      recurrence, status_for_material_text)
 
 
 class MaterialsLedgerTests(unittest.TestCase):
@@ -38,6 +39,62 @@ class MaterialsLedgerTests(unittest.TestCase):
         self.assertEqual(entry["sources"][0]["source_url"], "https://example.edu/policy")
         self.assertIn("institutional materials policy", entry["sources"][0]["scope"])
 
+    def test_discovers_raw_public_material_rows_but_skips_nonledger_source_capture_files(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / "school-course-materials"
+            folder.mkdir()
+            compressed_payload = {"institution": "Example University", "materials": [{
+                "course_key": "example:CS:1", "status": "source-access-limited",
+                "materials": [], "gaps": ["Winter/Spring selector unavailable."],
+            }]}
+            compressed = lzma.compress(json.dumps(compressed_payload).encode())
+            (folder / "additional-course-materials.json.xz").write_bytes(compressed)
+            public_payload = {"institution": "Example University", "materials": [{
+                "course_key": "example:CS:2", "status": "found", "materials": [{
+                    "resource_type": "book", "exact_source_title_or_citation": "Named Course Book",
+                    "source_url": "https://example.edu/cs2/syllabus",
+                }],
+            }]}
+            public_bytes = json.dumps(public_payload).encode()
+            (folder / "public-course-materials.json").write_bytes(public_bytes)
+            capture_bytes = json.dumps({"term_options": [{"name": "Fall"}]}).encode()
+            (folder / "bookstore-term-options.json").write_bytes(capture_bytes)
+            (folder / "manifest.json").write_text(json.dumps({"files": [
+                {"file": "additional-course-materials.json.xz", "records": 1,
+                 "compressed_sha256": hashlib.sha256(compressed).hexdigest(),
+                 "collection": "supplemental coverage"},
+                {"file": "public-course-materials.json", "records": 1,
+                 "sha256": hashlib.sha256(public_bytes).hexdigest(),
+                 "collection": "public course-site material citations"},
+                {"file": "bookstore-term-options.json", "records": 1,
+                 "sha256": hashlib.sha256(capture_bytes).hexdigest(),
+                 "collection": "saved official bookstore selector evidence"},
+            ]}))
+            ledgers = read_source_rows(root)
+        self.assertEqual(set(ledgers), {"example:CS:1", "example:CS:2"})
+        self.assertEqual(ledgers["example:CS:2"][0]["materials"][0]["exact_source_title_or_citation"],
+                         "Named Course Book")
+
+    def test_saved_material_snapshot_reconciles_book_metrics_to_evidence_rows(self):
+        root = Path(__file__).resolve().parents[1]
+        directory = root / "data/expansion/course-materials-2026-27"
+        manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
+        file_record = manifest["files"][0]
+        compressed = (directory / file_record["file"]).read_bytes()
+        self.assertEqual(hashlib.sha256(compressed).hexdigest(), file_record["compressed_sha256"])
+        payload = json.loads(lzma.decompress(compressed))
+        metrics = book_metrics(payload["entries"])
+        for key, value in metrics.items():
+            self.assertEqual(manifest[key], value, key)
+        scopes = {
+            "2026-27_expansion": book_metrics(
+                [entry for entry in payload["entries"] if not entry.get("baseline_course_id")]),
+            "v0.4_baseline": book_metrics(
+                [entry for entry in payload["entries"] if entry.get("baseline_course_id")]),
+        }
+        self.assertEqual(manifest["book_metrics_by_scope"], scopes)
+
     def test_recurs_validated_edition_only_across_distinct_courses(self):
         material = {"exact_source_title_or_citation": "Introduction to Algorithms",
                     "authors": "Cormen et al.", "edition": "3rd", "isbn": "9780262033848",
@@ -55,6 +112,48 @@ class MaterialsLedgerTests(unittest.TestCase):
         self.assertEqual(groups[0]["identity_basis"], "checksum-valid ISBN")
         self.assertEqual(groups[0]["distinct_course_count"], 2)
         self.assertEqual(groups[0]["source_record_count"], 3)
+
+    def test_book_metrics_deduplicate_course_links_but_preserve_source_rows(self):
+        book = {"resource_type": "Book", "is_book_format": True,
+                "exact_source_title_or_citation": "Introduction to Algorithms",
+                "authors": "Cormen et al.", "edition": "3rd", "isbn": "9780262033848",
+                "isbn_validation": "Valid ISBN-13 checksum", "assignment_role": "Required"}
+        chapter = {"resource_type": "BookChapter", "is_book_format": False,
+                   "exact_source_title_or_citation": "Introduction to Algorithms",
+                   "article_title_or_assigned_portion": "Divide-and-Conquer", "recurrence_eligible": True}
+        video = {"resource_type": "Video", "item_type": "MON", "is_book_format": False,
+                 "exact_source_title_or_citation": "Example Film", "recurrence_eligible": True}
+        self.assertTrue(is_book_material(book))
+        self.assertFalse(is_book_material(chapter))
+        self.assertFalse(is_book_material(video))
+        entries = [
+            {"course_key": "c1", "institution": "MIT", "code": "MIT 6.006", "title": "Algorithms",
+             "materials": [book, dict(book), chapter, video]},
+            {"course_key": "c2", "institution": "Harvard", "code": "CS 124", "title": "Algorithms",
+             "materials": [book]},
+        ]
+        metrics = book_metrics(entries)
+        self.assertEqual(metrics["named_book_material_record_count"], 3)
+        self.assertEqual(metrics["deduplicated_course_book_link_count"], 2)
+        self.assertEqual(metrics["distinct_book_identity_candidate_count"], 1)
+        self.assertEqual(metrics["courses_with_named_book_evidence"], 2)
+        self.assertEqual(metrics["repeated_book_candidate_groups_across_distinct_courses"], 1)
+
+    def test_book_metrics_separate_same_course_versions_from_cross_course_recurrence(self):
+        book = {"resource_type": "Book", "exact_source_title": "Shared Text",
+                "authors": "A. Author", "edition": "2nd"}
+        entries = [
+            {"course_key": "mit:6.006:2025", "institution": "MIT", "code": "6.006",
+             "title": "Algorithms (2025)", "materials": [book]},
+            {"course_key": "mit:6.006:2026", "institution": "MIT", "code": "MIT 6.006",
+             "title": "Introduction to Algorithms", "materials": [book]},
+        ]
+        metrics = book_metrics(entries)
+        self.assertEqual(metrics["deduplicated_course_book_link_count"], 1)
+        self.assertEqual(metrics["distinct_book_identity_candidate_count"], 1)
+        self.assertEqual(metrics["courses_with_named_book_evidence"], 1)
+        self.assertEqual(metrics["repeated_book_candidate_groups_across_distinct_courses"], 0)
+        self.assertEqual(metrics["repeated_book_candidate_groups_within_same_course_identity"], 1)
 
     def test_groups_the_same_cited_resource_across_course_local_material_ids(self):
         entries = [{

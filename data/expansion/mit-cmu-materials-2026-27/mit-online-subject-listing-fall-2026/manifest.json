@@ -1,0 +1,101 @@
+{
+  "institution": "Massachusetts Institute of Technology",
+  "catalog_year": "2026-27",
+  "source": "MIT Online Subject Listing & Schedule",
+  "source_index_url": "https://student.mit.edu/catalog/index.cgi",
+  "source_listing_term": "Fall 2026",
+  "scope": "Fall 2026 MIT Online Subject Listing department pages, including linked official MIT Academic Textbooks popups when present; course entries are matched only by exact catalog code. Course textbooks and non-textbook readings are not inferred from course descriptions.",
+  "checked_on": "2026-09-28",
+  "summary": {
+    "listing_index_url": "https://student.mit.edu/catalog/index.cgi",
+    "listing_page_count_discovered": 48,
+    "listing_page_count_attempted": 48,
+    "listing_pages_checked": 48,
+    "listing_pages_access_limited": 0,
+    "course_entry_count": 3218,
+    "exact_course_key_rows": 3168,
+    "unmatched_source_entries": 27,
+    "catalog_course_key_count": 6004,
+    "catalog_course_keys_without_fall_listing_match": 2836,
+    "status_counts": {
+      "ambiguous": 1101,
+      "found": 1,
+      "searched-no-book-evidence": 2066
+    },
+    "material_records": 7,
+    "named_book_records": 7,
+    "no_textbook_info_statements": 1110,
+    "textbook_popup_link_records": 1,
+    "textbook_popup_requests_sent": 0,
+    "textbook_popup_cached_responses_reused": 1,
+    "textbook_popup_item_records": 7,
+    "textbook_popup_results": [
+      {
+        "source_url": "http://eduapps.mit.edu/textbook/books.html?Term=2027FA&Subject=15.269",
+        "http_status": 200,
+        "response_bytes": 3842,
+        "response_sha256": "252a77c8097b88027615d3dbe2aea43112a85444e33e07615862f3d058d3803e",
+        "cached_response": true,
+        "course_key": "mit:ddde37ed86ed",
+        "course_code": "15.269",
+        "item_count": 7,
+        "status": "found"
+      }
+    ],
+    "requests_sent": 0,
+    "cached_pages_reused": 48,
+    "minimum_same_host_delay_seconds": 1.0,
+    "requests_retried": 0,
+    "stopped_reason": "",
+    "all_pages_complete": true
+  },
+  "files": [
+    {
+      "file": "subject-listing-materials.json.xz",
+      "records": 3168,
+      "compressed_bytes": 496084,
+      "compressed_sha256": "ac139933517dcb8350a868c1727d6df8536ec2752dade9151ef4dbdd535330a0",
+      "report_file": "subject-listing-capture-report.json",
+      "report_sha256": "0cc98571212af19462c18b3bd3a63ca7507eb0aa589eed51763543d701072534",
+      "collection": "materials"
+    }
+  ],
+  "source_route_audit": [
+    {
+      "name": "MIT Online Subject Listing & Schedule",
+      "url": "https://student.mit.edu/catalog/index.cgi",
+      "status": "checked",
+      "checked_on": "2026-09-28",
+      "scope": "All 48 official Fall 2026 department pages; exact course-code joins only."
+    },
+    {
+      "name": "MIT Academic Textbooks popup",
+      "url": "http://eduapps.mit.edu/textbook/books.html?Term=2027FA&Subject=15.269",
+      "status": "checked",
+      "checked_on": "2026-09-28",
+      "scope": "One popup linked directly from 15.269 Fall 2026 page; HTTP 200, 7 named rows, 3 required and 4 unspecified e-books. Cached response reused for this ledger build."
+    },
+    {
+      "name": "MIT Libraries Course Reserves search",
+      "url": "https://libraries.mit.edu/search-reserves",
+      "status": "source-access-limited",
+      "checked_on": "2026-09-28",
+      "scope": "Official Libraries page documents reserve lookup by course number/title/instructor and says required texts are in reserves. Public search redirected to a JavaScript app shell without course-item results; no course-specific reserve item data captured."
+    },
+    {
+      "name": "MIT Coop textbook site",
+      "url": "https://store.thecoop.com/mit-course-materials-textbook-ordering/",
+      "status": "source-access-limited",
+      "checked_on": "2026-09-28",
+      "scope": "Official Libraries page links to the Coop textbook site. The checked public page route redirected to www.thecoop.com but did not yield retrievable item data."
+    }
+  ],
+  "gaps": [
+    "This Subject Listing coverage is Fall 2026 only; Spring 2027, Summer 2027, and IAP 2027 adoptions are not established.",
+    "MIT Library reserve data and the Coop shopping list were not available as public course-specific item results through the checked routes.",
+    "The 1,110 exact 'No textbook information available' statements mean the listing lacks textbook information; they do not state that no books or other course materials are used.",
+    "An empty dated Textbooks heading is retained as an ambiguous information gap, not a no-book finding."
+  ],
+  "no_books_downloaded": true,
+  "knowledge_processed": false
+}

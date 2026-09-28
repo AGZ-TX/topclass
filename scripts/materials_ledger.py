@@ -140,14 +140,16 @@ def read_source_rows(root: Path) -> dict[str, list[dict[str, Any]]]:
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         for entry in manifest.get("files", []):
             filename = entry["file"]
-            if (entry.get("collection") != "materials" and
-                    "material" not in filename.casefold() and "material" not in folder.name.casefold()):
+            if entry.get("collection") != "materials" and "material" not in filename.casefold():
                 continue
             path = folder / filename
-            compressed = path.read_bytes()
-            if entry.get("compressed_sha256") and hashlib.sha256(compressed).hexdigest() != entry["compressed_sha256"]:
+            source_bytes = path.read_bytes()
+            expected_hash = entry.get("compressed_sha256") or entry.get("sha256")
+            if expected_hash and hashlib.sha256(source_bytes).hexdigest() != expected_hash:
                 raise ValueError(f"SHA-256 mismatch: {path}")
-            payload = json.loads(lzma.decompress(compressed))
+            if path.suffix.casefold() == ".xz":
+                source_bytes = lzma.decompress(source_bytes)
+            payload = json.loads(source_bytes)
             rows = payload.get("materials")
             if not isinstance(rows, list):
                 rows = payload.get("courses")
@@ -508,43 +510,114 @@ def is_resource_record(material: dict[str, Any]) -> bool:
     return True
 
 
+def resource_identity(material: dict[str, Any]) -> dict[str, str] | None:
+    """Build the same cautious bibliographic candidate key used in recurrence reports."""
+    title = material_title(material)
+    if not title or not is_resource_record(material):
+        return None
+    author = (material.get("authors") or material.get("author") or
+              material.get("author_or_editor") or "")
+    edition = (material.get("edition") or material.get("assigned_edition") or
+               material.get("assigned_edition_or_version") or "")
+    isbn = isbn_from_material(material)
+    if isbn:
+        key, basis, certainty = (f"isbn:{isbn}", "checksum-valid ISBN",
+                                 "same ISBN candidate; compare title, author, and edition before acquisition merge")
+    elif title and author:
+        key = "citation:" + "|".join((normalize_text(title), normalize_text(author), normalize_text(edition)))
+        basis, certainty = "normalized title, author, and edition", "bibliographic match candidate"
+    elif title and edition:
+        key = "title-edition:" + "|".join((normalize_text(title), normalize_text(edition)))
+        basis, certainty = "normalized exact title and edition", "bibliographic match candidate; authors not established"
+    else:
+        key = "title-candidate:" + normalize_text(title)
+        basis, certainty = "normalized exact title/citation", "bibliographic match candidate; authors/edition not established"
+    return {"key": key, "identity_basis": basis, "certainty": certainty,
+            "title": title, "authors": str(author), "edition": str(edition), "isbn": isbn}
+
+
+def is_book_material(material: dict[str, Any]) -> bool:
+    """Recognize explicit book formats/types while keeping chapters and other media separate."""
+    if not is_resource_record(material):
+        return False
+    for field in ("is_book_format", "is_book", "isBook"):
+        if field not in material:
+            continue
+        value = material[field]
+        folded = str(value).strip().casefold()
+        if isinstance(value, bool) or folded in {"t", "true", "yes", "1", "f", "false", "no", "0"}:
+            return value is True or folded in {"t", "true", "yes", "1"}
+    kind = material_kind(material)
+    if "chapter" in kind or "statement" in kind or "block" in kind:
+        return False
+    return bool(re.search(r"\b(?:book|textbook|e ?book|monograph|workbook)\b", kind))
+
+
+def book_metrics(entries: list[dict[str, Any]]) -> dict[str, Any]:
+    """Count evidence rows, deduplicated course links, and bibliographic candidates."""
+    source_records = 0
+    links: set[tuple[str, str]] = set()
+    courses: set[str] = set()
+    identities: dict[str, dict[str, Any]] = {}
+    source_course_keys: dict[tuple[str, str], set[str]] = defaultdict(set)
+    for entry in entries:
+        course_id = course_identity(entry.get("institution", ""), entry.get("code", ""),
+                                    entry.get("course_key", ""))
+        for material in entry.get("materials", []):
+            if not isinstance(material, dict) or not is_book_material(material):
+                continue
+            identity = resource_identity(material)
+            if not identity:
+                continue
+            source_records += 1
+            courses.add(course_id)
+            links.add((course_id, identity["key"]))
+            source_course_keys[(course_id, identity["key"])].add(str(entry.get("course_key", "")))
+            grouped = identities.setdefault(identity["key"], {
+                "identity_basis": identity["identity_basis"], "course_identities": set(),
+            })
+            grouped["course_identities"].add(course_id)
+    repeated_cross_course = 0
+    for identity in identities.values():
+        if len(identity["course_identities"]) > 1:
+            repeated_cross_course += 1
+    repeated_same_course_sources = sum(len(source_keys) > 1 for source_keys in source_course_keys.values())
+    return {
+        "named_book_material_record_count": source_records,
+        "deduplicated_course_book_link_count": len(links),
+        "distinct_book_identity_candidate_count": len(identities),
+        "courses_with_named_book_evidence": len(courses),
+        "repeated_book_candidate_groups_across_distinct_courses": repeated_cross_course,
+        "repeated_book_candidate_groups_within_same_course_identity": repeated_same_course_sources,
+        "book_candidate_identity_basis_counts": dict(sorted(Counter(
+            identity["identity_basis"] for identity in identities.values()
+        ).items())),
+    }
+
+
 def recurrence(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
     groups: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for entry in entries:
         for material in entry.get("materials", []):
             if not isinstance(material, dict):
                 continue
-            title = material_title(material)
-            if not title or not is_resource_record(material):
+            identity = resource_identity(material)
+            if not identity:
                 continue
-            author = (material.get("authors") or material.get("author") or
-                      material.get("author_or_editor") or "")
-            edition = (material.get("edition") or material.get("assigned_edition") or
-                       material.get("assigned_edition_or_version") or "")
-            isbn = isbn_from_material(material)
+            title = identity["title"]
+            author = identity["authors"]
+            edition = identity["edition"]
+            isbn = identity["isbn"]
             source_id = str(material.get("ledger_id") or material.get("material_id") or "")
-            if isbn:
-                key, basis, certainty = (f"isbn:{isbn}", "checksum-valid ISBN",
-                                         "same ISBN candidate; compare title, author, and edition before acquisition merge")
-            elif title and author:
-                key = "citation:" + "|".join((normalize_text(title), normalize_text(author), normalize_text(edition)))
-                basis, certainty = "normalized title, author, and edition", "bibliographic match candidate"
-            elif title and edition:
-                key = "title-edition:" + "|".join((normalize_text(title), normalize_text(edition)))
-                basis, certainty = "normalized exact title and edition", "bibliographic match candidate; authors not established"
-            elif title:
-                key = "title-candidate:" + normalize_text(title)
-                basis, certainty = "normalized exact title/citation", "bibliographic match candidate; authors/edition not established"
-            else:
-                continue
-            groups[key].append({
+            groups[identity["key"]].append({
                 "course_key": entry["course_key"], "institution": entry.get("institution", ""),
                 "course_code": entry.get("code", ""), "course_title": entry.get("title", ""),
                 "resource_type": material.get("resource_type") or material.get("type") or material.get("material_type", ""),
                 "resource_title": title, "authors": author, "edition": edition,
                 "isbn": isbn, "assignment_role": material_assignment_role(material),
                 "source_url": material.get("source_url", ""), "evidence_excerpt": material.get("evidence_excerpt", ""),
-                "source_identity": source_id, "identity_basis": basis, "certainty": certainty,
+                "source_identity": source_id, "identity_basis": identity["identity_basis"],
+                "certainty": identity["certainty"],
             })
     repeated = []
     for key, rows in groups.items():
@@ -583,6 +656,11 @@ def build_material_index(root: Path = ROOT / "data" / "expansion") -> tuple[dict
     entries.extend(baseline_material_entries())
     entries.sort(key=lambda row: (row["institution"].casefold(), row["code"].casefold(), row["course_key"]))
     overlaps = recurrence(entries)
+    book_summary = book_metrics(entries)
+    scoped_book_summaries = {
+        "2026-27_expansion": book_metrics([entry for entry in entries if not entry.get("baseline_course_id")]),
+        "v0.4_baseline": book_metrics([entry for entry in entries if entry.get("baseline_course_id")]),
+    }
     status_counts = Counter(row["status"] for row in entries)
     material_records = sum(len(row["materials"]) for row in entries)
     by_institution: dict[str, list[dict[str, Any]]] = defaultdict(list)
@@ -627,6 +705,8 @@ def build_material_index(root: Path = ROOT / "data" / "expansion") -> tuple[dict
             for row in entries
         ),
         "material_record_count": material_records,
+        **book_summary,
+        "book_metrics_by_scope": scoped_book_summaries,
         "recurrent_resource_candidate_groups": len(overlaps),
         "repeated_resource_groups_across_distinct_courses": sum(
             row["distinct_course_identity_count"] > 1 for row in overlaps),

@@ -1,0 +1,42 @@
+{
+  "institution": "Princeton University",
+  "catalog_year": "2026-27",
+  "catalog_name": "Princeton eCampus Fall 2026 term-only bookstore identities",
+  "checked_on": "2026-09-28",
+  "source_url": "https://princeton.ecampus.com/shop-by-course",
+  "source_capture_file": "princeton-materials-2026-27/term-only-course-identities.jsonl",
+  "term": "Fall 2026",
+  "term_id": "149803",
+  "source_scope": "487 eCampus selector identities absent from the captured Princeton annual undergraduate/graduate catalog map. Each row preserves the exact eCampus displayed code/title, section IDs and public course result URLs. These are bookstore-listed identities; Registrar offering status is unverified.",
+  "registrar_offering_verification": "not performed; eCampus source is not a Registrar schedule",
+  "catalog_vs_term_distinction": "Fall 2026 bookstore selector entries are term-scoped and separate from annual catalog course identities.",
+  "excluded_ambiguous_catalog_matches": {
+    "count": 7,
+    "codes": [
+      "COS 597"
+    ],
+    "note": "Seven ambiguous COS 597 code/title mappings remain in the Princeton material evidence capture and are not promoted into this inventory."
+  },
+  "term_only_course_identity_count": 487,
+  "term_only_courses_with_bookstore_cards": 188,
+  "term_only_material_result_status_counts": {
+    "ambiguous": 299,
+    "found": 188
+  },
+  "network_capture_reused": true,
+  "limitations": [
+    "A bookstore selector listing does not establish a Registrar-published offering or enrollment availability.",
+    "School and department are not independently verified; the bookstore subject code is preserved as a source fact only.",
+    "No description, academic area, or expertise tag is inferred from a bookstore title.",
+    "The seven ambiguous COS 597 title mappings remain excluded from this term-only pair."
+  ],
+  "files": [
+    {
+      "file": "princeton-ecampus-fall-2026-term-only.json.xz",
+      "collection": "courses",
+      "records": 487,
+      "compressed_bytes": 27400,
+      "compressed_sha256": "2ade8f84b94a65fa314cf0492d5dac3483e6ddd188c4ae5504a7790eade34a0b"
+    }
+  ]
+}

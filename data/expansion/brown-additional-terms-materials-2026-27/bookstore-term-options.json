@@ -1,0 +1,22 @@
+{
+  "institution": "Brown University",
+  "checked_on": "2026-09-28",
+  "source_title": "Brown Bookstore public adoption search term selector",
+  "source_url": "https://www.shopbrown.com/adoption-search",
+  "api_url": "https://www.shopbrown.com/sca-dev-2022-1-0/extensions/CampusStores/AdoptionSearchExtension/1.2.6/services/AdoptionSearch.Service.ss",
+  "request_params": {
+    "searchAdoptionParameters": "true",
+    "isAllowed": "true",
+    "school": "1",
+    "term": ""
+  },
+  "evidence_location": "adoptionSearchParam.Options returned by BrownBookstoreClient.options(school='1', term='')",
+  "evidence_excerpt": "[{\"id\":\"21\",\"name\":\"2026 Fall Brown\"}]",
+  "observed_options": [
+    {
+      "id": "21",
+      "name": "2026 Fall Brown"
+    }
+  ],
+  "scope_note": "The public Store term selector exposed only the Fall 2026 option at the checked time. This is a selector-availability observation, not a search result for Winter 2027 or Spring 2027 course materials."
+}

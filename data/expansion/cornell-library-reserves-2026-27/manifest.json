@@ -1,0 +1,65 @@
+{
+  "institution": "Cornell University",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "source_title": "Cornell University Library public Course Reserves selector",
+  "source_url": "https://www.library.cornell.edu/study/course-reserves/",
+  "source_actions": [
+    "cu_ares_get_courses",
+    "cu_ares_get_items"
+  ],
+  "source_scope": "All courses exposed by the public Library reserve selector when checked. Each reserve course was matched only by explicit subject/course number against the official Cornell 2026-27 catalog and Fall roster keys.",
+  "reserve_course_records": 378,
+  "exact_course_code_matched_records": 376,
+  "unmatched_course_records": 2,
+  "distinct_matched_catalog_identities": 346,
+  "course_identity_links": 385,
+  "reserve_item_records": 2965,
+  "selector_reported_item_records": 2944,
+  "course_item_count_mismatch_records": 14,
+  "explicit_book_format_records": 1822,
+  "book_chapter_records": 461,
+  "resource_format_counts": {
+    "Article": 291,
+    "Audio": 3,
+    "Book": 1822,
+    "BookChapter": 461,
+    "CustPrint": 4,
+    "DVD": 58,
+    "Video": 326
+  },
+  "book_resource_ids": 1423,
+  "term_counts": {
+    "Fall 2026": 378
+  },
+  "sources": [
+    {
+      "source_title": "Cornell University Library Course Reserves for Students",
+      "url": "https://www.library.cornell.edu/study/course-reserves/",
+      "scope": "The public page exposes a course selector and reserve-item table. Item title, author, edition, item format, and identifiers are metadata from that selector; digital reserve links can lead to Canvas or licensed resources."
+    }
+  ],
+  "limitations": [
+    "A library reserve listing does not prove that an item is required or optional, or that it is the complete reading list.",
+    "The reserve selector contained only the course terms reported in term_counts at capture time; other terms and library collections may be absent.",
+    "Some selector-reported item totals differ from the individual item responses; both counts and per-course rows are preserved for review.",
+    "Electronic reserve material access may be limited to students enrolled in the course or to Cornell NetID holders.",
+    "Unmatched reserve rows are preserved but not linked to catalog courses through title similarity alone.",
+    "Bibliographic metadata only; reserve content and books were not downloaded."
+  ],
+  "request_policy": "Uses the requests exposed by the public page, spaced at least one second apart, caches each successful course response, and stops without retry on errors or Retry-After.",
+  "files": [
+    {
+      "file": "cornell-library-reserves.json.xz",
+      "collection": "materials",
+      "records": 385,
+      "compressed_bytes": 307920,
+      "compressed_sha256": "28c77b687f52507a33df23c272127cafc1ae33dc72dbe09d0994138c1091125f"
+    }
+  ],
+  "request_stats": {
+    "http_requests": 379,
+    "cache_hits": 0,
+    "minimum_request_spacing_seconds": 1.0
+  }
+}

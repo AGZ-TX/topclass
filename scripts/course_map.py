@@ -30,6 +30,7 @@ DATASETS = (
     ("dartmouth-tuck-catalog-2026-27", "classified-dartmouth-tuck-2026-27"),
     ("dartmouth-geisel-md-2026-27", "classified-dartmouth-geisel-md-2026-27"),
     ("princeton-cs-fall-2026", "classified-princeton-cs-fa26"),
+    ("princeton-fall-2026-ecampus-term-only", "classified-princeton-ecampus-fall-2026-term-only"),
     ("princeton-ua-catalog-2026-27", "classified-princeton-ua-2026-27"),
     ("princeton-graduate-catalog-2026-27", "classified-princeton-grad-2026-27"),
     ("wcm-phs-course-catalog-undated", "classified-wcm-phs-course-catalog-undated"),

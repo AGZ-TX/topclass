@@ -1,0 +1,98 @@
+{
+  "institution": "Dartmouth College",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "course_identity_rows": 5208,
+  "source_scope": "Dartmouth ORC annual descriptions, Fall 2026 public timetable Required Materials field, Tuck public course-detail pages, Geisel public curriculum matrix/access checks, public Humanities 1/2 term reading lists, and the public COSC 10 course page.",
+  "institutional_material_source_checks": [
+    {
+      "source_title": "Dartmouth Teaching Resources — Textbooks and Course Materials",
+      "source_url": "https://sites.dartmouth.edu/teachingresources/2026/02/11/textbooks-and-course-materials/",
+      "scope": "Institution-level policy context only; not a per-course resource search.",
+      "evidence_excerpt": "Arts & Sciences, Guarini, and Thayer faculty must enter required or recommended textbook information in Banner.",
+      "additional_evidence_excerpt": "With no official Dartmouth bookstore, you may wish to work with a local supplier to make course books locally available to students.",
+      "checked_on": "2026-09-28"
+    },
+    {
+      "source_title": "Dartmouth Textbook Tool guide",
+      "source_url": "https://www.dartmouth.edu/reg/docs/textbook_tool.pdf",
+      "scope": "Banner field behavior and faculty data-entry guidance; not a per-course resource search.",
+      "checked_on": "2026-09-28"
+    },
+    {
+      "source_title": "Dartmouth Libraries — Faculty Teaching Support",
+      "source_url": "https://www.library.dartmouth.edu/use-library-resources-teaching",
+      "scope": "Institution-level course reserves and open educational resources context; no course-specific reserve lookup was run for this ledger.",
+      "evidence_excerpt": "Request physical materials to be checked out or digitization of course materials to be placed online in your Canvas course.",
+      "checked_on": "2026-09-28"
+    }
+  ],
+  "source_counts": {
+    "annual ORC description review": {
+      "rows": 4781,
+      "folder": "dartmouth-orc-materials-2026-27",
+      "file": "materials-ledger.json.xz"
+    },
+    "Fall 2026 public Required Materials field": {
+      "rows": 1321,
+      "folder": "dartmouth-fall-2026",
+      "file": "materials-ledger.json.xz"
+    },
+    "public Tuck course detail check": {
+      "rows": 115,
+      "folder": "dartmouth-tuck-catalog-2026-27",
+      "file": "materials-ledger.json.xz"
+    },
+    "public Geisel curriculum and course access check": {
+      "rows": 31,
+      "folder": "dartmouth-geisel-md-2026-27",
+      "file": "materials-ledger.json.xz"
+    }
+  },
+  "course_keys_with_orc_named_materials_in_existing_ledger": 35,
+  "fall_2026_timetable_course_keys": 1321,
+  "fall_2026_banner_field_blank_count": 806,
+  "fall_2026_banner_field_named_material_course_count": 104,
+  "fall_2026_banner_parsed_material_records": 183,
+  "fall_2026_banner_status_counts": {
+    "ambiguous": 95,
+    "explicit-no-textbook-stated": 186,
+    "found": 105,
+    "searched-no-book-evidence": 119,
+    "searched-no-public-material": 806,
+    "source-access-limited": 10
+  },
+  "course_keys_with_tuck_public_detail_checks": 115,
+  "course_keys_with_geisel_access_checks": 31,
+  "course_keys_with_public_hums_work_lists": 2,
+  "public_hums_named_work_records": 28,
+  "public_cosc10_course_page_material_records": 4,
+  "public_cosc10_course_page_non_resource_source_mentions": 1,
+  "public_cosc10_course_page_checked_course_keys": 1,
+  "government_course_syllabi_login_limit_course_keys": 175,
+  "status_counts": {
+    "ambiguous": 96,
+    "explicit-no-textbook-stated": 176,
+    "found": 141,
+    "searched-no-book-evidence": 3730,
+    "searched-no-public-material": 904,
+    "source-access-limited": 161
+  },
+  "evidence_scope_notes": [
+    "Dartmouth’s official teaching guidance says Arts & Sciences, Guarini, and Thayer instructors enter required/recommended textbook details in Banner. The current public timetable field is term-specific.",
+    "The Fall 2026 timetable publishes only that term in this snapshot; it is not a complete year-long materials audit for every ORC course.",
+    "No official Dartmouth bookstore exists; public Banner Required Materials data is the course-adoption source for Arts & Sciences, Guarini, and Thayer.",
+    "Tuck’s course catalog details and Geisel’s public curriculum matrix are separate from Arts & Sciences Banner data. Geisel course detail/OASIS reading pages were access-limited.",
+    "The COSC 10 course-page source-material section is a bounded departmental example, not a comprehensive scan of faculty course sites.",
+    "No books were downloaded. Named materials were not inferred from course titles."
+  ],
+  "files": [
+    {
+      "file": "materials-ledger.json.xz",
+      "collection": "materials",
+      "records": 5208,
+      "compressed_bytes": 241600,
+      "compressed_sha256": "98bd232fa7662bb26fd89962dadee3b5cc5141adcaa6c3643fdf433ac5f3d51e"
+    }
+  ]
+}

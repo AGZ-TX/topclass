@@ -126,6 +126,17 @@ class CourseMapTests(unittest.TestCase):
         self.assertEqual(rows[0]["term_offerings"], [{"term": "Fall 2026"}])
         self.assertEqual(len(rows[0]["description_variants"]), 1)
 
+    def test_preserves_princeton_bookstore_only_term_rows_as_unmapped(self):
+        rows = load_course_map()
+        term_only = [row for row in rows if row.get("inventory") == "princeton-fall-2026-ecampus-term-only"]
+        self.assertEqual(len(term_only), 487)
+        self.assertTrue(all(row["offering_status"] == "bookstore-listed/registrar-unverified"
+                            for row in term_only))
+        self.assertTrue(all(row["classification_status"] == "needs-review" and
+                            row["primary_academic_area"] == "other-academic-subject" and
+                            row["expertise_tags"] == [] for row in term_only))
+        self.assertEqual(sum(row.get("bookstore_cards", 0) > 0 for row in term_only), 188)
+
 
 if __name__ == "__main__":
     unittest.main()

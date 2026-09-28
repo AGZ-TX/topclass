@@ -60,6 +60,17 @@ def plain_line(value: str) -> str:
     return clean(value)
 
 
+def reader_line_chunks(text: str) -> tuple[list[int], list[str]]:
+    numbers, values = [], []
+    for raw in text.splitlines():
+        matches = list(re.finditer(r"(?<!\S)L(\d+):\s*", raw))
+        for index, match in enumerate(matches):
+            end = matches[index + 1].start() if index + 1 < len(matches) else len(raw)
+            numbers.append(int(match.group(1)))
+            values.append(raw[match.end():end].strip())
+    return numbers, values
+
+
 def is_title_candidate(value: str) -> bool:
     value = clean(value)
     folded = value.casefold()
@@ -78,9 +89,11 @@ def is_title_candidate(value: str) -> bool:
     return bool(re.search(r"[A-Za-z]", value))
 
 
-def card_title(lines: list[str], link_index: int, code: str) -> tuple[str, int | None, str | None]:
+def card_title(lines: list[str], line_numbers: list[int], link_index: int, code: str) -> tuple[str, int | None, str | None]:
     # A code/title/points line is the strongest evidence when the web-reader excerpt includes it.
-    for index in range(max(0, link_index - 18), min(len(lines), link_index + 28)):
+    for index in range(len(lines)):
+        if abs(line_numbers[index] - line_numbers[link_index]) > 30:
+            continue
         value = plain_line(lines[index]).replace("\u00a0", " ")
         match = COMBINED_RE.match(value)
         if match and normalize_code(match.group("code")) == normalize_code(code):
@@ -88,11 +101,14 @@ def card_title(lines: list[str], link_index: int, code: str) -> tuple[str, int |
 
     # Some web-reader snippets place the course title immediately before or after its course link.
     candidates = []
-    for index in list(range(max(0, link_index - 12), link_index)) + list(range(link_index + 1, min(len(lines), link_index + 12))):
+    for index in range(len(lines)):
+        if index == link_index or abs(line_numbers[index] - line_numbers[link_index]) > 14:
+            continue
         value = plain_line(lines[index])
         if is_title_candidate(value):
             name_shape = re.fullmatch(r"[A-Z][A-Za-z.'’-]+(?:\s+[A-Z][A-Za-z.'’-]+){1,2}", value)
-            nearby_labels = " ".join(plain_line(line).casefold() for line in lines[max(0, index - 15):index])
+            nearby_labels = " ".join(plain_line(lines[prior]).casefold() for prior in range(len(lines))
+                                     if line_numbers[index] - 15 <= line_numbers[prior] < line_numbers[index])
             if name_shape and "instructor" in nearby_labels:
                 continue
             candidates.append((abs(index - link_index), index, value))
@@ -102,15 +118,17 @@ def card_title(lines: list[str], link_index: int, code: str) -> tuple[str, int |
     return value, index, None
 
 
-def term_facts(lines: list[str], link_index: int, next_link: int, code: str, source_url: str) -> list[dict[str, Any]]:
+def term_facts(lines: list[str], line_numbers: list[int], link_index: int, next_link: int,
+               code: str, source_url: str) -> list[dict[str, Any]]:
     short_code = re.sub(r"\s+IA(?=\d{4}$)", " ", clean(code))
     rows = []
     for index in range(link_index + 1, next_link):
         value = plain_line(lines[index]).replace("\u00a0", " ")
         if not re.fullmatch(re.escape(short_code) + r"\s*", value, re.I):
             continue
-        row_end = min(next_link, index + 14)
-        row_text = "\n".join(lines[index + 1:row_end])
+        row_indices = [j for j in range(index + 1, next_link)
+                       if line_numbers[j] - line_numbers[index] <= 24]
+        row_text = "\n".join(lines[j] for j in row_indices)
         term_match = TERM_RE.search(row_text)
         if not term_match:
             continue
@@ -130,7 +148,7 @@ def parse_web_reader_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]
     text = source.get("reader_result", "")
     if not text:
         return [], []
-    lines = text.splitlines()
+    line_numbers, lines = reader_line_chunks(text)
     links: list[tuple[int, str]] = []
     for index, line in enumerate(lines):
         match = COURSE_LINK_RE.search(line.replace("\u00a0", " "))
@@ -139,7 +157,7 @@ def parse_web_reader_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]
     records = []
     gaps = []
     for position, (index, code) in enumerate(links):
-        title, title_line, combined = card_title(lines, index, code)
+        title, title_line, combined = card_title(lines, line_numbers, index, code)
         if not title:
             gaps.append({"source_id": source["source_id"], "course_code": code,
                          "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."})
@@ -150,22 +168,27 @@ def parse_web_reader_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]
         body_start = (combined and (title_line or index))
         if body_start is None:
             body_start = title_line if title_line is not None else index
-        for line in lines[(body_start + 1):next_link]:
+        last_source_line = line_numbers[body_start]
+        for chunk_index in range(body_start + 1, next_link):
+            if line_numbers[chunk_index] - last_source_line > 35:
+                break
+            line = lines[chunk_index]
             value = plain_line(line)
+            if value.casefold() == "course number":
+                break
             if not value or value.casefold() in BAD_TITLE_LINES or value == title:
                 continue
-            if value.casefold().startswith("course number"):
-                break
             if re.fullmatch(r"\d+(?:\.\d+)?(?:/\d+)?", value):
                 continue
             if re.fullmatch(r"[A-Z]{2,4}\s+\d{4}", value):
                 continue
             description_parts.append(value)
+            last_source_line = line_numbers[chunk_index]
         excerpt = clean(" ".join(description_parts))[:1800]
         # A search excerpt may omit the paragraph entirely. Keep title/code evidence without manufacturing a description.
         if len(excerpt) < 28 or re.fullmatch(r"(?:[A-Z]{2,4}\s+\d{4}\s*)+", excerpt):
             excerpt = ""
-        offerings = term_facts(lines, index, next_link, code, source["url"])
+        offerings = term_facts(lines, line_numbers, index, next_link, code, source["url"])
         terms = sorted({item["term"] for item in offerings})
         calls = sorted({item["section_call_number"] for item in offerings if item.get("section_call_number")})
         records.append({

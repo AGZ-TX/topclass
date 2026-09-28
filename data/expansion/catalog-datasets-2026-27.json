@@ -1,6 +1,6 @@
 {
   "catalog_year": "2026-27",
-  "snapshot_date": "2026-09-27",
+  "snapshot_date": "2026-09-28",
   "dataset_pairs": [
     {
       "inventory": "course-inventory-2026-27",
@@ -116,6 +116,11 @@
       "inventory": "princeton-cs-fall-2026",
       "classification_index": "classified-princeton-cs-fa26",
       "scope": "Princeton Computer Science Fall 2026 schedule only"
+    },
+    {
+      "inventory": "princeton-fall-2026-ecampus-term-only",
+      "classification_index": "classified-princeton-ecampus-fall-2026-term-only",
+      "scope": "487 Fall 2026 eCampus bookstore-listed identities absent from the captured Princeton course map; Registrar offering unverified and classification deliberately unmapped"
     }
   ]
 }

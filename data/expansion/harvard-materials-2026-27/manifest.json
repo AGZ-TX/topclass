@@ -1,7 +1,7 @@
 {
   "catalog_year": "2026-27",
   "institution": "Harvard University",
-  "source_catalog": "Public cross-school course search offerings imported from my.harvard.edu; no further course-page or syllabus retrieval was performed.",
+  "source_catalog": "Public cross-school course search offerings from my.harvard.edu plus a 12-page sample of public course-detail routes; the Coop, syllabus, and Canvas routes did not expose course-specific material records.",
   "input_catalog": "data/expansion/harvard-offerings-2026-27/harvard.json.xz",
   "input_course_identities": 8753,
   "source_catalog_snapshot_date": "2026-09-27",
@@ -22,7 +22,7 @@
   "generic_catalog_statements": 364,
   "actual_syllabus_or_bookstore_source_limited_rows": 8753,
   "checked_on": "2026-09-27",
-  "access_limitation": "The existing Harvard import records that Harvard Syllabus Explorer's course API returned HTTP 401 without authentication. This ledger uses only descriptions already imported from the public course-search feed. It does not retry that API, fetch restricted content, or claim a course-by-course syllabus/adoption audit.",
+  "access_limitation": "The 11 sampled Harvard-school course pages publicly expose The Coop and Syllabus links, but no course-specific items were retrieved. The general Coop finder returned HTTP 403 and robots denial; the Law Coop route was robots-denied; Syllabus Explorer returned a JavaScript shell and its previously observed unauthenticated API response was HTTP 401; a public Website route redirected to an unavailable Canvas page. The linked HBS course-catalog route showed a SAM Login page without course-specific material details. These are source-access limits, not no-book findings. The materials ledger continues to preserve the separate public-description evidence and gaps for all 8,753 course identities.",
   "status_rule": "found means an individually named book, reading, or learning resource was captured in the public course description. searched-no-book-evidence means the imported description text was complete and scanned but no individually named resource was identified; it does not mean no materials are used. source-access-limited means the description was missing or truncated. No per-course searched-no-public-material claim was made.",
   "materials_scope": "Course-description statements are separate from individually named resources. Generic syllabus/access/no-textbook/unnamed-reading statements are not books and are never recurrence-eligible.",
   "files": [
@@ -31,6 +31,33 @@
       "records": 8753,
       "compressed_bytes": 458620,
       "compressed_sha256": "605712754a0132b227279eba23c3df632a52de711b2c15d7c8183e202a2f5acd"
+    },
+    {
+      "file": "source-route-audit.json",
+      "records": 12,
+      "bytes": 18782,
+      "sha256": "5bd661c218a348e76bdb225e10ba156655f547c9f9cea743fbb402530ffa3fd4",
+      "collection": "sampled public Harvard course-detail and materials-route evidence"
     }
-  ]
+  ],
+  "source_route_audit": {
+    "checked_on": "2026-09-28",
+    "summary": {
+      "public_detail_pages_sampled": 12,
+      "harvard_school_codes_sampled": 11,
+      "harvard_school_pages_with_coop_and_syllabus_links": 11,
+      "non_harvard_cross_registration_pages_sampled": 1,
+      "course_specific_material_route_probes": 4,
+      "other_official_course_page_routes_checked": 1,
+      "named_book_links_added": 0,
+      "courses_with_new_named_book_links": 0,
+      "recurrence_eligible_resources_added": 0,
+      "course_detail_page_sample_scope_complete_for_school_codes": true,
+      "course_detail_page_scan_complete_for_all_8753_course_rows": false
+    },
+    "scope": "Public course-detail and course-material route checks sampled one official course page per Harvard school_code represented in the imported inventory, plus one MIT cross-registration page. This is a 12-page route sample, not a per-course syllabus or bookstore adoption scan.",
+    "file": "source-route-audit.json",
+    "bytes": 18782,
+    "sha256": "5bd661c218a348e76bdb225e10ba156655f547c9f9cea743fbb402530ffa3fd4"
+  }
 }

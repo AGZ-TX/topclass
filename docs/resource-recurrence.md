@@ -43,23 +43,20 @@ Two exact ISBN matches are good acquisition-deduplication candidates: `B041`/`B1
 
 ## 2026-27 expansion findings
 
-The consolidated material index contains 94,536 per-course status rows: 94,170 map identities plus the separate 366-row v0.4 baseline. It stores 11,200 course-material evidence records; 1,890 course rows contain specific resource evidence, and 5,169 contain material mentions or status evidence that are not a single identified resource. Status counts are 2,202 found, 42,035 searched with no named book evidence in the recorded scope, 1,882 checked public course-material pages with no named resource, 27,629 source-access-limited, 13,660 not researched, 6,879 ambiguous, 185 explicit no-textbook statements, and 64 v0.4 saved-reference rows. Read the per-institution status breakdown and status guide in the manifest before interpreting these counts. “Found” means a public source exposed a named item or materials statement; it does not mean the complete reading list was captured.
+The consolidated material index contains **95,023** per-course status rows: 94,657 searchable map identities plus the separate 366-row v0.4 baseline. It stores **17,674** course-material evidence records; 2,462 course rows contain specific resource evidence, and 6,344 contain material mentions or status evidence that are not a single identified resource. Current statuses are 2,748 found, 38,940 searched with no named book evidence in the recorded scope, 2,442 checked public course-material sources with no named resource, 31,197 source-access-limited, 12,788 not researched, 6,653 ambiguous, 191 explicit no-textbook statements, and 64 v0.4 saved-reference rows. “Found” means a public source exposed a named item or materials statement; it does not mean the complete reading list was captured.
 
-There are **888 repeated-resource candidate groups**: 886 span distinct university/course-code identities, while 2 represent the same course identity across saved catalog records. Examples include:
+Across the 2026-27 expansion, the index has **7,725 source-labeled book evidence rows**, deduplicating to **6,662 course-to-book candidate links** and **4,897 bibliographic identity candidates across 2,097 course identities**. Including the v0.4 baseline, those figures are 7,912 evidence rows, 6,847 course links, 5,077 identity candidates, and 2,154 course identities. The expansion includes **932** repeated book-candidate groups across distinct course identities; the combined index has **935**. Across all resource types, there are **1,060** repeated-resource candidate groups: 1,058 across distinct course identities and 2 repeated within one course identity across saved records.
+
+Current examples of repeated book candidates include:
 
 | Candidate | Distinct course identities | Match basis and limit |
 |---|---:|---|
-| iClicker 2 / iClicker | 27 | Checksum-valid ISBN 9781319644444; a course-response tool, so check item type/title before treating as one purchase. |
-| Song of Solomon | 11 | Exact title only; some excerpts identify Toni Morrison, but normalized author/edition evidence is missing in some records. |
-| Madame Bovary | 8 | Exact title only; author/edition identity is not established in every source. |
-| New Testament | 8 | A broad primary-source title; translation/edition is not established. |
-| Westworld | 8 | Exact title mentions; format and version may differ. |
-| Hebrew Bible | 6 | Broad source collection; no specific edition is established. |
-| Ramayana | 5 | Exact title mentions; translation/edition may differ. |
-| The Reluctant Fundamentalist | 7 | Checksum-valid ISBN 9780156034029; source roles and course links remain separate. |
-| Fun Home | 8 | Checksum-valid ISBN 9780618871711; compare edition and assignment evidence before acquisition merge. |
+| *A Pocket Style Manual* | 61 | Normalized title, author, and 10th-edition evidence; compare source roles and ISBN details before acquisition merging. |
+| iClicker 2 / iClicker | 27 | Checksum-valid ISBN 9781319644444; course-response system, not necessarily a book purchase. |
+| *Fun Home* | 8 | Checksum-valid ISBN 9780618871711; course roles and versions remain on individual source records. |
+| *The Reluctant Fundamentalist* | 7 | Checksum-valid ISBN 9780156034029; assignment roles and course links remain separate. |
 
-Title-only groups are discovery candidates, not verified book identities. ISBN matches are also candidates: a checksum validates the ISBN format, not the book title, author, edition, or item type. Required, optional, recommended, background, and unspecified roles stay on each source record. Generic phrases, unparsed multi-title fields, term-history examples, and inaccessible links do not become recurrence candidates. The index has zero processed-book knowledge records and zero knowledge-recurrence claims.
+Identity candidates use a checksum-valid ISBN or normalized title/author/edition; title-only candidates remain visibly uncertain. A checksum validates the ISBN format, not the book title, author, edition, or item type. Required, optional, recommended, background, reserve, and unspecified roles stay on each source record. Repeated citations show repeated mentions, not that a book was read or used. The index has zero processed-book knowledge records and zero knowledge-recurrence claims.
 
 The 40 selected reading-map entries contain **zero repeated exact topic labels** under the strict normalization above. That is not evidence that course knowledge is non-overlapping: the labels may differ, and the source books have not been processed.
 
