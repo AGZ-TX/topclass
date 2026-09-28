@@ -1,0 +1,2023 @@
+{
+  "institution": "Cornell University",
+  "catalog_year": "2026-27",
+  "source_kind": "official annual University Catalog Course Descriptions pages",
+  "source_scope": "Cornell's 2026-27 University Catalog course-description index and its linked academic subject pages for Cornell Ithaca and Cornell Tech catalog units. This is an annual catalog, not a term schedule.",
+  "checked_on": "2026-09-27",
+  "catalog_home_url": "https://courses.cornell.edu/",
+  "course_index_url": "https://courses.cornell.edu/courses/",
+  "full_catalog_pdf_url": "https://courses.cornell.edu/pdf/Cornell%20University%20Catalog%202026-2027.pdf",
+  "annual_edition_evidence": {
+    "edition_label": "2026-2027 Edition",
+    "full_catalog_pdf_link_label": "Cornell University 2026-2027 Catalog",
+    "full_catalog_pdf_link_verified_in_course_index": true
+  },
+  "index_response": {
+    "url": "https://courses.cornell.edu/courses/",
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "content_length": 124595,
+    "response_sha256": "5e47d67168f78bf471262d1412c178dc5ebfa936b6212da95d92e5e3f7f9e7e0",
+    "last_modified": "Fri, 25 Sep 2026 12:39:13 GMT",
+    "etag": "\"1e6b3-65c4e00f87ba8\""
+  },
+  "subject_pages_indexed": 196,
+  "subject_pages_fetched": 196,
+  "subject_pages_failed_or_unqueried": 0,
+  "subject_pages_without_subject_code": 0,
+  "subject_page_stats": [
+    {
+      "subject_code": "AIRS",
+      "department": "Aerospace Studies (AIRS)",
+      "source_url": "https://courses.cornell.edu/courses/airs/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:07 GMT",
+      "etag": "\"21af7-65c4e27f31330\"",
+      "response_bytes": 137975,
+      "course_blocks": 16
+    },
+    {
+      "subject_code": "ASRC",
+      "department": "Africana Studies & Research Center (ASRC)",
+      "source_url": "https://courses.cornell.edu/courses/asrc/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:41 GMT",
+      "etag": "\"8bcc2-65c4e29f7ff38\"",
+      "response_bytes": 572610,
+      "course_blocks": 206
+    },
+    {
+      "subject_code": "ALS",
+      "department": "Agriculture & Life Sciences (ALS)",
+      "source_url": "https://courses.cornell.edu/courses/als/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:09 GMT",
+      "etag": "\"2f761-65c4e28088760\"",
+      "response_bytes": 194401,
+      "course_blocks": 37
+    },
+    {
+      "subject_code": "AKKAD",
+      "department": "Akkadian (AKKAD)",
+      "source_url": "https://courses.cornell.edu/courses/akkad/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:08 GMT",
+      "etag": "\"1cac2-65c4e27fc0ff8\"",
+      "response_bytes": 117442,
+      "course_blocks": 4
+    },
+    {
+      "subject_code": "AIIS",
+      "department": "American Indian and Indigenous Studies (AIIS)",
+      "source_url": "https://courses.cornell.edu/courses/aiis/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:06 GMT",
+      "etag": "\"307a3-65c4e27e6f5a0\"",
+      "response_bytes": 198563,
+      "course_blocks": 37
+    },
+    {
+      "subject_code": "ASL",
+      "department": "American Sign Language (ASL)",
+      "source_url": "https://courses.cornell.edu/courses/asl/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:39 GMT",
+      "etag": "\"1fd3e-65c4e29d8caf0\"",
+      "response_bytes": 130366,
+      "course_blocks": 9
+    },
+    {
+      "subject_code": "AMST",
+      "department": "American Studies (AMST)",
+      "source_url": "https://courses.cornell.edu/courses/amst/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:13 GMT",
+      "etag": "\"d4f38-65c4e2850dee8\"",
+      "response_bytes": 872248,
+      "course_blocks": 304
+    },
+    {
+      "subject_code": "BIOAP",
+      "department": "Animal Physiology & Anatomy (BIOAP)",
+      "source_url": "https://courses.cornell.edu/courses/bioap/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:50 GMT",
+      "etag": "\"291d0-65c4e2a7fc508\"",
+      "response_bytes": 168400,
+      "course_blocks": 20
+    },
+    {
+      "subject_code": "ANSC",
+      "department": "Animal Science (ANSC)",
+      "source_url": "https://courses.cornell.edu/courses/ansc/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:20 GMT",
+      "etag": "\"6354d-65c4e28b647d8\"",
+      "response_bytes": 406861,
+      "course_blocks": 106
+    },
+    {
+      "subject_code": "ANTHR",
+      "department": "Anthropology (ANTHR)",
+      "source_url": "https://courses.cornell.edu/courses/anthr/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:25 GMT",
+      "etag": "\"ac30a-65c4e2908b180\"",
+      "response_bytes": 705290,
+      "course_blocks": 263
+    },
+    {
+      "subject_code": "AEP",
+      "department": "Applied & Engineering Physics (AEP)",
+      "source_url": "https://courses.cornell.edu/courses/aep/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:05 GMT",
+      "etag": "\"396df-65c4e27d71ef0\"",
+      "response_bytes": 235231,
+      "course_blocks": 57
+    },
+    {
+      "subject_code": "AEM",
+      "department": "Applied Economics & Management (AEM)",
+      "source_url": "https://courses.cornell.edu/courses/aem/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:49:59 GMT",
+      "etag": "\"d6e82-65c4e27742318\"",
+      "response_bytes": 880258,
+      "course_blocks": 288
+    },
+    {
+      "subject_code": "ARAB",
+      "department": "Arabic (ARAB)",
+      "source_url": "https://courses.cornell.edu/courses/arab/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:27 GMT",
+      "etag": "\"2648f-65c4e29210410\"",
+      "response_bytes": 156815,
+      "course_blocks": 17
+    },
+    {
+      "subject_code": "ARKEO",
+      "department": "Archaeology (ARKEO)",
+      "source_url": "https://courses.cornell.edu/courses/arkeo/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:31 GMT",
+      "etag": "\"6ce97-65c4e295673c0\"",
+      "response_bytes": 446103,
+      "course_blocks": 140
+    },
+    {
+      "subject_code": "ARCH",
+      "department": "Architecture (ARCH)",
+      "source_url": "https://courses.cornell.edu/courses/arch/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:28 GMT",
+      "etag": "\"514f6-65c4e2937c060\"",
+      "response_bytes": 333046,
+      "course_blocks": 129
+    },
+    {
+      "subject_code": "AAP",
+      "department": "Architecture, Art, and Planning (AAP)",
+      "source_url": "https://courses.cornell.edu/courses/aap/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:49:55 GMT",
+      "etag": "\"1b8f9-65c4e273e6548\"",
+      "response_bytes": 112889,
+      "course_blocks": 2
+    },
+    {
+      "subject_code": "ART",
+      "department": "Art (ART)",
+      "source_url": "https://courses.cornell.edu/courses/art/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:32 GMT",
+      "etag": "\"4d8d2-65c4e2971ac80\"",
+      "response_bytes": 317650,
+      "course_blocks": 108
+    },
+    {
+      "subject_code": "AS",
+      "department": "Arts & Sciences (AS)",
+      "source_url": "https://courses.cornell.edu/courses/as/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:36 GMT",
+      "etag": "\"1f212-65c4e29a57a38\"",
+      "response_bytes": 127506,
+      "course_blocks": 12
+    },
+    {
+      "subject_code": "AAS",
+      "department": "Asian American Studies (AAS)",
+      "source_url": "https://courses.cornell.edu/courses/aas/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:49:56 GMT",
+      "etag": "\"2ebd7-65c4e274a9e30\"",
+      "response_bytes": 191447,
+      "course_blocks": 35
+    },
+    {
+      "subject_code": "ASIAN",
+      "department": "Asian Studies (ASIAN)",
+      "source_url": "https://courses.cornell.edu/courses/asian/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:38 GMT",
+      "etag": "\"93d1b-65c4e29c4ed00\"",
+      "response_bytes": 605467,
+      "course_blocks": 206
+    },
+    {
+      "subject_code": "ASTRO",
+      "department": "Astronomy (ASTRO)",
+      "source_url": "https://courses.cornell.edu/courses/astro/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:46 GMT",
+      "etag": "\"3759b-65c4e2a3f6c60\"",
+      "response_bytes": 226715,
+      "course_blocks": 56
+    },
+    {
+      "subject_code": "BENGL",
+      "department": "Bengali (BENGL)",
+      "source_url": "https://courses.cornell.edu/courses/bengl/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:49 GMT",
+      "etag": "\"2135d-65c4e2a750ed8\"",
+      "response_bytes": 136029,
+      "course_blocks": 12
+    },
+    {
+      "subject_code": "BEE",
+      "department": "Biological & Environmental Engineering (BEE)",
+      "source_url": "https://courses.cornell.edu/courses/bee/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:48 GMT",
+      "etag": "\"4e8af-65c4e2a677a48\"",
+      "response_bytes": 321711,
+      "course_blocks": 78
+    },
+    {
+      "subject_code": "BSOC",
+      "department": "Biology & Society (BSOC)",
+      "source_url": "https://courses.cornell.edu/courses/bsoc/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:04 GMT",
+      "etag": "\"3c084-65c4e2b529d98\"",
+      "response_bytes": 245892,
+      "course_blocks": 50
+    },
+    {
+      "subject_code": "BIOG",
+      "department": "Biology: General Courses (BIOG)",
+      "source_url": "https://courses.cornell.edu/courses/biog/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:53 GMT",
+      "etag": "\"34af4-65c4e2aad0ec8\"",
+      "response_bytes": 215796,
+      "course_blocks": 43
+    },
+    {
+      "subject_code": "BME",
+      "department": "Biomedical Engineering (BME)",
+      "source_url": "https://courses.cornell.edu/courses/bme/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:03 GMT",
+      "etag": "\"500d1-65c4e2b3fa238\"",
+      "response_bytes": 327889,
+      "course_blocks": 89
+    },
+    {
+      "subject_code": "BIOMS",
+      "department": "Biomedical Sciences (BIOMS)",
+      "source_url": "https://courses.cornell.edu/courses/bioms/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:00 GMT",
+      "etag": "\"297be-65c4e2b125490\"",
+      "response_bytes": 169918,
+      "course_blocks": 20
+    },
+    {
+      "subject_code": "BCS",
+      "department": "Bosnian, Croatian, Serbian (BCS)",
+      "source_url": "https://courses.cornell.edu/courses/bcs/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:47 GMT",
+      "etag": "\"1db7b-65c4e2a56dc60\"",
+      "response_bytes": 121723,
+      "course_blocks": 6
+    },
+    {
+      "subject_code": "BURM",
+      "department": "Burmese (BURM)",
+      "source_url": "https://courses.cornell.edu/courses/burm/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:05 GMT",
+      "etag": "\"20964-65c4e2b5e9418\"",
+      "response_bytes": 133476,
+      "course_blocks": 13
+    },
+    {
+      "subject_code": "NBAE",
+      "department": "Business Admin Electives EMBA (NBAE)",
+      "source_url": "https://courses.cornell.edu/courses/nbae/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:31 GMT",
+      "etag": "\"2ec45-65c4e341fa6f0\"",
+      "response_bytes": 191557,
+      "course_blocks": 43
+    },
+    {
+      "subject_code": "CATAL",
+      "department": "Catalan (CATAL)",
+      "source_url": "https://courses.cornell.edu/courses/catal/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:28 GMT",
+      "etag": "\"1b8f2-65c4e305eb6f0\"",
+      "response_bytes": 112882,
+      "course_blocks": 2
+    },
+    {
+      "subject_code": "CHEME",
+      "department": "Chemical Engineering (CHEME)",
+      "source_url": "https://courses.cornell.edu/courses/cheme/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:15 GMT",
+      "etag": "\"4e570-65c4e2bfa2838\"",
+      "response_bytes": 320880,
+      "course_blocks": 87
+    },
+    {
+      "subject_code": "CHEM",
+      "department": "Chemistry (CHEM)",
+      "source_url": "https://courses.cornell.edu/courses/chem/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:13 GMT",
+      "etag": "\"42c60-65c4e2be43af0\"",
+      "response_bytes": 273504,
+      "course_blocks": 76
+    },
+    {
+      "subject_code": "CHERO",
+      "department": "Cherokee (CHERO)",
+      "source_url": "https://courses.cornell.edu/courses/chero/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:16 GMT",
+      "etag": "\"1b193-65c4e2c0649b0\"",
+      "response_bytes": 110995,
+      "course_blocks": 1
+    },
+    {
+      "subject_code": "CAPS",
+      "department": "China & Asia Pacific Studies (CAPS)",
+      "source_url": "https://courses.cornell.edu/courses/caps/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:06 GMT",
+      "etag": "\"379af-65c4e2b6c8280\"",
+      "response_bytes": 227759,
+      "course_blocks": 46
+    },
+    {
+      "subject_code": "CHIN",
+      "department": "Chinese (CHIN)",
+      "source_url": "https://courses.cornell.edu/courses/chin/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:16 GMT",
+      "etag": "\"2b267-65c4e2c11a7d8\"",
+      "response_bytes": 176743,
+      "course_blocks": 34
+    },
+    {
+      "subject_code": "CHLIT",
+      "department": "Chinese Literature (CHLIT)",
+      "source_url": "https://courses.cornell.edu/courses/chlit/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:17 GMT",
+      "etag": "\"1d1ad-65c4e2c1bc5b0\"",
+      "response_bytes": 119213,
+      "course_blocks": 6
+    },
+    {
+      "subject_code": "CRP",
+      "department": "City & Regional Planning (CRP)",
+      "source_url": "https://courses.cornell.edu/courses/crp/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:27 GMT",
+      "etag": "\"5c5f0-65c4e2cad3428\"",
+      "response_bytes": 378352,
+      "course_blocks": 137
+    },
+    {
+      "subject_code": "CEE",
+      "department": "Civil & Environmental Engineering (CEE)",
+      "source_url": "https://courses.cornell.edu/courses/cee/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:09 GMT",
+      "etag": "\"75346-65c4e2ba14a38\"",
+      "response_bytes": 480070,
+      "course_blocks": 162
+    },
+    {
+      "subject_code": "CLASS",
+      "department": "Classics (CLASS)",
+      "source_url": "https://courses.cornell.edu/courses/class/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:18 GMT",
+      "etag": "\"56029-65c4e2c2fb340\"",
+      "response_bytes": 352297,
+      "course_blocks": 107
+    },
+    {
+      "subject_code": "COGST",
+      "department": "Cognitive Science (COGST)",
+      "source_url": "https://courses.cornell.edu/courses/cogst/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:20 GMT",
+      "etag": "\"4d7e1-65c4e2c478100\"",
+      "response_bytes": 317409,
+      "course_blocks": 90
+    },
+    {
+      "subject_code": "COLLS",
+      "department": "College Scholar Program (COLLS)",
+      "source_url": "https://courses.cornell.edu/courses/colls/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:21 GMT",
+      "etag": "\"1c68b-65c4e2c547950\"",
+      "response_bytes": 116363,
+      "course_blocks": 4
+    },
+    {
+      "subject_code": "NCCE",
+      "department": "Common Core Courses EMBA (NCCE)",
+      "source_url": "https://courses.cornell.edu/courses/ncce/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:37 GMT",
+      "etag": "\"1fc9a-65c4e3476d740\"",
+      "response_bytes": 130202,
+      "course_blocks": 9
+    },
+    {
+      "subject_code": "COMM",
+      "department": "Communication (COMM)",
+      "source_url": "https://courses.cornell.edu/courses/comm/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:25 GMT",
+      "etag": "\"56f01-65c4e2c918e08\"",
+      "response_bytes": 356097,
+      "course_blocks": 97
+    },
+    {
+      "subject_code": "COML",
+      "department": "Comparative Literature (COML)",
+      "source_url": "https://courses.cornell.edu/courses/coml/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:23 GMT",
+      "etag": "\"94eef-65c4e2c73e830\"",
+      "response_bytes": 610031,
+      "course_blocks": 214
+    },
+    {
+      "subject_code": "BIOCB",
+      "department": "Computational Biology (BIOCB)",
+      "source_url": "https://courses.cornell.edu/courses/biocb/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:51 GMT",
+      "etag": "\"2d5d9-65c4e2a8b7150\"",
+      "response_bytes": 185817,
+      "course_blocks": 25
+    },
+    {
+      "subject_code": "CS",
+      "department": "Computer Science (CS)",
+      "source_url": "https://courses.cornell.edu/courses/cs/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:29 GMT",
+      "etag": "\"9f60a-65c4e2cd4c510\"",
+      "response_bytes": 652810,
+      "course_blocks": 229
+    },
+    {
+      "subject_code": "UNIV",
+      "department": "Cornell University General Studies (UNIV)",
+      "source_url": "https://courses.cornell.edu/courses/univ/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:55 GMT",
+      "etag": "\"1b017-65c4e39171350\"",
+      "response_bytes": 110615,
+      "course_blocks": 1
+    },
+    {
+      "subject_code": "CZECH",
+      "department": "Czech (CZECH)",
+      "source_url": "https://courses.cornell.edu/courses/czech/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:30 GMT",
+      "etag": "\"1c95a-65c4e2ce8ed38\"",
+      "response_bytes": 117082,
+      "course_blocks": 4
+    },
+    {
+      "subject_code": "DEA",
+      "department": "Design & Environmental Analysis (DEA)",
+      "source_url": "https://courses.cornell.edu/courses/dea/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:31 GMT",
+      "etag": "\"4de50-65c4e2cf93918\"",
+      "response_bytes": 319056,
+      "course_blocks": 78
+    },
+    {
+      "subject_code": "DESIGN",
+      "department": "Design Tech (DESIGN)",
+      "source_url": "https://courses.cornell.edu/courses/design/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:32 GMT",
+      "etag": "\"26a49-65c4e2d07df18\"",
+      "response_bytes": 158281,
+      "course_blocks": 22
+    },
+    {
+      "subject_code": "TECH",
+      "department": "Digital Technology & Practice (TECH)",
+      "source_url": "https://courses.cornell.edu/courses/tech/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:48 GMT",
+      "etag": "\"28754-65c4e38b57ed8\"",
+      "response_bytes": 165716,
+      "course_blocks": 26
+    },
+    {
+      "subject_code": "TECHIE",
+      "department": "Digital Technology Interdisciplinary Education (TECHIE)",
+      "source_url": "https://courses.cornell.edu/courses/techie/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:50 GMT",
+      "etag": "\"22e6d-65c4e38d4af38\"",
+      "response_bytes": 142957,
+      "course_blocks": 17
+    },
+    {
+      "subject_code": "DUTCH",
+      "department": "Dutch (DUTCH)",
+      "source_url": "https://courses.cornell.edu/courses/dutch/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:33 GMT",
+      "etag": "\"1e8a8-65c4e2d114d28\"",
+      "response_bytes": 125096,
+      "course_blocks": 7
+    },
+    {
+      "subject_code": "EAS",
+      "department": "Earth & Atmospheric Sciences (EAS)",
+      "source_url": "https://courses.cornell.edu/courses/eas/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:34 GMT",
+      "etag": "\"5a4d8-65c4e2d2653f8\"",
+      "response_bytes": 369880,
+      "course_blocks": 122
+    },
+    {
+      "subject_code": "BIOEE",
+      "department": "Ecology & Evolutionary Biology (BIOEE)",
+      "source_url": "https://courses.cornell.edu/courses/bioee/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:52 GMT",
+      "etag": "\"4a5a0-65c4e2a9c9020\"",
+      "response_bytes": 304544,
+      "course_blocks": 65
+    },
+    {
+      "subject_code": "ECON",
+      "department": "Economics (ECON)",
+      "source_url": "https://courses.cornell.edu/courses/econ/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:41 GMT",
+      "etag": "\"6a5bd-65c4e2d886d40\"",
+      "response_bytes": 435645,
+      "course_blocks": 135
+    },
+    {
+      "subject_code": "EDUC",
+      "department": "Education (EDUC)",
+      "source_url": "https://courses.cornell.edu/courses/educ/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:45 GMT",
+      "etag": "\"2f5ae-65c4e2dc1efe8\"",
+      "response_bytes": 193966,
+      "course_blocks": 31
+    },
+    {
+      "subject_code": "ECE",
+      "department": "Electrical & Computer Engineering (ECE)",
+      "source_url": "https://courses.cornell.edu/courses/ece/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:39 GMT",
+      "etag": "\"7de78-65c4e2d6938f8\"",
+      "response_bytes": 515704,
+      "course_blocks": 158
+    },
+    {
+      "subject_code": "ENGRC",
+      "department": "Engineering Communications (ENGRC)",
+      "source_url": "https://courses.cornell.edu/courses/engrc/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:50 GMT",
+      "etag": "\"275c1-65c4e2e19acd8\"",
+      "response_bytes": 161217,
+      "course_blocks": 20
+    },
+    {
+      "subject_code": "ENGRD",
+      "department": "Engineering Distribution (ENGRD)",
+      "source_url": "https://courses.cornell.edu/courses/engrd/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:51 GMT",
+      "etag": "\"2b954-65c4e2e2535f8\"",
+      "response_bytes": 178516,
+      "course_blocks": 20
+    },
+    {
+      "subject_code": "ENGRG",
+      "department": "Engineering General Interest (ENGRG)",
+      "source_url": "https://courses.cornell.edu/courses/engrg/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:52 GMT",
+      "etag": "\"42ea8-65c4e2e35d3e0\"",
+      "response_bytes": 274088,
+      "course_blocks": 71
+    },
+    {
+      "subject_code": "ENGRI",
+      "department": "Engineering Introduction (ENGRI)",
+      "source_url": "https://courses.cornell.edu/courses/engri/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:53 GMT",
+      "etag": "\"28170-65c4e2e440898\"",
+      "response_bytes": 164208,
+      "course_blocks": 21
+    },
+    {
+      "subject_code": "ENMGT",
+      "department": "Engineering Management (ENMGT)",
+      "source_url": "https://courses.cornell.edu/courses/enmgt/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:54 GMT",
+      "etag": "\"2ffef-65c4e2e50d9d8\"",
+      "response_bytes": 196591,
+      "course_blocks": 34
+    },
+    {
+      "subject_code": "ENGLF",
+      "department": "English (as a Foreign Language) (ENGLF)",
+      "source_url": "https://courses.cornell.edu/courses/englf/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:50 GMT",
+      "etag": "\"1b859-65c4e2e0fe8d8\"",
+      "response_bytes": 112729,
+      "course_blocks": 3
+    },
+    {
+      "subject_code": "ENGL",
+      "department": "English (ENGL)",
+      "source_url": "https://courses.cornell.edu/courses/engl/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:48 GMT",
+      "etag": "\"c2823-65c4e2df74058\"",
+      "response_bytes": 796707,
+      "course_blocks": 322
+    },
+    {
+      "subject_code": "ELSO",
+      "department": "English Language Support (ELSO)",
+      "source_url": "https://courses.cornell.edu/courses/elso/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:45 GMT",
+      "etag": "\"1f85e-65c4e2dcc8ea8\"",
+      "response_bytes": 129118,
+      "course_blocks": 11
+    },
+    {
+      "subject_code": "ENTOM",
+      "department": "Entomology (ENTOM)",
+      "source_url": "https://courses.cornell.edu/courses/entom/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:57 GMT",
+      "etag": "\"3b565-65c4e2e77bee0\"",
+      "response_bytes": 243045,
+      "course_blocks": 48
+    },
+    {
+      "subject_code": "ENVS",
+      "department": "Environment & Sustainability (ENVS)",
+      "source_url": "https://courses.cornell.edu/courses/envs/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:58 GMT",
+      "etag": "\"3b0c2-65c4e2e8737d0\"",
+      "response_bytes": 241858,
+      "course_blocks": 43
+    },
+    {
+      "subject_code": "NBAB",
+      "department": "Executive Boardroom Business Electives-JGSM (NBAB)",
+      "source_url": "https://courses.cornell.edu/courses/nbab/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:31 GMT",
+      "etag": "\"2715b-65c4e34122200\"",
+      "response_bytes": 160091,
+      "course_blocks": 26
+    },
+    {
+      "subject_code": "NCCB",
+      "department": "Executive Boardroom Common Core - JGSM (NCCB)",
+      "source_url": "https://courses.cornell.edu/courses/nccb/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:37 GMT",
+      "etag": "\"1e8cc-65c4e346e0d40\"",
+      "response_bytes": 125132,
+      "course_blocks": 9
+    },
+    {
+      "subject_code": "FGSS",
+      "department": "Feminist, Gender & Sexuality Studies (FGSS)",
+      "source_url": "https://courses.cornell.edu/courses/fgss/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:01 GMT",
+      "etag": "\"7aecf-65c4e2ec2d1a0\"",
+      "response_bytes": 503503,
+      "course_blocks": 164
+    },
+    {
+      "subject_code": "FSAD",
+      "department": "Fiber Science & Apparel Design (FSAD)",
+      "source_url": "https://courses.cornell.edu/courses/fsad/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:08 GMT",
+      "etag": "\"46645-65c4e2f21b698\"",
+      "response_bytes": 288325,
+      "course_blocks": 69
+    },
+    {
+      "subject_code": "FINN",
+      "department": "Finnish (FINN)",
+      "source_url": "https://courses.cornell.edu/courses/finn/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:05 GMT",
+      "etag": "\"1c5eb-65c4e2efd7d28\"",
+      "response_bytes": 116203,
+      "course_blocks": 4
+    },
+    {
+      "subject_code": "FDSC",
+      "department": "Food Science (FDSC)",
+      "source_url": "https://courses.cornell.edu/courses/fdsc/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:59 GMT",
+      "etag": "\"5c0f7-65c4e2ea34b50\"",
+      "response_bytes": 377079,
+      "course_blocks": 91
+    },
+    {
+      "subject_code": "FREN",
+      "department": "French (FREN)",
+      "source_url": "https://courses.cornell.edu/courses/fren/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:06 GMT",
+      "etag": "\"46688-65c4e2f0df7e8\"",
+      "response_bytes": 288392,
+      "course_blocks": 79
+    },
+    {
+      "subject_code": "GERST",
+      "department": "German Studies (GERST)",
+      "source_url": "https://courses.cornell.edu/courses/gerst/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:14 GMT",
+      "etag": "\"4dab1-65c4e2f826c68\"",
+      "response_bytes": 318129,
+      "course_blocks": 90
+    },
+    {
+      "subject_code": "GDEV",
+      "department": "Global Development (GDEV)",
+      "source_url": "https://courses.cornell.edu/courses/gdev/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:09 GMT",
+      "etag": "\"7aaaf-65c4e2f3c5ed0\"",
+      "response_bytes": 502447,
+      "course_blocks": 138
+    },
+    {
+      "subject_code": "GOVT",
+      "department": "Government (GOVT)",
+      "source_url": "https://courses.cornell.edu/courses/govt/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:16 GMT",
+      "etag": "\"93b2a-65c4e2fa6d4b8\"",
+      "response_bytes": 604970,
+      "course_blocks": 214
+    },
+    {
+      "subject_code": "MGMT",
+      "department": "Graduate Management (MGMT)",
+      "source_url": "https://courses.cornell.edu/courses/mgmt/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:22 GMT",
+      "etag": "\"2358b-65c4e3393ce28\"",
+      "response_bytes": 144779,
+      "course_blocks": 20
+    },
+    {
+      "subject_code": "NACCT",
+      "department": "Graduate Management Accounting (NACCT)",
+      "source_url": "https://courses.cornell.edu/courses/nacct/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:27 GMT",
+      "etag": "\"1db2b-65c4e33db4708\"",
+      "response_bytes": 121643,
+      "course_blocks": 7
+    },
+    {
+      "subject_code": "NBA",
+      "department": "Graduate Management Business Admin (NBA)",
+      "source_url": "https://courses.cornell.edu/courses/nba/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:29 GMT",
+      "etag": "\"6a838-65c4e33feeff0\"",
+      "response_bytes": 436280,
+      "course_blocks": 160
+    },
+    {
+      "subject_code": "NBAT",
+      "department": "Graduate Management Business Admin Cornell Tsinghu (NBAT)",
+      "source_url": "https://courses.cornell.edu/courses/nbat/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:32 GMT",
+      "etag": "\"2675d-65c4e342d2028\"",
+      "response_bytes": 157533,
+      "course_blocks": 32
+    },
+    {
+      "subject_code": "NBAY",
+      "department": "Graduate Management Business Admin NYT (NBAY)",
+      "source_url": "https://courses.cornell.edu/courses/nbay/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:35 GMT",
+      "etag": "\"33246-65c4e34584ed8\"",
+      "response_bytes": 209478,
+      "course_blocks": 49
+    },
+    {
+      "subject_code": "NBAW",
+      "department": "Graduate Management Business Admin Weill (NBAW)",
+      "source_url": "https://courses.cornell.edu/courses/nbaw/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:34 GMT",
+      "etag": "\"20001-65c4e344b0868\"",
+      "response_bytes": 131073,
+      "course_blocks": 10
+    },
+    {
+      "subject_code": "BANA",
+      "department": "Graduate Management Business Analytics (BANA)",
+      "source_url": "https://courses.cornell.edu/courses/bana/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:47 GMT",
+      "etag": "\"269d1-65c4e2a4d5eb0\"",
+      "response_bytes": 158161,
+      "course_blocks": 28
+    },
+    {
+      "subject_code": "NCC",
+      "department": "Graduate Management Common Core (NCC)",
+      "source_url": "https://courses.cornell.edu/courses/ncc/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:36 GMT",
+      "etag": "\"23478-65c4e34645cc8\"",
+      "response_bytes": 144504,
+      "course_blocks": 15
+    },
+    {
+      "subject_code": "NCCT",
+      "department": "Graduate Management Common Core Cornell Tsinghua (NCCT)",
+      "source_url": "https://courses.cornell.edu/courses/ncct/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:38 GMT",
+      "etag": "\"1f88a-65c4e347fdbd8\"",
+      "response_bytes": 129162,
+      "course_blocks": 11
+    },
+    {
+      "subject_code": "NCCY",
+      "department": "Graduate Management Common Core NYT (NCCY)",
+      "source_url": "https://courses.cornell.edu/courses/nccy/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:39 GMT",
+      "etag": "\"1ea72-65c4e34916038\"",
+      "response_bytes": 125554,
+      "course_blocks": 9
+    },
+    {
+      "subject_code": "NCCW",
+      "department": "Graduate Management Common Core Weill (NCCW)",
+      "source_url": "https://courses.cornell.edu/courses/nccw/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:38 GMT",
+      "etag": "\"1f5e7-65c4e34889e08\"",
+      "response_bytes": 128487,
+      "course_blocks": 7
+    },
+    {
+      "subject_code": "NMI",
+      "department": "Graduate Management Individualized Study (NMI)",
+      "source_url": "https://courses.cornell.edu/courses/nmi/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:43 GMT",
+      "etag": "\"25056-65c4e34cbf068\"",
+      "response_bytes": 151638,
+      "course_blocks": 36
+    },
+    {
+      "subject_code": "NRE",
+      "department": "Graduate Management Research (NRE)",
+      "source_url": "https://courses.cornell.edu/courses/nre/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:44 GMT",
+      "etag": "\"2624a-65c4e34d87770\"",
+      "response_bytes": 156234,
+      "course_blocks": 27
+    },
+    {
+      "subject_code": "GRAD",
+      "department": "Graduate Research (GRAD)",
+      "source_url": "https://courses.cornell.edu/courses/grad/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:21 GMT",
+      "etag": "\"1eb08-65c4e2fe9cd40\"",
+      "response_bytes": 125704,
+      "course_blocks": 11
+    },
+    {
+      "subject_code": "GREEK",
+      "department": "Greek (GREEK)",
+      "source_url": "https://courses.cornell.edu/courses/greek/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:22 GMT",
+      "etag": "\"26884-65c4e2ff52f50\"",
+      "response_bytes": 157828,
+      "course_blocks": 27
+    },
+    {
+      "subject_code": "HEBRW",
+      "department": "Hebrew (HEBRW)",
+      "source_url": "https://courses.cornell.edu/courses/hebrw/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:33 GMT",
+      "etag": "\"2240a-65c4e30a24fa0\"",
+      "response_bytes": 140298,
+      "course_blocks": 13
+    },
+    {
+      "subject_code": "HIERO",
+      "department": "Hieroglyphic Egyptian (HIERO)",
+      "source_url": "https://courses.cornell.edu/courses/hiero/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:33 GMT",
+      "etag": "\"1cd3c-65c4e30aacf68\"",
+      "response_bytes": 118076,
+      "course_blocks": 4
+    },
+    {
+      "subject_code": "HINDI",
+      "department": "Hindi (HINDI)",
+      "source_url": "https://courses.cornell.edu/courses/hindi/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:34 GMT",
+      "etag": "\"1fe5d-65c4e30b3b0d8\"",
+      "response_bytes": 130653,
+      "course_blocks": 12
+    },
+    {
+      "subject_code": "HIST",
+      "department": "History (HIST)",
+      "source_url": "https://courses.cornell.edu/courses/hist/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:37 GMT",
+      "etag": "\"ddf88-65c4e30e167f8\"",
+      "response_bytes": 909192,
+      "course_blocks": 342
+    },
+    {
+      "subject_code": "ARTH",
+      "department": "History of Art (ARTH)",
+      "source_url": "https://courses.cornell.edu/courses/arth/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:34 GMT",
+      "etag": "\"7bb2f-65c4e29931348\"",
+      "response_bytes": 506671,
+      "course_blocks": 176
+    },
+    {
+      "subject_code": "HADM",
+      "department": "Hotel Administration (HADM)",
+      "source_url": "https://courses.cornell.edu/courses/hadm/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:24 GMT",
+      "etag": "\"a996e-65c4e3016e820\"",
+      "response_bytes": 694638,
+      "course_blocks": 235
+    },
+    {
+      "subject_code": "HD",
+      "department": "Human Development (HD)",
+      "source_url": "https://courses.cornell.edu/courses/hd/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:31 GMT",
+      "etag": "\"5f1e9-65c4e3085b750\"",
+      "response_bytes": 389609,
+      "course_blocks": 120
+    },
+    {
+      "subject_code": "HE",
+      "department": "Human Ecology Nondepartmental (HE)",
+      "source_url": "https://courses.cornell.edu/courses/he/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:32 GMT",
+      "etag": "\"29b7e-65c4e30977648\"",
+      "response_bytes": 170878,
+      "course_blocks": 27
+    },
+    {
+      "subject_code": "ILRHR",
+      "department": "Human Resource Studies (ILRHR)",
+      "source_url": "https://courses.cornell.edu/courses/ilrhr/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:46 GMT",
+      "etag": "\"40b5b-65c4e316c98c8\"",
+      "response_bytes": 265051,
+      "course_blocks": 74
+    },
+    {
+      "subject_code": "HUNGR",
+      "department": "Hungarian (HUNGR)",
+      "source_url": "https://courses.cornell.edu/courses/hungr/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:43 GMT",
+      "etag": "\"1e1a6-65c4e313b1cd0\"",
+      "response_bytes": 123302,
+      "course_blocks": 6
+    },
+    {
+      "subject_code": "ILRGL",
+      "department": "ILR Global Labor & Work (ILRGL)",
+      "source_url": "https://courses.cornell.edu/courses/ilrgl/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:45 GMT",
+      "etag": "\"6e7b1-65c4e31544638\"",
+      "response_bytes": 452529,
+      "course_blocks": 165
+    },
+    {
+      "subject_code": "INDO",
+      "department": "Indonesian (INDO)",
+      "source_url": "https://courses.cornell.edu/courses/indo/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:50 GMT",
+      "etag": "\"1fff6-65c4e31abb8f0\"",
+      "response_bytes": 131062,
+      "course_blocks": 13
+    },
+    {
+      "subject_code": "ILRID",
+      "department": "Industrial and Labor Relations Interdepartmental (ILRID)",
+      "source_url": "https://courses.cornell.edu/courses/ilrid/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:47 GMT",
+      "etag": "\"2b68a-65c4e317beaa8\"",
+      "response_bytes": 177802,
+      "course_blocks": 31
+    },
+    {
+      "subject_code": "INFO",
+      "department": "Information Science (INFO)",
+      "source_url": "https://courses.cornell.edu/courses/info/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:52 GMT",
+      "etag": "\"8c24a-65c4e31c7f380\"",
+      "response_bytes": 574026,
+      "course_blocks": 181
+    },
+    {
+      "subject_code": "ITAL",
+      "department": "Italian (ITAL)",
+      "source_url": "https://courses.cornell.edu/courses/ital/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:57 GMT",
+      "etag": "\"2f136-65c4e320de5c0\"",
+      "response_bytes": 192822,
+      "course_blocks": 41
+    },
+    {
+      "subject_code": "JAPAN",
+      "department": "Japanese (JAPAN)",
+      "source_url": "https://courses.cornell.edu/courses/japan/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:58 GMT",
+      "etag": "\"23435-65c4e321a5558\"",
+      "response_bytes": 144437,
+      "course_blocks": 19
+    },
+    {
+      "subject_code": "JPLIT",
+      "department": "Japanese Literature (JPLIT)",
+      "source_url": "https://courses.cornell.edu/courses/jplit/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:58 GMT",
+      "etag": "\"1e0ea-65c4e3223a428\"",
+      "response_bytes": 123114,
+      "course_blocks": 7
+    },
+    {
+      "subject_code": "JWST",
+      "department": "Jewish Studies (JWST)",
+      "source_url": "https://courses.cornell.edu/courses/jwst/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:59 GMT",
+      "etag": "\"5856f-65c4e32375720\"",
+      "response_bytes": 361839,
+      "course_blocks": 99
+    },
+    {
+      "subject_code": "KANAD",
+      "department": "Kannada (KANAD)",
+      "source_url": "https://courses.cornell.edu/courses/kanad/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:00 GMT",
+      "etag": "\"1b2f7-65c4e32445740\"",
+      "response_bytes": 111351,
+      "course_blocks": 1
+    },
+    {
+      "subject_code": "KHMER",
+      "department": "Khmer (KHMER)",
+      "source_url": "https://courses.cornell.edu/courses/khmer/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:01 GMT",
+      "etag": "\"1fd82-65c4e324d2910\"",
+      "response_bytes": 130434,
+      "course_blocks": 13
+    },
+    {
+      "subject_code": "KOREA",
+      "department": "Korean (KOREA)",
+      "source_url": "https://courses.cornell.edu/courses/korea/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:02 GMT",
+      "etag": "\"2411f-65c4e3257ac78\"",
+      "response_bytes": 147743,
+      "course_blocks": 17
+    },
+    {
+      "subject_code": "ILRLE",
+      "department": "Labor Economics (ILRLE)",
+      "source_url": "https://courses.cornell.edu/courses/ilrle/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:48 GMT",
+      "etag": "\"2b480-65c4e31887980\"",
+      "response_bytes": 177280,
+      "course_blocks": 25
+    },
+    {
+      "subject_code": "LA",
+      "department": "Landscape Architecture (LA)",
+      "source_url": "https://courses.cornell.edu/courses/la/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:03 GMT",
+      "etag": "\"42ddf-65c4e32675448\"",
+      "response_bytes": 273887,
+      "course_blocks": 64
+    },
+    {
+      "subject_code": "LATIN",
+      "department": "Latin (LATIN)",
+      "source_url": "https://courses.cornell.edu/courses/latin/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:05 GMT",
+      "etag": "\"27e08-65c4e3289fb60\"",
+      "response_bytes": 163336,
+      "course_blocks": 31
+    },
+    {
+      "subject_code": "LATA",
+      "department": "Latin American Studies (LATA)",
+      "source_url": "https://courses.cornell.edu/courses/lata/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:04 GMT",
+      "etag": "\"42c08-65c4e327aa1b0\"",
+      "response_bytes": 273416,
+      "course_blocks": 66
+    },
+    {
+      "subject_code": "LSP",
+      "department": "Latino Studies Program (LSP)",
+      "source_url": "https://courses.cornell.edu/courses/lsp/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:15 GMT",
+      "etag": "\"38c7a-65c4e332b9e48\"",
+      "response_bytes": 232570,
+      "course_blocks": 53
+    },
+    {
+      "subject_code": "LAW",
+      "department": "Law (LAW)",
+      "source_url": "https://courses.cornell.edu/courses/law/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:09 GMT",
+      "etag": "\"fa92d-65c4e32c581a8\"",
+      "response_bytes": 1026349,
+      "course_blocks": 489
+    },
+    {
+      "subject_code": "LEAD",
+      "department": "Leadership (LEAD)",
+      "source_url": "https://courses.cornell.edu/courses/lead/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:11 GMT",
+      "etag": "\"1d6e7-65c4e32e801b0\"",
+      "response_bytes": 120551,
+      "course_blocks": 4
+    },
+    {
+      "subject_code": "UNILWYL",
+      "department": "Learning Where You Live (UNILWYL)",
+      "source_url": "https://courses.cornell.edu/courses/unilwyl/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:54 GMT",
+      "etag": "\"2ab3a-65c4e390e2240\"",
+      "response_bytes": 174906,
+      "course_blocks": 35
+    },
+    {
+      "subject_code": "LEGAL",
+      "department": "Legal Studies (LEGAL)",
+      "source_url": "https://courses.cornell.edu/courses/legal/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:12 GMT",
+      "etag": "\"28e3f-65c4e32f315a0\"",
+      "response_bytes": 167487,
+      "course_blocks": 31
+    },
+    {
+      "subject_code": "LGBT",
+      "department": "Lesbian, Gay, Bisexual & Transgender Studies (LGBT)",
+      "source_url": "https://courses.cornell.edu/courses/lgbt/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:13 GMT",
+      "etag": "\"37fa3-65c4e33022900\"",
+      "response_bytes": 229283,
+      "course_blocks": 47
+    },
+    {
+      "subject_code": "LING",
+      "department": "Linguistics (LING)",
+      "source_url": "https://courses.cornell.edu/courses/ling/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:14 GMT",
+      "etag": "\"4b5db-65c4e3317e380\"",
+      "response_bytes": 308699,
+      "course_blocks": 103
+    },
+    {
+      "subject_code": "MSE",
+      "department": "Materials Science & Engineering (MSE)",
+      "source_url": "https://courses.cornell.edu/courses/mse/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:24 GMT",
+      "etag": "\"4bf19-65c4e33afb6b0\"",
+      "response_bytes": 311065,
+      "course_blocks": 86
+    },
+    {
+      "subject_code": "MATH",
+      "department": "Mathematics (MATH)",
+      "source_url": "https://courses.cornell.edu/courses/math/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:20 GMT",
+      "etag": "\"64405-65c4e336a06d8\"",
+      "response_bytes": 410629,
+      "course_blocks": 133
+    },
+    {
+      "subject_code": "MAE",
+      "department": "Mechanical & Aerospace Engineering (MAE)",
+      "source_url": "https://courses.cornell.edu/courses/mae/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:17 GMT",
+      "etag": "\"94f00-65c4e334a3e20\"",
+      "response_bytes": 610048,
+      "course_blocks": 180
+    },
+    {
+      "subject_code": "MEDVL",
+      "department": "Medieval Studies (MEDVL)",
+      "source_url": "https://courses.cornell.edu/courses/medvl/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:21 GMT",
+      "etag": "\"54fb0-65c4e33848030\"",
+      "response_bytes": 348080,
+      "course_blocks": 100
+    },
+    {
+      "subject_code": "BIOMI",
+      "department": "Microbiology (BIOMI)",
+      "source_url": "https://courses.cornell.edu/courses/biomi/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:59 GMT",
+      "etag": "\"328c2-65c4e2b063ed0\"",
+      "response_bytes": 207042,
+      "course_blocks": 31
+    },
+    {
+      "subject_code": "MILS",
+      "department": "Military Science (MILS)",
+      "source_url": "https://courses.cornell.edu/courses/mils/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:23 GMT",
+      "etag": "\"201ca-65c4e339e0b40\"",
+      "response_bytes": 131530,
+      "course_blocks": 13
+    },
+    {
+      "subject_code": "BIOMG",
+      "department": "Molecular Biology and Genetics (BIOMG)",
+      "source_url": "https://courses.cornell.edu/courses/biomg/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:50:56 GMT",
+      "etag": "\"4cf6f-65c4e2ad6f170\"",
+      "response_bytes": 315247,
+      "course_blocks": 67
+    },
+    {
+      "subject_code": "MUSIC",
+      "department": "Music (MUSIC)",
+      "source_url": "https://courses.cornell.edu/courses/music/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:26 GMT",
+      "etag": "\"5f699-65c4e33cb6c70\"",
+      "response_bytes": 390809,
+      "course_blocks": 140
+    },
+    {
+      "subject_code": "NTRES",
+      "department": "Natural Resources (NTRES)",
+      "source_url": "https://courses.cornell.edu/courses/ntres/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:50 GMT",
+      "etag": "\"62449-65c4e35386220\"",
+      "response_bytes": 402505,
+      "course_blocks": 100
+    },
+    {
+      "subject_code": "NAVS",
+      "department": "Naval Science (NAVS)",
+      "source_url": "https://courses.cornell.edu/courses/navs/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:28 GMT",
+      "etag": "\"22bba-65c4e33e55158\"",
+      "response_bytes": 142266,
+      "course_blocks": 19
+    },
+    {
+      "subject_code": "NES",
+      "department": "Near Eastern Studies (NES)",
+      "source_url": "https://courses.cornell.edu/courses/nes/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:41 GMT",
+      "etag": "\"87e39-65c4e34b6ab18\"",
+      "response_bytes": 556601,
+      "course_blocks": 179
+    },
+    {
+      "subject_code": "NEPAL",
+      "department": "Nepali (NEPAL)",
+      "source_url": "https://courses.cornell.edu/courses/nepal/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:40 GMT",
+      "etag": "\"1e5d1-65c4e349a5d00\"",
+      "response_bytes": 124369,
+      "course_blocks": 10
+    },
+    {
+      "subject_code": "BIONB",
+      "department": "Neurobiology & Behavior (BIONB)",
+      "source_url": "https://courses.cornell.edu/courses/bionb/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:00 GMT",
+      "etag": "\"366e1-65c4e2b201418\"",
+      "response_bytes": 222945,
+      "course_blocks": 39
+    },
+    {
+      "subject_code": "NS",
+      "department": "Nutritional Science (NS)",
+      "source_url": "https://courses.cornell.edu/courses/ns/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:46 GMT",
+      "etag": "\"57f5b-65c4e34ff6c18\"",
+      "response_bytes": 360283,
+      "course_blocks": 88
+    },
+    {
+      "subject_code": "ORIE",
+      "department": "Operations Research & Information Engineering (ORIE)",
+      "source_url": "https://courses.cornell.edu/courses/orie/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:52 GMT",
+      "etag": "\"642a1-65c4e355544a8\"",
+      "response_bytes": 410273,
+      "course_blocks": 141
+    },
+    {
+      "subject_code": "ILROB",
+      "department": "Organizational Behavior (ILROB)",
+      "source_url": "https://courses.cornell.edu/courses/ilrob/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:49 GMT",
+      "etag": "\"2e6e4-65c4e319575b8\"",
+      "response_bytes": 190180,
+      "course_blocks": 35
+    },
+    {
+      "subject_code": "PMA",
+      "department": "Performing and Media Arts (PMA)",
+      "source_url": "https://courses.cornell.edu/courses/pma/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:06 GMT",
+      "etag": "\"8753e-65c4e36291f08\"",
+      "response_bytes": 554302,
+      "course_blocks": 209
+    },
+    {
+      "subject_code": "PERSN",
+      "department": "Persian (PERSN)",
+      "source_url": "https://courses.cornell.edu/courses/persn/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:58 GMT",
+      "etag": "\"1dca3-65c4e35af8df0\"",
+      "response_bytes": 122019,
+      "course_blocks": 5
+    },
+    {
+      "subject_code": "PHIL",
+      "department": "Philosophy (PHIL)",
+      "source_url": "https://courses.cornell.edu/courses/phil/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:59 GMT",
+      "etag": "\"61e79-65c4e35c77320\"",
+      "response_bytes": 401017,
+      "course_blocks": 151
+    },
+    {
+      "subject_code": "PE",
+      "department": "Physical Education & Athletics (PE)",
+      "source_url": "https://courses.cornell.edu/courses/pe/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:53:56 GMT",
+      "etag": "\"6dadd-65c4e359d55e0\"",
+      "response_bytes": 449245,
+      "course_blocks": 193
+    },
+    {
+      "subject_code": "PHYS",
+      "department": "Physics (PHYS)",
+      "source_url": "https://courses.cornell.edu/courses/phys/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:01 GMT",
+      "etag": "\"480a9-65c4e35e03ec8\"",
+      "response_bytes": 295081,
+      "course_blocks": 80
+    },
+    {
+      "subject_code": "PLSCI",
+      "department": "Plant Sciences (PLSCI)",
+      "source_url": "https://courses.cornell.edu/courses/plsci/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:03 GMT",
+      "etag": "\"96a3e-65c4e36008098\"",
+      "response_bytes": 617022,
+      "course_blocks": 184
+    },
+    {
+      "subject_code": "POLSH",
+      "department": "Polish (POLSH)",
+      "source_url": "https://courses.cornell.edu/courses/polsh/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:07 GMT",
+      "etag": "\"1dd03-65c4e363c6888\"",
+      "response_bytes": 122115,
+      "course_blocks": 7
+    },
+    {
+      "subject_code": "PORT",
+      "department": "Portuguese (PORT)",
+      "source_url": "https://courses.cornell.edu/courses/port/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:07 GMT",
+      "etag": "\"203eb-65c4e36459818\"",
+      "response_bytes": 132075,
+      "course_blocks": 11
+    },
+    {
+      "subject_code": "PSYCH",
+      "department": "Psychology (PSYCH)",
+      "source_url": "https://courses.cornell.edu/courses/psych/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:09 GMT",
+      "etag": "\"61576-65c4e365d0818\"",
+      "response_bytes": 398710,
+      "course_blocks": 140
+    },
+    {
+      "subject_code": "PUBPOL",
+      "department": "Public Policy (PUBPOL)",
+      "source_url": "https://courses.cornell.edu/courses/pubpol/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:13 GMT",
+      "etag": "\"160cc2-65c4e369c37e0\"",
+      "response_bytes": 1445058,
+      "course_blocks": 455
+    },
+    {
+      "subject_code": "PUNJB",
+      "department": "Punjabi (PUNJB)",
+      "source_url": "https://courses.cornell.edu/courses/punjb/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:21 GMT",
+      "etag": "\"1d480-65c4e37185d20\"",
+      "response_bytes": 119936,
+      "course_blocks": 6
+    },
+    {
+      "subject_code": "QUECH",
+      "department": "Quechua (QUECH)",
+      "source_url": "https://courses.cornell.edu/courses/quech/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:22 GMT",
+      "etag": "\"1bf99-65c4e37200de0\"",
+      "response_bytes": 114585,
+      "course_blocks": 2
+    },
+    {
+      "subject_code": "REAL",
+      "department": "Real Estate (REAL)",
+      "source_url": "https://courses.cornell.edu/courses/real/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:23 GMT",
+      "etag": "\"29b2b-65c4e372acbe0\"",
+      "response_bytes": 170795,
+      "course_blocks": 27
+    },
+    {
+      "subject_code": "RELST",
+      "department": "Religious Studies (RELST)",
+      "source_url": "https://courses.cornell.edu/courses/relst/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:24 GMT",
+      "etag": "\"6c6b7-65c4e37430ae8\"",
+      "response_bytes": 444087,
+      "course_blocks": 132
+    },
+    {
+      "subject_code": "ROMS",
+      "department": "Romance Studies (ROMS)",
+      "source_url": "https://courses.cornell.edu/courses/roms/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:26 GMT",
+      "etag": "\"33575-65c4e375ea550\"",
+      "response_bytes": 210293,
+      "course_blocks": 44
+    },
+    {
+      "subject_code": "ROMAN",
+      "department": "Romanian (ROMAN)",
+      "source_url": "https://courses.cornell.edu/courses/roman/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:25 GMT",
+      "etag": "\"1ba49-65c4e3751e798\"",
+      "response_bytes": 113225,
+      "course_blocks": 2
+    },
+    {
+      "subject_code": "RUSSA",
+      "department": "Russian (RUSSA)",
+      "source_url": "https://courses.cornell.edu/courses/russa/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:27 GMT",
+      "etag": "\"26cb0-65c4e376be3f0\"",
+      "response_bytes": 158896,
+      "course_blocks": 25
+    },
+    {
+      "subject_code": "RUSSL",
+      "department": "Russian Literature (RUSSL)",
+      "source_url": "https://courses.cornell.edu/courses/russl/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:27 GMT",
+      "etag": "\"21f83-65c4e37769e08\"",
+      "response_bytes": 139139,
+      "course_blocks": 14
+    },
+    {
+      "subject_code": "SANSK",
+      "department": "Sanskrit (SANSK)",
+      "source_url": "https://courses.cornell.edu/courses/sansk/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:28 GMT",
+      "etag": "\"1ec5e-65c4e37800c18\"",
+      "response_bytes": 126046,
+      "course_blocks": 10
+    },
+    {
+      "subject_code": "SNLIT",
+      "department": "Sanskrit Literature (SNLIT)",
+      "source_url": "https://courses.cornell.edu/courses/snlit/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:32 GMT",
+      "etag": "\"1b892-65c4e37be41e0\"",
+      "response_bytes": 112786,
+      "course_blocks": 2
+    },
+    {
+      "subject_code": "STS",
+      "department": "Science & Technology Studies (STS)",
+      "source_url": "https://courses.cornell.edu/courses/sts/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:40 GMT",
+      "etag": "\"66e4a-65c4e382e8bf8\"",
+      "response_bytes": 421450,
+      "course_blocks": 128
+    },
+    {
+      "subject_code": "BIOSM",
+      "department": "Shoals Marine Laboratory (BIOSM)",
+      "source_url": "https://courses.cornell.edu/courses/biosm/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:01 GMT",
+      "etag": "\"29ecc-65c4e2b2cdd88\"",
+      "response_bytes": 171724,
+      "course_blocks": 23
+    },
+    {
+      "subject_code": "SINHA",
+      "department": "Sinhala (SINHA)",
+      "source_url": "https://courses.cornell.edu/courses/sinha/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:32 GMT",
+      "etag": "\"1ece6-65c4e37b63f18\"",
+      "response_bytes": 126182,
+      "course_blocks": 11
+    },
+    {
+      "subject_code": "ILRST",
+      "department": "Social Statistics (ILRST)",
+      "source_url": "https://courses.cornell.edu/courses/ilrst/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:52:50 GMT",
+      "etag": "\"295e3-65c4e31a19f00\"",
+      "response_bytes": 169443,
+      "course_blocks": 20
+    },
+    {
+      "subject_code": "SHUM",
+      "department": "Society for the Humanities (SHUM)",
+      "source_url": "https://courses.cornell.edu/courses/shum/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:30 GMT",
+      "etag": "\"9ca05-65c4e37a18668\"",
+      "response_bytes": 641541,
+      "course_blocks": 228
+    },
+    {
+      "subject_code": "SOC",
+      "department": "Sociology (SOC)",
+      "source_url": "https://courses.cornell.edu/courses/soc/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:34 GMT",
+      "etag": "\"60c80-65c4e37d36bd8\"",
+      "response_bytes": 396416,
+      "course_blocks": 124
+    },
+    {
+      "subject_code": "SPAN",
+      "department": "Spanish (SPAN)",
+      "source_url": "https://courses.cornell.edu/courses/span/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:38 GMT",
+      "etag": "\"4c965-65c4e38135b08\"",
+      "response_bytes": 313701,
+      "course_blocks": 94
+    },
+    {
+      "subject_code": "STSCI",
+      "department": "Statistical Science (STSCI)",
+      "source_url": "https://courses.cornell.edu/courses/stsci/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:41 GMT",
+      "etag": "\"5e3c3-65c4e38490d20\"",
+      "response_bytes": 385987,
+      "course_blocks": 105
+    },
+    {
+      "subject_code": "SWAHL",
+      "department": "Swahili (SWAHL)",
+      "source_url": "https://courses.cornell.edu/courses/swahl/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:42 GMT",
+      "etag": "\"1f995-65c4e38575178\"",
+      "response_bytes": 129429,
+      "course_blocks": 9
+    },
+    {
+      "subject_code": "SWED",
+      "department": "Swedish (SWED)",
+      "source_url": "https://courses.cornell.edu/courses/swed/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:43 GMT",
+      "etag": "\"1c99a-65c4e385f7b50\"",
+      "response_bytes": 117146,
+      "course_blocks": 4
+    },
+    {
+      "subject_code": "SYSEN",
+      "department": "Systems Engineering (SYSEN)",
+      "source_url": "https://courses.cornell.edu/courses/sysen/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:44 GMT",
+      "etag": "\"589f2-65c4e38725b58\"",
+      "response_bytes": 362994,
+      "course_blocks": 103
+    },
+    {
+      "subject_code": "TAG",
+      "department": "Tagalog (TAG)",
+      "source_url": "https://courses.cornell.edu/courses/tag/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:47 GMT",
+      "etag": "\"1efea-65c4e38a1e350\"",
+      "response_bytes": 126954,
+      "course_blocks": 11
+    },
+    {
+      "subject_code": "TAMIL",
+      "department": "Tamil (TAMIL)",
+      "source_url": "https://courses.cornell.edu/courses/tamil/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:48 GMT",
+      "etag": "\"1dc84-65c4e38aaa580\"",
+      "response_bytes": 121988,
+      "course_blocks": 8
+    },
+    {
+      "subject_code": "TELU",
+      "department": "Telegu (TELU)",
+      "source_url": "https://courses.cornell.edu/courses/telu/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:51:58 GMT",
+      "etag": "\"1cf3c-65c4e2e917cb8\"",
+      "response_bytes": 118588,
+      "course_blocks": 4
+    },
+    {
+      "subject_code": "THAI",
+      "department": "Thai (THAI)",
+      "source_url": "https://courses.cornell.edu/courses/thai/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:51 GMT",
+      "etag": "\"205d1-65c4e38dec158\"",
+      "response_bytes": 132561,
+      "course_blocks": 14
+    },
+    {
+      "subject_code": "TIBET",
+      "department": "Tibetan (TIBET)",
+      "source_url": "https://courses.cornell.edu/courses/tibet/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:52 GMT",
+      "etag": "\"216bc-65c4e38e8b438\"",
+      "response_bytes": 136892,
+      "course_blocks": 14
+    },
+    {
+      "subject_code": "TOX",
+      "department": "Toxicology (TOX)",
+      "source_url": "https://courses.cornell.edu/courses/tox/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:52 GMT",
+      "etag": "\"1c139-65c4e38f0edb0\"",
+      "response_bytes": 115001,
+      "course_blocks": 2
+    },
+    {
+      "subject_code": "TURK",
+      "department": "Turkish (TURK)",
+      "source_url": "https://courses.cornell.edu/courses/turk/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:53 GMT",
+      "etag": "\"1e7c0-65c4e38f92ef8\"",
+      "response_bytes": 124864,
+      "course_blocks": 8
+    },
+    {
+      "subject_code": "UKRAN",
+      "department": "Ukrainian (UKRAN)",
+      "source_url": "https://courses.cornell.edu/courses/ukran/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:53 GMT",
+      "etag": "\"1fc28-65c4e39022fa8\"",
+      "response_bytes": 130088,
+      "course_blocks": 11
+    },
+    {
+      "subject_code": "URDU",
+      "department": "Urdu (URDU)",
+      "source_url": "https://courses.cornell.edu/courses/urdu/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:55 GMT",
+      "etag": "\"1e379-65c4e391f25b8\"",
+      "response_bytes": 123769,
+      "course_blocks": 8
+    },
+    {
+      "subject_code": "VTPMD",
+      "department": "Vet Med Population Medicine & Diagnostic Services (VTPMD)",
+      "source_url": "https://courses.cornell.edu/courses/vtpmd/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:08 GMT",
+      "etag": "\"1e081-65c4e39e06a48\"",
+      "response_bytes": 123009,
+      "course_blocks": 7
+    },
+    {
+      "subject_code": "VTBMS",
+      "department": "Veterinary Medicine BioMedical Sciences (VTBMS)",
+      "source_url": "https://courses.cornell.edu/courses/vtbms/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:02 GMT",
+      "etag": "\"1e675-65c4e3988ebd8\"",
+      "response_bytes": 124533,
+      "course_blocks": 7
+    },
+    {
+      "subject_code": "VETCS",
+      "department": "Veterinary Medicine Clinical Sciences (VETCS)",
+      "source_url": "https://courses.cornell.edu/courses/vetcs/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:56 GMT",
+      "etag": "\"1b658-65c4e392697f8\"",
+      "response_bytes": 112216,
+      "course_blocks": 1
+    },
+    {
+      "subject_code": "VETMI",
+      "department": "Veterinary Medicine Microbiology (VETMI)",
+      "source_url": "https://courses.cornell.edu/courses/vetmi/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:56 GMT",
+      "etag": "\"27ade-65c4e3930f450\"",
+      "response_bytes": 162526,
+      "course_blocks": 25
+    },
+    {
+      "subject_code": "VTMED",
+      "department": "Veterinary Medicine Professional Curriculum (VTMED)",
+      "source_url": "https://courses.cornell.edu/courses/vtmed/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:04 GMT",
+      "etag": "\"5efdc-65c4e399ee4d8\"",
+      "response_bytes": 389084,
+      "course_blocks": 132
+    },
+    {
+      "subject_code": "VTPEH",
+      "department": "Veterinary Medicine Public and Ecosystem Health (VTPEH)",
+      "source_url": "https://courses.cornell.edu/courses/vtpeh/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:07 GMT",
+      "etag": "\"3124f-65c4e39d5b030\"",
+      "response_bytes": 201295,
+      "course_blocks": 42
+    },
+    {
+      "subject_code": "VIET",
+      "department": "Vietnamese (VIET)",
+      "source_url": "https://courses.cornell.edu/courses/viet/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:00 GMT",
+      "etag": "\"1f1e4-65c4e39698c98\"",
+      "response_bytes": 127460,
+      "course_blocks": 11
+    },
+    {
+      "subject_code": "VISST",
+      "department": "Visual Studies (VISST)",
+      "source_url": "https://courses.cornell.edu/courses/visst/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:01 GMT",
+      "etag": "\"4e800-65c4e397befa0\"",
+      "response_bytes": 321536,
+      "course_blocks": 83
+    },
+    {
+      "subject_code": "VIEN",
+      "department": "Viticulture and Enology (VIEN)",
+      "source_url": "https://courses.cornell.edu/courses/vien/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:54:57 GMT",
+      "etag": "\"41f3e-65c4e394003c8\"",
+      "response_bytes": 270142,
+      "course_blocks": 50
+    },
+    {
+      "subject_code": "WOLOF",
+      "department": "Wolof (WOLOF)",
+      "source_url": "https://courses.cornell.edu/courses/wolof/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:09 GMT",
+      "etag": "\"1dc7b-65c4e39e90180\"",
+      "response_bytes": 121979,
+      "course_blocks": 7
+    },
+    {
+      "subject_code": "WRIT",
+      "department": "Writing Program (WRIT)",
+      "source_url": "https://courses.cornell.edu/courses/writ/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:09 GMT",
+      "etag": "\"223a1-65c4e39f2d138\"",
+      "response_bytes": 140193,
+      "course_blocks": 17
+    },
+    {
+      "subject_code": "YIDSH",
+      "department": "Yiddish (YIDSH)",
+      "source_url": "https://courses.cornell.edu/courses/yidsh/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:11 GMT",
+      "etag": "\"1b491-65c4e3a0f2338\"",
+      "response_bytes": 111761,
+      "course_blocks": 1
+    },
+    {
+      "subject_code": "YORUB",
+      "department": "Yoruba (YORUB)",
+      "source_url": "https://courses.cornell.edu/courses/yorub/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:12 GMT",
+      "etag": "\"1eb6b-65c4e3a183770\"",
+      "response_bytes": 125803,
+      "course_blocks": 7
+    },
+    {
+      "subject_code": "ZULU",
+      "department": "Zulu (ZULU)",
+      "source_url": "https://courses.cornell.edu/courses/zulu/",
+      "http_status": 200,
+      "last_modified": "Fri, 25 Sep 2026 12:55:12 GMT",
+      "etag": "\"1d4eb-65c4e3a208858\"",
+      "response_bytes": 120043,
+      "course_blocks": 6
+    }
+  ],
+  "failed_pages": [],
+  "stop_failure": null,
+  "source_course_block_rows": 13253,
+  "duplicate_course_block_rows_merged_by_course_key": 0,
+  "unique_course_records": 13253,
+  "fall_2026_roster_course_keys": 4454,
+  "annual_catalog_roster_overlap_course_keys": 4454,
+  "annual_catalog_only_course_keys": 8799,
+  "fall_2026_roster_only_course_keys": 0,
+  "course_records_needing_review": 0,
+  "course_keys_needing_review": [],
+  "malformed_course_blocks_missing_code_or_title": 0,
+  "term_scope_note": "The catalog's 'Last Four Terms Offered' text is retained as historical catalog detail. It is not converted into term_offerings; scheduled offerings remain in the separate Cornell Class Roster source.",
+  "coverage_limitations": [
+    "The public catalog homepage directs Weill Cornell Medicine users to separate Weill Cornell sites; those catalogs are outside this Cornell University Catalog index.",
+    "The Cornell Registrar states CourseLeaf CAT's downstream Catalog API information is available on request. This import uses the public subject pages rather than the access-restricted API.",
+    "Annual catalog inclusion does not prove that a course is scheduled in a named term."
+  ],
+  "no_material_inference": true,
+  "source_download_policy": "Only public catalog course metadata was fetched. No books or copyrighted course materials were downloaded.",
+  "http_requests": 0,
+  "cache_hits": 197,
+  "minimum_request_spacing_seconds": 0.0,
+  "files": [
+    {
+      "file": "cornell-catalog.json.xz",
+      "collection": "courses",
+      "institution": "Cornell University",
+      "records": 13253,
+      "compressed_bytes": 2912952,
+      "compressed_sha256": "10ad4ea2cd49cc2cca35b14db2d5866305dea55455492be31c2c703425c87bdc"
+    }
+  ]
+}

@@ -29,9 +29,9 @@ The canonical data retain historical course versions, assignment roles, unresolv
 
 ## 2026-27 catalog expansion
 
-The v0.4 dataset remains unchanged. The expansion has 84,026 source course rows across 12 universities and 17 source pairs; stable-key merging produces 82,453 map identities. Catalogs, school catalogs, and term snapshots have different scopes, so this is not a count of courses scheduled for one term or a complete catalog across all schools. See [the coverage and limitations](docs/catalog-expansion.md) and the inventory under [data/expansion](data/expansion/).
+The v0.4 dataset remains unchanged. The expansion has 100,227 source course rows across the same 12 universities, 23 dataset pairs, and 24 course inventory files; stable-key merging produces 94,170 map identities. This includes 100,179 rows from year-labelled 2026–27 catalogs, offerings, and program curricula, plus 48 Weill Cornell Population Health Sciences records whose catalog page does not state an academic year. Catalogs, school catalogs, and term snapshots have different scopes, so this is not a count of courses scheduled for one term or a complete catalog across all schools. See [the coverage and limitations](docs/catalog-expansion.md) and the inventory under [data/expansion](data/expansion/).
 
-Course records carry a primary academic-area candidate and cross-cutting expertise tags. Term schedules and catalog entries remain separate facts, program-specific elective requirements remain mostly unmapped, and 1,903 source rows need classification review. The per-course material ledger preserves citations and access gaps; a missing listing is not treated as proof that a class has no books. The course-map CLI can filter by university, area, expertise, term, materials status, or resource title/author/ISBN.
+Course records carry a primary academic-area candidate and cross-cutting expertise tags. Term schedules and catalog entries remain separate facts, program-specific elective requirements remain mostly unmapped, and 2,187 source rows need classification review. The per-course material ledger preserves citations and access gaps; a missing listing is not treated as proof that a class has no books. The course-map CLI can filter by university, area, expertise, term, materials status, or resource title/author/ISBN.
 
 ## Current boundaries
 

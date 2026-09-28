@@ -39,7 +39,7 @@ ROSTER = "FA26"
 CHECKED_ON = date.today().isoformat()
 USER_AGENT = "Topclass public course materials research/0.5 (course catalog citations)"
 MAX_RESPONSE_BYTES = 20_000_000
-MAX_ADOPTION_IDS = 60  # The public course-search UI accepts at most 60 selected sections.
+MAX_ADOPTION_IDS = 20  # 60-section batches hit a Store execution limit; 20 is below the successful 23-section probe.
 
 MATERIAL_CUE = re.compile(
     r"\b(?:textbooks?|course readers?|course packets?|readings?|reading list|"

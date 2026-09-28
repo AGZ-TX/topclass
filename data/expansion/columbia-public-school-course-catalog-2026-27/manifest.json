@@ -1,0 +1,290 @@
+{
+  "institution": "Columbia University",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "source_capture_file": "data/expansion/columbia-public-school-course-captures-2026-27/web-reader-excerpts.json",
+  "source_capture_sha256": "8acf211dd0dec8a60454e54455b79ccbbfc98ba7820057a85566337c4156cacb",
+  "total_course_keys": 83,
+  "unique_course_keys": 83,
+  "course_identity_counts_by_school_scope": {
+    "Columbia Journalism School": 5,
+    "School of International and Public Affairs": 78
+  },
+  "description_status_counts": {
+    "captured-from-official-public-registration-page-search-result": 1,
+    "partial-public-web-reader-excerpt": 72,
+    "partial-verbatim-official-public-course-description-excerpt": 5,
+    "title-only-public-web-reader-excerpt": 5
+  },
+  "course_source_occurrences": 103,
+  "supplemental_course_records_from_public_page_search_results": 1,
+  "term_offering_rows": 54,
+  "term_offering_counts_by_term": {
+    "Fall 2026": 28,
+    "Spring 2027": 26
+  },
+  "sources": [
+    {
+      "source_id": "journalism-fall-2026-cross-registration",
+      "school": "Columbia Journalism School",
+      "url": "https://journalism.columbia.edu/content/cross-registration",
+      "scope": "Fall 2026 cross-registration entries for Columbia seniors and graduate students from other divisions.",
+      "course_identity_rows": 5,
+      "complete_for_page_course_and_section_list": true,
+      "complete_for_full_descriptions": false,
+      "complete_for_school_wide_catalog": false,
+      "prior_capture_note": "The earlier direct capture returned HTTP 403; the official public web reader later exposed this cross-registration page. Stored course descriptions here are short verbatim excerpts."
+    },
+    {
+      "source_id": "sipa-2026-27-public-web-reader-excerpts",
+      "school": "School of International and Public Affairs",
+      "urls": [
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/cee",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/dg",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/dsp",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/hrge",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/ifep",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/isd",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/registration",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/tpi",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/usp"
+      ],
+      "scope": "Course-number snippets from the official 2026-27 SIPA Bulletin concentration pages plus selected registration-page course cards. Captures are excerpts, not full page data.",
+      "complete_for_reader_response_capture": true,
+      "complete_for_source_pages": false,
+      "complete_for_school_wide_catalog": false,
+      "reader_page_course_code_counts": {
+        "sipa-registration": {
+          "course_code_links": 16,
+          "course_rows_with_title": 15,
+          "unresolved_course_code_links": 1
+        },
+        "sipa-dsp": {
+          "course_code_links": 13,
+          "course_rows_with_title": 12,
+          "unresolved_course_code_links": 1
+        },
+        "sipa-dg": {
+          "course_code_links": 23,
+          "course_rows_with_title": 19,
+          "unresolved_course_code_links": 4
+        },
+        "sipa-cee": {
+          "course_code_links": 0,
+          "course_rows_with_title": 0,
+          "unresolved_course_code_links": 0
+        },
+        "sipa-hrge": {
+          "course_code_links": 0,
+          "course_rows_with_title": 0,
+          "unresolved_course_code_links": 0
+        },
+        "sipa-ifep": {
+          "course_code_links": 16,
+          "course_rows_with_title": 14,
+          "unresolved_course_code_links": 2
+        },
+        "sipa-isd": {
+          "course_code_links": 20,
+          "course_rows_with_title": 19,
+          "unresolved_course_code_links": 1
+        },
+        "sipa-tpi": {
+          "course_code_links": 14,
+          "course_rows_with_title": 11,
+          "unresolved_course_code_links": 3
+        },
+        "sipa-usp": {
+          "course_code_links": 19,
+          "course_rows_with_title": 17,
+          "unresolved_course_code_links": 2
+        }
+      },
+      "reader_page_statuses": {
+        "sipa-registration": "reader-excerpts-returned",
+        "sipa-dsp": "reader-excerpts-returned",
+        "sipa-dg": "reader-excerpts-returned",
+        "sipa-cee": "source-query-timeout",
+        "sipa-hrge": "no-course-number-snippets",
+        "sipa-ifep": "reader-excerpts-returned",
+        "sipa-isd": "reader-excerpts-returned",
+        "sipa-tpi": "reader-excerpts-returned",
+        "sipa-usp": "reader-excerpts-returned"
+      }
+    }
+  ],
+  "scope_completeness": {
+    "journalism_fall_2026_cross_registration_page": true,
+    "journalism_school_wide_course_catalog": false,
+    "sipa_course_number_search_responses_saved": true,
+    "sipa_source_pages_complete": false,
+    "sipa_school_wide_course_catalog": false,
+    "columbia_university_course_catalog": false
+  },
+  "other_columbia_school_gaps": [
+    {
+      "school": "School of International and Public Affairs",
+      "source_urls": [
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/cee",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/dg",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/dsp",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/hrge",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/ifep",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/isd",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/registration",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/tpi",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/usp"
+      ],
+      "status": "partial-public-reader-excerpts",
+      "evidence": "The captured 2026-27 SIPA bulletin pages expose course-card excerpts for seven concentration areas and selected registration-page entries. The public-reader query returned no Course Number snippets for HRGE; the CEE page timed out once and was not retried. The page excerpts are not a complete school course catalog. The earlier direct capture of the Bulletin shell returned HTTP 403; public web-reader pages were used for the limited excerpts."
+    },
+    {
+      "school": "Columbia Law School",
+      "source_url": "https://www.law.columbia.edu/academics/registration-services/course-selection-registration",
+      "status": "course-finder shell plus inaccessible schedule downloads",
+      "evidence": "The public course-finder query timed out in the earlier one-shot capture. Fall 2026 and Spring 2027 tentative schedule links redirect through CampusGroups, which the public reader reports inaccessible. No retry or alternate feed used."
+    },
+    {
+      "school": "Columbia Business School",
+      "source_url": "https://courses.business.columbia.edu/",
+      "status": "source-access-limited",
+      "evidence": "The public catalog frontend returned HTTP 403 in the earlier capture; no retry was made."
+    },
+    {
+      "school": "Mailman School of Public Health",
+      "source_url": "https://www.publichealth.columbia.edu/academics/course-directory",
+      "status": "UNI-login-required-for-active-course-search",
+      "evidence": "The official directory directs current and active courses to Vergil and states that users must log in with a UNI."
+    },
+    {
+      "school": "Columbia School of Social Work",
+      "source_url": "https://socialwork.columbia.edu/content/student-enrollment-and-registration",
+      "status": "source-access-limited",
+      "evidence": "The official page points to a current/past CSSW course list; the earlier public capture returned HTTP 403. No retry was made."
+    },
+    {
+      "school": "Columbia School of Nursing",
+      "source_url": "https://www.nursing.columbia.edu/academics/courses",
+      "status": "course-page-not-year-scoped",
+      "evidence": "Public course descriptions and a 2026-27 core schedule exist, but no complete 2026-27 all-school course catalog was established."
+    },
+    {
+      "school": "School of Professional Studies",
+      "source_url": "https://sps.columbia.edu/academics/visiting-students/university-courses",
+      "status": "no-separate-public-school-wide-catalog-identified",
+      "evidence": "Official SPS information directs students to the University Directory of Classes; that Registrar source was not used."
+    },
+    {
+      "school": "Vagelos College of Physicians and Surgeons / College of Dental Medicine",
+      "status": "public-curriculum-pages-not-annual-course-catalogs",
+      "evidence": "Public curriculum and academic calendar pages are available, but a comprehensive 2026-27 course inventory was not found in the saved source set."
+    },
+    {
+      "school": "Graduate School of Arts and Sciences / School of the Arts",
+      "status": "partial-existing-fas-gs-subject-pages",
+      "evidence": "Some graduate designators appear in College/GS course pages; no separate comprehensive 2026-27 course-description catalog was captured."
+    },
+    {
+      "school": "All Columbia schools",
+      "status": "Registrar feeds not used",
+      "evidence_source_file": "data/expansion/columbia-engineering-2026-27/manifest.json",
+      "evidence": "The prior Engineering source audit records that the Columbia Registrar course-information and textbook open-data feed terms prohibit redistribution without permission. Those feeds were not used for this inventory."
+    }
+  ],
+  "parse_gaps": [
+    {
+      "source_id": "sipa-dg",
+      "course_code": "CEEN IA7735",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."
+    },
+    {
+      "source_id": "sipa-dg",
+      "course_code": "CEEN IA7750",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."
+    },
+    {
+      "source_id": "sipa-dg",
+      "course_code": "DVGO IA7540",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."
+    },
+    {
+      "source_id": "sipa-dg",
+      "course_code": "DVGO IA7820",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."
+    },
+    {
+      "source_id": "sipa-dsp",
+      "course_code": "DSPC IA7500",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."
+    },
+    {
+      "source_id": "sipa-ifep",
+      "course_code": "CEEN IA7750",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."
+    },
+    {
+      "source_id": "sipa-isd",
+      "course_code": "DVGO IA7540",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."
+    },
+    {
+      "source_id": "sipa-registration",
+      "course_code": "GAPP IA2250",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt.",
+      "resolution_note": "A separate official SIPA registration-page search result supplied the course title and description; see the supplemental source record."
+    },
+    {
+      "source_id": "sipa-tpi",
+      "course_code": "TPIN IA7014",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."
+    },
+    {
+      "source_id": "sipa-tpi",
+      "course_code": "TPIN IA7212",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."
+    },
+    {
+      "source_id": "sipa-usp",
+      "course_code": "URSP IA7175",
+      "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."
+    }
+  ],
+  "sipa_reader_page_statuses": {
+    "sipa-registration": "reader-excerpts-returned",
+    "sipa-dsp": "reader-excerpts-returned",
+    "sipa-dg": "reader-excerpts-returned",
+    "sipa-cee": "source-query-timeout",
+    "sipa-hrge": "no-course-number-snippets",
+    "sipa-ifep": "reader-excerpts-returned",
+    "sipa-isd": "reader-excerpts-returned",
+    "sipa-tpi": "reader-excerpts-returned",
+    "sipa-usp": "reader-excerpts-returned"
+  },
+  "restricted_registrar_feeds_used": false,
+  "books_downloaded": false,
+  "no_new_direct_registrar_requests": true,
+  "scope_note": "Rows represent only course cards recovered from the public-reader excerpts and the complete stated Journalism cross-registration page. A missing course row or term label in these excerpts is not evidence that a course is absent or unscheduled.",
+  "files": [
+    {
+      "file": "columbia-public-school-courses.json.xz",
+      "collection": "courses",
+      "records": 83,
+      "compressed_bytes": 26384,
+      "compressed_sha256": "03730d3e0ee72adfbf33f95150aa2ed2058a34301e178eaf293663e1f3a43b66"
+    },
+    {
+      "file": "columbia-public-school-term-offerings.json.xz",
+      "collection": "term-offerings",
+      "records": 54,
+      "compressed_bytes": 1872,
+      "compressed_sha256": "792a25c3469bc5d77a7bcabf48d3bc89ba0fbd21143cbe66592e625adfd6fbb1"
+    },
+    {
+      "file": "web-reader-excerpts.json.xz",
+      "collection": "source-captures",
+      "records": 9,
+      "compressed_bytes": 37880,
+      "compressed_sha256": "958c0579840cc0e9bb8ad79367d81b692a6abc939fcbae0def364ce93df519e5"
+    }
+  ]
+}

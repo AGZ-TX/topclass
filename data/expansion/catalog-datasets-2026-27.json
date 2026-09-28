@@ -28,6 +28,31 @@
       "scope": "Cornell Fall 2026 class roster"
     },
     {
+      "inventory": "cornell-catalog-2026-27",
+      "classification_index": "classified-cornell-catalog-2026-27",
+      "scope": "Cornell University 2026-27 all-department annual course descriptions; Weill Cornell Medicine has separate sources"
+    },
+    {
+      "inventory": "princeton-ua-catalog-2026-27",
+      "classification_index": "classified-princeton-ua-2026-27",
+      "scope": "Princeton 2026-27 Undergraduate Announcement field pages; annual catalog, not section schedule"
+    },
+    {
+      "inventory": "princeton-graduate-catalog-2026-27",
+      "classification_index": "classified-princeton-grad-2026-27",
+      "scope": "Princeton 2026-27 Graduate School fields of study; permanent annual catalog courses, not section schedule"
+    },
+    {
+      "inventory": "wcm-phs-course-catalog-undated",
+      "classification_index": "classified-wcm-phs-course-catalog-undated",
+      "scope": "Weill Cornell PHS public course catalog checked 2026-09-28; academic year not stated, terms are filters only"
+    },
+    {
+      "inventory": "wcm-pa-clinical-year-2026-27",
+      "classification_index": "classified-wcm-pa-clinical-year-2026-27",
+      "scope": "Weill Cornell PA 2026-27 clinical-year required rotations; program curriculum facts, not a full catalog or section schedule"
+    },
+    {
       "inventory": "penn-catalog-2026-27",
       "classification_index": "classified-penn-2026-27",
       "scope": "Penn 2026-27 catalog course descriptions"
@@ -56,6 +81,11 @@
       "inventory": "columbia-other-schools-catalog-2026-27",
       "classification_index": "classified-columbia-other-schools-2026-27",
       "scope": "Columbia College and General Studies public bulletin pages; GSAPP Fall 2026 course list"
+    },
+    {
+      "inventory": "columbia-public-school-course-catalog-2026-27",
+      "classification_index": "classified-columbia-public-schools-2026-27",
+      "scope": "Partial SIPA public course-page excerpts and Journalism Fall 2026 cross-registration page; not a school-wide catalog"
     },
     {
       "inventory": "brown-cab-2026-27",

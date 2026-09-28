@@ -1,16 +1,16 @@
 {
   "catalog_year": "2026-27",
-  "checked_on": "2026-09-27",
-  "course_identity_entries": 82819,
+  "checked_on": "2026-09-28",
+  "course_identity_entries": 94536,
   "status_counts": {
-    "ambiguous": 1767,
+    "ambiguous": 6879,
     "explicit-no-textbook-stated": 185,
-    "found": 667,
+    "found": 2202,
     "has-saved-reference-records": 64,
-    "not-researched": 3409,
+    "not-researched": 13660,
     "searched-no-book-evidence": 42035,
     "searched-no-public-material": 1882,
-    "source-access-limited": 32810
+    "source-access-limited": 27629
   },
   "institutions": {
     "Berkeley": {
@@ -36,11 +36,12 @@
     "Brown University": {
       "course_identity_entries": 2754,
       "status_counts": {
-        "ambiguous": 583,
-        "source-access-limited": 2171
+        "ambiguous": 930,
+        "found": 392,
+        "source-access-limited": 1432
       },
-      "entries_with_material_records": 0,
-      "entries_with_named_resource_evidence": 0
+      "entries_with_material_records": 392,
+      "entries_with_named_resource_evidence": 392
     },
     "Carnegie Mellon": {
       "course_identity_entries": 50,
@@ -79,10 +80,10 @@
       "entries_with_named_resource_evidence": 1
     },
     "Columbia University": {
-      "course_identity_entries": 3567,
+      "course_identity_entries": 3648,
       "status_counts": {
         "found": 137,
-        "not-researched": 238,
+        "not-researched": 319,
         "searched-no-book-evidence": 2256,
         "searched-no-public-material": 936
       },
@@ -101,14 +102,14 @@
       "entries_with_named_resource_evidence": 4
     },
     "Cornell University": {
-      "course_identity_entries": 4454,
+      "course_identity_entries": 13253,
       "status_counts": {
-        "ambiguous": 1,
-        "found": 1,
-        "source-access-limited": 4452
+        "ambiguous": 4765,
+        "found": 1144,
+        "not-researched": 7344
       },
-      "entries_with_material_records": 705,
-      "entries_with_named_resource_evidence": 1
+      "entries_with_material_records": 3061,
+      "entries_with_named_resource_evidence": 1142
     },
     "Dartmouth": {
       "course_identity_entries": 68,
@@ -192,10 +193,11 @@
       "entries_with_named_resource_evidence": 6
     },
     "Princeton University": {
-      "course_identity_entries": 51,
+      "course_identity_entries": 2830,
       "status_counts": {
         "explicit-no-textbook-stated": 1,
         "found": 11,
+        "not-researched": 2779,
         "source-access-limited": 39
       },
       "entries_with_material_records": 12,
@@ -246,6 +248,16 @@
       "entries_with_material_records": 39,
       "entries_with_named_resource_evidence": 19
     },
+    "Weill Cornell Medicine": {
+      "course_identity_entries": 58,
+      "status_counts": {
+        "ambiguous": 1,
+        "not-researched": 47,
+        "source-access-limited": 10
+      },
+      "entries_with_material_records": 1,
+      "entries_with_named_resource_evidence": 0
+    },
     "Yale": {
       "course_identity_entries": 26,
       "status_counts": {
@@ -268,12 +280,12 @@
       "entries_with_named_resource_evidence": 4
     }
   },
-  "entries_with_material_records": 3987,
-  "entries_with_specific_or_descriptive_resource_evidence": 357,
-  "entries_with_unidentified_material_evidence": 3713,
-  "material_record_count": 5033,
-  "recurrent_resource_candidate_groups": 105,
-  "repeated_resource_groups_across_distinct_courses": 103,
+  "entries_with_material_records": 6736,
+  "entries_with_specific_or_descriptive_resource_evidence": 1890,
+  "entries_with_unidentified_material_evidence": 5169,
+  "material_record_count": 11200,
+  "recurrent_resource_candidate_groups": 888,
+  "repeated_resource_groups_across_distinct_courses": 886,
   "same_course_identity_resource_groups": 2,
   "knowledge_corpus_processed": false,
   "knowledge_recurrence_count": 0,
@@ -292,9 +304,9 @@
     {
       "file": "course-materials.json.xz",
       "collection": "entries",
-      "records": 82819,
-      "compressed_bytes": 5766016,
-      "compressed_sha256": "c4f73a0e62581c4ff7795e5702f391c88c3b640ff3ad0c5dcb9c346c7b561ad7"
+      "records": 94536,
+      "compressed_bytes": 7313360,
+      "compressed_sha256": "3088dc953d9829e9b71ed6df7b04b0655f71747af561c2dcd9dbc24cd3d1efa9"
     }
   ]
 }

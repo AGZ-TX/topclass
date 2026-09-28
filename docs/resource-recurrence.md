@@ -43,22 +43,23 @@ Two exact ISBN matches are good acquisition-deduplication candidates: `B041`/`B1
 
 ## 2026-27 expansion findings
 
-The consolidated material index contains 82,819 per-course status rows: 82,453 map identities plus the separate 366-row v0.4 baseline. It stores 5,033 course-material evidence records; 357 course rows contain specific resource evidence, and 3,713 contain material mentions or status evidence that are not a single identified resource. Status counts are 667 found, 42,035 searched with no named book evidence in the recorded scope, 1,882 checked public course-material pages with no named resource, 32,810 source-access-limited, 3,409 not researched, 1,767 ambiguous, 185 explicit no-textbook statements, and 64 v0.4 saved-reference rows. Read the per-institution status breakdown and status guide in the manifest before interpreting these counts.
+The consolidated material index contains 94,536 per-course status rows: 94,170 map identities plus the separate 366-row v0.4 baseline. It stores 11,200 course-material evidence records; 1,890 course rows contain specific resource evidence, and 5,169 contain material mentions or status evidence that are not a single identified resource. Status counts are 2,202 found, 42,035 searched with no named book evidence in the recorded scope, 1,882 checked public course-material pages with no named resource, 27,629 source-access-limited, 13,660 not researched, 6,879 ambiguous, 185 explicit no-textbook statements, and 64 v0.4 saved-reference rows. Read the per-institution status breakdown and status guide in the manifest before interpreting these counts. “Found” means a public source exposed a named item or materials statement; it does not mean the complete reading list was captured.
 
-There are **105 repeated-resource candidate groups**: 103 span distinct university/course-code identities, while 2 represent the same course identity across saved catalog records. Examples include:
+There are **888 repeated-resource candidate groups**: 886 span distinct university/course-code identities, while 2 represent the same course identity across saved catalog records. Examples include:
 
 | Candidate | Distinct course identities | Match basis and limit |
 |---|---:|---|
-| Song of Solomon | 11 | Exact title only; the excerpts identify Toni Morrison in some entries, but the normalized author field is absent, so compare evidence before merging. |
+| iClicker 2 / iClicker | 27 | Checksum-valid ISBN 9781319644444; a course-response tool, so check item type/title before treating as one purchase. |
+| Song of Solomon | 11 | Exact title only; some excerpts identify Toni Morrison, but normalized author/edition evidence is missing in some records. |
 | Madame Bovary | 8 | Exact title only; author/edition identity is not established in every source. |
 | New Testament | 8 | A broad primary-source title; translation/edition is not established. |
 | Westworld | 8 | Exact title mentions; format and version may differ. |
 | Hebrew Bible | 6 | Broad source collection; no specific edition is established. |
 | Ramayana | 5 | Exact title mentions; translation/edition may differ. |
-| The C Programming Language | 2 | Checksum-valid ISBN 9780131103627; compare title/author/edition evidence before acquisition merge. |
-| Art/Work | 2 | Checksum-valid ISBN 9781501146169; bibliographic title/author/edition still needs comparison. |
+| The Reluctant Fundamentalist | 7 | Checksum-valid ISBN 9780156034029; source roles and course links remain separate. |
+| Fun Home | 8 | Checksum-valid ISBN 9780618871711; compare edition and assignment evidence before acquisition merge. |
 
-Title-only groups are discovery candidates, not verified book identities. Required, optional, recommended, background, and unspecified roles stay on each source record. Generic phrases, unparsed multi-title fields, term-history examples, and inaccessible links do not become recurrence candidates. The index has zero processed-book knowledge records and zero knowledge-recurrence claims.
+Title-only groups are discovery candidates, not verified book identities. ISBN matches are also candidates: a checksum validates the ISBN format, not the book title, author, edition, or item type. Required, optional, recommended, background, and unspecified roles stay on each source record. Generic phrases, unparsed multi-title fields, term-history examples, and inaccessible links do not become recurrence candidates. The index has zero processed-book knowledge records and zero knowledge-recurrence claims.
 
 The 40 selected reading-map entries contain **zero repeated exact topic labels** under the strict normalization above. That is not evidence that course knowledge is non-overlapping: the labels may differ, and the source books have not been processed.
 

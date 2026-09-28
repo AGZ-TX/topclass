@@ -145,7 +145,7 @@ class CornellMaterialsTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256(compressed).hexdigest(), entry["compressed_sha256"])
             self.assertEqual(json.loads(lzma.decompress(compressed))["materials"], [])
 
-    def test_saved_offline_cornell_sample_records_materials_and_full_coverage_gap(self):
+    def test_saved_cornell_ledger_has_complete_section_scan_and_nulls_are_ambiguous(self):
         root = Path(__file__).resolve().parents[1]
         directory = root / "data" / "expansion" / "cornell-materials-2026-27"
         manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
@@ -169,9 +169,10 @@ class CornellMaterialsTests(unittest.TestCase):
         found = {(item["resource_title"], item["author"], item["isbn"]) for item in aas["materials"]}
         self.assertEqual(found, expected)
         self.assertTrue(all(item["assigned_vs_suggested_wording"] == "Required" for item in aas["materials"]))
-        self.assertTrue(all(item["crn"] == "8488" and item["checked_on"] == "2026-09-27"
+        self.assertTrue(all(item["crn"] == "8488" and item["checked_on"] == manifest["checked_on"]
                             for item in aas["materials"]))
-        self.assertTrue(any("HTTP 400" in gap and "cached course sample" in gap for gap in aas["gaps"]))
+        self.assertEqual(len(aas["store_sections"]), 1)
+        self.assertEqual(aas["store_sections"][0]["store_items_status"], "listed")
 
         cs = by_key["cornell:CS:1110"]
         self.assertEqual(cs["status"], "ambiguous")
@@ -180,19 +181,33 @@ class CornellMaterialsTests(unittest.TestCase):
         self.assertEqual(len(cs["store_sections"]), 22)
         self.assertTrue(all(section["store_items_status"] == "null-or-not-listed"
                             for section in cs["store_sections"]))
-        self.assertTrue(any("items:null" in source["evidence_excerpt"]
+        self.assertTrue(any(source["lookup_status"] == "ambiguous"
                             for source in cs["sources_checked"]
-                            if "cached course-specific sample" in source["source_title"]))
+                            if source["source_title"] == "The Cornell Store, View Textbooks by Course"))
 
-        limited = by_key["cornell:AAP:1100"]
-        self.assertEqual(limited["actual_materials_search_status"], "source-access-limited")
-        self.assertTrue(any("HTTP 400" in gap and "no section-specific item response" in gap.lower()
-                            for gap in limited["gaps"]))
+        aap = by_key["cornell:AAP:1100"]
+        self.assertEqual(aap["status"], "ambiguous")
+        self.assertEqual(aap["actual_materials_search_status"], "ambiguous")
+        self.assertEqual(len(aap["store_sections"]), 9)
+        self.assertTrue(all(section["store_items_status"] == "null-or-not-listed"
+                            for section in aap["store_sections"]))
         self.assertEqual(manifest["course_keys_with_catalog_statements"], 704)
-        self.assertEqual(manifest["actual_materials_search_status_counts"], {
-            "ambiguous": 1, "found": 1, "source-access-limited": 4452,
-        })
-        self.assertEqual(manifest["store_source_state"]["offline_sample_network_requests"], 0)
+        self.assertEqual(manifest["status_counts"], {"ambiguous": 3312, "found": 1142})
+        self.assertEqual(manifest["actual_materials_search_status_counts"], {"ambiguous": 3312, "found": 1142})
+        self.assertEqual(manifest["store_source_state"]["status"], "completed")
+        self.assertEqual(manifest["store_source_state"]["course_section_options"], 16308)
+        self.assertEqual(manifest["store_source_state"]["adoption_batches"], 816)
+        self.assertEqual(manifest["store_source_state"]["max_ids_per_adoption_request"], 20)
+        self.assertEqual(manifest["store_source_state"]["minimum_request_spacing_seconds"], 1.0)
+        history = manifest["store_source_state"]["recovery_history"]
+        failed60 = next(item for item in history if item["batch_size"] == 60)
+        probe5 = next(item for item in history if item["batch_size"] == 5)
+        full20 = next(item for item in history if item["batch_size"] == 20)
+        self.assertEqual(failed60["http_status"], 400)
+        self.assertFalse(failed60["same_failed_batch_retried"])
+        self.assertEqual(probe5["http_status"], 200)
+        self.assertEqual(probe5["items_null_count"], 5)
+        self.assertEqual(full20["section_responses"], 16308)
 
 
 if __name__ == "__main__":

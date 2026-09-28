@@ -1,0 +1,41 @@
+{
+  "institution": "Cornell University",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-27",
+  "scope": "Annual-catalog course keys absent from the imported Cornell Fall 2026 Class Roster. The separate roster material ledger retains Store lookup evidence for roster-visible course identities.",
+  "annual_catalog_course_keys": 13253,
+  "fall_roster_course_keys": 4454,
+  "annual_catalog_only_course_keys": 8799,
+  "course_rows": 8799,
+  "unique_course_keys": 8799,
+  "status_counts": {
+    "ambiguous": 1453,
+    "catalog-only": 7344,
+    "found": 2
+  },
+  "actual_materials_search_status_counts": {
+    "not-researched": 8799
+  },
+  "courses_with_catalog_citations": 2,
+  "catalog_material_items": 2,
+  "generic_catalog_statement_courses": 1453,
+  "generic_catalog_statement_excerpts": 1657,
+  "store_or_syllabus_requests": 0,
+  "no_material_inference": true,
+  "source_manifest": "data/expansion/cornell-catalog-2026-27/manifest.json",
+  "roster_manifest": "data/expansion/cornell-roster-2026-27/manifest.json",
+  "limitations": [
+    "Annual catalog records absent from the Fall 2026 roster are not necessarily unscheduled; they may be offered in another term or not scheduled in the 2026-27 year.",
+    "No section-level Cornell Store, syllabus, library reserve, or LMS query was made for this annual-only subset.",
+    "Catalog descriptions are not evidence that a specifically named work is required unless the source wording explicitly says so."
+  ],
+  "files": [
+    {
+      "file": "cornell-catalog-materials.json.xz",
+      "collection": "materials",
+      "records": 8799,
+      "compressed_bytes": 259208,
+      "compressed_sha256": "f828aaa05cf8d7cacca00db6ae76c653b97c49a4c4c94776d67895d74cb0d9fd"
+    }
+  ]
+}
