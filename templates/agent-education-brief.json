@@ -1,0 +1,8 @@
+{
+  "role": "Embedded robotics engineer",
+  "specialties": ["embedded systems", "robotics control", "mechanical design"],
+  "deliverables": ["sensor selection", "calibration plan", "prototype design"],
+  "institutions": [],
+  "exclude": [],
+  "constraints": ["Document assumptions and evidence gaps"]
+}
