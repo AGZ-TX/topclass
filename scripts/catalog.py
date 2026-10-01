@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Read, verify, and export the preserved catalog. Python 3.10+, standard library only."""
 from __future__ import annotations
 
 import argparse
@@ -26,7 +25,6 @@ def digest(data: bytes) -> str:
 
 
 def load_catalog() -> tuple[dict[str, Any], bytes, dict[str, Any]]:
-    """Check every part, reassemble the exact snapshot, and check record links."""
     folder = ROOT / "data"
     manifest = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
     chunks = []
@@ -39,7 +37,6 @@ def load_catalog() -> tuple[dict[str, Any], bytes, dict[str, Any]]:
         chunks.append(chunk)
     compressed = b"".join(chunks)
     require(digest(compressed) == manifest["compressed_sha256"], "Archive hash mismatch")
-    # Bound output using the manifest and enforce an independent ceiling.
     limit = int(manifest["decompressed_bytes"])
     require(0 < limit <= 20_000_000, "Unexpected decompressed size")
     decoder = lzma.LZMADecompressor(memlimit=256 * 1024 * 1024)
@@ -92,12 +89,11 @@ def csv_cell(value: Any) -> Any:
     if isinstance(value, (list, dict)):
         return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
     if isinstance(value, str) and value.lstrip().startswith(("=", "+", "-", "@")):
-        return "'" + value  # Neutralize spreadsheet formulas; JSON stays byte-exact.
+        return "'" + value
     return "" if value is None else value
 
 
 def export(data: dict[str, Any], raw: bytes, manifest: dict[str, Any], out: Path) -> None:
-    """Refuse overwrites. Nested CSV values are JSON; canonical JSON is lossless."""
     out = out.resolve()
     require(not out.exists() or (out.is_dir() and not any(out.iterdir())),
             f"Choose a new or empty output directory: {out}")
@@ -116,7 +112,9 @@ def export(data: dict[str, Any], raw: bytes, manifest: dict[str, Any], out: Path
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(
+        description="Read, verify, and export the preserved catalog. Python 3.10+, standard library only."
+    )
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("verify", help="Check preservation hashes, counts, and record links")
     sub.add_parser("status", help="Show saved counts, coverage, and limitations")
