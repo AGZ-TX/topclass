@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import copy
 import hashlib
 import json
 import time
@@ -9,7 +10,7 @@ from pathlib import Path
 from book_matches import load_readings, load_resolutions, RESOLUTION_FILES
 from catalog import load_catalog
 from course_map import read_payload
-from education_selection import grounded_fields, tokens, match_requirement, passes_filters
+from education_selection import STOP_WORDS, grounded_fields, tokens, match_requirement, passes_filters
 from reading_enrichment import FOLDER, child
 from universe import build_universe, explicitly_nondegree
 from materials_ledger import baseline_material_entries
@@ -27,6 +28,7 @@ class CatalogDiscovery:
         self.nodes = {}
         self.edges = defaultdict(list)
         self.postings = defaultdict(set)
+        self.search_fields = {}
         self.snapshot = snapshot or {"format": "topclass-discovery-snapshot-v1", "fingerprint": fingerprint([courses, materials])}
         for record in courses:
             node_id = record.get("discovery_id") or "course:" + record["course_key"]
@@ -34,8 +36,16 @@ class CatalogDiscovery:
             node = {"id": node_id, "kind": "course", "label": str(record.get("title") or record.get("course_title") or node_id),
                     "payload": payload, "fingerprint": fingerprint(payload)}
             self.nodes[node_id] = node
-            for word in {word for field, text in grounded_fields(payload) for word in tokens(text)}:
+            index_fields = grounded_fields(payload)
+            if "discovery_academic_areas" in payload:
+                index_fields = [(field, text) for field, text in index_fields if field != "academic_areas"]
+                index_fields.extend(("discovery_academic_areas", area["label"])
+                                    for area in payload["discovery_academic_areas"]
+                                    if isinstance(area, dict) and isinstance(area.get("label"), str))
+            for word in {word for field, text in index_fields for word in tokens(text)}:
                 self.postings[word].add(node_id)
+            self.search_fields[node_id] = [(field, tuple(word for word in tokens(text) if word not in STOP_WORDS))
+                                          for field, text in index_fields]
         by_key = {node["payload"]["course_key"]: node["id"] for node in self.nodes.values()}
         for index, material in enumerate(materials):
             course_id = by_key.get(material["course_key"])
@@ -59,13 +69,37 @@ class CatalogDiscovery:
         return self.edges.get(node_id, [])
 
     def search(self, query, kinds=("course",), limit=20):
-        counts = defaultdict(int)
-        for word in set(tokens(query)):
+        query_words = tuple(word for word in tokens(query) if word not in STOP_WORDS)
+        wanted = set(query_words)
+        candidates = set()
+        for word in wanted:
             for node_id in self.postings.get(word, []):
-                counts[node_id] += 1
-        ids = sorted(counts, key=lambda node_id: (-counts[node_id], node_id))
-        return [self.get(node_id) | {"lexical_rank": -counts[node_id]} for node_id in ids
-                if self.nodes[node_id]["kind"] in kinds][:limit]
+                if self.nodes[node_id]["kind"] in kinds:
+                    candidates.add(node_id)
+        scores = {node_id: self.search_score(node_id, query_words, wanted) for node_id in candidates}
+        ids = sorted(scores, key=lambda node_id: tuple(-value for value in scores[node_id].values()) + (node_id,))
+        return [self.get(node_id) | {"lexical_rank": rank, "discovery_score": scores[node_id]}
+                for rank, node_id in enumerate(ids[:limit])]
+
+    def search_score(self, node_id, query_words, wanted):
+        source, official, facets = set(), set(), set()
+        passage_terms, phrase, title_terms = 0, 0, 0
+        for field, words in self.search_fields[node_id]:
+            found = wanted.intersection(words)
+            if field in {"title", "course_title", "description", "description_variants"}:
+                source.update(found)
+                passage_terms = max(passage_terms, len(found))
+                phrase = max(phrase, int(len(query_words) > 1 and any(
+                    words[index:index + len(query_words)] == query_words
+                    for index in range(len(words) - len(query_words) + 1))))
+                if field in {"title", "course_title"}:
+                    title_terms = max(title_terms, len(found))
+            elif field in {"academic_areas", "discovery_academic_areas", "expertise_tags"}:
+                facets.update(found)
+            else:
+                official.update(found)
+        return {"source_terms": len(source), "source_field_terms": passage_terms, "source_phrase": phrase,
+                "title_terms": title_terms, "official_terms": len(official), "facet_terms": len(facets)}
 
     def is_active(self, node_id):
         return node_id in self.nodes
@@ -94,12 +128,23 @@ def load_discovery(root=ROOT, *, include_nondegree=False, baseline_only=False, r
             for key in record["source_course_keys"]:
                 groups[key] = record
     records = {value["course_key"]: value for value in groups.values()}
+    taxonomy_path = expansion / "expertise-taxonomy-v1.json"
+    taxonomy_bytes = taxonomy_path.read_bytes() if taxonomy_path.exists() else None
+    taxonomy = json.loads(taxonomy_bytes) if taxonomy_bytes else {}
+    if taxonomy_bytes is not None:
+        watched[taxonomy_path] = hashlib.sha256(taxonomy_bytes).hexdigest()
+    for row in readings:
+        record = groups.get(row["course_key"])
+        if record:
+            enrich_classification(record, row, taxonomy)
     backlog = {}
     status_by_key = {row["course_key"]: row for row in readings} if research_brief else {}
     research_requirements = ([item["description"] for item in research_brief.get("capabilities", [])] or
                              research_brief.get("specialties", []) + research_brief.get("deliverables", [])) if research_brief else []
     manifests = [] if baseline_only else [{"dataset": "bibliography:" + name, "sha256": hashlib.sha256(child(child(expansion, FOLDER), name).read_bytes()).hexdigest()}
                  for name in RESOLUTION_FILES if child(child(expansion, FOLDER), name).exists()]
+    if taxonomy_bytes is not None:
+        manifests.append({"dataset": "discovery-taxonomy", "sha256": watched[taxonomy_path]})
     baseline, _, baseline_manifest = load_catalog()
     manifests.append({"dataset": "v0.4", "sha256": baseline_manifest["compressed_sha256"]})
     for original in baseline["courses"]:
@@ -159,11 +204,63 @@ def enrich(record, original, inventory):
         variant = {"description": description, "inventory": inventory,
                    "course_key": original.get("course_key") or original.get("course_id"),
                    "source_urls": original.get("source_urls") or [original.get("source_url", "")]}
+        for field in ("source_year", "term", "snapshot"):
+            if field in original:
+                variant[field] = copy.deepcopy(original[field])
         if variant not in record["description_variants"]:
             record["description_variants"].append(variant)
     for field in ("prerequisites", "academic_subject", "department", "departments", "subject", "official_subject", "level", "career", "program_roles"):
         if original.get(field) and not record.get(field):
             record[field] = original[field]
+
+
+def enrich_classification(record, original, taxonomy):
+    labels = {area["id"]: area["label"] for area in taxonomy.get("academic_areas", [])}
+    specialties = {tag["id"]: tag["label"] for tag in taxonomy.get("expertise_domains", [])}
+    areas = [copy.deepcopy(area) for area in original.get("academic_areas", [])
+             if isinstance(area, dict) and area.get("id") in labels]
+    primary = original.get("primary_academic_area")
+    if primary in labels and not any(area["id"] == primary for area in areas):
+        areas.append({"id": primary, "label": labels[primary], "basis": "saved-classification-candidate"})
+    facets = [copy.deepcopy(area) for area in original.get("discovery_academic_areas", areas)
+              if isinstance(area, dict) and area.get("id") in labels]
+    tags = [copy.deepcopy(tag) for tag in original.get("expertise_tags", [])
+            if isinstance(tag, dict) and isinstance(tag.get("id"), str) and isinstance(tag.get("label"), str)]
+    specialty = original.get("primary_expertise")
+    if specialty in specialties and not any(tag["id"] == specialty for tag in tags):
+        tags.append({"id": specialty, "label": specialties[specialty], "basis": "saved-specialty-candidate",
+                     "human_reviewed": False})
+    if not areas and not tags and not original.get("model_classification") and "discovery_academic_areas" not in original:
+        return
+    for field, incoming in (("academic_areas", areas), ("discovery_academic_areas", facets), ("expertise_tags", tags)):
+        existing = record.setdefault(field, [])
+        identifiers = {value["id"] for value in existing}
+        for value in incoming:
+            if value["id"] not in identifiers:
+                existing.append(value)
+                identifiers.add(value["id"])
+    provenance = {"source_course_key": original.get("course_key") or original.get("course_id"),
+                  "primary_academic_area": primary,
+                  "primary_expertise": specialty,
+                  "classification_status": original.get("classification_status") or "candidate",
+                  "academic_areas": areas, "discovery_academic_areas": facets, "expertise_tags": tags}
+    for field in ("classification_method", "classification_version", "source_fingerprint", "classification_fingerprint",
+                  "model_classification", "review_reasons", "primary_resolution"):
+        if field in original:
+            provenance[field] = copy.deepcopy(original[field])
+    sources = record.setdefault("classification_provenance", [])
+    if provenance not in sources:
+        sources.append(provenance)
+    states = {source["classification_status"] for source in sources}
+    record["classification_status"] = ("needs-review" if "needs-review" in states else
+                                       "reviewed" if states == {"reviewed"} else "candidate")
+    record["review_reasons"] = sorted({reason for source in sources for reason in source.get("review_reasons", [])})
+    primaries = {source["primary_academic_area"] for source in sources if source["primary_academic_area"] in labels}
+    if len(primaries) > 1:
+        record["classification_status"] = "needs-review"
+        record["review_reasons"] = sorted(set(record["review_reasons"]) | {"conflicting-group-source-classifications"})
+    record["primary_expertise_ids"] = sorted({source["primary_expertise"] for source in sources
+                                              if source["primary_expertise"] in specialties})
 
 
 def research_lead(backlog, original, status_by_key, requirements, brief):

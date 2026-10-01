@@ -6,6 +6,8 @@ Topclass can turn an expert description into a book-backed education plan and ma
 
 The [editable course planner](docs/education-planner.md) lets you keep, remove, add, and change course priorities before preparing the final book list. [Subject-strength evidence](docs/subject-strength.md) helps compare equally suitable book-backed courses. The [education guide](docs/expert-education.md) explains the implemented beginning flow. The earlier [beginning-flow review](docs/reports/2026-10-01-beginning-flow-review.md) and [provider review](docs/reports/2026-10-01-provider-review.md) record the problems that prompted this work. The [implementation plan](docs/plans/2026-10-01-tech-proposal-001-expert-education-flow.md) tracks delivered work and remaining validation.
 
+The [discovery hardening review](docs/reports/2026-10-01-discovery-hardening.md) records source-first ranking, stronger description parsing, keyless local-agent review, and evidence checks through editable selection. Export original course and book evidence with `--review-out`; import your agent's source decisions with `--reviews`. Supporting matches and missing work context stay open until reviewed.
+
 ## Target experience
 
 Describe the domain expert your agent needs to be and the work it must do. The agent should propose must-have courses and their documented books, plus useful supplemental courses and electives. Topclass should then process supplied materials automatically, with review at key steps and methods that adapt to the content.

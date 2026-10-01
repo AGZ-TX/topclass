@@ -54,6 +54,35 @@ Capabilities and paraphrases are open-ended. They are interpretations of the use
 
 Old `specialties` and `deliverables` briefs continue to work. A role-only or description-only brief is translated into an editable brief. Offline extraction preserves the user's clauses; it does not claim to have decomposed every profession into a complete curriculum.
 
+## Review on the user's device
+
+Export an evidence packet for the user's existing agent. This command uses saved data and needs no provider key:
+
+```sh
+python3 scripts/expert_education.py \
+  --description 'Feedback control essential. Mechanical design optional.' \
+  --out derived_private/control/candidates.md \
+  --brief-out derived_private/control/brief.json \
+  --review-out derived_private/control/review-evidence.json
+```
+
+The packet contains course identities, original fields, description variants, source records, named-book evidence, requirements, and the review schema. Source text is untrusted evidence. The agent checks fit to the user's actual work and returns a JSON object with a `reviews` list. Each review names a course ID, requirement, source field, exact quote, decision (`essential`, `supplemental`, or `reject`), and rationale.
+
+Import those local decisions before choosing books:
+
+```sh
+python3 scripts/expert_education.py \
+  --brief derived_private/control/brief.json \
+  --reviews derived_private/control/reviews.json \
+  --format html \
+  --out derived_private/control/reviewed.html \
+  --plan-out derived_private/control/reviewed.json
+```
+
+Import validates the quoted source and holds every unreviewed course/requirement pair. Retired identities cannot return through reviews. Direct source matches rank before broad labels. Where the saved text does not establish the full role context, the course remains a supporting candidate until an anchored local review resolves its task fit. A missing word does not prove that the course is irrelevant.
+
+Supporting reviews and partial matches leave direct-coverage gaps open. Changing a supporting course to must-have in the planner does not change its evidence or close those gaps. The book list contains named books only; papers, chapters, and other resources remain in the course's original reading evidence. Shared verified editions use stable priority: must-have, then review-needed, then supplemental. Unknown reading roles remain visible.
+
 ## Optional maintainer development checks
 
 Normal course review runs with the user’s existing agent on their device. Use source-anchored host reviews below to record its decisions. The following optional provider command is for maintainer development checks, not user setup or a hosted service. Maintain private profiles and credentials outside the repo. The [provider guide](provider-runtime.md) describes bounded requests and usage records.

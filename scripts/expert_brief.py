@@ -22,6 +22,7 @@ def validate_expert_brief(brief):
     if not isinstance(capabilities, list) or len(capabilities) > 40:
         raise ValueError("Provide at most 40 capability objects")
     identities = set()
+    descriptions = set()
     for item in capabilities:
         if not isinstance(item, dict):
             raise ValueError("Capability must be an object")
@@ -31,7 +32,11 @@ def validate_expert_brief(brief):
         if item["id"] in identities:
             raise ValueError("Duplicate capability id")
         identities.add(item["id"])
-        if item.get("priority") not in {"essential", "supplemental"}:
+        description_key = " ".join(item["description"].casefold().split())
+        if description_key in descriptions:
+            raise ValueError("Duplicate capability description")
+        descriptions.add(description_key)
+        if item.get("priority") not in ("essential", "supplemental"):
             raise ValueError("Capability priority must be essential or supplemental")
         terms = item.get("search_terms", [])
         if not isinstance(terms, list) or len(terms) > 12 or any(not isinstance(term, str) or not term.strip() for term in terms):
@@ -94,28 +99,137 @@ def interpret_description(description, reader=None):
 
 
 
+PRIORITY_MARKER = r"(?:optional|supplemental|nice[- ]to[- ]have|recommended interest|if useful|essential|must[- ]have|required)"
+ACTION_VERB = r"(?:understand|know|learn|evaluate|describe|explain|review|apply|advise|design|build|choose|select|calibrate|analyze|analyse|assess|develop|compare|create|implement|plan|support|help|interpret|manage|communicate|investigate)"
+KNOWN_MARKER = r"\b(?:already (?:know|understand|studied)|already familiar with|existing knowledge(?: of| in)?|background in)\b"
+EXCLUSION_MARKER = r"\b(?:exclude|excluding|avoid|without|not interested in|do not (?:recommend|select|include|use|consider)|don't (?:recommend|select|include|use|consider))\b|^(?:no|not)\s+|(?<!must )(?<!do )(?<!does )\bnot\s+(?!only\b)"
+NEGATIVE_MARKER = r"(?:exclude|excluding|avoid|without|not interested in|do not (?:recommend|select|include|use|consider)|don't (?:recommend|select|include|use|consider)|no|not)"
+
+
+def institution_names(fragment):
+    return [canonical for canonical, aliases in INSTITUTIONS.values()
+            if any(re.search(r"(?<!\w)" + re.escape(alias) + r"(?!\w)", fragment, re.I)
+                   for alias in (canonical, *aliases))]
+
+
+def institution_list_item(fragment):
+    if not institution_names(fragment):
+        return False
+    remainder = fragment
+    aliases = {value for canonical, names in INSTITUTIONS.values() for value in (canonical, *names)}
+    for alias in sorted(aliases, key=len, reverse=True):
+        remainder = re.sub(r"(?<!\w)" + re.escape(alias) + r"(?!\w)", "", remainder, flags=re.I)
+    return not re.sub(r"\b(?:and|or|courses?|classes?|universities|institutions|schools?|only)\b|[\s,:]+", "", remainder, flags=re.I)
+
+
+def ends_metadata_list(fragment):
+    priority_or_role = r"\b" + PRIORITY_MARKER + r"\b|\b(?:expert|agent|specialist|adviser|advisor)\s*$"
+    institution_rule = r"\b(?:only|restrict|limited to|universities|institutions|schools)\b"
+    positive_start = r"^(?:I\s+(?:want|need)|an?\s+|(?:expert|agent|specialist|adviser|advisor)\b|(?:use|only|restrict|limited to|within|must not|do not|don't)\b)"
+    return bool(re.search(priority_or_role, fragment, re.I)
+                or institution_names(fragment) and re.search(institution_rule, fragment, re.I)
+                or re.match(positive_start, fragment, re.I))
+
+
+def passive_scope_subject(fragment):
+    match = re.fullmatch(r"(.+?)\s+(?:is|are|should be|must be)\s+(?:excluded(?: from (?:this|the) (?:plan|scope))?|out of scope|outside (?:the |our |this )?scope)", fragment.strip(), re.I)
+    return match[1] if match and not re.search(r"\b" + PRIORITY_MARKER + r"\b|\b(?:is|are|should be|must be)\b", match[1], re.I) else None
+
+
+def negated_scope_constraint(fragment):
+    match = re.fullmatch(r"(.+?)\s+(?:is|are)\s+not\s+(?:" + PRIORITY_MARKER + r"|excluded|out of scope|outside (?:the |our |this )?scope)", fragment.strip(), re.I)
+    return bool(match and not re.search(r"\b" + PRIORITY_MARKER + r"\b|\b(?:is|are|should be|must be)\b", match[1], re.I))
+
+
+def agent_behavior_constraint(fragment):
+    return bool(re.match(r"^(?:(?:this|the|our|my|an?|your)\s+)?(?:agent|assistant|expert|system)\s+(?:does not|doesn't|must not|should not|will not|cannot|never)\b", fragment.strip(), re.I))
+
+
+def split_marked_clauses(fragment):
+    conjunctions = list(re.finditer(r"\s+(?:and|as well as)\s+", fragment, re.I))
+    start = 0
+    for index, conjunction in enumerate(conjunctions):
+        following_end = conjunctions[index + 1].start() if index + 1 < len(conjunctions) else len(fragment)
+        left = fragment[start:conjunction.start()]
+        right = fragment[conjunction.end():following_end]
+        left_scope = re.search(r"\b" + PRIORITY_MARKER + r"\b", left, re.I) or passive_scope_subject(left) or negated_scope_constraint(left)
+        right_scope = re.search(r"\b" + PRIORITY_MARKER + r"\b", right, re.I) or passive_scope_subject(right) or negated_scope_constraint(right)
+        if left_scope and right_scope:
+            yield left
+            start = conjunction.end()
+    yield fragment[start:]
+
+
+def intent_fragments(description):
+    metadata = r"(?:already (?:know|understand|studied)|already familiar with|existing knowledge|background in|use only|only use|only|restrict|limited to)"
+    separators = r",\s*(?:and\s+)?|\s+(?:but|with|and)\s+(?=" + PRIORITY_MARKER + r"\b)|\s+(?:and|but)\s+(?=" + NEGATIVE_MARKER + r"\b|" + metadata + r"\b)|\s+(?=within\b)"
+    for statement in re.split(r"[;\n.!?]+", description):
+        statement = statement.strip()
+        if passive_scope_subject(statement) or negated_scope_constraint(statement) or agent_behavior_constraint(statement):
+            yield statement, "essential", None
+            continue
+        pieces = re.split(separators, statement, flags=re.I)
+        grouped = []
+        for piece in pieces:
+            piece = piece.strip(" ,:")
+            if not piece:
+                continue
+            if grouped and institution_names(grouped[-1]) and re.search(r"\b(?:only|restrict|limited to|universities|institutions|schools)\b", grouped[-1], re.I) and institution_list_item(piece):
+                grouped[-1] += ", " + piece
+            else:
+                grouped.append(piece)
+        priority = "essential"
+        metadata_mode = None
+        for fragment in grouped:
+            for part in split_marked_clauses(fragment):
+                leading = re.match(r"^(?:(?:with|and|but)\s+)?(" + PRIORITY_MARKER + r")\b", part, re.I)
+                if leading:
+                    priority = "supplemental" if re.fullmatch(r"optional|supplemental|nice[- ]to[- ]have|recommended interest|if useful", leading[1], re.I) else "essential"
+                inherited_metadata = None
+                if re.search(KNOWN_MARKER, part, re.I):
+                    metadata_mode = "known"
+                elif re.search(EXCLUSION_MARKER, part, re.I):
+                    metadata_mode = "excluded"
+                elif ends_metadata_list(part):
+                    metadata_mode = None
+                else:
+                    inherited_metadata = metadata_mode
+                yield part, priority, inherited_metadata
+
+
 def extract_intent(description):
     capabilities, constraints, exclusions, known, institutions = [], [], [], [], []
-    fragments = re.split(r"[;\n.!?]+", description)
-    for fragment in fragments:
-        fragment = fragment.strip(" ,:")
-        if not fragment:
+    for fragment, inherited_priority, inherited_metadata in intent_fragments(description):
+        excluded_subject = passive_scope_subject(fragment)
+        if excluded_subject:
+            exclusions.extend(value.strip(" ,:") for value in re.split(r"\band\b|,", excluded_subject, flags=re.I) if value.strip(" ,:"))
+            constraints.append(fragment)
+            continue
+        if negated_scope_constraint(fragment) or agent_behavior_constraint(fragment):
+            constraints.append(fragment)
             continue
         institution_rule = re.search(r"\b(?:only|restrict|limited to|universities|institutions|schools)\b", fragment, re.I)
         if institution_rule:
-            found = []
-            for key, (canonical, aliases) in INSTITUTIONS.items():
-                if any(re.search(r"(?<!\w)" + re.escape(alias) + r"(?!\w)", fragment, re.I) for alias in (canonical, *aliases)):
-                    found.append(canonical)
+            found = institution_names(fragment)
             if found:
                 institutions.extend(value for value in found if value not in institutions)
                 constraints.append(fragment)
                 continue
-        existing = re.search(r"\b(?:already (?:know|understand|studied)|already familiar with|existing knowledge(?: of| in)?|background in)\b", fragment, re.I)
+        existing = re.search(KNOWN_MARKER, fragment, re.I)
         if existing:
-            known.append(fragment[existing.end():].strip(" ,:"))
+            value = fragment[existing.end():].strip(" ,:")
+            if value:
+                known.append(value)
             continue
-        negative = re.search(r"\b(?:exclude|excluding|avoid|without|not interested in|do not (?:recommend|select|include|use|consider)|don't (?:recommend|select|include|use|consider))\b|^(?:no|not)\s+", fragment, re.I)
+        if inherited_metadata == "known":
+            known.append(fragment)
+            continue
+        if inherited_metadata == "excluded":
+            excluded = re.sub(r"\s+(?:courses|classes)\s*$", "", fragment, flags=re.I)
+            exclusions.extend(value.strip(" ,:") for value in re.split(r"\band\b|,", excluded, flags=re.I) if value.strip(" ,:"))
+            constraints.append(fragment)
+            continue
+        negative = re.search(EXCLUSION_MARKER, fragment, re.I)
         if negative:
             positive = fragment[:negative.start()].strip(" ,:")
             excluded = re.sub(r"\s+(?:courses|classes)\s*$", "", fragment[negative.end():].strip(" ,:"), flags=re.I)
@@ -127,19 +241,31 @@ def extract_intent(description):
         if re.search(r"\b(?:do not|don't|must not|never|no diagnosis|no treatment|only use|within|budget|deadline)\b", fragment, re.I) or re.search(r"\b(?:courses?|classes?|materials?|books?|readings?)\b.{0,60}\b(?:named|documented|available|supplied|only|evidence)\b|\b(?:named|documented|available)\b.{0,40}\b(?:readings?|books?|materials?)\b", fragment, re.I):
             constraints.append(fragment)
             continue
-        supplemental = bool(re.search(r"\b(?:optional|supplemental|nice[- ]to[- ]have|recommended interest|if useful)\b", fragment, re.I))
-        fragment = re.sub(r"\b(?:optional|supplemental|nice[- ]to[- ]have|essential|must[- ]have|required)\b\s*:?", " ", fragment, flags=re.I)
-        fragment = re.sub(r"^(?:I\s+(?:want|need)(?:\s+an?)?|(?:please\s+)?(?:create|build)\s+(?:an?\s+)?|an?\s+|must (?:understand|know)|should (?:understand|know))", "", fragment.strip(), flags=re.I)
-        parts = re.split(r"\b(?:who can|that can|to help(?: me)?|to|and then|as well as|and)\b", fragment, flags=re.I)
+        fragment = re.sub(r"^(?:with|and|but)\s+(?=" + PRIORITY_MARKER + r"\b)", "", fragment, flags=re.I)
+        explicit_priority = re.search(r"\b" + PRIORITY_MARKER + r"\b", fragment, re.I)
+        supplemental = inherited_priority == "supplemental"
+        if explicit_priority:
+            supplemental = bool(re.fullmatch(r"optional|supplemental|nice[- ]to[- ]have|recommended interest|if useful", explicit_priority[0], re.I))
+        fragment = re.sub(r"\b(?:is|are|should be|must be)\s+(?=" + PRIORITY_MARKER + r"\b)", "", fragment, flags=re.I)
+        fragment = re.sub(r"\b" + PRIORITY_MARKER + r"\b\s*:?", " ", fragment, flags=re.I)
+        fragment = re.sub(r"^(?:I\s+(?:want|need)(?:\s+an?)?|(?:please\s+)?(?:create|build)\s+(?:an?\s+)?|an?\s+|must (?:understand|know)|should (?:understand|know))", "", fragment.strip(), flags=re.I).strip()
+        fragment = re.sub(r"^(?:expert|agent|specialist|adviser|advisor)\s+(?:in|on|for)\s+", "", fragment, flags=re.I)
+        boundary = r"\b(?:who can|that can|to help(?: me)?|and then)\b|\b(?:and|as well as)\s+(?=" + ACTION_VERB + r"\b)"
+        if not re.match(r"^(?:introduction|intro|access|approach|approaches|relation|relations)\s+to\b", fragment, re.I):
+            boundary += r"|\bto\s+(?=" + ACTION_VERB + r"\b)"
+        parts = re.split(boundary, fragment, flags=re.I)
         for part in parts:
-            part = re.sub(r"^(?:understand|know|learn|evaluate|describe|explain|review|apply|advise about)\s+", "", part.strip(), flags=re.I)
+            part = re.sub(r"^(?:and\s+)?(?:understand|know|learn|evaluate|describe|explain|review|apply|advise about)\s+", "", part.strip(), flags=re.I)
             part = " ".join(part.strip(" ,:").split())
-            if not part:
+            if not part or re.fullmatch(r"(?:an?\s+)?(?:agent|expert|specialist|adviser|advisor|assistant)", part, re.I):
                 continue
-            item = {"id": "capability-" + hashlib.sha256(part.encode()).hexdigest()[:12], "description": part,
+            item = {"id": "capability-" + hashlib.sha256(part.casefold().encode()).hexdigest()[:12], "description": part,
                     "priority": "supplemental" if supplemental else "essential", "search_terms": []}
-            if not any(value["description"] == part for value in capabilities):
+            previous = next((value for value in capabilities if value["description"].casefold() == part.casefold()), None)
+            if previous is None:
                 capabilities.append(item)
+            elif item["priority"] == "essential":
+                previous["priority"] = "essential"
     if len(capabilities) > 40:
         raise ValueError("Description contains more than 40 capability clauses; narrow or submit a structured brief")
     return capabilities, constraints, exclusions, known, institutions

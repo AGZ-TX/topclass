@@ -9,6 +9,7 @@ from materials_ledger import resource_identity, is_book_material
 from expert_brief import normalize_brief
 from subject_strength import rerank_candidates
 from universe import explicitly_nondegree
+from bibliography_display import display_identity
 
 
 STOP_WORDS = {"a", "an", "the", "and", "or", "to", "of", "for", "with", "agent", "expert", "in", "on", "by"}
@@ -35,6 +36,7 @@ GROUNDED_FIELDS = ("title", "code", "course_title", "course_code", "description"
                    "department", "departments", "official_department", "school", "official_school",
                    "academic_subject", "catalog_department", "subject_code", "subject_areas", "college",
                    "academic_areas", "expertise_tags")
+REVIEW_FIELDS_EXCLUDED = {"academic_areas", "expertise_tags", "code", "course_code", "subject_code"}
 
 
 def tokens(value):
@@ -56,11 +58,31 @@ def string_values(value):
 
 
 def grounded_fields(payload):
-    fields = [(field, text) for field in GROUNDED_FIELDS for text in string_values(payload.get(field)) if text.strip()]
+    fields = [(field, text) for field in GROUNDED_FIELDS
+              for text in string_values(payload.get("discovery_academic_areas", payload.get(field))
+                                        if field == "academic_areas" else payload.get(field)) if text.strip()]
     fields.extend(("description_variants", variant["description"])
                   for variant in payload.get("description_variants", []) if isinstance(variant, dict)
                   and isinstance(variant.get("description"), str) and variant["description"].strip())
     return fields
+
+
+def source_quote_lineage(payload, evidence):
+    field, quote = evidence.get("field"), evidence.get("text")
+    if field in {"academic_areas", "expertise_tags"} or not isinstance(quote,str) or not quote:
+        return []
+    if field in {"description", "description_variants"}:
+        matches = [variant for variant in payload.get("description_variants", [])
+                   if isinstance(variant,dict) and isinstance(variant.get("description"),str)
+                   and quote in variant["description"]]
+        if matches:
+            return [{key:variant[key] for key in ("course_key", "source_course_key", "inventory", "source_url", "source_urls", "source_year", "term", "snapshot")
+                     if key in variant} | {"source_course_key":variant.get("source_course_key") or variant.get("course_key"),
+                                           "scope":"matching-description-variant"} for variant in matches]
+        if field == "description_variants":
+            return []
+    return [{key:payload[key] for key in ("course_key", "source_course_keys", "inventory", "source_url", "source_urls")
+             if key in payload} | {"scope":"course-group-source-links-not-passage-specific"}]
 
 
 def source_term_window(text, wanted):
@@ -125,6 +147,12 @@ def match_requirement(requirement, fields, context="", search_terms=None):
                   "relevance_method": "context-gated source passage"}
         if best is None or (score, strength) > (best["coverage_fraction"], best["source_strength"]):
             best = result
+    if best is not None:
+        context_terms -= {"expert", "expertise", "agent", "adviser", "advisor", "specialist"}
+        source_context = set().union(*(meaningful_tokens(text) for field, text in fields
+                                     if field not in {"academic_areas", "expertise_tags", "code", "course_code", "subject_code"}))
+        best["context_review_needed"] = bool(context_terms and not context_terms.issubset(source_context))
+        best["support_level"] = "context-review-needed" if best["context_review_needed"] else "direct" if best["coverage_fraction"] == 1 else "partial"
     return best
 
 
@@ -174,6 +202,12 @@ def classification_reliability(payload):
     return "reviewed" if payload.get("classification_status") == "reviewed" else str(payload.get("classification_status") or "unknown")
 
 
+def active_course(graph, node_id):
+    if hasattr(graph, "is_active"):
+        return bool(graph.is_active(node_id))
+    return not graph.db.execute("SELECT 1 FROM catalog_courses WHERE node_id=? AND active=0", (node_id,)).fetchone()
+
+
 def passes_filters(payload, fields, brief):
     institution = resolve_institution(str(payload.get("institution") or payload.get("university") or ""))
     if brief.get("institutions"):
@@ -185,7 +219,7 @@ def passes_filters(payload, fields, brief):
     if any(contains_phrase(text, phrase) for phrase in brief.get("exclude", []) for field, text in fields):
         return False
     if brief.get("academic_areas"):
-        labels = payload.get("academic_areas", [])
+        labels = payload.get("discovery_academic_areas", payload.get("academic_areas", []))
         areas = {str(value).casefold() for label in labels if isinstance(label, dict)
                  for value in (label.get("id", ""), label.get("label", ""))}
         if not areas & {value.casefold() for value in brief["academic_areas"]}:
@@ -234,9 +268,7 @@ def retrieve_candidates(graph, requirements, semantic_candidates):
             canonical = graph.get(node["id"])
             if canonical["kind"] != "course":
                 raise ValueError("Semantic education candidates must be courses")
-            retired = (not graph.is_active(canonical["id"])) if hasattr(graph, "is_active") else graph.db.execute(
-                "SELECT 1 FROM catalog_courses WHERE node_id=? AND active=0", (canonical["id"],)).fetchone()
-            if retired:
+            if not active_course(graph, canonical["id"]):
                 continue
             candidates[canonical["id"]] = canonical
             similarities[canonical["id"], requirement] = node["semantic_score"]
@@ -246,6 +278,8 @@ def retrieve_candidates(graph, requirements, semantic_candidates):
 def rank_candidates(graph, candidates, requirements, brief):
     ranked = {}
     for node_id, node in candidates.items():
+        if node.get("kind") != "course" or not active_course(graph, node_id):
+            continue
         fields = grounded_fields(node["payload"])
         if not passes_filters(node["payload"], fields, brief):
             continue
@@ -267,9 +301,13 @@ def rank_candidates(graph, candidates, requirements, brief):
                                 "fit_basis": "reviewed task rationale with locally validated source quote; not verified outcomes",
                                 "evidence": [{"field": review["field"], "text": review["quote"], "basis": "source-field"}],
                                 "source_strength": 10, "review_state": "host-reviewed",
+                                "support_level": "supporting" if review["decision"] == "supplemental" else "direct",
                                 "review_rationale": review["rationale"], "review_decision": review["decision"], "relevance_method": "source-anchored review"}
         matches = {requirement: match for requirement, match in matches.items() if match and
                    (not brief.get("require_course_review") or match.get("review_state") == "host-reviewed")}
+        for match in matches.values():
+            for evidence in match.get("evidence", []):
+                evidence["source_lineage"] = source_quote_lineage(node["payload"],evidence)
         if not matches:
             continue
         statuses = materials_evidence(graph, node_id)
@@ -293,7 +331,7 @@ def selected_courses(ranked, requirements, similarities, per_specialty, brief, s
 
         def order(item):
             match = item["matches"][kind, requirement]
-            return (match.get("review_state") != "host-reviewed", match.get("review_decision") == "supplemental", -match["coverage_fraction"], -item["deliverable_fit"], -match["source_strength"],
+            return (match.get("review_state") != "host-reviewed", match.get("review_decision") == "supplemental", bool(match.get("context_review_needed")), -match["coverage_fraction"], -item["deliverable_fit"], -match["source_strength"],
                     classification_reliability(item["node"]["payload"]) != "reviewed",
                     -similarities.get((item["node"]["id"], requirement), -1),
                     not item["named_material"], item["node"]["id"])
@@ -303,7 +341,7 @@ def selected_courses(ranked, requirements, similarities, per_specialty, brief, s
         for index, item in enumerate(ordered[:per_specialty]):
             node_id = item["node"]["id"]
             match = item["matches"][kind, requirement]
-            direct = match["coverage_fraction"] == 1
+            direct = match["coverage_fraction"] == 1 and not match.get("context_review_needed")
             tier = "must-have" if index == 0 and direct and priorities.get(requirement, "essential") == "essential" else "supplemental"
             for review in brief.get("course_reviews", []):
                 if review["course_id"] == node_id and review["requirement"] == requirement and review["decision"] != "reject":
@@ -313,7 +351,7 @@ def selected_courses(ranked, requirements, similarities, per_specialty, brief, s
                 tiers[node_id] = tier
             reasons.setdefault(node_id, []).append({"requirement": requirement, "priority": priorities.get(requirement, "essential"),
                                                     "selection_kind": "primary" if tier == "must-have" else "alternative" if priorities.get(requirement, "essential") == "essential" else "supplemental-interest",
-                                                    "rationale": match.get("review_rationale") or "Documented course passage supports this task-vocabulary match.",
+                                                    "rationale": match.get("review_rationale") or ("Source vocabulary matches; fit to the intended work needs local review." if match.get("context_review_needed") else "Documented course passage supports this task-vocabulary match."),
                                                     "evidence": match["evidence"], "outcomes_verified": False})
     courses = []
     for node_id, item in chosen.items():
@@ -338,16 +376,22 @@ def requirement_coverage(courses, requirements, gaps):
     for kind, requirement in requirements:
         links = [{"course_id": course["course"]["id"], "coverage_fraction": match["coverage_fraction"],
                   "lexical_fit_fraction": match.get("lexical_fit_fraction"),
+                  "review_decision": match.get("review_decision"), "support_level": match.get("support_level"),
+                  "context_review_needed": bool(match.get("context_review_needed")),
                   "missing_terms": match["missing_terms"]} for course in courses for match in course["matches"]
                  if match["kind"] == kind and match["requirement"] == requirement]
-        supported = any(link["coverage_fraction"] == 1 for link in links)
+        supported = any(link["coverage_fraction"] == 1 and link.get("review_decision") != "supplemental"
+                        and link.get("support_level") != "supporting" and not link.get("context_review_needed") for link in links)
         status = "candidate-match" if supported else "partial-candidate-match" if links else "uncovered"
         coverage.append({"kind": kind, "requirement": requirement, "status": status, "courses": links,
                          "fit_basis": "source passage or anchored review; not verified educational coverage",
                          "outcomes_verified": False})
         if not supported:
+            context_pending = bool(links and all(link.get("context_review_needed") for link in links))
             gaps.append({"kind": kind, "requirement": requirement, kind: requirement,
-                         "gap": "Only partial grounded matches" if links else "No evidenced candidate found in this snapshot/filter"})
+                         "gap_kind": "task-context-review" if context_pending else "partial-task-fit" if links else "missing-task-evidence",
+                         "next_action": "Review original course passages with the local agent" if links else "Expand the reviewed capability queries and research documented course readings",
+                         "gap": "Only supporting or partial grounded matches; direct task coverage needs review" if links else "No evidenced candidate found in this snapshot/filter"})
     return coverage
 
 
@@ -364,6 +408,8 @@ def acquisition_plan(courses, gaps):
             if status.get("gaps") or status.get("status") not in {"found", "has-saved-reference-records"}:
                 gaps.append({"course_id": node_id, "status": status.get("status"), "gaps": status.get("gaps", [])})
             for index, material in enumerate(status.get("materials", [])):
+                if isinstance(material, dict) and not is_book_material(material):
+                    continue
                 candidate = resource_identity(material) if isinstance(material, dict) else None
                 if not candidate:
                     unresolved.append({"course_id": node_id, "evidence": material})
@@ -377,11 +423,13 @@ def acquisition_plan(courses, gaps):
                                      course["selection_role"] if any(word in reading_role for word in ("required", "assigned", "primary")) and "not" not in reading_role else "review-needed")
                 acquisition = acquisitions.setdefault(key, {
                     "identity_candidate": candidate, "acquisition_status": "not supplied", "processing_status": "not processed",
+                    "display_identity": display_identity(material, candidate),
                     "verify_before_deduplicating": not exact_edition,
                     "identity_status": "verified edition" if exact_edition else "bibliography candidate; verify edition before purchase",
                     "topclass_priority": material_priority, "priority_basis": "course priority and documented reading role; unknown adoption needs review", "assignments": []})
-                if material_priority == "must-have":
-                    acquisition["topclass_priority"] = "must-have"
+                priorities = {"supplemental": 0, "review-needed": 1, "must-have": 2}
+                if priorities[material_priority] > priorities[acquisition["topclass_priority"]]:
+                    acquisition["topclass_priority"] = material_priority
                 acquisition["assignments"].append({"course_id": node_id, "source_course_key": status.get("source_course_key"),
                                                    "evidence": material, "sources": status.get("sources", []),
                                                    "selection_priority": course["selection_role"]})
@@ -403,7 +451,7 @@ def validate_course_reviews(graph, brief, requirements):
             raise ValueError("Course review requires a course id")
         if any(not isinstance(review.get(field), str) or not review[field].strip() for field in ("field", "quote", "rationale")):
             raise ValueError("Course review requires source field, quote and rationale")
-        sources = [text for field, text in grounded_fields(node["payload"]) if field == review["field"] and field not in {"academic_areas", "expertise_tags"}]
+        sources = [text for field, text in grounded_fields(node["payload"]) if field == review["field"] and field not in REVIEW_FIELDS_EXCLUDED]
         if not any(review["quote"] in text for text in sources):
             raise ValueError("Course review quote does not occur in the named source field")
     return reviews
@@ -434,9 +482,15 @@ def education_plan(graph, brief, per_specialty=3, semantic_candidates=None, subj
     acquisitions, unresolved = acquisition_plan(courses, gaps)
     research_gaps = []
     for node_id, node in candidates.items():
+        fields = grounded_fields(node["payload"])
+        if not active_course(graph, node_id) or not passes_filters(node["payload"], fields, brief):
+            continue
+        if not brief.get("include_nondegree") and explicitly_nondegree(node["payload"]):
+            continue
         if has_named_material(materials_evidence(graph, node_id)):
             continue
-        matches = [value for kind, value in requirements if match_requirement(value, grounded_fields(node["payload"]), str(brief.get("role", "")))]
+        terms = {item["description"]: item.get("search_terms", []) for item in brief.get("capabilities", [])}
+        matches = [value for kind, value in requirements if match_requirement(value, fields, str(brief.get("role", "")), terms.get(value))]
         if matches:
             research_gaps.append({"course_id": node_id, "title": node["label"], "requirements": matches,
                                   "gap": "No documented named book; unusable for this education plan", "usable": False,

@@ -61,7 +61,7 @@ def render_report(plan):
                 lines += [""]
     lines += ["## Materials to supply", "", "Confirm candidate title, author, edition and source before obtaining a book. Repeated citations remain separate evidence until edition identity is verified.", ""]
     for index, material in enumerate(plan.get("materials_to_supply", []), 1):
-        identity = material["identity_candidate"]
+        identity = material.get("display_identity", material["identity_candidate"])
         lines += ["### " + str(index) + ". " + clean(identity["title"]), "",
                   "Topclass priority: **" + material.get("topclass_priority", "supplemental") + "**. " + material.get("identity_status", "Bibliography candidate") + ".", "",
                   "Author: " + clean(identity.get("authors")) + ". Edition: " + clean(identity.get("edition")) + ". Source ISBN: " + clean(identity.get("isbn")) + ".", ""]
@@ -77,7 +77,7 @@ def render_report(plan):
             for field in ("source_year", "source_date", "catalog_year", "assigned_portions", "association_status", "isbn_validation", "bibliographic_status"):
                 if evidence.get(field):
                     lines += [field.replace("_", " ").capitalize() + ": " + clean(evidence[field]) + ".", ""]
-        for warning in parser_warnings(identity):
+        for warning in parser_warnings(material["identity_candidate"]):
             lines += ["- " + warning]
         lines += [""]
     if not plan.get("materials_to_supply"):

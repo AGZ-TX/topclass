@@ -150,6 +150,7 @@ function courseCard(id,item,parent,chosen){
 function bookList(){
   const books=[];
   const verified=new Map();
+  const priorityOrder={'supplemental':0,'review-needed':1,'must-have':2};
   for(const [id,priority] of selected){
     for(const raw of DATA.materials[id][priority]){
       const material=JSON.parse(JSON.stringify(raw));
@@ -158,7 +159,7 @@ function bookList(){
       if(!material.verify_before_deduplicating&&verified.has(key)){
         const existing=verified.get(key);
         existing.assignments.push(...material.assignments);
-        if(material.topclass_priority==='must-have')existing.topclass_priority='must-have';
+        if(priorityOrder[material.topclass_priority]>priorityOrder[existing.topclass_priority])existing.topclass_priority=material.topclass_priority;
       }else{
         books.push(material);
         if(!material.verify_before_deduplicating)verified.set(key,material);
@@ -173,7 +174,7 @@ function renderBooks(books){
   if(!books.length)node('p','Select a course to build the book list.',byId('books'),'notice');
   for(const material of books){
     const card=node('article',undefined,byId('books'),'card');
-    const identity=material.identity_candidate;
+    const identity=material.display_identity||material.identity_candidate;
     node('span',material.topclass_priority==='must-have'?'Must-have reading':material.topclass_priority==='supplemental'?'Optional reading':'Reading role needs review',card,'badge');
     node('h3',identity.title,card);
     node('p','Author: '+(identity.authors||'Not stated')+' · Edition: '+(identity.edition||'Confirm edition')+' · ISBN: '+(identity.isbn||'Not stated'),card,'book-identity');
@@ -204,9 +205,11 @@ function render(focusId){
   let gaps=0;
   for(const requirement of DATA.plan.requirement_coverage||[]){
     const matches=[...selected.keys()].flatMap(id=>DATA.pool[id].matches||[]).filter(match=>match.kind===requirement.kind&&match.requirement===requirement.requirement);
-    if(!matches.some(match=>match.coverage_fraction===1)){
+    if(!matches.some(match=>match.coverage_fraction===1&&match.review_decision!=='supplemental'&&match.support_level!=='supporting'&&!match.context_review_needed)){
       gaps++;
-      node('p',requirement.requirement+': '+(matches.length?'Only partial source-supported matches.':'No selected source-supported match.'),byId('gaps'),'notice');
+      const supporting=matches.some(match=>match.review_decision==='supplemental'||match.support_level==='supporting');
+      const contextPending=matches.some(match=>match.context_review_needed);
+      node('p',requirement.requirement+': '+(contextPending?'Source vocabulary matches, but fit to the intended work needs local review.':supporting?'Only supporting or partial source matches; direct task coverage still needs review.':matches.length?'Only partial source-supported matches.':'No selected source-supported match.'),byId('gaps'),'notice');
     }
   }
   if(!gaps)node('p','Every listed capability has a candidate match. Learning outcomes remain unverified.',byId('gaps'),'muted');
@@ -259,7 +262,7 @@ function importSelection(value){
 function bookReport(){
   const lines=['Topclass — books for your selected courses','Books are not supplied or processed. Confirm editions before obtaining books.',''];
   for(const material of bookList()){
-    const identity=material.identity_candidate;
+    const identity=material.display_identity||material.identity_candidate;
     lines.push(identity.title,'Priority: '+material.topclass_priority,'Author: '+(identity.authors||'Not stated'),'Edition: '+(identity.edition||'Confirm edition'),'ISBN: '+(identity.isbn||'Not stated'),material.identity_status);
     for(const assignment of material.assignments){
       const evidence=assignment.evidence;

@@ -36,7 +36,8 @@ class ExpertEducationTest(unittest.TestCase):
         self.assertFalse(ids & {"course:cpp", "course:forecast", "course:programming", "course:bookless"})
         self.assertEqual(next(row for row in plan["requirement_coverage"] if row["requirement"] == "sensor selection")["status"], "uncovered")
         self.assertTrue(plan["materials_to_supply"])
-        self.assertTrue(plan["must_have_courses"])
+        self.assertFalse(plan["must_have_courses"])
+        self.assertTrue(all(match["context_review_needed"] for course in plan["courses"] for match in course["matches"]))
 
     def test_priority_is_separate_from_optional_reading_role(self):
         brief = {"role": "Robot engineering", "specialties": ["robotics control"], "capabilities": [
@@ -123,7 +124,9 @@ class ExpertEducationTest(unittest.TestCase):
         rows = [{"course_key": "underactuated", "title": "Underactuated Robotics", "description": "This course covers robotic manipulators, nonlinear system dynamics, real-time motion planning algorithms, and robust feedback control methods."}]
         materials = [{"course_key": "underactuated", "status": "found", "materials": [{"title": "Nonlinear Control", "resource_type": "book", "assignment_role": "required"}]}]
         plan = education_plan(CatalogDiscovery.from_records(rows, materials), {"role": "Embedded robotics engineer", "specialties": ["robotics control"]})
-        self.assertEqual([course["course"]["id"] for course in plan["must_have_courses"]], ["course:underactuated"])
+        self.assertEqual([course["course"]["id"] for course in plan["courses"]], ["course:underactuated"])
+        self.assertFalse(plan["must_have_courses"])
+        self.assertTrue(plan["courses"][0]["matches"][0]["context_review_needed"])
         self.assertEqual(plan["courses"][0]["matches"][0]["evidence"][0]["field"], "description")
 
     def test_actual_saved_baseline_cli_runs_plain_description_to_books(self):

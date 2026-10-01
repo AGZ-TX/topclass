@@ -104,6 +104,7 @@ class PlannerTest(unittest.TestCase):
         if not module.exists():
             self.skipTest('Optional jsdom DOM verification needs TOPCLASS_JSDOM_MODULE')
         original = plan()
+        original['courses'][1]['matches'][0].update({'review_decision': 'supplemental', 'support_level': 'supporting'})
         original['courses'][0]['selection_rationale'][0]['evidence'][0]['source_lineage'] = [{'scope': 'matching-description-variant', 'source_year': '2021', 'source_url': 'https://example.edu/exact-quote'}]
         original = annotate_plan(original, {'version': 'test-evidence', 'subject_mappings': [{'subject_id': 'engineering', 'task_phrases': ['control']}], 'records': [
             {'institution': 'MIT', 'subject_id': 'engineering', 'provider': 'THE', 'provider_subject': 'Engineering', 'year': 2026,
