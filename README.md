@@ -27,29 +27,24 @@ The checks confirm file integrity, record counts, and selected record links. The
 ## Planned workflow
 
 1. Describe the work your agent must do, its tools, and its limits.
-2. Select relevant courses and electives. Prepare a [materials report](templates/expert-materials-report.md) with selection reasons, source links, and gaps.
+2. Select relevant courses and electives. Prepare a [materials report](docs/materials-report.md) with selection reasons, source links, and gaps.
 3. Obtain the selected materials and supply them for processing.
 4. Read and map the supplied content. Return to the sources to refine the knowledge and check missing details.
 5. Prepare reference material and draft skills or retrieval triggers from the reviewed knowledge.
 
 University course evidence is central to the plan. A plan does not confer a degree, a professional license, or university endorsement. It does not prove that an agent can do the work.
 
-## Find the right file
+## Repository layout
 
-| Location | Purpose |
+| Location | Contents |
 |---|---|
-| [AGENTS.md](AGENTS.md) | Rules for agents that work on this repository |
-| [docs/decisions.md](docs/decisions.md) | Product scope, current decisions, and earlier ideas that no longer apply |
-| [docs/status.md](docs/status.md) | Saved progress, coverage gaps, and next work |
-| [data/](data/README.md) | Preserved catalog, file manifest, collection details, and export instructions |
-| [scripts/catalog.py](scripts/catalog.py) | Catalog checks, course filters, and exports |
-| [docs/source-selection.md](docs/source-selection.md) | Proposed course selection and source replacement method |
-| [docs/knowledge-pipeline.md](docs/knowledge-pipeline.md) | Proposed method to map sources, refine knowledge, and draft resources |
-| [docs/knowledge-records.md](docs/knowledge-records.md) | Proposed record fields, source locations, and evidence links |
-| [prompts/](prompts/) | Three draft prompts, one for each processing pass |
-| [templates/](templates/) | Materials report template |
+| [data/](data/README.md) | Preserved catalog, manifest, and data guide |
+| [docs/](docs/) | Product decisions, progress, design, and materials report |
+| [scripts/](scripts/catalog.py) | Catalog checks, course filters, and exports |
 
-Agents: read this file, [AGENTS.md](AGENTS.md), and [docs/decisions.md](docs/decisions.md) first. Check [docs/status.md](docs/status.md) before you choose the next task. Read the detailed design files when the task needs them.
+Agents: read this file, [AGENTS.md](AGENTS.md), [decisions](docs/decisions.md), and [status](docs/status.md) first.
+
+For task details, read [source selection](docs/source-selection.md), [knowledge processing](docs/knowledge-pipeline.md), or [knowledge records](docs/knowledge-records.md). Use the [materials report](docs/materials-report.md) to record a proposed education.
 
 ## Saved data and limits
 
