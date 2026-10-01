@@ -33,11 +33,17 @@ The v0.4 dataset remains unchanged. The expansion has 100,714 source course rows
 
 Course records carry a primary academic-area candidate and cross-cutting expertise tags. Term schedules and catalog entries remain separate facts, program-specific elective requirements remain mostly unmapped, and 2,674 source rows need classification review, including the 487 Princeton bookstore-only identities deliberately left unmapped. The per-course material ledger preserves citations and access gaps; a missing listing is not treated as proof that a class has no books. The course-map CLI can filter by university, area, expertise, term, materials status, or resource title/author/ISBN.
 
-## Current boundaries
+## Executable education workflow (this branch)
+
+See [curriculum and source knowledge graphs](docs/education-graph.md) for the implemented SQLite evidence graph, candidate curriculum/materials plans, anchored TXT/Markdown/PDF reading jobs, map/refine/review/reference packaging, and opt-in Gemini Embedding 2 indexing. Run the workflow from a complete checkout; private sources, databases, jobs, and packages stay outside Git.
+
+This is an initial implementation, not evidence that a textbook corpus was processed. Live provider validation requires a Gemini key; a real digestion run requires supplied materials. Skills/hooks, host integrations, and professional-performance claims remain outside this implementation.
+
+## Research boundaries
 
 No book downloading, paid processing, agent integrations, or benchmark runs are part of this work. Assignments are not required. Lectures are optional when useful and available. GLiNER, Jev, a particular embedding service, and a graph database are not requirements.
 
-The processing documents and prompts are a proposed design. No book corpus has been digested, and no knowledge recurrence or agent expertise is claimed.
+The original processing documents remain architectural guidance; the executable subset and its limits are documented in `docs/education-graph.md`. No book corpus has been digested, and no knowledge recurrence or agent expertise is claimed.
 
 ## Local checks
 

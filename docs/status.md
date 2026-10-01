@@ -22,7 +22,7 @@ The consolidated course-materials index creates one evidence/status row for ever
 
 Named records include books and other learning resources where official course descriptions, term fields, or public course sources exposed them. Bibliographic candidates are grouped without deleting each course's assignment relationship. Unparsed compound lists are preserved as evidence but excluded from recurrence. The per-course file and its manifest are under data/expansion/course-materials-2026-27; [resource overlap and recurrence](resource-recurrence.md) explains identity confidence and current findings.
 
-**No book, lecture, or paper corpus has been processed into knowledge records.** Repeated citations are mentions, not evidence that the underlying concepts were extracted, repeated across books, or used by an agent. The knowledge extraction service, classification pipeline for supplied source content, embedding/index infrastructure, skill generation, and agent hooks remain unimplemented.
+**No book, lecture, or paper corpus has been processed into knowledge records.** Repeated citations are mentions, not evidence that the underlying concepts were extracted, repeated across books, or used by an agent. This branch adds reading jobs, reference packaging, and an opt-in embedding index as described below. Unattended extraction, automatic skill generation, and installed agent hooks remain unimplemented.
 
 ## What is implemented
 
@@ -37,4 +37,10 @@ Named records include books and other learning resources where official course d
 
 Program-specific core/elective requirement maps are still limited; only roles explicitly stated in a named program source are represented. No source books are downloaded, no paid processing service is used, and no assignments are required. Lectures remain optional. GLiNER, Jev, a specific embedding service, graph database, or agent framework is not mandatory.
 
-The three-pass prompts and processing documents describe a proposed source-first method. They are not evidence that any textbook has been digested. Agent integrations and performance benchmarks remain deferred.
+The three-pass prompts and processing documents describe the source-first method. They are not evidence that any textbook has been digested. Agent integrations and performance benchmarks remain deferred.
+
+## Education graph implementation on this branch
+
+`scripts/education_graph.py` implements typed curriculum/material evidence nodes, candidate bibliography links, local FTS discovery, and explainable candidate plans. `scripts/source_education.py` registers TXT/Markdown/PDF regions and exports/imports map/refine jobs for existing agents; it validates anchors, enforces explicit review, and packages reviewed references. `scripts/gemini_education.py` adds opt-in, resumable Gemini Embedding 2 indexing and compatible-space retrieval with local request budgets.
+
+The reading-job workflow and reference packaging now exist, but no real book corpus has been digested. Unattended extraction workers, automatic skill generation, installed hooks, and agent integration remain unimplemented. See [implementation and operational limits](education-graph.md).
