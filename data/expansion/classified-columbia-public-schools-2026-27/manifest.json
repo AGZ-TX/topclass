@@ -264,7 +264,9 @@
   "books_downloaded": false,
   "no_new_direct_registrar_requests": true,
   "scope_note": "Rows represent only course cards recovered from the public-reader excerpts and the complete stated Journalism cross-registration page. A missing course row or term label in these excerpts is not evidence that a course is absent or unscheduled.",
-  "classification_version": "1.2",
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -276,20 +278,35 @@
         "public-service-social-work": 78
       },
       "expertise_tag_counts": {
+        "agriculture-food-animal": 1,
         "ai-data": 11,
+        "architecture-urban-planning": 1,
+        "biology-genetics": 3,
         "business-strategy": 14,
+        "communication-journalism": 6,
+        "defense-emergency": 5,
         "design-hci": 1,
+        "earth-climate-environment": 9,
+        "education-teaching": 5,
+        "energy-sustainability": 4,
         "finance-accounting": 11,
+        "history-archaeology": 8,
+        "languages-translation": 6,
         "law-compliance": 11,
-        "math-foundations": 6
+        "math-foundations": 6,
+        "philosophy-ethics-religion": 4,
+        "psychology-behavior": 1,
+        "public-health": 2,
+        "public-policy-governance": 34,
+        "statistics-research-methods": 10
       },
       "classification_status_counts": {
         "candidate": 83
       },
       "review_needed": 0,
       "unmapped_area_count": 0,
-      "compressed_bytes": 5812,
-      "compressed_sha256": "e90e061ea1ebf4c2785d806d58d9f68fd39ec1650fdcb58b0587866295703168"
+      "compressed_bytes": 34164,
+      "compressed_sha256": "d2ca8cc5d455365579dfc2dfe683cac0832cf520b912bb71b6ab20ebf67f064c"
     }
   ]
 }

@@ -1,0 +1,314 @@
+from __future__ import annotations
+
+import math
+import re
+from collections import OrderedDict
+
+from catalog_identity import resolve_institution
+from materials_ledger import resource_identity
+
+
+STOP_WORDS = {"a", "an", "the", "and", "or", "to", "of", "for", "with", "agent", "expert", "in", "on", "by"}
+GENERIC_WORDS = {"plan", "method", "selection", "introduction", "advanced", "basic", "system", "research"}
+WORD_FORMS = {
+    "robot": "robot", "robots": "robot", "robotic": "robot", "robotics": "robot",
+    "control": "control", "controls": "control", "controlled": "control",
+    "sensor": "sensor", "sensors": "sensor", "calibrate": "calibration", "calibrating": "calibration",
+    "teacher": "teach", "teachers": "teach", "teaching": "teach", "teach": "teach",
+    "learning": "learn", "learn": "learn", "methods": "method", "systems": "system",
+    "patients": "patient", "treatments": "treatment", "diagnostics": "diagnosis",
+    "histories": "history", "historical": "history", "history": "history",
+    "statutes": "statute", "statutory": "statute", "laws": "law",
+}
+GROUNDED_FIELDS = ("title", "code", "course_title", "course_code", "description", "subject", "official_subject",
+                   "department", "departments", "official_department", "school", "official_school",
+                   "academic_subject", "catalog_department", "subject_code", "subject_areas", "college",
+                   "academic_areas", "expertise_tags")
+
+
+def tokens(value):
+    return [WORD_FORMS.get(word, word) for word in re.findall(r"[\w]+", value.casefold())]
+
+
+def meaningful_tokens(value):
+    return set(tokens(value)) - STOP_WORDS
+
+
+def string_values(value):
+    if isinstance(value, str):
+        return [value]
+    if isinstance(value, list):
+        return [text for entry in value for text in string_values(entry)]
+    if isinstance(value, dict):
+        return [value[key] for key in ("label", "displayName", "name") if isinstance(value.get(key), str)]
+    return []
+
+
+def grounded_fields(payload):
+    fields = [(field, text) for field in GROUNDED_FIELDS for text in string_values(payload.get(field)) if text.strip()]
+    fields.extend(("description_variants", variant["description"])
+                  for variant in payload.get("description_variants", []) if isinstance(variant, dict)
+                  and isinstance(variant.get("description"), str) and variant["description"].strip())
+    return fields
+
+
+def match_requirement(requirement, fields):
+    wanted = meaningful_tokens(requirement)
+    evidence = []
+    matched = set()
+    label_terms = set()
+    source_strength = 0
+    for field, text in fields:
+        overlap = wanted & meaningful_tokens(text)
+        if overlap:
+            derived = field in {"academic_areas", "expertise_tags"}
+            if derived:
+                label_terms |= overlap
+            else:
+                matched |= overlap
+            evidence.append({"field": field, "text": text, "matched_terms": sorted(overlap),
+                             "basis": "classification-label" if derived else "source-field"})
+            if field in {"title", "course_title", "description", "description_variants", "academic_subject",
+                         "catalog_department", "subject", "official_subject", "department", "official_department"}:
+                source_strength += len(overlap)
+    if not matched or not (matched - GENERIC_WORDS):
+        return None
+    return {"matched_terms": sorted(matched), "missing_terms": sorted(wanted - matched),
+            "coverage_fraction": len(matched) / len(wanted), "lexical_fit_fraction": len(matched) / len(wanted),
+            "candidate_label_terms": sorted(label_terms),
+            "fit_basis": "normalized source word overlap; not educational coverage",
+            "evidence": evidence,
+            "source_strength": source_strength}
+
+
+def validate_brief(brief, per_specialty, semantic_candidates):
+    if not isinstance(brief, dict):
+        raise ValueError("Provide an education brief object")
+    if isinstance(per_specialty, bool) or not isinstance(per_specialty, int) or not 1 <= per_specialty <= 20:
+        raise ValueError("per_specialty must be an integer from 1 to 20")
+    for field in ("specialties", "deliverables", "institutions", "exclude", "constraints", "academic_areas", "levels"):
+        values = brief.get(field, [])
+        if not isinstance(values, list) or any(not isinstance(value, str) or not value.strip() for value in values):
+            raise ValueError(field + " must be a list of nonempty strings")
+    if not brief.get("specialties"):
+        raise ValueError("Provide a nonempty list of specialty strings")
+    for field in ("require_reviewed_classifications", "require_material_evidence"):
+        if field in brief and not isinstance(brief[field], bool):
+            raise ValueError(field + " must be a boolean")
+    if semantic_candidates is not None:
+        if not isinstance(semantic_candidates, dict):
+            raise ValueError("semantic_candidates must map requirements to candidate lists")
+        for requirement, candidates in semantic_candidates.items():
+            if not isinstance(requirement, str) or not isinstance(candidates, list):
+                raise ValueError("Invalid semantic candidate list")
+            for node in candidates:
+                if not isinstance(node, dict) or not isinstance(node.get("id"), str):
+                    raise ValueError("Semantic candidate requires a node id")
+                score = node.get("semantic_score")
+                if isinstance(score, bool) or not isinstance(score, (int, float)) or not math.isfinite(score) or not -1 <= score <= 1:
+                    raise ValueError("Semantic candidate score must be finite and between -1 and 1")
+
+
+def expanded_query(requirement):
+    wanted = meaningful_tokens(requirement)
+    alternatives = {word for word, normalized in WORD_FORMS.items() if normalized in wanted}
+    return " ".join(sorted(wanted | alternatives))
+
+
+def contains_phrase(text, phrase):
+    haystack = tokens(text)
+    needle = tokens(phrase)
+    return any(haystack[index:index + len(needle)] == needle for index in range(len(haystack) - len(needle) + 1))
+
+
+def classification_reliability(payload):
+    return "reviewed" if payload.get("classification_status") == "reviewed" else str(payload.get("classification_status") or "unknown")
+
+
+def passes_filters(payload, fields, brief):
+    institution = resolve_institution(str(payload.get("institution") or payload.get("university") or ""))
+    if brief.get("institutions"):
+        requested = [resolve_institution(name) for name in brief["institutions"]]
+        if not any(institution["institution_id"] == choice["institution_id"] and
+                   (not choice["school_id"] or institution["school_id"] == choice["school_id"])
+                   for choice in requested):
+            return False
+    if any(contains_phrase(text, phrase) for phrase in brief.get("exclude", []) for field, text in fields):
+        return False
+    if brief.get("academic_areas"):
+        labels = payload.get("academic_areas", [])
+        areas = {str(value).casefold() for label in labels if isinstance(label, dict)
+                 for value in (label.get("id", ""), label.get("label", ""))}
+        if not areas & {value.casefold() for value in brief["academic_areas"]}:
+            return False
+    if brief.get("levels"):
+        levels = {text.casefold() for field in ("level", "career", "course_level", "academic_level")
+                  for text in string_values(payload.get(field))}
+        if not levels & {value.casefold() for value in brief["levels"]}:
+            return False
+    return not brief.get("require_reviewed_classifications") or classification_reliability(payload) == "reviewed"
+
+
+def materials_evidence(graph, course_id):
+    return [graph.get(edge["dst"])["payload"] for edge in graph.neighbors(course_id)
+            if edge["src"] == course_id and edge["relation"] == "materials-evidence"]
+
+
+def has_named_material(statuses):
+    return any(resource_identity(material) for status in statuses for material in status.get("materials", [])
+               if isinstance(material, dict))
+
+
+def program_roles(payload):
+    roles = payload.get("program_requirements", payload.get("program_roles", []))
+    if isinstance(roles, dict):
+        roles = [roles]
+    if not isinstance(roles, list):
+        roles = []
+    if payload.get("program") and payload.get("program_requirement_group") and payload.get("degree_role"):
+        roles = roles + [{key: payload.get(key) for key in ("program", "program_requirement_group", "degree_role",
+                                                          "source_url", "source_urls")}]
+    return [role for role in roles if isinstance(role, dict) and
+            (role.get("program_id") or role.get("program") or role.get("program_name")) and
+            (role.get("requirement_group") or role.get("program_requirement_group")) and
+            (role.get("role") or role.get("degree_role")) and
+            (role.get("source_url") or role.get("source_urls"))]
+
+
+def retrieve_candidates(graph, requirements, semantic_candidates):
+    candidates = {}
+    similarities = {}
+    for kind, requirement in requirements:
+        for node in graph.search(expanded_query(requirement), limit=1000):
+            candidates[node["id"]] = node
+        for node in (semantic_candidates or {}).get(requirement, []):
+            canonical = graph.get(node["id"])
+            if canonical["kind"] != "course":
+                raise ValueError("Semantic education candidates must be courses")
+            retired = graph.db.execute("SELECT 1 FROM catalog_courses WHERE node_id=? AND active=0",
+                                       (canonical["id"],)).fetchone()
+            if retired:
+                continue
+            candidates[canonical["id"]] = canonical
+            similarities[canonical["id"], requirement] = node["semantic_score"]
+    return candidates, similarities
+
+
+def rank_candidates(graph, candidates, requirements, brief):
+    ranked = {}
+    for node_id, node in candidates.items():
+        fields = grounded_fields(node["payload"])
+        if not passes_filters(node["payload"], fields, brief):
+            continue
+        matches = {(kind, requirement): match_requirement(requirement, fields) for kind, requirement in requirements}
+        matches = {requirement: match for requirement, match in matches.items() if match}
+        if not matches:
+            continue
+        statuses = materials_evidence(graph, node_id)
+        named_material = has_named_material(statuses)
+        if brief.get("require_material_evidence") and not named_material:
+            continue
+        ranked[node_id] = {"node": node, "matches": matches, "materials": statuses,
+                           "named_material": named_material,
+                           "deliverable_fit": sum(match["coverage_fraction"] for (kind, requirement), match in matches.items()
+                                                  if kind == "deliverable")}
+    return ranked
+
+
+def selected_courses(ranked, requirements, similarities, per_specialty):
+    chosen = OrderedDict()
+    for kind, requirement in requirements:
+        eligible = [item for item in ranked.values() if (kind, requirement) in item["matches"]]
+
+        def order(item):
+            match = item["matches"][kind, requirement]
+            return (-match["coverage_fraction"], -item["deliverable_fit"], -match["source_strength"],
+                    classification_reliability(item["node"]["payload"]) != "reviewed",
+                    -similarities.get((item["node"]["id"], requirement), -1),
+                    not item["named_material"], item["node"]["id"])
+
+        for item in sorted(eligible, key=order)[:per_specialty]:
+            chosen[item["node"]["id"]] = item
+    courses = []
+    for node_id, item in chosen.items():
+        payload = item["node"]["payload"]
+        matches = []
+        for (kind, requirement), match in item["matches"].items():
+            matches.append({"kind": kind, "requirement": requirement, kind: requirement,
+                            **{key: value for key, value in match.items() if key != "source_strength"},
+                            "semantic_similarity": similarities.get((node_id, requirement)),
+                            "ranking_basis": "grounded task fit, deliverable fit, source evidence, review, optional similarity and materials"})
+        courses.append({"course": item["node"], "selection_role": "Topclass candidate", "matches": matches,
+                        "classification_reliability": classification_reliability(payload),
+                        "materials_evidence": item["materials"],
+                        "prerequisites": payload.get("prerequisites") or "Not mapped",
+                        "program_core_or_elective": program_roles(payload) or "Not mapped to a documented program"})
+    return courses
+
+
+def requirement_coverage(courses, requirements, gaps):
+    coverage = []
+    for kind, requirement in requirements:
+        links = [{"course_id": course["course"]["id"], "coverage_fraction": match["coverage_fraction"],
+                  "lexical_fit_fraction": match["lexical_fit_fraction"],
+                  "missing_terms": match["missing_terms"]} for course in courses for match in course["matches"]
+                 if match["kind"] == kind and match["requirement"] == requirement]
+        supported = any(link["coverage_fraction"] == 1 for link in links)
+        status = "candidate-match" if supported else "partial-candidate-match" if links else "uncovered"
+        coverage.append({"kind": kind, "requirement": requirement, "status": status, "courses": links,
+                         "fit_basis": "normalized source word overlap; not educational coverage",
+                         "outcomes_verified": False})
+        if not supported:
+            gaps.append({"kind": kind, "requirement": requirement, kind: requirement,
+                         "gap": "Only partial grounded matches" if links else "No evidenced candidate found in this snapshot/filter"})
+    return coverage
+
+
+def acquisition_plan(courses, gaps):
+    acquisitions = {}
+    unresolved = []
+    for course in courses:
+        node_id = course["course"]["id"]
+        if course["prerequisites"] == "Not mapped":
+            gaps.append({"course_id": node_id, "gap": "Prerequisites not mapped"})
+        if isinstance(course["program_core_or_elective"], str):
+            gaps.append({"course_id": node_id, "gap": "Program core/elective role not mapped"})
+        if not course["materials_evidence"]:
+            gaps.append({"course_id": node_id, "gap": "Materials evidence unavailable"})
+        for status in course["materials_evidence"]:
+            if status.get("gaps") or status.get("status") not in {"found", "has-saved-reference-records"}:
+                gaps.append({"course_id": node_id, "status": status.get("status"), "gaps": status.get("gaps", [])})
+            for material in status.get("materials", []):
+                candidate = resource_identity(material) if isinstance(material, dict) else None
+                if not candidate:
+                    unresolved.append({"course_id": node_id, "evidence": material})
+                    continue
+                acquisition = acquisitions.setdefault(candidate["key"], {
+                    "identity_candidate": candidate, "acquisition_status": "not supplied",
+                    "processing_status": "not processed", "verify_before_deduplicating": True, "assignments": []})
+                acquisition["assignments"].append({"course_id": node_id, "evidence": material})
+    return list(acquisitions.values()), unresolved
+
+
+def education_plan(graph, brief, per_specialty=3, semantic_candidates=None):
+    validate_brief(brief, per_specialty, semantic_candidates)
+    requirements = [(kind, value) for kind, field in (("specialty", "specialties"), ("deliverable", "deliverables"))
+                    for value in dict.fromkeys(brief.get(field, []))]
+    candidates, similarities = retrieve_candidates(graph, requirements, semantic_candidates)
+    ranked = rank_candidates(graph, candidates, requirements, brief)
+    courses = selected_courses(ranked, requirements, similarities, per_specialty)
+    gaps = []
+    coverage = requirement_coverage(courses, requirements, gaps)
+    acquisitions, unresolved = acquisition_plan(courses, gaps)
+    constraints = list(brief.get("constraints", []))
+    for constraint in constraints:
+        gaps.append({"constraint": constraint, "gap": "Free-form constraint not automatically checked"})
+    return {"brief": brief, "status": "candidate educational plan; review task fit and bibliography",
+            "selection_limits": "Grounded words and explicit filters support candidate task fit, not verified learning outcomes. "
+                                "Discovery is bounded to 1000 lexical candidates per requirement plus optional semantic candidates. "
+                                "Free-form constraints remain unchecked. Materials need not be supplied or available to select courses.",
+            "not_claimed": ["best university/course", "complete reading lists", "professional competence"],
+            "catalog_coverage": "unknown; no complete-university coverage claim",
+            "unchecked_constraints": constraints, "requirement_coverage": coverage,
+            "courses": courses, "materials_to_supply": acquisitions,
+            "unidentified_materials": unresolved, "gaps": gaps}

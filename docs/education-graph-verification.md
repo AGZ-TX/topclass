@@ -1,5 +1,19 @@
 # Education graph verification
 
+## Education-map hardening, 1 October 2026
+
+- All 374 tests pass. A historical Cornell assertion was updated to check the current taxonomy version while retaining the original inventory hashes and course-key checks.
+- Baseline preservation passes. Expansion validation passes for 100,714 source rows, 24 dataset pairs, and 25 inventory files. Taxonomy 2.0 has 37 specialties; 17,599 source rows need review. This is not a measured classification error rate.
+- The complete graph builds with 95,023 course identities, exactly 12 institutions, one explicit Weill Cornell child school, 95,389 separate material-status facts, and 17,674 assignment records. Original C001-C366 identities remain present.
+- The full-map CLI passes database integrity, foreign-key, identity, search-index, and six cross-domain discovery checks. The example brief produces 16 candidates and 48 explicit gaps; lexical matches do not verify educational outcomes.
+- The coverage CLI reports 94,657 expansion identities, 252 university/subject cells, and 76 research actions. It finds 17,408 merged identities needing label review, 12,066 records with prerequisite statements, and 10 records with strict named-program/requirement-group/role evidence. Prerequisite statements are not a resolved dependency graph. Completeness remains unknown.
+- Checked backup succeeds and reopens with valid SQLite integrity. Migration, rollback, retained private vectors, stale reviews, cross-scope evidence, retirement from lexical/semantic selection, and no-overwrite backups have regression tests.
+- An unchanged complete refresh retains node/edge counts and both catalog fingerprints. The direct merged-map sample CLI creates 200 review templates from 94,657 identities, with zero approvals and no representative-accuracy claim.
+- Import hashing preserves the original JSON fingerprint while serializing one record at a time. A 32 MB test fixture uses less than 200 KB peak temporary memory. Full builds and preservation checks no longer load the materials ledger twice. Initial concurrent verification caused swapping; the large checks were rerun with bounded concurrency.
+- Comment Sicko's read-only pass found no explanatory comments, docstrings, or suppressions in changed Python/SQL files. Interpreter directives and functional text remain.
+
+No new catalogs, real materials, paid calls, provider embeddings, or agent-performance measurements were added. The local checks above are distinct from the new pull request's GitHub run. The prior cleanup run later passed all GitHub steps: [run 36832056842](https://github.com/AGZ-TX/topclass/actions/runs/36832056842).
+
 ## Full checkout verification, 1 October 2026
 
 The integrated checkout includes the catalog expansion, education workflow, and repository cleanup. The visible root directories are `data`, `docs`, and `scripts`; tests are in `scripts/tests` and report templates are in `docs`.

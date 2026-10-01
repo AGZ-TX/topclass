@@ -4,11 +4,54 @@ import lzma
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from scripts.course_map import load_course_map, matches
 
 
 class CourseMapTests(unittest.TestCase):
+    def test_secondary_parser_review_is_not_lost_in_merged_candidate(self):
+        manifest = json.dumps({"files": [{"file": "one.xz", "records": 1,
+                                          "compressed_sha256": "synthetic-fixture"}]})
+        source = {"institution": "MIT", "courses": [{"course_key": "mit:1", "institution": "MIT",
+                  "title": "Computer Science", "source_urls": ["https://example.edu/course"]}]}
+        labels = {"course_key": "mit:1", "primary_academic_area": "computing-data-information",
+                  "academic_areas": [{"id": "computing-data-information", "label": "Computing"}],
+                  "expertise_tags": [], "classification_status": "candidate", "review_reasons": []}
+        second = labels | {"classification_status": "needs-review",
+                           "review_reasons": ["source-parse-needs-review"]}
+
+        def payload(folder, entry, collection):
+            if collection == "courses":
+                return source
+            return {"classifications": [second if folder.name == "class-second" else labels]}
+
+        def exists(path):
+            return path.name not in {"expertise-taxonomy-v1.json", "course-materials.json.xz"}
+
+        with patch.object(Path, "exists", exists), patch.object(Path, "read_text", return_value=manifest), \
+                patch("scripts.course_map.read_payload", side_effect=payload):
+            rows = load_course_map(Path("/synthetic-fixture"), [("first", "class-first"), ("second", "class-second")])
+        self.assertEqual(rows[0]["classification_status"], "needs-review")
+        self.assertIn("source-parse-needs-review", rows[0]["review_reasons"])
+        self.assertEqual(len(rows[0]["source_records"]), 2)
+
+    def test_missing_dataset_fails_unless_partial_loading_is_explicit(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            with self.assertRaisesRegex(ValueError, "Missing dataset"):
+                load_course_map(root, [("missing", "classified-missing")])
+            self.assertEqual(load_course_map(root, [("missing", "classified-missing")],
+                                             allow_partial=True), [])
+
+    def test_university_alias_filter_is_exact_for_known_aliases(self):
+        self.assertFalse(matches({"institution": "Penn State"}, institution="Penn"))
+        self.assertTrue(matches({"institution": "Massachusetts Institute of Technology"}, institution="MIT"))
+        self.assertTrue(matches({"institution": "Weill Cornell Medicine"}, institution="Cornell"))
+        self.assertFalse(matches({"institution": "Cornell University"}, institution="Weill Cornell Medicine"))
+        self.assertFalse(matches({"institution": "Weill Cornell Medicine", "title": "Medicine"},
+                                 institution="Weill Cornell Medicine", query="robotics"))
+
     def test_loads_and_filters_by_school_area_expertise_term_and_query(self):
         source = {
             "institution": "Example University",
@@ -127,7 +170,7 @@ class CourseMapTests(unittest.TestCase):
         self.assertEqual(len(rows[0]["description_variants"]), 1)
 
     def test_preserves_princeton_bookstore_only_term_rows_as_unmapped(self):
-        rows = load_course_map()
+        rows = load_course_map(include_materials=False)
         term_only = [row for row in rows if row.get("inventory") == "princeton-fall-2026-ecampus-term-only"]
         self.assertEqual(len(term_only), 487)
         self.assertTrue(all(row["offering_status"] == "bookstore-listed/registrar-unverified"

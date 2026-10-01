@@ -1,0 +1,5 @@
+-r requirements-education.txt
+PyMuPDF==1.28.2
+beautifulsoup4==4.15.0
+soupsieve==2.10
+typing_extensions==4.16.0

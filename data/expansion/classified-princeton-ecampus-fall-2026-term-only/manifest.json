@@ -24,8 +24,16 @@
     "found": 188
   },
   "network_capture_reused": true,
-  "classification_version": "1.2",
-  "classification_note": "All bookstore-only term rows remain unmapped pending verified Registrar/department evidence.",
+  "limitations": [
+    "A bookstore selector listing does not establish a Registrar-published offering or enrollment availability.",
+    "School and department are not independently verified; the bookstore subject code is preserved as a source fact only.",
+    "No description, academic area, or expertise tag is inferred from a bookstore title.",
+    "The seven ambiguous COS 597 title mappings remain excluded from this term-only pair."
+  ],
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
       "file": "princeton-ecampus-fall-2026-term-only.json.xz",
@@ -40,8 +48,8 @@
       },
       "review_needed": 487,
       "unmapped_area_count": 487,
-      "compressed_bytes": 17264,
-      "compressed_sha256": "aa18bca612a2ba292db983446deb8c0cddf08f9fd9ce1ee0aca65c2e285ddd94"
+      "compressed_bytes": 56492,
+      "compressed_sha256": "b4f78c812a820c855c3db6c2e451a9cd076ce2db10e25fc317d19fa47c4b69c9"
     }
   ]
 }

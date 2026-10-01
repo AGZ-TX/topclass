@@ -14,6 +14,9 @@ from course_map import load_course_map, read_payload
 from materials_ledger import (baseline_material_entries, resource_identity,
                               material_title, material_assignment_role)
 from catalog import load_catalog
+from education_selection import education_plan
+from education_store import (initialize, project_course, begin_import, finish_import,
+                             transaction, checked_backup, search_text, carry_review, save_review)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -36,41 +39,42 @@ class Graph:
         self.db = sqlite3.connect(path)
         self.db.row_factory = sqlite3.Row
         self.db.execute("PRAGMA foreign_keys=ON")
-        self.db.executescript('''
-        CREATE TABLE IF NOT EXISTS nodes (
-          id TEXT PRIMARY KEY, kind TEXT NOT NULL, label TEXT NOT NULL,
-          payload TEXT NOT NULL, fingerprint TEXT NOT NULL);
-        CREATE INDEX IF NOT EXISTS node_kind ON nodes(kind);
-        CREATE TABLE IF NOT EXISTS edges (
-          id TEXT PRIMARY KEY, src TEXT REFERENCES nodes(id) ON DELETE CASCADE,
-          relation TEXT NOT NULL, dst TEXT REFERENCES nodes(id) ON DELETE CASCADE,
-          status TEXT NOT NULL, evidence TEXT NOT NULL);
-        CREATE INDEX IF NOT EXISTS edge_src ON edges(src,relation);
-        CREATE INDEX IF NOT EXISTS edge_dst ON edges(dst,relation);
-        CREATE VIRTUAL TABLE IF NOT EXISTS search USING fts5(id UNINDEXED, text);
-        CREATE TABLE IF NOT EXISTS vectors (
-          node_id TEXT REFERENCES nodes(id) ON DELETE CASCADE,
-          space TEXT NOT NULL, fingerprint TEXT NOT NULL, vector TEXT NOT NULL,
-          PRIMARY KEY(node_id,space));
-        CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY,value TEXT NOT NULL);
-        ''')
+        self._catalog_scope = None
+        try:
+            initialize(self)
+            self.db.commit()
+        except BaseException:
+            self.db.rollback()
+            self.db.close()
+            raise
 
     def close(self):
         self.db.close()
 
+    def backup(self, destination):
+        return checked_backup(self, destination)
+
     def node(self, node_id, kind, label, payload):
         packed = encode(payload)
-        fingerprint = hashlib.sha256(packed.encode()).hexdigest()
-        old = self.db.execute("SELECT fingerprint FROM nodes WHERE id=?", (node_id,)).fetchone()
-        if old and old[0] == fingerprint:
+        fingerprint = hashlib.sha256(encode([kind,label,payload]).encode()).hexdigest()
+        old = self.db.execute("SELECT fingerprint,kind,label,payload FROM nodes WHERE id=?", (node_id,)).fetchone()
+        if old and old["kind"] != kind:
+            raise ValueError("Node kind cannot change for an existing identity")
+        if old and old["label"] == label and (old["payload"] == packed or json.loads(old["payload"]) == payload):
+            if self._catalog_scope:
+                self.db.execute("INSERT OR IGNORE INTO catalog_nodes VALUES(?,?)", (self._catalog_scope, node_id))
             return node_id
         self.db.execute("DELETE FROM vectors WHERE node_id=?", (node_id,))
         self.db.execute("INSERT INTO nodes VALUES (?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET "
                         "kind=excluded.kind,label=excluded.label,payload=excluded.payload,"
                         "fingerprint=excluded.fingerprint", (node_id, kind, label, packed, fingerprint))
         if old:
-            self.db.execute("DELETE FROM search WHERE id=?", (node_id,))
-        self.db.execute("INSERT INTO search VALUES (?,?)", (node_id, label + " " + packed))
+            self.db.execute("DELETE FROM search WHERE rowid=(SELECT search_rowid FROM search_lookup WHERE node_id=?)", (node_id,))
+            self.db.execute("DELETE FROM search_lookup WHERE node_id=?", (node_id,))
+        result = self.db.execute("INSERT INTO search VALUES (?,?)", (node_id, search_text(kind,label,payload)))
+        self.db.execute("INSERT INTO search_lookup VALUES(?,?)", (node_id, result.lastrowid))
+        if self._catalog_scope:
+            self.db.execute("INSERT OR IGNORE INTO catalog_nodes VALUES(?,?)", (self._catalog_scope, node_id))
         return node_id
 
     def edge(self, src, relation, dst, status, evidence):
@@ -79,6 +83,8 @@ class Graph:
         eid = identity("edge", [src, relation, dst, status, evidence])
         self.db.execute("INSERT OR IGNORE INTO edges VALUES (?,?,?,?,?,?)",
                         (eid, src, relation, dst, status, encode(evidence)))
+        if self._catalog_scope and status != "reviewed":
+            self.db.execute("INSERT OR IGNORE INTO catalog_edges VALUES(?,?)", (self._catalog_scope, eid))
         return eid
 
     def get(self, node_id):
@@ -105,7 +111,9 @@ class Graph:
         placeholders = ",".join("?" for _ in kinds)
         rows = self.db.execute(
             "SELECT n.id,bm25(search) AS rank FROM search JOIN nodes n ON n.id=search.id "
-            f"WHERE search MATCH ? AND n.kind IN ({placeholders}) ORDER BY rank,n.id LIMIT ?",
+            f"WHERE search MATCH ? AND n.kind IN ({placeholders}) "
+            "AND NOT EXISTS(SELECT 1 FROM catalog_courses c WHERE c.node_id=n.id AND c.active=0) "
+            "ORDER BY rank,n.id LIMIT ?",
             [expression, *kinds, limit]).fetchall()
         return [self.get(r["id"]) | {"lexical_rank": r["rank"]} for r in rows]
 
@@ -136,7 +144,8 @@ class Graph:
         placeholders = ",".join("?" for _ in kinds)
         for row in self.db.execute(
             "SELECT v.node_id,v.vector FROM vectors v JOIN nodes n ON n.id=v.node_id "
-            f"WHERE space=? AND n.kind IN ({placeholders}) AND v.fingerprint=n.fingerprint",
+            f"WHERE space=? AND n.kind IN ({placeholders}) AND v.fingerprint=n.fingerprint "
+            "AND NOT EXISTS(SELECT 1 FROM catalog_courses c WHERE c.node_id=n.id AND c.active=0)",
             [space, *kinds]):
             data = json.loads(row["vector"])
             if len(data) != len(query):
@@ -151,32 +160,55 @@ class Graph:
 
 
 def import_curriculum(graph, courses, materials, scope):
-    with graph.db:
+    with transaction(graph.db):
+        state = begin_import(graph, courses, materials, scope)
+        if state is None:
+            return
+        graph._catalog_scope = scope
+        try:
+            _write_curriculum(graph, courses, materials, scope)
+            finish_import(graph, state)
+            graph.db.execute("INSERT OR REPLACE INTO meta VALUES (?,?)",
+                             ("curriculum:"+scope,encode({"courses":len(courses),"materials_rows":len(materials),
+                                                       "fingerprint":state["fingerprint"],"import_id":state["import_id"]})))
+        finally:
+            graph._catalog_scope = None
+
+
+def _write_curriculum(graph, courses, materials, scope):
         for course in courses:
+            course = carry_review(graph, course)
             key = course["course_key"]
             cid = "course:" + key
             payload={k:v for k,v in course.items() if k!="course_materials"}
             graph.node(cid, "course", str(course.get("title") or course.get("course_title") or key), payload)
-            institution = str(course.get("institution") or course.get("university") or "unresolved")
-            sid = identity("institution", institution)
-            graph.node(sid, "institution", institution, {"name": institution})
+            save_review(graph, course, cid)
+            sid = project_course(graph, payload, cid)
             graph.edge(cid,"listed-by",sid,"source-stated",{
-                "source_urls": course.get("source_urls",[]), "source_records": course.get("source_records",[])})
+                "source_urls": course.get("source_urls",[]), "source_records": course.get("source_records",[]),
+                "source_institution":course.get("institution") or course.get("university")})
             for field, kind, relation in (("academic_areas","area","area-candidate"),
                                            ("expertise_tags","specialty","specialty-candidate")):
                 for tag in course.get(field,[]):
                     tid = kind + ":" + tag["id"]
                     graph.node(tid,kind,tag.get("label",tag["id"]),{"id":tag["id"],"label":tag.get("label")})
-                    graph.edge(cid,relation,tid,"candidate",{
+                    graph.edge(cid,relation,tid,"reviewed" if course.get("classification_status")=="reviewed" else "candidate",{
                         "classification_evidence":course.get("classification_evidence",{}),
-                        "match":tag,"status":course.get("classification_status")})
+                        "match":tag,"status":course.get("classification_status"),
+                        "source_fingerprint":course.get("source_fingerprint"),
+                        "classification_fingerprint":course.get("classification_fingerprint"),
+                        "review_fingerprint":course.get("review_fingerprint")})
         for entry in materials:
             cid = "course:" + entry["course_key"]
             if not graph.db.execute("SELECT 1 FROM nodes WHERE id=?",(cid,)).fetchone():
                 graph.node(cid,"course",entry.get("title") or entry.get("code") or entry["course_key"],{
                     "course_key":entry["course_key"],"institution":entry.get("institution"),
                     "code":entry.get("code"),"title":entry.get("title"),"identity_only":True})
-            lid = identity("materials-status",entry["course_key"])
+                sid = project_course(graph, graph.get(cid)["payload"], cid)
+                graph.edge(cid,"listed-by",sid,"source-stated",{"scope":scope,"identity_only":True})
+            else:
+                graph.db.execute("INSERT OR IGNORE INTO catalog_nodes VALUES(?,?)", (scope, cid))
+            lid = identity("materials-status",[scope,entry["course_key"]])
             graph.node(lid,"materials-status",entry["status"],entry)
             graph.edge(cid,"materials-evidence",lid,"source-stated",{"scope":scope})
             for i,material in enumerate(entry.get("materials",[])):
@@ -194,12 +226,10 @@ def import_curriculum(graph, courses, materials, scope):
                         "candidate_key":candidate["key"],"identity_basis":candidate["identity_basis"],
                         "certainty":candidate["certainty"],"bibliography_verified":False})
                     graph.edge(mid,"identity-candidate",rid,"candidate",candidate)
-        graph.db.execute("INSERT OR REPLACE INTO meta VALUES (?,?)",
-                         ("curriculum:"+scope,encode({"courses":len(courses),"materials_rows":len(materials)})))
 
 
-def build(graph, root=ROOT, baseline_only=False):
-    if graph.db.execute("SELECT 1 FROM nodes LIMIT 1").fetchone():
+def build(graph, root=ROOT, baseline_only=False, reviews=None, _replace=False):
+    if not _replace and graph.db.execute("SELECT 1 FROM nodes LIMIT 1").fetchone():
         raise ValueError("Build curriculum in a fresh database; do not overlay changed snapshots")
     data,_,manifest = load_catalog()
     baseline = []
@@ -209,7 +239,11 @@ def build(graph, root=ROOT, baseline_only=False):
         e = by_id[original["course_id"]]
         baseline.append(original | {"course_key":e["course_key"],"institution":e["institution"],
                                     "code":e["code"],"title":e["title"]})
-    with graph.db:
+    with transaction(graph.db):
+        if _replace:
+            for old_scope in ("legacy", "2026-27-expansion" if baseline_only else None):
+                if old_scope and graph.db.execute("SELECT 1 FROM catalog_scopes WHERE scope=?", (old_scope,)).fetchone():
+                    import_curriculum(graph, [], [], old_scope)
         if not baseline_only:
             expansion = root / "data" / "expansion"
             index = json.loads((expansion/"catalog-datasets-2026-27.json").read_text())
@@ -224,7 +258,7 @@ def build(graph, root=ROOT, baseline_only=False):
             folder = expansion/"course-materials-2026-27"
             m = json.loads((folder/"manifest.json").read_text())
             ledger = read_payload(folder,m["files"][0],"entries")["entries"]
-            rows = load_course_map(expansion)
+            rows = load_course_map(expansion, reviews=reviews, include_materials=False)
             expected = {r["course_key"] for r in rows} | {r["course_key"] for r in baseline}
             keys = [r["course_key"] for r in ledger]
             if len(set(keys)) != len(keys) or set(keys) != expected:
@@ -236,89 +270,35 @@ def build(graph, root=ROOT, baseline_only=False):
     return graph.stats()
 
 
-def education_plan(graph, brief, per_specialty=3, semantic_candidates=None):
-    specialties = brief.get("specialties")
-    if not isinstance(specialties,list) or not specialties or any(not isinstance(s,str) or not s.strip() for s in specialties):
-        raise ValueError("Provide a nonempty list of specialty strings")
-    institutions = brief.get("institutions",[])
-    excluded = words(" ".join(brief.get("exclude",[])))
-    selected = {}
-    gaps = []
-    for specialty in specialties:
-        candidates = graph.search(specialty,limit=100)
-        for n in (semantic_candidates or {}).get(specialty,[]):
-            if n["id"] not in {c["id"] for c in candidates}:
-                candidates.append(n)
-            else:
-                next(c for c in candidates if c["id"]==n["id"]).update(
-                    {"semantic_score":n["semantic_score"]})
-        ranked = []
-        for n in candidates:
-            p = n["payload"]
-            institution = str(p.get("institution") or p.get("university") or "")
-            if institutions and not any(s.casefold() in institution.casefold() for s in institutions):
-                continue
-            text = " ".join(str(p.get(k) or "") for k in ("title","code","description"))
-            if excluded & words(text):
-                continue
-            matched = sorted(words(specialty) & words(text + " " + encode(p.get("expertise_tags",[]))))
-            if not matched and n.get("semantic_score",-1) < 0.5:
-                continue
-            statuses = [graph.get(e["dst"])["payload"] for e in graph.neighbors(n["id"])
-                        if e["src"]==n["id"] and e["relation"]=="materials-evidence"]
-            score = (len(matched)/max(1,len(words(specialty))), n.get("semantic_score",0),
-                     any(s.get("materials") for s in statuses))
-            ranked.append((score,n,statuses,matched))
-        ranked.sort(key=lambda r:(r[0],r[1]["id"]),reverse=True)
-        if not ranked:
-            gaps.append({"specialty":specialty,"gap":"No evidenced candidate found in this snapshot/filter"})
-        for score,n,statuses,matched in ranked[:per_specialty]:
-            item = selected.setdefault(n["id"],{"course":n,"selection_role":"Topclass candidate",
-                "matches":[],"materials_evidence":statuses,
-                "prerequisites":n["payload"].get("prerequisites","Not mapped"),
-                "program_core_or_elective":"Use only original program-specific evidence, if present"})
-            item["matches"].append({"specialty":specialty,"matched_terms":matched,
-                "semantic_similarity":n.get("semantic_score"),"ranking_basis":"task relevance, then materials availability"})
-    acquisitions = {}
-    unresolved = []
-    for item in selected.values():
-        for status in item["materials_evidence"]:
-            if status.get("gaps") or status["status"] not in {"found","has-saved-reference-records"}:
-                gaps.append({"course_id":item["course"]["id"],"status":status["status"],"gaps":status.get("gaps",[])})
-            for material in status.get("materials",[]):
-                candidate = resource_identity(material) if isinstance(material,dict) else None
-                if not candidate:
-                    unresolved.append({"course_id":item["course"]["id"],"evidence":material})
-                    continue
-                entry = acquisitions.setdefault(candidate["key"],{
-                    "identity_candidate":candidate,"acquisition_status":"not supplied",
-                    "processing_status":"not processed","verify_before_deduplicating":True,"assignments":[]})
-                entry["assignments"].append({"course_id":item["course"]["id"],"evidence":material})
-        if not item["materials_evidence"]:
-            gaps.append({"course_id":item["course"]["id"],"gap":"Materials evidence unavailable"})
-    return {"brief":brief,"status":"candidate educational plan; review task fit and bibliography",
-        "selection_limits":"Specialties, institution filters and excluded terms drive v1 selection. "
-          "Deliverables and free-form constraints are retained for review, not automatically verified.",
-        "not_claimed":["best university/course","complete reading lists","professional competence"],
-        "courses":list(selected.values()),"materials_to_supply":list(acquisitions.values()),
-        "unidentified_materials":unresolved,"gaps":gaps}
+def refresh(graph, root=ROOT, baseline_only=False, reviews=None):
+    return build(graph, root, baseline_only, reviews=reviews, _replace=True)
 
 
 def main():
     parser = argparse.ArgumentParser(description='Evidence graph and explainable education plans. No provider calls on import.')
     parser.add_argument("--db",type=Path,required=True)
     sub = parser.add_subparsers(dest="command",required=True)
-    p = sub.add_parser("build"); p.add_argument("--baseline-only",action="store_true")
+    for command in ("build", "refresh"):
+        p = sub.add_parser(command)
+        p.add_argument("--baseline-only",action="store_true")
+        p.add_argument("--reviews",type=Path)
+    p = sub.add_parser("backup"); p.add_argument("--out",type=Path,required=True)
     sub.add_parser("stats")
     p = sub.add_parser("search"); p.add_argument("query")
     p = sub.add_parser("neighbors"); p.add_argument("id")
     p = sub.add_parser("plan"); p.add_argument("--brief",type=Path,required=True)
     p.add_argument("--per-specialty",type=int,default=3); p.add_argument("--out",type=Path,required=True)
     args = parser.parse_args()
+    reviews = None
+    if args.command in {"build", "refresh"} and args.reviews:
+        from classification_review import read_records
+        reviews = read_records(args.reviews)
     args.db.parent.mkdir(parents=True,exist_ok=True)
     g = Graph(args.db)
     try:
-        if args.command=="build": result=build(g,baseline_only=args.baseline_only)
+        if args.command=="build": result=build(g,baseline_only=args.baseline_only,reviews=reviews)
+        elif args.command=="refresh": result=refresh(g,baseline_only=args.baseline_only,reviews=reviews)
+        elif args.command=="backup": result=g.backup(args.out)
         elif args.command=="stats": result=g.stats()
         elif args.command=="search": result=g.search(args.query)
         elif args.command=="neighbors": result=g.neighbors(args.id)

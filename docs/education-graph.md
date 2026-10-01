@@ -24,7 +24,7 @@ SQLite stores explicit nodes and typed evidence-bearing edges; FTS5 provides loc
 
 ## Selecting an education
 
-Use `docs/agent-education-brief.json` to describe a role, specialties, deliverables, institution preferences, exclusions, and constraints. Version 1 selects by specialty relevance, institution filters, and excluded terms, with materials availability as a tie breaker. Deliverables and free-form constraints are retained for review rather than silently treated as satisfied.
+Use `docs/agent-education-brief.json` to describe a role, specialties, deliverables, institution preferences, exclusions, and constraints. Selection now uses specialties and deliverables with quoted course-field evidence, canonical university filters, and explicit review/area/level filters. Free-form constraints remain unchecked. Candidate labels and similarity cannot replace grounded source text. See [the education map](education-map.md) for the SQL, review, and coverage contracts.
 
 The result contains candidate courses, selection reasons, original course/program metadata, assignment evidence, grouped acquisition candidates, unidentified material statements, and missing coverage. It distinguishes university assignment role from Topclass selection role and marks every unsupplied resource as unprocessed. These are task-fit candidates, not a universal ranking of the best colleges or courses. Prerequisites and core/elective roles remain unresolved where official program evidence is absent.
 
@@ -37,7 +37,7 @@ python3 scripts/education_graph.py --db derived_private/education.db search 'emb
 python3 scripts/education_graph.py --db derived_private/education.db stats
 ```
 
-Full builds fail when expected dataset files are missing or ledger identities do not exactly cover the course map and baseline. They never silently build a partial national/university map. `build --baseline-only` deliberately builds the preserved 366-course sample instead. A new curriculum snapshot needs a fresh database; this avoids leaving deleted assignments in a previously built graph. Source-processing databases should be backed up before migration to another snapshot.
+Full builds fail when expected dataset files are missing or ledger identities do not exactly cover the course map and baseline. They never silently build a partial saved map. `build --baseline-only` deliberately builds the preserved 366-course sample instead. The first build needs a fresh database. Later `refresh` operations update owned catalog facts transactionally, retire deleted course views from retrieval, and preserve private source knowledge. Use `backup --out PATH` to make a checked, no-overwrite copy before updates.
 
 ## Digestion that an existing agent can execute
 

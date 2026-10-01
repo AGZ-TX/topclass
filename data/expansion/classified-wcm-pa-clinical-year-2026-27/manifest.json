@@ -23,7 +23,9 @@
     "materials_access_note": "Course-specific learning outcomes and syllabi are directed to Canvas; no course-specific materials list was retrieved."
   },
   "knowledge_corpus_processed": false,
-  "classification_version": "1.2",
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -33,14 +35,17 @@
       "primary_area_counts": {
         "health-medicine": 10
       },
-      "expertise_tag_counts": {},
+      "expertise_tag_counts": {
+        "clinical-health": 7,
+        "psychology-behavior": 1
+      },
       "classification_status_counts": {
         "candidate": 10
       },
       "review_needed": 0,
       "unmapped_area_count": 0,
-      "compressed_bytes": 876,
-      "compressed_sha256": "c5f8d42801055d4e59fef4f79a800fb73cd5e549c14adad5199fb4d2fd9a2f1a"
+      "compressed_bytes": 2024,
+      "compressed_sha256": "d9a5910f4542c9c42f865a82fa2e525664cecdfa845ba201eec89d3a40f41ce1"
     }
   ]
 }

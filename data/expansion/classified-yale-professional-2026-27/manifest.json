@@ -1080,7 +1080,9 @@
       "source_records": 33
     }
   ],
-  "classification_version": "1.2",
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -1089,40 +1091,62 @@
       "records": 2034,
       "primary_area_counts": {
         "architecture-built-environment": 42,
-        "arts-design-media": 586,
-        "business-economics-management": 279,
-        "computing-data-information": 13,
-        "environment-earth-climate": 124,
-        "health-medicine": 191,
+        "arts-design-media": 533,
+        "business-economics-management": 228,
+        "environment-earth-climate": 96,
+        "health-medicine": 157,
         "humanities-history-languages": 48,
-        "law-policy-governance": 358,
+        "law-policy-governance": 329,
         "natural-physical-sciences": 20,
-        "philosophy-religion-ethics": 341,
-        "psychology-cognitive-science": 32
+        "other-academic-subject": 240,
+        "philosophy-religion-ethics": 341
       },
       "expertise_tag_counts": {
-        "ai-data": 35,
+        "agriculture-food-animal": 10,
+        "ai-data": 34,
+        "architecture-urban-planning": 78,
+        "arts-performance-creation": 293,
+        "biology-genetics": 86,
         "business-strategy": 112,
+        "chemistry-materials": 8,
+        "clinical-health": 50,
+        "communication-journalism": 44,
+        "defense-emergency": 7,
         "design-hci": 1,
+        "earth-climate-environment": 78,
+        "education-teaching": 75,
         "electrical-embedded": 10,
+        "energy-sustainability": 31,
         "finance-accounting": 33,
+        "history-archaeology": 206,
+        "languages-translation": 87,
         "law-compliance": 194,
+        "literature-cultural-studies": 83,
         "marketing-product": 20,
         "math-foundations": 15,
         "mechanical-manufacturing": 4,
         "operations-management": 6,
+        "philosophy-ethics-religion": 127,
+        "physics-astronomy": 3,
+        "psychology-behavior": 30,
+        "public-health": 138,
+        "public-policy-governance": 56,
         "robotics-controls": 3,
         "security-privacy": 2,
-        "software-systems": 4
+        "social-work-community": 22,
+        "sociology-anthropology": 8,
+        "software-systems": 4,
+        "sports-wellness": 15,
+        "statistics-research-methods": 54
       },
       "classification_status_counts": {
-        "candidate": 1761,
-        "needs-review": 273
+        "candidate": 1521,
+        "needs-review": 513
       },
-      "review_needed": 273,
-      "unmapped_area_count": 0,
-      "compressed_bytes": 82336,
-      "compressed_sha256": "0826a14fdd99b86b09bff3a55663a7fbe23e3419c853811d9be6bf65fad3923b"
+      "review_needed": 513,
+      "unmapped_area_count": 240,
+      "compressed_bytes": 493868,
+      "compressed_sha256": "9f0891380670ecffb4f59d1c3c796bb75362d143170155442960dc4d1e70a570"
     }
   ]
 }

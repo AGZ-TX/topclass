@@ -39,7 +39,9 @@
   },
   "materials_scope": "The curriculum matrix contains no book list or source reading assignments. OASIS course detail links did not return publicly viewable course records during this check.",
   "offering_scope": "MD curriculum sequence only; this is not the term section schedule or a list of every clinical elective section.",
-  "classification_version": "1.2",
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -49,14 +51,19 @@
       "primary_area_counts": {
         "health-medicine": 31
       },
-      "expertise_tag_counts": {},
+      "expertise_tag_counts": {
+        "clinical-health": 12,
+        "education-teaching": 1,
+        "psychology-behavior": 1,
+        "public-health": 2
+      },
       "classification_status_counts": {
         "candidate": 31
       },
       "review_needed": 0,
       "unmapped_area_count": 0,
-      "compressed_bytes": 1628,
-      "compressed_sha256": "d1149158e9168ffeb31b9a43c28e4e98bd8974b8c23c27fe51d6a2e2954fdd31"
+      "compressed_bytes": 4648,
+      "compressed_sha256": "3b536ccedf9795f414e48fa9f4394e3c7be4a9c9cfb03f42d8062d3d39494816"
     }
   ]
 }

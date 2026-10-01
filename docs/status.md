@@ -14,7 +14,7 @@ The current 12-university map has 100,714 source course rows in 24 dataset pairs
 
 Coverage by university, source type, and access limit is documented in [catalog expansion](catalog-expansion.md). The Columbia additions remain partial; Princeton now includes annual undergraduate and permanent graduate catalogs, while term-level schedules remain limited to Computer Science. Cornell includes its 2026–27 Ithaca/Tech annual catalog and a separate Weill Cornell public supplement; the unified Weill Cornell catalog requires login. Yale professional-school coverage, CMU graduate coverage, Brown’s annual course index, and selected Harvard/Dartmouth school sources remain partial. Catalog scope is not silently expanded to an entire university.
 
-All source course rows pass key, hash, taxonomy-reference, and classification checks under taxonomy version 1.2. The current rule-assisted index has 2,674 rows marked for human review; this includes the deliberately unmapped Princeton bookstore-only identities, title-only references, parser-review rows, uncertain cross-catalog links, and unmatched labels. Academic areas and the 14 expertise tags are Topclass discovery candidates, not official school taxonomies or verified course outcomes.
+All source course rows pass key, hash, taxonomy-reference, and classification checks under taxonomy version 2.0 and classifier rules-v2. The rebuilt index has 17,599 source rows marked for review. The larger count exposes equal-strength subject conflicts, description-only subject evidence, parser warnings, and unmapped identities; it does not establish a measured error rate. The 487 Registrar-unverified Princeton bookstore identities remain unmapped. The 21 broad areas and 37 specialty tags are Topclass discovery candidates, not official university labels or verified course outcomes. Merged source views can add further review flags.
 
 ## Course materials and overlap
 
@@ -40,6 +40,8 @@ Program-specific core/elective requirement maps are still limited; only roles ex
 The processing documents describe the source-first method. They are not evidence that any textbook has been digested. Agent integrations and performance benchmarks remain deferred.
 
 ## Education graph implementation
+
+The [education map](education-map.md) adds stable IDs for the same 12 universities, a Cornell/Weill Cornell school relationship, versioned SQL migration, transactional refresh, checked backups, evidence-bound label reviews, and a coverage/research report. Specialties and deliverables now drive grounded selection with explicit missing requirements and unchecked free-form constraints. Missing school/program denominators, source coverage, prerequisites, and representative label review remain open work. No new catalogs or supplied materials were collected by this hardening pass.
 
 `scripts/education_graph.py` implements typed curriculum/material evidence nodes, candidate bibliography links, local FTS discovery, and explainable candidate plans. `scripts/source_education.py` registers TXT/Markdown/PDF regions and exports/imports map/refine jobs for existing agents; it validates anchors, enforces explicit review, and packages reviewed references. `scripts/gemini_education.py` adds opt-in, resumable Gemini Embedding 2 indexing and compatible-space retrieval with local request budgets.
 

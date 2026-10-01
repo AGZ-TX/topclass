@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
-from classify_courses import classify_course, classify_inventory
+from classify_courses import classify_course, classify_inventory, rebuild_indexes, validate_taxonomy
 
 
 TAXONOMY = json.loads((Path(__file__).resolve().parents[2] /
@@ -83,8 +83,47 @@ class CourseClassificationTests(unittest.TestCase):
         ottoman = classify_course(
             {"catalog_department": "Ottoman (OTTM)", "subject_code": "OTTM"}, TAXONOMY
         )
-        self.assertEqual(global_affairs["primary_academic_area"], "law-policy-governance")
+        self.assertEqual(global_affairs["primary_academic_area"], "other-academic-subject")
+        self.assertIn("conflicting-primary-areas", global_affairs["review_reasons"])
         self.assertEqual(ottoman["primary_academic_area"], "humanities-history-languages")
+
+    def test_description_is_grounded_area_and_specialty_evidence(self):
+        result = classify_course({"description": "Public health and epidemiology methods."}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "health-medicine")
+        self.assertEqual(result["primary_resolution"], "resolved")
+        self.assertIn("description-only-area", result["review_reasons"])
+        tag = next(item for item in result["expertise_tags"] if item["id"] == "public-health")
+        self.assertIn({"field": "description", "phrase": "epidemiology"}, tag["matched_evidence"])
+
+    def test_equal_department_strength_does_not_assert_alphabetical_primary(self):
+        result = classify_course({"departments": ["Chemistry", "Sociology"]}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "other-academic-subject")
+        self.assertEqual(result["primary_resolution"], "unresolved")
+        self.assertEqual(set(result["primary_candidates"]), {"natural-physical-sciences", "social-sciences"})
+
+    def test_specific_department_phrase_beats_generic_science_word(self):
+        result = classify_course({"catalog_department": "Computer Science", "description": "Education methods."}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "computing-data-information")
+        self.assertEqual(result["classification_version"], "rules-v2")
+        self.assertEqual(len(result["source_fingerprint"]), 64)
+        self.assertEqual(len(result["classification_fingerprint"]), 64)
+
+    def test_all_expertise_domains_have_valid_parent_areas(self):
+        areas = {area["id"] for area in TAXONOMY["academic_areas"]}
+        for domain in TAXONOMY["expertise_domains"]:
+            self.assertTrue(domain["academic_area_ids"])
+            self.assertTrue(set(domain["academic_area_ids"]).issubset(areas))
+        self.assertGreaterEqual(len(TAXONOMY["expertise_domains"]), 30)
+
+    def test_taxonomy_rejects_duplicate_ids_and_unknown_parent_areas(self):
+        duplicate = json.loads(json.dumps(TAXONOMY))
+        duplicate["expertise_domains"].append(duplicate["expertise_domains"][0])
+        with self.assertRaises(ValueError):
+            validate_taxonomy(duplicate)
+        unknown = json.loads(json.dumps(TAXONOMY))
+        unknown["expertise_domains"][0]["academic_area_ids"] = ["made-up-area"]
+        with self.assertRaises(ValueError):
+            validate_taxonomy(unknown)
 
     def test_uses_official_subject_label_when_catalog_department_is_absent(self):
         course = {"catalog_department": None, "academic_subject": "Computer Science",
@@ -146,6 +185,39 @@ class CourseClassificationTests(unittest.TestCase):
             manifest, _ = classify_inventory(source, taxonomy_path)
         self.assertEqual(manifest["files"][0]["review_needed"], 1)
         self.assertEqual(manifest["files"][0]["unmapped_area_count"], 0)
+
+    def test_rebuild_indexes_requires_explicit_replace_and_preserves_inventory(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            source, destination = root / "inventory", root / "classified"
+            source.mkdir()
+            destination.mkdir()
+            taxonomy_raw = (Path(__file__).resolve().parents[2] /
+                            "data/expansion/expertise-taxonomy-v1.json").read_bytes()
+            (root / "expertise-taxonomy-v1.json").write_bytes(taxonomy_raw)
+            (root / "catalog-datasets-2026-27.json").write_text(json.dumps({"dataset_pairs": [
+                {"inventory": "inventory", "classification_index": "classified"}]}))
+            data = lzma.compress(json.dumps({"institution": "MIT", "courses": [
+                {"course_key": "mit:1", "catalog_department": "Computer Science"}]}).encode())
+            (source / "one.json.xz").write_bytes(data)
+            (source / "manifest.json").write_text(json.dumps({"files": [
+                {"file": "one.json.xz", "records": 1, "compressed_sha256": hashlib.sha256(data).hexdigest()}]}))
+            (destination / "manifest.json").write_text("old")
+            with self.assertRaises(ValueError):
+                rebuild_indexes(root)
+            result = rebuild_indexes(root, replace=True)
+            self.assertEqual(result[0]["records"], 1)
+            self.assertEqual((source / "one.json.xz").read_bytes(), data)
+            self.assertEqual(json.loads((destination / "manifest.json").read_text())["classifier_version"], "rules-v2")
+
+    def test_rebuild_refuses_inventory_destination_overlap_or_escape(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for source, destination in (("inventory", "inventory"), ("inventory", "../escape")):
+                (root / "catalog-datasets-2026-27.json").write_text(json.dumps({"dataset_pairs": [
+                    {"inventory": source, "classification_index": destination}]}))
+                with self.assertRaises(ValueError):
+                    rebuild_indexes(root, replace=True)
 
 
 

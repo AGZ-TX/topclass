@@ -1,6 +1,8 @@
 name: Education graph
 on:
   pull_request:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,11 +15,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -r requirements-education.txt beautifulsoup4
+      - run: pip install -r requirements-checks.txt
       - run: python3 -m unittest discover -s scripts/tests -v
       - run: python3 scripts/catalog.py verify
       - run: python3 scripts/verify_expansion.py
+      - name: Report saved scope and coverage gaps
+        run: python3 scripts/catalog_coverage.py --as-of 2026-10-01 --out /tmp/catalog-coverage.json
       - name: Build the complete graph from the checked snapshot
         run: python3 scripts/education_graph.py --db /tmp/education.db build
+      - name: Check identities and cross-domain discovery
+        run: python3 scripts/verify_education_map.py --db /tmp/education.db --out /tmp/map-checks.json
       - name: Produce a candidate plan without provider calls
         run: python3 scripts/education_graph.py --db /tmp/education.db plan --brief docs/agent-education-brief.json --out /tmp/education-plan.json

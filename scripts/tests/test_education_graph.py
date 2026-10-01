@@ -57,7 +57,7 @@ class EducationTest(unittest.TestCase):
         from course_map import load_course_map
         from education_graph import ROOT
         root=ROOT/"data"/"expansion"
-        rows=load_course_map(root,[("brown-cab-2026-27","classified-brown-2026-27")])
+        rows=load_course_map(root,[("brown-cab-2026-27","classified-brown-2026-27")],include_materials=False)
         materials=json.loads(lzma.decompress((root/"brown-cab-2026-27"/"brown-materials.json.xz").read_bytes()))["materials"]
         import_curriculum(self.g,rows,materials,"Brown-test-subset")
         self.assertEqual(self.g.stats()["nodes"]["course"],len(rows))

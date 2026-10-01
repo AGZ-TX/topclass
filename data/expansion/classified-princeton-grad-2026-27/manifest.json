@@ -966,7 +966,9 @@
       ]
     }
   ],
-  "classification_version": "1.2",
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -975,45 +977,68 @@
       "records": 1250,
       "primary_area_counts": {
         "architecture-built-environment": 53,
-        "arts-design-media": 51,
-        "business-economics-management": 114,
-        "computing-data-information": 107,
-        "engineering-applied-technology": 129,
-        "environment-earth-climate": 25,
-        "health-medicine": 5,
-        "humanities-history-languages": 288,
-        "law-policy-governance": 91,
-        "mathematics-statistics": 32,
+        "arts-design-media": 16,
+        "business-economics-management": 90,
+        "computing-data-information": 106,
+        "engineering-applied-technology": 59,
+        "environment-earth-climate": 20,
+        "health-medicine": 4,
+        "humanities-history-languages": 246,
+        "law-policy-governance": 119,
+        "mathematics-statistics": 61,
         "military-security": 2,
-        "natural-physical-sciences": 91,
-        "other-academic-subject": 143,
+        "natural-physical-sciences": 84,
+        "other-academic-subject": 252,
         "philosophy-religion-ethics": 60,
-        "psychology-cognitive-science": 13,
-        "social-sciences": 46
+        "psychology-cognitive-science": 14,
+        "public-service-social-work": 15,
+        "social-sciences": 49
       },
       "expertise_tag_counts": {
+        "agriculture-food-animal": 3,
         "ai-data": 34,
+        "architecture-urban-planning": 60,
+        "arts-performance-creation": 33,
+        "biology-genetics": 67,
         "business-strategy": 9,
-        "design-hci": 1,
+        "chemistry-materials": 52,
+        "clinical-health": 11,
+        "communication-journalism": 26,
+        "defense-emergency": 4,
+        "earth-climate-environment": 35,
+        "education-teaching": 37,
         "electrical-embedded": 27,
+        "energy-sustainability": 6,
         "finance-accounting": 34,
+        "history-archaeology": 220,
+        "languages-translation": 69,
         "law-compliance": 51,
+        "literature-cultural-studies": 161,
         "marketing-product": 4,
         "math-foundations": 57,
         "mechanical-manufacturing": 22,
         "operations-management": 2,
+        "philosophy-ethics-religion": 92,
+        "physics-astronomy": 82,
+        "psychology-behavior": 30,
+        "public-health": 8,
+        "public-policy-governance": 83,
         "robotics-controls": 8,
         "security-privacy": 2,
-        "software-systems": 5
+        "social-work-community": 3,
+        "sociology-anthropology": 42,
+        "software-systems": 5,
+        "sports-wellness": 3,
+        "statistics-research-methods": 81
       },
       "classification_status_counts": {
-        "candidate": 1100,
-        "needs-review": 150
+        "candidate": 912,
+        "needs-review": 338
       },
-      "review_needed": 150,
-      "unmapped_area_count": 143,
-      "compressed_bytes": 37036,
-      "compressed_sha256": "33665bc41cb1ec2be4d83f89f47d9fbf72c0674262e846df7160536e6c4ab2cc"
+      "review_needed": 338,
+      "unmapped_area_count": 252,
+      "compressed_bytes": 294276,
+      "compressed_sha256": "2ff0b16a2c72c65df09b223a26eafccb06467540ab30871bc4a6a5c3a046b174"
     }
   ]
 }

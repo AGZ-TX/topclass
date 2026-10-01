@@ -38,7 +38,9 @@
   "not_a_complete_wcm_catalog": true,
   "catalog_access_limit": "The unified WCM Course Catalog/LEARN course search requires a WCM login; this public PHS program page is a partial supplement.",
   "knowledge_corpus_processed": false,
-  "classification_version": "1.2",
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -50,13 +52,24 @@
       },
       "expertise_tag_counts": {
         "ai-data": 12,
+        "biology-genetics": 1,
         "business-strategy": 4,
+        "clinical-health": 13,
+        "communication-journalism": 2,
         "design-hci": 2,
+        "education-teaching": 4,
+        "history-archaeology": 1,
+        "languages-translation": 4,
         "law-compliance": 1,
+        "literature-cultural-studies": 1,
         "marketing-product": 1,
         "math-foundations": 6,
         "operations-management": 1,
-        "software-systems": 1
+        "philosophy-ethics-religion": 1,
+        "public-health": 13,
+        "public-policy-governance": 2,
+        "software-systems": 1,
+        "statistics-research-methods": 22
       },
       "classification_status_counts": {
         "candidate": 46,
@@ -64,8 +77,8 @@
       },
       "review_needed": 2,
       "unmapped_area_count": 0,
-      "compressed_bytes": 3436,
-      "compressed_sha256": "e1ddcb4d6439e4fcbb4b4d66b99e96e7c0fb1b836e27accf2849c4461ab273f0"
+      "compressed_bytes": 20640,
+      "compressed_sha256": "b7953125569952e3b8b30bfacdce6a08218e2967dd841fc8a220b4be609fe70e"
     }
   ]
 }

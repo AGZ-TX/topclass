@@ -19,7 +19,9 @@
   "term_absence_is_not_negative_offering_evidence": true,
   "catalog_scope": "Columbia Engineering department and interdisciplinary course description pages only; not the university-wide Directory of Classes or other Columbia schools.",
   "feed_restriction": "The Columbia Registrar Course Information and Textbooks Open Data feeds are not redistributed; their published terms prohibit modification or redistribution without permission.",
-  "classification_version": "1.2",
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -27,33 +29,55 @@
       "institution": "Columbia University",
       "records": 937,
       "primary_area_counts": {
-        "business-economics-management": 146,
-        "computing-data-information": 139,
-        "engineering-applied-technology": 585,
-        "mathematics-statistics": 67
+        "computing-data-information": 128,
+        "engineering-applied-technology": 451,
+        "mathematics-statistics": 206,
+        "other-academic-subject": 152
       },
       "expertise_tag_counts": {
-        "ai-data": 73,
+        "agriculture-food-animal": 1,
+        "ai-data": 72,
+        "architecture-urban-planning": 12,
+        "biology-genetics": 52,
         "business-strategy": 29,
-        "design-hci": 7,
+        "chemistry-materials": 46,
+        "clinical-health": 24,
+        "communication-journalism": 35,
+        "defense-emergency": 2,
+        "design-hci": 5,
+        "earth-climate-environment": 21,
+        "education-teaching": 5,
         "electrical-embedded": 66,
+        "energy-sustainability": 12,
         "finance-accounting": 25,
+        "history-archaeology": 11,
+        "languages-translation": 32,
         "law-compliance": 35,
+        "literature-cultural-studies": 6,
         "marketing-product": 6,
         "math-foundations": 140,
         "mechanical-manufacturing": 72,
         "operations-management": 25,
+        "philosophy-ethics-religion": 12,
+        "physics-astronomy": 57,
+        "psychology-behavior": 10,
+        "public-health": 4,
+        "public-policy-governance": 6,
         "robotics-controls": 18,
         "security-privacy": 4,
-        "software-systems": 15
+        "social-work-community": 1,
+        "software-systems": 15,
+        "sports-wellness": 1,
+        "statistics-research-methods": 82
       },
       "classification_status_counts": {
-        "candidate": 937
+        "candidate": 785,
+        "needs-review": 152
       },
-      "review_needed": 0,
-      "unmapped_area_count": 0,
-      "compressed_bytes": 36392,
-      "compressed_sha256": "e470b2d00f6e46f7fa5a4ec7438cadb0ab140efed1afc6bd671246a4e3ac67fc"
+      "review_needed": 152,
+      "unmapped_area_count": 152,
+      "compressed_bytes": 212420,
+      "compressed_sha256": "9c05979f3b60c23a052c70183e8c863b918f5c5f50e60de09da07204f664296b"
     }
   ]
 }

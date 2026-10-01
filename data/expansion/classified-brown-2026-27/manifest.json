@@ -64,10 +64,11 @@
     "201600": "Summer 2016"
   },
   "materials_status_counts": {
-    "ambiguous": 583,
-    "source-access-limited": 2171
+    "ambiguous": 930,
+    "found": 392,
+    "source-access-limited": 1432
   },
-  "actual_material_records": 0,
+  "actual_material_records": 1291,
   "course_descriptions_missing": 27,
   "course_identity": "Exact Brown course code + title; sections aggregated within a code/title identity; no cross-list merging without source evidence",
   "coverage_limits": [
@@ -103,7 +104,469 @@
     "present": 2727,
     "not-present-in-public-details": 27
   },
-  "classification_version": "1.2",
+  "bookstore_materials_scan": {
+    "checked_on": "2026-09-28",
+    "term_label": "2026 Fall Brown",
+    "term_code": "202610",
+    "store_term_id": "21",
+    "scope": "Official Brown Bookstore public course-material adoption search for Fall 2026; other course terms remain separately unresearched.",
+    "source_url": "https://www.shopbrown.com/adoption-search",
+    "api_url": "https://www.shopbrown.com/sca-dev-2022-1-0/extensions/CampusStores/AdoptionSearchExtension/1.2.6/services/AdoptionSearch.Service.ss",
+    "summary": {
+      "course_rows": 2754,
+      "course_status_counts": {
+        "ambiguous": 930,
+        "found": 392,
+        "source-access-limited": 1432
+      },
+      "fall_course_rows": 1769,
+      "fall_section_rows": 5599,
+      "fall_course_codes": 1760,
+      "store_class_ids": 4009,
+      "store_sections_exact_crn_matches": 3963,
+      "fall_roster_sections_without_store_selector": 1636,
+      "store_sections_fallback_code_title_matches": 29,
+      "store_sections_without_fall_roster_match": 17,
+      "returned_adoption_rows": 4009,
+      "section_status_counts": {
+        "ambiguous": 3530,
+        "found": 462
+      },
+      "material_record_count_added": 0,
+      "material_record_count_total": 1291,
+      "courses_with_named_resource_evidence": 392,
+      "unmapped_store_sections": 17,
+      "unmapped_section_examples": [
+        {
+          "class_id": "100546",
+          "option": {
+            "id": "100546",
+            "name": "S16 - James Morgan (CRN: 11157)",
+            "crn": "11157",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11157",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S16",
+            "title": "Directed Rsrch in CPSY (CRN: 11157)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100552",
+          "option": {
+            "id": "100552",
+            "name": "S22 - Kathryn Spoehr (CRN: 11163)",
+            "crn": "11163",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11163",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S22",
+            "title": "Directed Rsrch in CPSY (CRN: 11163)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100556",
+          "option": {
+            "id": "100556",
+            "name": "S26 - Mascha van 't Wout (CRN: 11167)",
+            "crn": "11167",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11167",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S26",
+            "title": "Directed Rsrch in CPSY (CRN: 11167)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100560",
+          "option": {
+            "id": "100560",
+            "name": "S31 - Anastacia Kudinova (CRN: 11171)",
+            "crn": "11171",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11171",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S31",
+            "title": "Directed Rsrch in CPSY (CRN: 11171)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100561",
+          "option": {
+            "id": "100561",
+            "name": "S32 - Sarah Thomas (CRN: 11172)",
+            "crn": "11172",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11172",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S32",
+            "title": "Directed Rsrch in CPSY (CRN: 11172)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100562",
+          "option": {
+            "id": "100562",
+            "name": "S33 - Justin Parent (CRN: 11173)",
+            "crn": "11173",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11173",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S33",
+            "title": "Directed Rsrch in CPSY (CRN: 11173)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100566",
+          "option": {
+            "id": "100566",
+            "name": "S37 - Nicole Nugent (CRN: 11177)",
+            "crn": "11177",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11177",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S37",
+            "title": "Directed Rsrch in CPSY (CRN: 11177)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100567",
+          "option": {
+            "id": "100567",
+            "name": "S38 - Shufang Sun (CRN: 11178)",
+            "crn": "11178",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11178",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S38",
+            "title": "Directed Rsrch in CPSY (CRN: 11178)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100569",
+          "option": {
+            "id": "100569",
+            "name": "S40 - Jeff Huang (CRN: 11180)",
+            "crn": "11180",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11180",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S40",
+            "title": "Directed Rsrch in CPSY (CRN: 11180)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100570",
+          "option": {
+            "id": "100570",
+            "name": "S41 - Tara White (CRN: 11181)",
+            "crn": "11181",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11181",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S41",
+            "title": "Directed Rsrch in CPSY (CRN: 11181)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100571",
+          "option": {
+            "id": "100571",
+            "name": "S42 - Brandon Gaudiano (CRN: 11182)",
+            "crn": "11182",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11182",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S42",
+            "title": "Directed Rsrch in CPSY (CRN: 11182)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100572",
+          "option": {
+            "id": "100572",
+            "name": "S43 - Jared Saletin (CRN: 11183)",
+            "crn": "11183",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11183",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S43",
+            "title": "Directed Rsrch in CPSY (CRN: 11183)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100575",
+          "option": {
+            "id": "100575",
+            "name": "S46 - Cara Murphy (CRN: 11186)",
+            "crn": "11186",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11186",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S46",
+            "title": "Directed Rsrch in CPSY (CRN: 11186)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100577",
+          "option": {
+            "id": "100577",
+            "name": "S48 - Linda Carpenter (CRN: 11188)",
+            "crn": "11188",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11188",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S48",
+            "title": "Directed Rsrch in CPSY (CRN: 11188)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100578",
+          "option": {
+            "id": "100578",
+            "name": "S49 - Beth Bock (CRN: 11189)",
+            "crn": "11189",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11189",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S49",
+            "title": "Directed Rsrch in CPSY (CRN: 11189)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "100588",
+          "option": {
+            "id": "100588",
+            "name": "S59 - Laura Korthauer (CRN: 11199)",
+            "crn": "11199",
+            "course_code": "CPSY 1980",
+            "department": "CPSY",
+            "catalog_number": "1980",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "11199",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "CPSY",
+            "courseName": "Directed Rsrch in CPSY",
+            "sectionName": "S59",
+            "title": "Directed Rsrch in CPSY (CRN: 11199)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        },
+        {
+          "class_id": "102398",
+          "option": {
+            "id": "102398",
+            "name": "S07 - STAFF (CRN: 12355)",
+            "crn": "12355",
+            "course_code": "MUSC 0810",
+            "department": "MUSC",
+            "catalog_number": "0810",
+            "selector_status": "returned"
+          },
+          "adoption": {
+            "crn": "12355",
+            "school": "Brown University",
+            "term": "2026 Fall Brown",
+            "department": "MUSC",
+            "courseName": "Applied Music Program",
+            "sectionName": "S07",
+            "title": "Applied Music Program (CRN: 12355)",
+            "items": null,
+            "sectionNotes": null
+          },
+          "error": null
+        }
+      ],
+      "missing_store_class_ids": 0,
+      "courses_with_found_resources": 392,
+      "not_researched_other_terms": 1446,
+      "knowledge_corpus_processed": false,
+      "course_codes_without_store_department_selector": 598,
+      "course_selector_request_error_count": 0,
+      "adoption_error_count": 0
+    },
+    "course_selector_scan_complete": true,
+    "course_selector_scope_complete": false,
+    "adoption_scan_complete": true,
+    "course_selector_scan_stopped": "",
+    "adoption_scan_stopped": "",
+    "file": "brown-materials.json.xz",
+    "compressed_bytes": 457152,
+    "compressed_sha256": "a12c7a66325477f9cdc8f8f0b6776f4dd6f8d2acbcba0723d7beddd90df6e250",
+    "knowledge_corpus_processed": false
+  },
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -111,46 +574,71 @@
       "institution": "Brown University",
       "records": 2754,
       "primary_area_counts": {
-        "architecture-built-environment": 60,
-        "arts-design-media": 265,
-        "business-economics-management": 113,
+        "arts-design-media": 218,
+        "business-economics-management": 111,
+        "communication-journalism": 1,
         "computing-data-information": 131,
-        "education-learning": 78,
+        "education-learning": 56,
         "engineering-applied-technology": 148,
-        "environment-earth-climate": 89,
-        "health-medicine": 135,
-        "humanities-history-languages": 855,
-        "interdisciplinary-general": 7,
-        "law-policy-governance": 84,
+        "environment-earth-climate": 88,
+        "health-medicine": 83,
+        "humanities-history-languages": 750,
+        "interdisciplinary-general": 2,
+        "law-policy-governance": 86,
         "mathematics-statistics": 102,
-        "natural-physical-sciences": 284,
-        "philosophy-religion-ethics": 114,
-        "psychology-cognitive-science": 49,
+        "natural-physical-sciences": 237,
+        "other-academic-subject": 376,
+        "philosophy-religion-ethics": 102,
+        "psychology-cognitive-science": 50,
         "public-service-social-work": 74,
-        "social-sciences": 166
+        "social-sciences": 139
       },
       "expertise_tag_counts": {
-        "ai-data": 107,
+        "agriculture-food-animal": 18,
+        "ai-data": 106,
+        "architecture-urban-planning": 55,
+        "arts-performance-creation": 188,
+        "biology-genetics": 188,
         "business-strategy": 93,
+        "chemistry-materials": 59,
+        "clinical-health": 104,
+        "communication-journalism": 108,
+        "defense-emergency": 23,
         "design-hci": 5,
+        "earth-climate-environment": 113,
+        "education-teaching": 177,
         "electrical-embedded": 22,
+        "energy-sustainability": 14,
         "finance-accounting": 29,
+        "history-archaeology": 432,
+        "languages-translation": 261,
         "law-compliance": 124,
+        "literature-cultural-studies": 381,
         "marketing-product": 13,
         "math-foundations": 140,
         "mechanical-manufacturing": 29,
-        "operations-management": 13,
+        "operations-management": 11,
+        "philosophy-ethics-religion": 156,
+        "physics-astronomy": 101,
+        "psychology-behavior": 93,
+        "public-health": 144,
+        "public-policy-governance": 137,
         "robotics-controls": 8,
         "security-privacy": 20,
-        "software-systems": 22
+        "social-work-community": 8,
+        "sociology-anthropology": 91,
+        "software-systems": 22,
+        "sports-wellness": 22,
+        "statistics-research-methods": 179
       },
       "classification_status_counts": {
-        "candidate": 2754
+        "candidate": 2373,
+        "needs-review": 381
       },
-      "review_needed": 0,
-      "unmapped_area_count": 0,
-      "compressed_bytes": 93908,
-      "compressed_sha256": "18f13d126dbebc897d69f43f5590910e4a4018a6c1ef909e86562d61e00ef0dc"
+      "review_needed": 381,
+      "unmapped_area_count": 376,
+      "compressed_bytes": 778120,
+      "compressed_sha256": "5c26404d921885529e2a21954921db829837cf74a3944fc88b62d316d8bd98f1"
     }
   ]
 }

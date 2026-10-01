@@ -114,7 +114,8 @@ class CornellAnnualCatalogTests(unittest.TestCase):
 
         classified_dir = expansion / "classified-cornell-catalog-2026-27"
         classified_manifest = json.loads((classified_dir / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(classified_manifest["classification_version"], "1.2")
+        taxonomy = json.loads((expansion / "expertise-taxonomy-v1.json").read_text())
+        self.assertEqual(classified_manifest["classification_version"], taxonomy["version"])
         classified_entry = classified_manifest["files"][0]
         classified_compressed = (classified_dir / classified_entry["file"]).read_bytes()
         self.assertEqual(hashlib.sha256(classified_compressed).hexdigest(), classified_entry["compressed_sha256"])

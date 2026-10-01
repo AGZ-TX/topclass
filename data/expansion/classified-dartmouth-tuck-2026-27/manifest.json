@@ -16,7 +16,9 @@
   },
   "catalog_scope": "Public Tuck core curriculum and representative elective-card list. The elective source calls its list representative; neither page is a complete term schedule.",
   "materials_scope": "All 115 public Tuck course-detail pages were checked. They exposed course descriptions and metadata but no explicit book/reading list; Fall 2026 Courses@Dartmouth materials fields are captured separately where courses appear in that timetable.",
-  "classification_version": "1.2",
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -24,29 +26,51 @@
       "institution": "Dartmouth College",
       "records": 115,
       "primary_area_counts": {
-        "business-economics-management": 101,
+        "business-economics-management": 82,
         "communication-journalism": 4,
         "health-medicine": 5,
+        "other-academic-subject": 19,
         "philosophy-religion-ethics": 5
       },
       "expertise_tag_counts": {
+        "agriculture-food-animal": 2,
         "ai-data": 11,
+        "arts-performance-creation": 1,
+        "biology-genetics": 2,
         "business-strategy": 74,
+        "clinical-health": 1,
+        "communication-journalism": 8,
+        "defense-emergency": 2,
+        "earth-climate-environment": 3,
+        "education-teaching": 8,
+        "energy-sustainability": 4,
         "finance-accounting": 32,
+        "history-archaeology": 5,
+        "languages-translation": 8,
         "law-compliance": 10,
+        "literature-cultural-studies": 2,
         "marketing-product": 27,
         "math-foundations": 4,
         "mechanical-manufacturing": 6,
         "operations-management": 8,
-        "software-systems": 2
+        "philosophy-ethics-religion": 9,
+        "psychology-behavior": 5,
+        "public-health": 2,
+        "public-policy-governance": 13,
+        "social-work-community": 1,
+        "sociology-anthropology": 1,
+        "software-systems": 1,
+        "sports-wellness": 5,
+        "statistics-research-methods": 5
       },
       "classification_status_counts": {
-        "candidate": 115
+        "candidate": 96,
+        "needs-review": 19
       },
-      "review_needed": 0,
-      "unmapped_area_count": 0,
-      "compressed_bytes": 6908,
-      "compressed_sha256": "0c45af68cf7d54f25a01b369db14c9051f4fd793a897eace49998ce63c93a6e2"
+      "review_needed": 19,
+      "unmapped_area_count": 19,
+      "compressed_bytes": 67404,
+      "compressed_sha256": "aa631a6b0802a16bd97f2ee1c43c1d4c19b05be14aad5690ef5447a11897243a"
     }
   ]
 }

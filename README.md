@@ -7,6 +7,7 @@ Topclass helps you plan an education for an AI agent. It uses documented univers
 - Search the course map by university, subject, specialty, term, or material.
 - Check and export the preserved course data.
 - Build a local evidence graph and prepare a candidate education plan.
+- Refresh the catalog without removing private knowledge. Check coverage gaps and review source-bound labels.
 - Register supplied text or PDF files and export reading jobs for your agent.
 - Import source-linked results, review the knowledge, and export private references.
 
@@ -34,7 +35,9 @@ python3 scripts/education_graph.py --db derived_private/education.db plan \
   --brief docs/agent-education-brief.json --out derived_private/plan.json
 ```
 
-Use a fresh database for each catalog build. Omit `--baseline-only` to build from the complete saved expansion.
+Use a fresh database for the first build. Omit `--baseline-only` to build from the complete saved expansion. Use `refresh` for later catalog updates and `backup --out PATH` to save a checked, no-overwrite database copy.
+
+The [education map](docs/education-map.md) explains stable university IDs, the SQL schema, 37 specialty labels, review, coverage reports, and task-fit checks. The same 12 universities remain in scope. A coverage report identifies missing evidence; it does not claim a complete catalog.
 
 PDF processing needs the packages in `requirements-education.txt`. The [education workflow](docs/education-graph.md) explains source registration, reading jobs, review, and optional embeddings.
 
@@ -74,10 +77,11 @@ See [data/README.md](data/README.md) for the collections and [docs/status.md](do
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements-education.txt beautifulsoup4
+.venv/bin/python -m pip install -r requirements-checks.txt
 .venv/bin/python -m unittest discover -s scripts/tests
 .venv/bin/python scripts/catalog.py verify
 .venv/bin/python scripts/verify_expansion.py
+.venv/bin/python scripts/catalog_coverage.py --as-of 2026-10-01 --out derived_private/coverage.json
 ```
 
 ## Boundaries

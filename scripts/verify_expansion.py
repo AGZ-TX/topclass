@@ -99,6 +99,10 @@ def verify_pair_payload(inventory: dict[str, Any], classified: dict[str, Any],
             raise ValueError(f"Unknown or missing academic area for {row['course_key']}")
         if row.get("classification_status") not in {"candidate", "needs-review"}:
             raise ValueError(f"Invalid classification status for {row['course_key']}")
+        if any(area.get("id") not in area_ids for area in row.get("academic_areas", [])):
+            raise ValueError(f"Unknown academic area candidate for {row['course_key']}")
+        if row.get("primary_resolution") == "unresolved" and row.get("classification_status") != "needs-review":
+            raise ValueError(f"Unresolved primary must need review: {row['course_key']}")
         area_counts[primary] += 1
         review_count += row["classification_status"] == "needs-review"
         for tag in row.get("expertise_tags", []):
@@ -206,7 +210,7 @@ def main() -> int:
                   "institutions": summaries}
         materials_manifest = args.root / "course-materials-2026-27" / "manifest.json"
         if materials_manifest.exists():
-            course_keys = {row["course_key"] for row in load_course_map(args.root)}
+            course_keys = {row["course_key"] for row in load_course_map(args.root, include_materials=False)}
             expected = course_keys | {f"topclass-v0.4:C{index:03d}" for index in range(1, 367)}
             output["materials"] = verify_material_index(args.root, expected)
         print(json.dumps(output, indent=2, ensure_ascii=False))
