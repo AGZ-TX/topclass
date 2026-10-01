@@ -1,0 +1,109 @@
+{
+  "format": "topclass-isbn-evidence-v1",
+  "checked_on": "2026-10-01",
+  "resolutions": [
+    {
+      "evidence_id": "cmu-21-241-2013-iovino",
+      "material_index": 0,
+      "course_book_title": "Linear Algebra and its Applications",
+      "course_citation": "Gilbert Strang, Linear Algebra and its Applications, Fourth Edition, Thompson Brooks/Cole, 2005.",
+      "publisher_title": "Linear Algebra and Its Applications",
+      "publisher_authors": "Gilbert Strang",
+      "publisher_edition": "4th edition",
+      "isbn": "9780030105678",
+      "format_name": "publisher-listed ISBN; physical format not stated",
+      "source_url": "https://www.cengage.com/c/isbn/9780030105678/?filterBy=Student",
+      "match_status": "edition-confirmed",
+      "title_match_rationale": "The course uses lowercase 'its' and the publisher capitalizes 'Its'; the title wording is otherwise identical.",
+      "match_rationale": "Cengage's U.S. product page identifies Gilbert Strang, the same title, fourth edition, and this ISBN in its page title. It gives copyright 2006 and a July 19, 2005 publication value, whereas the course citation gives 2005. The course explicitly specifies the fourth edition. The page does not state a binding, so none is inferred; a particular course-assigned printing is not established.",
+      "checked_on": "2026-10-01"
+    },
+    {
+      "evidence_id": "stanford-physics-130-2013-peskin",
+      "material_index": 0,
+      "course_book_title": "Introduction to Quantum Mechanics",
+      "course_citation": "Introduction to Quantum Mechanics, 2nd ed., by David Griffiths",
+      "publisher_title": "Introduction to Quantum Mechanics",
+      "publisher_authors": "David J. Griffiths",
+      "publisher_edition": "2nd edition; Cambridge 2017 reissue",
+      "isbn": "9781107179868",
+      "format_name": "print hardback",
+      "source_url": "https://assets.cambridge.org/97811071/79868/frontmatter/9781107179868_frontmatter.pdf",
+      "match_status": "edition-unconfirmed",
+      "match_rationale": "Cambridge's indexed front matter identifies David J. Griffiths, the same title, this hardback ISBN, previous Pearson publication in 2004, and a Cambridge reissue in 2017. Its official South Asia front matter explicitly identifies the underlying 9781107179868 publication as the second edition: https://assets.cambridge.org/97813166/46519/frontmatter/9781316646519_frontmatter.pdf. The saved ISBN is the original Cambridge hardback, not the South Asia paperback. This 2017 reissue postdates Stanford's 2013 course and therefore remains a bibliographic candidate, not a confirmed historical course-assigned ISBN. Indexed publisher metadata was readable; direct front-matter retrieval timed out.",
+      "checked_on": "2026-10-01"
+    },
+    {
+      "evidence_id": "berkeley-math-104-2015-kozai",
+      "material_index": 0,
+      "course_book_title": "Elementary Analysis: The Theory of Calculus",
+      "course_citation": "Ross, Elementary Analysis: The Theory of Calculus (2nd edition)",
+      "publisher_title": "Elementary Analysis: The Theory of Calculus",
+      "publisher_authors": "Kenneth A. Ross",
+      "publisher_edition": "2nd edition",
+      "isbn": "9781461462705",
+      "format_name": "print hardcover",
+      "source_url": "https://link.springer.com/book/10.1007/978-1-4614-6271-2",
+      "match_status": "edition-confirmed",
+      "match_rationale": "Springer identifies Kenneth A. Ross, the same main title and subtitle, edition number 2, and this hardcover ISBN published April 17, 2013. Berkeley's citation specifies Ross and the second edition in a 2015 course source. This is a publisher-verified physical format of the stated edition, not proof that the course required that binding or printing.",
+      "checked_on": "2026-10-01"
+    },
+    {
+      "evidence_id": "berkeley-math-113-2010-agol",
+      "material_index": 0,
+      "course_book_title": "A first course in abstract algebra",
+      "course_citation": "John B. Fraleigh, A first course in abstract algebra, 7th edition, Addison-Wesley.",
+      "publisher_title": "First Course in Abstract Algebra, A, Pearson New International Edition",
+      "publisher_authors": "John B Fraleigh",
+      "publisher_edition": "7th edition; Pearson New International Edition",
+      "isbn": "9781292024967",
+      "format_name": "print paperback",
+      "source_url": "https://www.pearson.com/en-gb/subject-catalog/p/Fraleigh-First-Course-in-Abstract-Algebra-A-Pearson-New-International-Edition-PDF-e-Book-7th-Edition/P200000004222/9781292037592",
+      "match_status": "edition-unconfirmed",
+      "title_match_rationale": "Pearson places the initial article 'A' after the main title for catalog sorting and adds the regional-version descriptor Pearson New International Edition. The base title and author agree, but the regional version is not assumed equivalent to the historical course's cited printing.",
+      "match_rationale": "Pearson identifies John B Fraleigh, seventh edition, and this paperback ISBN for the Pearson New International Edition, published August 29, 2013 with copyright 2014. Berkeley's 2010 course source specifies the seventh edition from Addison-Wesley. This later international version is a candidate only; it does not establish the original U.S. seventh-edition ISBN or historical course-assigned format.",
+      "checked_on": "2026-10-01"
+    },
+    {
+      "evidence_id": "harvard-stat-110-undated-resource",
+      "material_index": 0,
+      "course_book_title": "Introduction to Probability",
+      "course_citation": "second edition of the book based on Stat 110, Introduction to Probability by Joe Blitzstein and Jessica Hwang",
+      "publisher_title": "Introduction to Probability, Second Edition",
+      "publisher_authors": "Joseph K. Blitzstein; Jessica Hwang",
+      "publisher_edition": "2nd edition",
+      "isbn": "9781138369917",
+      "format_name": "print hardback",
+      "source_url": "https://www.routledge.com/rsc/downloads/Mathematics_Spring_2025_HE.pdf",
+      "match_status": "edition-confirmed",
+      "title_match_rationale": "The publisher appends Second Edition to the main title; Harvard explicitly states that edition separately in its citation.",
+      "author_match_rationale": "Harvard's resource names Joe Blitzstein, while the publisher catalog names Joseph K. Blitzstein and identifies his Harvard affiliation. The same coauthor Jessica Hwang, distinctive title, and explicit second edition agree; the course's given-name variant is preserved.",
+      "match_rationale": "Routledge's official 2025 mathematics catalog, printed page 27, lists Joseph K. Blitzstein and Jessica Hwang, the same title, second edition, February 2019 publication, and this hardback ISBN. Harvard's undated resource explicitly names the second edition. Official indexed catalog metadata was readable; direct PDF retrieval returned HTTP 403. This verifies an available format of the stated edition, not a particular course-assigned binding or current adoption.",
+      "checked_on": "2026-10-01"
+    }
+  ],
+  "research_gaps": [
+    {
+      "evidence_id": "cmu-36-401-2012-nugent",
+      "material_index": 0,
+      "course_book_title": "Applied Linear Regression Models",
+      "reason": "No readable primary McGraw Hill record established an ISBN and format for Kutner, Nachtsheim and Neter's explicitly cited fourth edition. Other public references list different textbook, CD-bundle and regional ISBNs; none was promoted from a retailer, library record or URL alone.",
+      "source_urls_checked": [
+        "https://www.mheducation.com/highered/product/applied-linear-regression-models-kutner-nachtsheim/M9780073014661.html",
+        "https://www.mheducation.com/unitas/highered/sample-chapters/9781259957604.pdf"
+      ],
+      "checked_on": "2026-10-01"
+    },
+    {
+      "evidence_id": "brown-engn-2790-2024-pacifici",
+      "material_index": 5,
+      "course_book_title": "Photonics: Optical Electronics in Modern Communications",
+      "reason": "Oxford's public Learning Link confirms Yariv and Yeh's sixth edition, but the readable record does not provide an ISBN. The academic product endpoint did not expose usable metadata. An ISBN embedded in an unreadable endpoint was not treated as publisher confirmation or assigned-format evidence.",
+      "source_urls_checked": [
+        "https://learninglink.oup.com/access/yariv-yeh-6e/yariv-yeh-6e",
+        "https://global.oup.com/academic/product/photonics-9780195179460"
+      ],
+      "checked_on": "2026-10-01"
+    }
+  ]
+}

@@ -58,6 +58,8 @@ Do not collect term-by-term schedules, class times, or section planning for this
 
 Enrich course-linked books through official public catalogs, syllabi, reading lists, and course pages. Keep required, optional, recommended, and unstated roles separate. Keep exact source citations, authors and editions when stated, dates, and unresolved matches. Do not assign a book to a course only because their topics look similar. Book downloads and source-knowledge processing remain separate actions.
 
+The user clarified that the map must explicitly connect course codes and titles to book titles and ISBNs. Normalize valid ISBN-10 values to ISBN-13. Keep a course-listed ISBN separate from a publisher-resolved ISBN. A publisher match needs evidence for the same book and the stated edition; an unknown edition, later reissue, or unresolved printing stays a candidate. Do not overwrite the source citation or claim that a historical reading list proves current adoption.
+
 ## PageIndex selection, 1 October 2026
 
 The user selected VectifyAI/PageIndex for document navigation. Add it as an optional local PDF-tree tool. Keep SQL as the catalog and evidence store. Bind trees to registered source hashes and physical pages. Keep generated summaries unreviewed and return to the original pages before deriving knowledge.

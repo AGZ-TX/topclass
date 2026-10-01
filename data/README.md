@@ -6,6 +6,8 @@ The separate `expansion/` folder stores 2026-27 course catalogs, selected term s
 
 The `expansion/reading-enrichment-2026-10-01/` supplement adds public university reading evidence to existing course keys. Its two evidence files preserve exact citations, roles, source years, and course-matching rationale. Its manifest records hashes and counts. Run `python3 scripts/reading_enrichment.py verify` to check reproducibility without network access. See the [reading-enrichment guide](../docs/reading-enrichment.md). Historical sources do not establish current book adoption.
 
+Separate `isbn-evidence-*.json` files resolve book metadata against primary publisher records without changing the course citations. Run `python3 scripts/book_matches.py --format csv` for the latest course-to-book-to-ISBN sample, or add `--all-saved` for all saved named-book evidence. Missing and unconfirmed ISBNs remain visible.
+
 ## Read or export it
 
 From the repository root, with Python 3.10 or newer:

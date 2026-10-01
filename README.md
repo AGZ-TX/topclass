@@ -17,6 +17,8 @@ The current priority is university → catalog-listed course → documented read
 
 The [reading-enrichment guide](docs/reading-enrichment.md) explains how to add official course-linked book evidence and preserve older reading-list versions.
 
+To see a direct course → book title → ISBN list, use `python3 scripts/book_matches.py --format csv`. The default list covers the latest reading-enrichment sample. Add `--all-saved` to include all saved named-book evidence. Missing ISBNs stay blank. Publisher matches do not change the original course citations.
+
 ## Quick start
 
 Use Python 3.10 or later. Run these commands from the repository root:
@@ -87,6 +89,7 @@ python3 -m venv .venv
 .venv/bin/python -m unittest discover -s scripts/tests
 .venv/bin/python scripts/catalog.py verify
 .venv/bin/python scripts/reading_enrichment.py verify
+.venv/bin/python scripts/book_matches.py --format json > /dev/null
 .venv/bin/python scripts/verify_expansion.py
 .venv/bin/python scripts/catalog_coverage.py --as-of 2026-10-01 --out derived_private/coverage.json
 ```
