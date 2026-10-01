@@ -11,7 +11,7 @@ The user selected VectifyAI/PageIndex on 1 October 2026. The catalog-first work 
 - [x] Support offline tree import and original-page reading. Do not infer section ends absent from the public SDK response.
 - [x] Test invalid and stale evidence, atomic imports, private cleanup, and the real installed SDK without paid calls.
 - [x] Update simple-English documentation, run all tests, and pass independent review and the comment audit.
-- [ ] Publish through the existing pull request without merging.
+- [x] Publish through the existing pull request without merging.
 
 ## Source checks
 
@@ -26,6 +26,10 @@ Independent review passes. Its provider-error finding was fixed: CLI recovery er
 One full-suite process reported 393 passing tests but then aborted during interpreter shutdown with signal 6. The local crash report had no assertion or stack trace. No reliable cause was established. Two unchanged full-suite reruns exited cleanly, including one with Python fault reporting enabled. The 18 optional SDK tests also exited cleanly. No shutdown workaround or suppression was added; recurrence needs a captured native stack trace before a fix is selected.
 
 The optional CI job installs the pinned SDK and tests the same API fixture. The ordinary catalog job runs without the SDK. No real material has been indexed. No paid model call or cloud upload was made by this setup.
+
+## Publication
+
+Implementation commit 259981408970095196ce9f44b0c8ff867503a972 and selector fix 5e08d9b are published in [PR #5](https://github.com/AGZ-TX/topclass/pull/5). Main remains unchanged. The [updated CI](https://github.com/AGZ-TX/topclass/actions/runs/36845310433) has passed the optional SDK job; the complete catalog job is still running at this checkpoint. The original catalog CI is green. A redundant cold local scan of the checked 5.2 GB database was stopped; this is not an additional verification result. No files were removed.
 
 ## Next work
 
