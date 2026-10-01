@@ -23,6 +23,7 @@ Do not skip the second job by writing supposed textbook-derived instructions fro
 - If the preferred course has no usable source, consider documented alternatives. Preserve why it was replaced, what matches, and what remains uncovered.
 - A no-textbook course may use instructor notes, papers, standards, articles, cases, or optional lectures.
 - The user sources the selected books/materials. Downloading 196 books is not the current objective.
+- Topclass is a course-to-reading map, not a shared book library. Store reading metadata and evidence. Users supply their own books for later processing.
 - Assignments are not required. Preserve existing assignment metadata for history, but do not make it a dependency of future processing.
 - Lectures are useful when available, not mandatory.
 - No mandatory GLiNER, Jev, embedding provider, vector database, graph database, or framework.

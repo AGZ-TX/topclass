@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reading_enrichment import build, verify
+from reading_enrichment import build, verify, read_evidence
 from materials_ledger import material_entry, read_source_rows
 from catalog_identity import resolve_institution
 
@@ -64,6 +64,39 @@ class ReadingEnrichmentTests(unittest.TestCase):
         self.assertEqual(build(self.root, self.folder, replace=True), first)
         self.assertEqual((self.folder / "reading-materials.json.xz").read_bytes(), before)
 
+    def test_all_direct_evidence_files_are_registered_in_sorted_order(self):
+        for suffix in ("e", "c", "d"):
+            payload = copy.deepcopy(self.evidence)
+            payload["evidence"][0]["evidence_id"] = "mit-" + suffix
+            (self.folder / ("evidence-" + suffix + ".json")).write_text(json.dumps(payload))
+        (self.folder / "isbn-evidence-a.json").write_text("not reading evidence")
+        records, quarantined, files, checked = read_evidence(self.folder)
+        self.assertEqual([entry["file"] for entry in files], ["evidence-a.json", "evidence-c.json", "evidence-d.json", "evidence-e.json"])
+        self.assertEqual(len(records), 4)
+        self.assertEqual(quarantined, [])
+        self.assertEqual(checked, "2026-10-01")
+        manifest = build(self.root, self.folder)
+        self.assertEqual(manifest["materials_rows"], 4)
+        payload = json.loads(lzma.decompress((self.folder / "reading-materials.json.xz").read_bytes()))
+        for row in payload["materials"]:
+            self.assertIs(row["reading_source_inspected"], True)
+            self.assertEqual(row["reading_source_scope"], "official-named-reading-evidence")
+            self.assertIs(row["reading_list_complete"], False)
+
+    def test_duplicate_ids_in_later_file_and_evidence_symlinks_rejected(self):
+        later = self.folder / "evidence-c.json"
+        later.write_text(json.dumps(self.evidence))
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            read_evidence(self.folder)
+        later.unlink()
+        later.symlink_to(self.folder / "evidence-a.json")
+        with self.assertRaisesRegex(ValueError, "regular|link"):
+            read_evidence(self.folder)
+        later.unlink()
+        later.mkdir()
+        with self.assertRaisesRegex(ValueError, "regular|link"):
+            read_evidence(self.folder)
+
     def test_invalid_target_or_source_fails_without_derived_output(self):
         mutations = [("source_url", "https://mit.edu.evil.example/course"), ("source_url", "http://ocw.mit.edu/course"),
                      ("source_year", "current"), ("evidence_excerpt", "word " * 26)]
@@ -108,6 +141,52 @@ class ReadingEnrichmentTests(unittest.TestCase):
                 build(self.root, self.folder)
             self.evidence = original
 
+    def test_recommendation_noun_is_supported_without_becoming_required(self):
+        record = self.evidence["evidence"][0]
+        record["evidence_excerpt"] = "The following books are recommendations, but not required:"
+        material = record["materials"][0]
+        material |= {"assignment_role": "recommended", "role_evidence": "recommendations"}
+        self.write_evidence()
+        build(self.root, self.folder)
+        saved = read_source_rows(self.root)["mit:1"][0]["materials"][0]
+        self.assertEqual(saved["assignment_role"], "recommended")
+        self.assertEqual(saved["role_evidence"], "recommendations")
+
+    def test_negated_role_keywords_cannot_support_assignment_roles(self):
+        original = copy.deepcopy(self.evidence)
+        cases = [("required", "required", "This book is not required."),
+                 ("required", "required", "No textbook is required."),
+                 ("required", "required", "No books are required."),
+                 ("required", "required", "This book is not at all required."),
+                 ("required", "required", "No required textbooks are used."),
+                 ("required", "required", "None of the following books are required."),
+                 ("optional", "optional", "This book is not optional."),
+                 ("recommended", "recommended", "This book is not recommended."),
+                 ("recommended", "recommendations", "There are no recommendations."),
+                 ("required", "not required", "This book is not required.")]
+        for role, wording, excerpt in cases:
+            self.evidence = copy.deepcopy(original)
+            self.evidence["evidence"][0]["evidence_excerpt"] = excerpt
+            self.evidence["evidence"][0]["materials"][0] |= {"assignment_role": role, "role_evidence": wording}
+            self.write_evidence()
+            with self.subTest(role=role, excerpt=excerpt), self.assertRaisesRegex(ValueError, "role"):
+                build(self.root, self.folder, replace=True)
+
+    def test_role_support_uses_positive_occurrence_not_an_unrelated_negated_sentence(self):
+        record = self.evidence["evidence"][0]
+        record["evidence_excerpt"] = "Earlier books are not required. This book is required."
+        record["materials"][0] |= {"assignment_role": "required", "role_evidence": "This book is required"}
+        self.write_evidence()
+        build(self.root, self.folder)
+        self.assertEqual(read_source_rows(self.root)["mit:1"][0]["materials"][0]["assignment_role"], "required")
+
+    def test_role_support_preserves_a_positive_contrasting_clause(self):
+        record = self.evidence["evidence"][0]
+        record["evidence_excerpt"] = "Earlier books are not required, but this book is required."
+        record["materials"][0] |= {"assignment_role": "required", "role_evidence": "this book is required"}
+        self.write_evidence()
+        build(self.root, self.folder)
+
     def test_code_mapping_requires_official_evidence_of_both_codes(self):
         record = self.evidence["evidence"][0]
         record["source_course_code"] = "6.0001"
@@ -128,6 +207,48 @@ class ReadingEnrichmentTests(unittest.TestCase):
         self.write_evidence()
         with self.assertRaises(ValueError):
             build(self.root, self.folder, replace=True)
+
+    def test_yale_term_suffix_requires_exact_catalog_identity_and_official_convention(self):
+        inventory = self.root / "mit-catalog"
+        raw = lzma.compress(json.dumps({"institution": "Yale", "courses": [
+            {"course_key": "yale:4370a", "code": "CPSC 4370a", "title": "Database Systems"}]}).encode())
+        (inventory / "courses.json.xz").write_bytes(raw)
+        (inventory / "manifest.json").write_text(json.dumps({"files": [{"file": "courses.json.xz", "records": 1,
+            "compressed_sha256": hashlib.sha256(raw).hexdigest()}]}))
+        record = self.evidence["evidence"][0]
+        match = {"inventory": "mit-catalog", "course_key": "yale:4370a", "code": "CPSC 4370a", "title": "Database Systems",
+                 "match_basis": "official-yale-term-suffix", "identity_rationale": "The catalog suffix marks a term, not a different course.",
+                 "identity_sources": [
+                     {"source_url": "https://catalog.yale.edu/ycps/courses/cpsc/", "evidence_excerpt": "CPSC 4370a, Database Systems"},
+                     {"source_url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/",
+                      "evidence_excerpt": "Fall-term courses are indicated by the letter “a,” spring-term courses by the letter “b”; summer courses"}]}
+        record |= {"institution": "Yale", "source_url": "https://zoo.cs.yale.edu/classes/cs437/fall/index.html",
+                   "source_course_code": "CPSC 4370", "source_course_title": "Database Systems",
+                   "source_course_identity_excerpt": "CPSC 4370/5370: Database Systems (Fall 2026)", "matches": [match]}
+        self.write_evidence()
+        build(self.root, self.folder)
+        material = read_source_rows(self.root)["yale:4370a"][0]["materials"][0]
+        self.assertEqual(material["course_match_basis"], "official-yale-term-suffix")
+        self.assertEqual(material["source_course_code"], "CPSC 4370")
+        original = copy.deepcopy(self.evidence)
+        for mutation in ("missing-convention", "wrong-convention-url", "missing-title", "renumbering", "no-explicit-basis"):
+            self.evidence = copy.deepcopy(original)
+            record = self.evidence["evidence"][0]
+            match = record["matches"][0]
+            if mutation == "missing-convention":
+                match["identity_sources"].pop()
+            elif mutation == "wrong-convention-url":
+                match["identity_sources"][1]["source_url"] = "https://yale.edu/unrelated"
+            elif mutation == "missing-title":
+                match["identity_sources"][0]["evidence_excerpt"] = "CPSC 4370a"
+            elif mutation == "renumbering":
+                record["source_course_code"] = "CPSC 437"
+                record["source_course_identity_excerpt"] = "CPSC 437 Database Systems"
+            else:
+                match["match_basis"] = "exact-code-and-title"
+            self.write_evidence()
+            with self.subTest(mutation=mutation), self.assertRaises(ValueError):
+                build(self.root, self.folder, replace=True)
 
     def test_failed_derived_install_rolls_back_and_preserves_raw(self):
         build(self.root, self.folder)

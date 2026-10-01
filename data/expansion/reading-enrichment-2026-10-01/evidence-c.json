@@ -1,0 +1,2029 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "evidence": [
+    {
+      "evidence_id": "c-berkeley-philos12a-2018",
+      "institution": "UC Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/courses/descriptions/66",
+      "source_title": "Introduction to Logic | UC Berkeley",
+      "source_course_code": "12A",
+      "source_course_title": "Introduction to Logic",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "12A Introduction to Logic",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1180271-2019-05-28:73011f2f",
+          "code": "PHILOS12A",
+          "title": "Introduction to Logic",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The department archive displays the course number without a subject prefix. The official catalog independently identifies subject PHILOS and this exact course number; this is subject qualification, not renumbering.",
+          "identity_sources": [
+            {
+              "source_url": "https://undergraduate.catalog.berkeley.edu/courses/1180271",
+              "evidence_excerpt": "PHILOS12A … Subject PHILOS Course Number 12A"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Language, Proof and Logic",
+          "authors": "J. Barwise, J. Etchemendy",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "J. Barwise, J. Etchemendy, “Language, Proof and Logic”, latest edition.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "The source says latest edition; no specific edition or ISBN is stated."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-philos100-2018",
+      "institution": "UC Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/courses/descriptions/66",
+      "source_title": "Philosophical Methods | UC Berkeley",
+      "source_course_code": "100",
+      "source_course_title": "Philosophical Methods",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "100 Philosophical Methods",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Text",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1180061-2017-08-16:13e1903e",
+          "code": "PHILOS100",
+          "title": "Philosophical Methods",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The department archive displays the course number without a subject prefix. The official catalog independently identifies subject PHILOS and this exact course number; this is subject qualification, not renumbering.",
+          "identity_sources": [
+            {
+              "source_url": "https://undergraduate.catalog.berkeley.edu/courses/1180061",
+              "evidence_excerpt": "PHILOS100 … Subject PHILOS Course Number 100"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Personal Identity",
+          "authors": "John Perry",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Personal Identity, edited by John Perry, University of California Press.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-philos110-2018",
+      "institution": "UC Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/courses/descriptions/66",
+      "source_title": "Aesthetics | UC Berkeley",
+      "source_course_code": "110",
+      "source_course_title": "Aesthetics",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "110 Aesthetics",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Many of the readings for this course will come from an anthology",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1180171-2016-08-17:5bf3f491",
+          "code": "PHILOS110",
+          "title": "Aesthetics",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The department archive displays the course number without a subject prefix. The official catalog independently identifies subject PHILOS and this exact course number; this is subject qualification, not renumbering.",
+          "identity_sources": [
+            {
+              "source_url": "https://undergraduate.catalog.berkeley.edu/courses/1180171",
+              "evidence_excerpt": "PHILOS110 … Subject PHILOS Course Number 110"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Aesthetics: A Comprehensive Anthology",
+          "authors": "Cahn et al.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Aesthetics: A Comprehensive Anthology, published by Blackwells and edited by Cahn et al.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-philos170-2018",
+      "institution": "UC Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/courses/descriptions/66",
+      "source_title": "Descartes | UC Berkeley",
+      "source_course_code": "170",
+      "source_course_title": "Descartes",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "170 Descartes",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Required texts",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1180701-2017-05-22:1d286c4e",
+          "code": "PHILOS170",
+          "title": "Descartes",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The department archive displays the course number without a subject prefix. The official catalog independently identifies subject PHILOS and this exact course number; this is subject qualification, not renumbering.",
+          "identity_sources": [
+            {
+              "source_url": "https://undergraduate.catalog.berkeley.edu/courses/1180701",
+              "evidence_excerpt": "PHILOS170 … Subject PHILOS Course Number 170"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Philosophical Writings of Descartes",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "The Philosophical Writings of Descartes, Vols. 1-2. Translated by Cottingham. Stoothoff, and Murdoch. Published by Cambridge University Press.",
+          "role_evidence": "Required texts"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-philos189-2018",
+      "institution": "UC Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/courses/descriptions/66",
+      "source_title": "Special Topics in Recent European Philosophy | UC Berkeley",
+      "source_course_code": "189",
+      "source_course_title": "Special Topics in Recent European Philosophy",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "189 Special Topics in Recent European Philosophy",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "have been ordered for the course",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1180891-2016-08-17:ee1fc505",
+          "code": "PHILOS189",
+          "title": "Special Topics in Recent European Philosophy",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The department archive displays the course number without a subject prefix. The official catalog independently identifies subject PHILOS and this exact course number; this is subject qualification, not renumbering.",
+          "identity_sources": [
+            {
+              "source_url": "https://undergraduate.catalog.berkeley.edu/courses/1180891",
+              "evidence_excerpt": "PHILOS189 … Subject PHILOS Course Number 189"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Poetry, Language, Thought",
+          "authors": "Martin Heidegger",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Poetry, Language, Thought and Elucidations of Hölderlin’s Poetry by Martin Heidegger",
+          "role_evidence": ""
+        },
+        {
+          "title": "Elucidations of Hölderlin’s Poetry",
+          "authors": "Martin Heidegger",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Poetry, Language, Thought and Elucidations of Hölderlin’s Poetry by Martin Heidegger",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-philos25a-2013",
+      "institution": "UC Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/courses/detail/695",
+      "source_title": "Ancient Philosophy | UC Berkeley",
+      "source_course_code": "25A",
+      "source_course_title": "Ancient Philosophy",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "25A Ancient Philosophy",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Required texts",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1181221-2016-08-17:ce48c6ba",
+          "code": "PHILOS25A",
+          "title": "Ancient Philosophy",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The department archive displays the course number without a subject prefix. The official catalog independently identifies subject PHILOS and this exact course number; this is subject qualification, not renumbering.",
+          "identity_sources": [
+            {
+              "source_url": "https://undergraduate.catalog.berkeley.edu/courses/1181221",
+              "evidence_excerpt": "PHILOS25A … Subject PHILOS Course Number 25A"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Five Dialogues",
+          "authors": "Plato",
+          "edition": "2nd edn.",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Plato: Five Dialogues, 2nd edn., tr. Grube",
+          "role_evidence": "Required texts"
+        },
+        {
+          "title": "The Republic",
+          "authors": "Plato",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Plato: The Republic, ed. Ferrari, tr. Griffith",
+          "role_evidence": "Required texts"
+        },
+        {
+          "title": "Introductory Readings",
+          "authors": "Aristotle",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Aristotle: Introductory Readings, tr. Irwin and Fine",
+          "role_evidence": "Required texts"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-philos25b-2009",
+      "institution": "UC Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/people/page/94",
+      "source_title": "Modern Philosophy | UC Berkeley",
+      "source_course_code": "25B",
+      "source_course_title": "Modern Philosophy",
+      "source_year": "2009",
+      "source_course_identity_excerpt": "Philosophy 25B: Modern Philosophy",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Required texts",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1181231-2016-08-17:e1dfbfca",
+          "code": "PHILOS25B",
+          "title": "Modern Philosophy",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The department archive displays the course number without a subject prefix. The official catalog independently identifies subject PHILOS and this exact course number; this is subject qualification, not renumbering.",
+          "identity_sources": [
+            {
+              "source_url": "https://undergraduate.catalog.berkeley.edu/courses/1181231",
+              "evidence_excerpt": "PHILOS25B … Subject PHILOS Course Number 25B"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Meditations, Objections, and Replies",
+          "authors": "René Descartes",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "René Descartes, Meditations, Objections, and Replies (trans. Cress and Ariew, Hackett)",
+          "role_evidence": "Required texts"
+        },
+        {
+          "title": "An Essay Concerning Human Understanding",
+          "authors": "John Locke",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "John Locke, An Essay Concerning Human Understanding (ed. Phemister, Oxford World’s Classics)",
+          "role_evidence": "Required texts"
+        },
+        {
+          "title": "Man a Machine and Man a Plant",
+          "authors": "Julien Offray de La Mettrie",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Julien Offray de La Mettrie, Man a Machine and Man a Plant (trans. Watson and Rybalka, Hackett)",
+          "role_evidence": "Required texts"
+        },
+        {
+          "title": "A Treatise Concerning the Principles of Human Knowledge and Three Dialogues",
+          "authors": "George Berkeley",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "George Berkeley, A Treatise Concerning the Principles of Human Knowledge and Three Dialogues (ed. Woolhouse, Penguin Classics)",
+          "role_evidence": "Required texts"
+        },
+        {
+          "title": "A Treatise of Human Nature",
+          "authors": "David Hume",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "David Hume, A Treatise of Human Nature (ed. Selby-Bigge, Oxford University Press)",
+          "role_evidence": "Required texts"
+        },
+        {
+          "title": "Inquiry and Essays",
+          "authors": "Thomas Reid",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Thomas Reid, Inquiry and Essays (ed. Beanblossom and Lehrer, Hackett)",
+          "role_evidence": "Required texts"
+        },
+        {
+          "title": "Prolegomena to Any Future Metaphysics",
+          "authors": "Immanuel Kant",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Immanuel Kant, Prolegomena to Any Future Metaphysics (trans. Ellington, Hackett)",
+          "role_evidence": "Required texts"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-philos178-2016",
+      "institution": "UC Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/courses/descriptions/54",
+      "source_title": "Kant | UC Berkeley",
+      "source_course_code": "178",
+      "source_course_title": "Kant",
+      "source_year": "2016",
+      "source_course_identity_excerpt": "178 Kant",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Required: … Recommended:",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1180771-2016-08-17:75cc2adf",
+          "code": "PHILOS178",
+          "title": "Kant",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The department archive displays the course number without a subject prefix. The official catalog independently identifies subject PHILOS and this exact course number; this is subject qualification, not renumbering.",
+          "identity_sources": [
+            {
+              "source_url": "https://undergraduate.catalog.berkeley.edu/courses/1180771",
+              "evidence_excerpt": "PHILOS178 … Subject PHILOS Course Number 178"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Critique of Pure Reason",
+          "authors": "Kant",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Kant, Critique of Pure Reason, translated by Norman Kemp Smith",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Prolegomena",
+          "authors": "Kant",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Kant, Prolegomena, translated by Gary Hatfield",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Kant’s Transcendental Idealism",
+          "authors": "Henry Allison",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Henry Allison, Kant’s Transcendental Idealism, 2nd edition (Yale Univ. Press, 2004)",
+          "role_evidence": "Recommended"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-philos190-2016",
+      "institution": "UC Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/courses/descriptions/54",
+      "source_title": "Proseminar: Later Heidegger | UC Berkeley",
+      "source_course_code": "190",
+      "source_course_title": "Proseminar: Later Heidegger",
+      "source_year": "2016",
+      "source_course_identity_excerpt": "190 Proseminar: Later Heidegger",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Required texts",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1180901-2013-01-15:1c86ccae",
+          "code": "PHILOS190",
+          "title": "Proseminar",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The department archive displays the course number without a subject prefix. The official catalog independently identifies subject PHILOS and this exact course number; this is subject qualification, not renumbering.",
+          "identity_sources": [
+            {
+              "source_url": "https://undergraduate.catalog.berkeley.edu/courses/1180901",
+              "evidence_excerpt": "PHILOS190 … Subject PHILOS Course Number 190"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Poetry, Language, Thought",
+          "authors": "Martin Heidegger",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Martin Heidegger. Poetry, Language, Thought (transl. Hofstadter)",
+          "role_evidence": "Required texts"
+        },
+        {
+          "title": "The Question Concerning Technology and other Essays",
+          "authors": "Martin Heidegger",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Martin Heidegger. The Question Concerning Technology and other Essays (transl. William Lovitt)",
+          "role_evidence": "Required texts"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-philos160-2013",
+      "institution": "UC Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/courses/descriptions/44",
+      "source_title": "Plato | UC Berkeley",
+      "source_course_code": "160",
+      "source_course_title": "Plato",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "160 Plato",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Required text",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1180661-2016-08-17:1d5f42c8",
+          "code": "PHILOS160",
+          "title": "Plato",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The department archive displays the course number without a subject prefix. The official catalog independently identifies subject PHILOS and this exact course number; this is subject qualification, not renumbering.",
+          "identity_sources": [
+            {
+              "source_url": "https://undergraduate.catalog.berkeley.edu/courses/1180661",
+              "evidence_excerpt": "PHILOS160 … Subject PHILOS Course Number 160"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Complete Works",
+          "authors": "Plato",
+          "edition": null,
+          "isbn": "0–87220–349–2",
+          "assignment_role": "required",
+          "citation": "Plato. Complete Works. Ed. J. M. Cooper Indianapolis 1997. Hackett Publishing Company. ISBN 0–87220–349–2.",
+          "role_evidence": "Required text"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-math185-2018",
+      "institution": "UC Berkeley",
+      "source_url": "https://math.berkeley.edu/~teleman/classes/185s18/",
+      "source_title": "Complex Analysis | UC Berkeley",
+      "source_course_code": "Math 185",
+      "source_course_title": "Complex Analysis",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "Math 185-7 Home, Spring 18; Mathematics 185: Complex Analysis, Spring 2018",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Required Texts Recommended Reading",
+      "evidence_location": "HTML title and H1 identity; Required Texts and Recommended Reading",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1145551-2024-01-09:0e561bf3",
+          "code": "MATH185",
+          "title": "Introduction to Complex Analysis",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Notes on complex function theory",
+          "authors": "Sarason",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Sarason, Notes on complex function theory",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Complex Variables",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Schaum Outlines, Complex Variables",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Visual Complex Analysis",
+          "authors": "Needham",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Needham, Visual Complex Analysis",
+          "role_evidence": "Recommended Reading"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-history7b-2019",
+      "institution": "UC Berkeley",
+      "source_url": "https://tbp.studentorg.berkeley.edu/syllabi/1050/download/",
+      "source_title": "U.S. HISTORY: CIVIL WAR TO THE PRESENT | UC Berkeley",
+      "source_course_code": "HISTORY7B",
+      "source_course_title": "U.S. HISTORY: CIVIL WAR TO THE PRESENT",
+      "source_year": "2019",
+      "source_course_identity_excerpt": "HISTORY 7B U.S. HISTORY: CIVIL WAR TO THE PRESENT",
+      "source_kind": "university-hosted-instructor-syllabus-student-archive",
+      "evidence_excerpt": "Required Books",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1101081-2023-01-10:29963dbf",
+          "code": "HISTORY7B",
+          "title": "Introduction to the History of the United States: The United States from Civil War to Present",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Becoming America, Volume 2",
+          "authors": "D. Henkin and R. McLennan",
+          "edition": null,
+          "isbn": "9781260878783",
+          "assignment_role": "required",
+          "citation": "D. Henkin and R. McLennan, Becoming America, Volume 2 (McGraw-Hill), available for rental in electronic version (ISBN: 9781260233605) or in paperback (ISBN 9781260878783).",
+          "role_evidence": "Required Books"
+        },
+        {
+          "title": "The Last Indian War: The Nez Perce Story",
+          "authors": "Elliott West",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Elliott West, The Last Indian War: The Nez Perce Story",
+          "role_evidence": "Required Books"
+        },
+        {
+          "title": "The Strange Career of Jim Crow",
+          "authors": "C. Vann Woodward",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "C. Vann Woodward, The Strange Career of Jim Crow",
+          "role_evidence": "Required Books"
+        },
+        {
+          "title": "Arc of Justice: A Saga of Race, Civil Rights, and Murder in the Jazz Age",
+          "authors": "Kevin Boyle",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Kevin Boyle, Arc of Justice: A Saga of Race, Civil Rights, and Murder in the Jazz Age",
+          "role_evidence": "Required Books"
+        },
+        {
+          "title": "Dustbowl: The Southern Plains in the 1930s",
+          "authors": "Donald Worster",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Donald Worster, Dustbowl: The Southern Plains in the 1930s",
+          "role_evidence": "Required Books"
+        },
+        {
+          "title": "Coming Out Under Fire",
+          "authors": "Allan Berubé",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Allan Berubé, Coming Out Under Fire",
+          "role_evidence": "Required Books"
+        },
+        {
+          "title": "Coming of Age in Mississippi; The Classic Autobiography of Growing Up Poor and Black in the Rural South",
+          "authors": "Anne Moody",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Anne Moody, Coming of Age in Mississippi; The Classic Autobiography of Growing Up Poor and Black in the Rural South",
+          "role_evidence": "Required Books"
+        },
+        {
+          "title": "Stayin’ Alive: The 1970s and the Last Days of the Working Class",
+          "authors": "Jefferson Cowie",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Jefferson Cowie, Stayin’ Alive: The 1970s and the Last Days of the Working Class",
+          "role_evidence": "Required Books"
+        },
+        {
+          "title": "Strangers in Their Own Land: Anger and Mourning on the American Right",
+          "authors": "Arlie Russell Hochschild",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Arlie Russell Hochschild, Strangers in Their Own Land: Anger and Mourning on the American Right",
+          "role_evidence": "Required Books"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Instructor-authored historical syllabus is hosted by the university student-organization archive, not the registrar. Becoming America ISBN selected for the explicitly identified paperback; electronic format differs."
+      ]
+    },
+    {
+      "evidence_id": "c-berkeley-physics137a-2020",
+      "institution": "UC Berkeley",
+      "source_url": "https://tbp.studentorg.berkeley.edu/syllabi/1506/download/",
+      "source_title": "Quantum Mechanics I | UC Berkeley",
+      "source_course_code": "PHYSICS137A",
+      "source_course_title": "Quantum Mechanics I",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "Physics 137A: Quantum Mechanics I, Fall 2020",
+      "source_kind": "university-hosted-instructor-syllabus-student-archive",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1183731-2025-08-20:73cd6f6c",
+          "code": "PHYSICS137A",
+          "title": "Quantum Mechanics",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Quantum Mechanics",
+          "authors": "Griffiths",
+          "edition": "3nd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Introduction to Quantum Mechanics (3nd Edition), Griffiths",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Source edition typo '3nd' is preserved. Purchase encouragement does not establish a required role. Student-organization archive hosts instructor-authored syllabus."
+      ]
+    },
+    {
+      "evidence_id": "c-stanford-cs161-2014",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/archive/cs/cs161/cs161.1152/",
+      "source_title": "Design and Analysis of Algorithms | Stanford University",
+      "source_course_code": "CS161",
+      "source_course_title": "Design and Analysis of Algorithms",
+      "source_year": "2014",
+      "source_course_identity_excerpt": "CS 161 Design and Analysis of Algorithms",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Required Textbooks Optional Readings (highly recommended)",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1056871-2024-08-01:294fc02b",
+          "code": "CS161",
+          "title": "Design and Analysis of Algorithms",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Algorithms",
+          "authors": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein",
+          "edition": "Third Edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Introduction to Algorithms, Third Edition by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein. MIT Press.",
+          "role_evidence": "Required Textbooks"
+        },
+        {
+          "title": "Algorithm Design",
+          "authors": "Jon Kleinberg and Eva Tardos",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Algorithm Design by Jon Kleinberg and Eva Tardos",
+          "role_evidence": "Optional Readings"
+        },
+        {
+          "title": "Data Structures and Algorithms",
+          "authors": "Alfred V. Aho, John E. Hopcroft, Jeffrey D. Ullman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Data Structures and Algorithms by Alfred V. Aho, John E. Hopcroft, Jeffrey D. Ullman",
+          "role_evidence": "Optional Readings"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-stanford-cs221-2017",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/archive/cs/cs221/cs221.1192/2018/",
+      "source_title": "Artificial Intelligence: Principles and Techniques | Stanford University",
+      "source_course_code": "CS221",
+      "source_course_title": "Artificial Intelligence: Principles and Techniques",
+      "source_year": "2017",
+      "source_course_identity_excerpt": "CS221: Artificial Intelligence: Principles and Techniques",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "There is no required textbook for this class",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1057301-2021-08-01:2a68e57a",
+          "code": "CS221",
+          "title": "Artificial Intelligence: Principles and Techniques",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Artificial Intelligence: A Modern Approach",
+          "authors": "Russell and Norvig",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Russell and Norvig. Artificial Intelligence: A Modern Approach.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Probabilistic Graphical Models",
+          "authors": "Koller and Friedman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Koller and Friedman. Probabilistic Graphical Models.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Reinforcement Learning: An Introduction",
+          "citation": "Sutton and Barto. Reinforcement Learning: An Introduction.",
+          "authors": "Sutton and Barto",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": ""
+        },
+        {
+          "title": "The elements of statistical learning",
+          "citation": "Hastie, Tibshirani, and Friedman. The elements of statistical learning.",
+          "authors": "Hastie, Tibshirani, and Friedman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": ""
+        },
+        {
+          "title": "Foundations of constraint satisfaction",
+          "citation": "Tsang. Foundations of constraint satisfaction.",
+          "authors": "Tsang",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Books are supplementary references; the source states no required textbook."
+      ]
+    },
+    {
+      "evidence_id": "c-stanford-cs229-2014",
+      "institution": "Stanford University",
+      "source_url": "https://cs229.stanford.edu/info.html-bold",
+      "source_title": "Machine Learning | Stanford University",
+      "source_course_code": "CS229",
+      "source_course_title": "Machine Learning",
+      "source_year": "2014",
+      "source_course_identity_excerpt": "CS 229 Machine Learning",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "The following books are recommended as optional reading:",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1057501-2026-08-01:ba20f45e",
+          "code": "CS229",
+          "title": "Machine Learning",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Pattern Classification",
+          "authors": "Richard Duda, Peter Hart and David Stork",
+          "edition": "2nd ed.",
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Richard Duda, Peter Hart and David Stork, Pattern Classification, 2nd ed. John Wiley & Sons, 2001.",
+          "role_evidence": "optional reading"
+        },
+        {
+          "title": "Machine Learning",
+          "authors": "Tom Mitchell",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Tom Mitchell, Machine Learning. McGraw-Hill, 1997.",
+          "role_evidence": "optional reading"
+        },
+        {
+          "title": "Reinforcement Learning: An introduction",
+          "authors": "Richard Sutton and Andrew Barto",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Richard Sutton and Andrew Barto, Reinforcement Learning: An introduction. MIT Press, 1998",
+          "role_evidence": "optional reading"
+        },
+        {
+          "title": "The Elements of Statistical Learning",
+          "authors": "Trevor Hastie, Robert Tibshirani and Jerome Friedman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Trevor Hastie, Robert Tibshirani and Jerome Friedman, The Elements of Statistical Learning. Springer, 2009",
+          "role_evidence": "optional reading"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Source year is identified by the page's Fall2014 course forum link."
+      ]
+    },
+    {
+      "evidence_id": "c-stanford-cs234-2026",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/cs234/",
+      "source_title": "Reinforcement Learning | Stanford University",
+      "source_course_code": "CS234",
+      "source_course_title": "Reinforcement Learning",
+      "source_year": "2026",
+      "source_course_identity_excerpt": "CS234: Reinforcement Learning Winter 2026",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "There is no official textbook for the class",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2190451-2018-10-27:50adc0c9",
+          "code": "CS234",
+          "title": "Reinforcement Learning",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Reinforcement Learning: An Introduction",
+          "authors": "Sutton and Barto",
+          "edition": "2nd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Reinforcement Learning: An Introduction, Sutton and Barto, 2nd Edition.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Reinforcement Learning: State-of-the-Art",
+          "authors": "Marco Wiering and Martijn van Otterlo",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Reinforcement Learning: State-of-the-Art, Marco Wiering and Martijn van Otterlo, Eds.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Artificial Intelligence: A Modern Approach",
+          "authors": "Stuart J. Russell and Peter Norvig",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Artificial Intelligence: A Modern Approach, Stuart J. Russell and Peter Norvig.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Deep Learning",
+          "authors": "Ian Goodfellow, Yoshua Bengio, and Aaron Courville",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Deep Learning, Ian Goodfellow, Yoshua Bengio, and Aaron Courville.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Listed additional references are not a complete reading list or required textbooks."
+      ]
+    },
+    {
+      "evidence_id": "c-stanford-math52-2025",
+      "institution": "Stanford University",
+      "source_url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=Sp25-MATH-52-01",
+      "source_title": "Integral Calculus of Several Variables | Stanford University",
+      "source_course_code": "MATH52",
+      "source_course_title": "Integral Calculus of Several Variables",
+      "source_year": "2025",
+      "source_course_identity_excerpt": "MATH 52, CALCULUS SPRING 2025 … Course Title: Integral Calculus of Several Variables",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Page1 header, Course Title field and Textbook field",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1172591-2025-08-01:43bd8abe",
+          "code": "MATH52",
+          "title": "Integral Calculus of Several Variables",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Calculus: Volume 3",
+          "authors": "Edwin Herman and Gilbert Strang",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Calculus: Volume 3 by Edwin Herman and Gilbert Strang",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-stanford-stats200-2016",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/stats200/",
+      "source_title": "Introduction to Statistical Inference | Stanford University",
+      "source_course_code": "200",
+      "source_course_title": "Introduction to Statistical Inference",
+      "source_year": "2016",
+      "source_course_identity_excerpt": "Statistics 200: Introduction to Statistical Inference Autumn 2016",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Textbook For reference",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1254161-2026-08-01:f50bcdb4",
+          "code": "STATS200",
+          "title": "Introduction to Theoretical Statistics",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The Statistics department course page spells out the subject and identifies number 200. Stanford's official course catalog identifies STATS 200. The historical title is Introduction to Statistical Inference; contemporary title and adoption are not assumed.",
+          "identity_sources": [
+            {
+              "source_url": "https://explorecourses.stanford.edu/m_search?filter-catalognumber-STATS=on&filter-coursestatus-Active=on&filter-term-Winter=on&page=0&q=STATS",
+              "evidence_excerpt": "STATS 200: Introduction to Theoretical Statistics"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Mathematical Statistics and Data Analysis",
+          "authors": "John A. Rice",
+          "edition": "3rd edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "John A. Rice, Mathematical Statistics and Data Analysis, 3rd edition.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Probability and Statistics",
+          "authors": "Morris H. DeGroot and Mark J. Schervish",
+          "edition": "4th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Morris H. DeGroot and Mark J. Schervish, Probability and Statistics, 4th edition.",
+          "role_evidence": ""
+        },
+        {
+          "title": "All of Statistics: A concise course in statistical inference",
+          "authors": "Larry Wasserman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Larry Wasserman, All of Statistics: A concise course in statistical inference.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-stanford-stats202-2018",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/archive/stats/stats202/stats202.1192/",
+      "source_title": "Data Mining and Analysis | Stanford University",
+      "source_course_code": "STATS202",
+      "source_course_title": "Data Mining and Analysis",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "Stats 202: Data Mining and Analysis Fall 2018",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "The only textbook required is We may occasionally assign (optional) supplementary readings from the optional text",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1254201-2026-08-01:2d9c3a8b",
+          "code": "STATS202",
+          "title": "Statistical Learning and Data Science",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "An Introduction to Statistical Learning with Applications in R",
+          "authors": "Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani",
+          "edition": "1st ed.",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "An Introduction to Statistical Learning with Applications in R by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani (Springer, 1st ed., 2013).",
+          "role_evidence": "required"
+        },
+        {
+          "title": "The Elements of Statistical Learning",
+          "authors": "Hastie, Tibshirani, and Friedman",
+          "edition": "2nd ed.",
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "The Elements of Statistical Learning by Hastie, Tibshirani, and Friedman (Springer, 2nd ed.).",
+          "role_evidence": "optional"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-carnegie-mellon-80-310-2018",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.andrew.cmu.edu/course/80-310-610/",
+      "source_title": "Formal Logic | Carnegie Mellon University",
+      "source_course_code": "80-310",
+      "source_course_title": "Formal Logic",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "Formal Logic 80-310/610 Fall 2018",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:80-310:504b600e63dd",
+          "code": "80-310",
+          "title": "Formal Logic",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Logic and Structure",
+          "authors": "Dirk van Dalen",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Logic and Structure, Dirk van Dalen, Springer 2013.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-carnegie-mellon-73-102-2022",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.andrew.cmu.edu/user/gasper/73102_Syllabus_F22_UPDATED.pdf",
+      "source_title": "Principles of Microeconomics | Carnegie Mellon University",
+      "source_course_code": "73-102",
+      "source_course_title": "Principles of Microeconomics",
+      "source_year": "2022",
+      "source_course_identity_excerpt": "73-102 Principles of Microeconomics Fall 2022",
+      "source_kind": "official-instructor-syllabus",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:73-102:aec7892bf2b1",
+          "code": "73-102",
+          "title": "Principles of Microeconomics",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Microeconomics",
+          "authors": "Acemoglu, Laibson, and List",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Microeconomics, 2nd edition, by Acemoglu, Laibson, and List (Pearson Education).",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-carnegie-mellon-73-103-2024",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.andrew.cmu.edu/user/azj/files/syllabus_73103.pdf",
+      "source_title": "Principles of Macroeconomics | Carnegie Mellon University",
+      "source_course_code": "73-103",
+      "source_course_title": "Principles of Macroeconomics",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "73-103 - SPRING 2024 73103: Principles of Macroeconomics",
+      "source_kind": "official-instructor-syllabus",
+      "evidence_excerpt": "Textbook: As an optional resource, we recommend",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:73-103:ad71a8d80452",
+          "code": "73-103",
+          "title": "Principles of Macroeconomics",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Macroeconomics",
+          "authors": "Acemoğlu, Laibson, and List",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Macroeconomics, 2nd edition, by Acemoğlu, Laibson, and List (Pearson Education).",
+          "role_evidence": "optional resource"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-carnegie-mellon-73-421-2022",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.andrew.cmu.edu/user/ales/syllabus-73421.pdf",
+      "source_title": "Emerging Markets | Carnegie Mellon University",
+      "source_course_code": "73-421",
+      "source_course_title": "Emerging Markets",
+      "source_year": "2022",
+      "source_course_identity_excerpt": "73-421 Emerging Markets Fall 2022",
+      "source_kind": "official-instructor-syllabus",
+      "evidence_excerpt": "We will not use any required book for this class.",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:73-421:c559319153fb",
+          "code": "73-421",
+          "title": "Emerging Markets",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Great Depressions of the Twentieth Century",
+          "authors": "Tim Kehoe and Ed Prescott",
+          "edition": null,
+          "isbn": "978-0978936006",
+          "assignment_role": "not-stated",
+          "citation": "Great Depressions of the Twentieth Century, Tim Kehoe and Ed Prescott, ISBN: 978-0978936006",
+          "role_evidence": ""
+        },
+        {
+          "title": "A Monetary and Fiscal History of Latin America 1960-2017",
+          "authors": "Tim Kehoe and Juan Pablo Nicolini",
+          "edition": null,
+          "isbn": "978-1-4529-6612-0",
+          "assignment_role": "not-stated",
+          "citation": "A Monetary and Fiscal History of Latin America 1960-2017, Tim Kehoe and Juan Pablo Nicolini, ISBN: 978-1-4529-6612-0",
+          "role_evidence": ""
+        },
+        {
+          "title": "Macroeconomics of Emerging Markets",
+          "authors": "Peter Montiel",
+          "edition": "2nd edition",
+          "isbn": "978-0521733045",
+          "assignment_role": "not-stated",
+          "citation": "Macroeconomics of Emerging Markets - 2nd edition, Peter Montiel, ISBN: 978-0521733045",
+          "role_evidence": ""
+        },
+        {
+          "title": "Unveiling the North Korean Economy",
+          "authors": "Byung-Yeon Kim",
+          "edition": null,
+          "isbn": "978-1107183797",
+          "assignment_role": "not-stated",
+          "citation": "Unveiling the North Korean Economy, Byung-Yeon Kim, ISBNL 978-1107183797",
+          "role_evidence": ""
+        },
+        {
+          "title": "Barriers to Riches",
+          "authors": "Stephen Parente and Ed Prescott",
+          "edition": null,
+          "isbn": "978-0262661300",
+          "assignment_role": "not-stated",
+          "citation": "Barriers to Riches, Stephen Parente and Ed Prescott, ISBN: 978-0262661300",
+          "role_evidence": ""
+        },
+        {
+          "title": "The Other Path: The Invisible Revolution in the Third World",
+          "authors": "Hernando De Soto",
+          "edition": null,
+          "isbn": "978-0060160203",
+          "assignment_role": "not-stated",
+          "citation": "The Other Path: The Invisible Revolution in the Third World, Hernando De Soto, ISBN: 978-0060160203",
+          "role_evidence": ""
+        },
+        {
+          "title": "Multinational Firms in the World Economy",
+          "authors": "Giorgio Navaretti and Anthony Venables",
+          "edition": null,
+          "isbn": "978-0691128030",
+          "assignment_role": "not-stated",
+          "citation": "Multinational Firms in the World Economy, Giorgio Navaretti and Anthony Venables, ISBN: 978-0691128030",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Bibliographic references are not labeled required; the source explicitly says there is no required book. Course-listed ISBNs are not independently publisher-verified."
+      ]
+    },
+    {
+      "evidence_id": "c-carnegie-mellon-36-225-2012",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://stat.cmu.edu/~jinglei/syllabus_f12.pdf",
+      "source_title": "Introduction to Probability Theory | Carnegie Mellon University",
+      "source_course_code": "36-225",
+      "source_course_title": "Introduction to Probability Theory",
+      "source_year": "2012",
+      "source_course_identity_excerpt": "36-225 Introduction to Probability Theory Fall 2012",
+      "source_kind": "official-instructor-syllabus",
+      "evidence_excerpt": "Required Text",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:36-225:c1fbe4798c6c",
+          "code": "36-225",
+          "title": "Introduction to Probability Theory",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Mathematical Statistics with Applications",
+          "authors": "Wackerly, Mendenhall, & Scheaffer",
+          "edition": "7th Edition",
+          "isbn": "978-0-495-11081-1",
+          "assignment_role": "required",
+          "citation": "Mathematical Statistics with Applications (7th Edition) Wackerly, Mendenhall, & Scheaffer (ISBN 978-0-495-11081-1)",
+          "role_evidence": "Required Text"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-carnegie-mellon-36-226-2015",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.stat.cmu.edu/~rnugent/PUBLIC/teaching/226syllabus.pdf",
+      "source_title": "Introduction to Statistical Inference | Carnegie Mellon University",
+      "source_course_code": "36-226",
+      "source_course_title": "Introduction to Statistical Inference",
+      "source_year": "2015",
+      "source_course_identity_excerpt": "36-226 Introduction to Statistical Inference Spring 2015",
+      "source_kind": "official-instructor-syllabus",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:36-226:958ec2cbb7f7",
+          "code": "36-226",
+          "title": "Introduction to Statistical Inference",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Mathematical Statistics with Applications",
+          "authors": "Wackerly, Mendenhall, Scheaffer",
+          "edition": "7th Ed.",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Mathematical Statistics with Applications, 7th Ed. Wackerly, Mendenhall, Scheaffer",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-carnegie-mellon-36-303-undated",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.stat.cmu.edu/~rnugent/PUBLIC/teaching/303syllabus.pdf",
+      "source_title": "Sampling, Survey and Society | Carnegie Mellon University",
+      "source_course_code": "36-303",
+      "source_course_title": "Sampling, Survey and Society",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "36-303 Sampling, Survey and Society",
+      "source_kind": "official-instructor-syllabus",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:36-303:7b1326763815",
+          "code": "36-303",
+          "title": "Sampling, Survey and Society",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Sampling: Design and Analysis",
+          "authors": "Lohr, Sharon L.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Sampling: Design and Analysis. Lohr, Sharon L. Duxbury Press, 1999.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-carnegie-mellon-21-127-2015",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.andrew.cmu.edu/course/21-127/",
+      "source_title": "Concepts of Mathematics | Carnegie Mellon University",
+      "source_course_code": "21-127",
+      "source_course_title": "Concepts of Mathematics",
+      "source_year": "2015",
+      "source_course_identity_excerpt": "General Information - Course Information - 21-127 - Fall 2015 … Concepts of Mathematics",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "HTML title identifies 21-127 and Fall2015; navigation identifies Concepts of Mathematics; Textbook section",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:21-127:fffcf64c2183",
+          "code": "21-127",
+          "title": "Concepts of Mathematics",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Everything You Always Wanted To Know About Mathematics",
+          "authors": "Brendan W. Sullivan",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Everything You Always Wanted To Know About Mathematics by Brendan W. Sullivan",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-carnegie-mellon-21-260-undated",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.math.cmu.edu/~handron/21_260/info.html",
+      "source_title": "Differential Equations | Carnegie Mellon University",
+      "source_course_code": "21-260",
+      "source_course_title": "Differential Equations",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "21-260 Differential Equations",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:21-260:87a1ff3fda32",
+          "code": "21-260",
+          "title": "Differential Equations",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Differential Equations with Boundary Value Problems",
+          "authors": "Dennis Zill and Warren S. Wright",
+          "edition": "eighth edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Differential Equations with Boundary Value Problems, eighth edition, by Dennis Zill and Warren S. Wright.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-carnegie-mellon-24-322-2015",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.cmu.edu/me/malen/Lab_Website/Education_%26_Outreach_files/Syllabus%20F2015.pdf",
+      "source_title": "Heat Transfer | Carnegie Mellon University",
+      "source_course_code": "24-322",
+      "source_course_title": "Heat Transfer",
+      "source_year": "2015",
+      "source_course_identity_excerpt": "24-322 Heat Transfer Fall 2015",
+      "source_kind": "official-instructor-syllabus",
+      "evidence_excerpt": "Required Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:24-322:e76c7affd030",
+          "code": "24-322",
+          "title": "Heat Transfer",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Fundamentals of Heat and Mass Transfer",
+          "authors": "T. L. Bergman, A. S. Lavine, F. P. Incropera, and D. P. Dewitt",
+          "edition": "Seventh Edition",
+          "isbn": "978-0470501979",
+          "assignment_role": "required",
+          "citation": "Fundamentals of Heat and Mass Transfer, Seventh Edition by T. L. Bergman, A. S. Lavine, F. P. Incropera, and D. P. Dewitt (Wiley, 2011), ISBN: 978-0470501979",
+          "role_evidence": "Required Textbook"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-columbia-mathun1101-undated",
+      "institution": "Columbia University",
+      "source_url": "https://www.math.columbia.edu/programs-math/undergraduate-program/calculus-classes/calculus-i/",
+      "source_title": "Calculus I | Columbia University",
+      "source_course_code": "MATHUN1101",
+      "source_course_title": "Calculus I",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "MATH UN1101 Calculus I",
+      "source_kind": "official-department-course-textbook-page",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:MATH UN1101:fe0e10c42c41",
+          "code": "MATH UN1101",
+          "title": "CALCULUS I",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Calculus: Early Transcendentals",
+          "authors": "James Stewart",
+          "edition": "9th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "James Stewart, Calculus: Early Transcendentals, 9th edition.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Undated department textbook page is not a complete instructor reading list and does not establish a current course version."
+      ]
+    },
+    {
+      "evidence_id": "c-columbia-mathun1102-undated",
+      "institution": "Columbia University",
+      "source_url": "https://www.math.columbia.edu/programs-math/undergraduate-program/calculus-classes/calculus-ii/",
+      "source_title": "Calculus II | Columbia University",
+      "source_course_code": "MATHUN1102",
+      "source_course_title": "Calculus II",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "MATH UN1102 Calculus II",
+      "source_kind": "official-department-course-textbook-page",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:MATH UN1102:35ebf05cd9f8",
+          "code": "MATH UN1102",
+          "title": "CALCULUS II",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Calculus: Early Transcendentals",
+          "authors": "James Stewart",
+          "edition": "9th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "James Stewart, Calculus: Early Transcendentals, 9th edition.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Undated department textbook page is not a complete instructor reading list and does not establish a current course version."
+      ]
+    },
+    {
+      "evidence_id": "c-columbia-mathun1201-undated",
+      "institution": "Columbia University",
+      "source_url": "https://www.math.columbia.edu/programs-math/undergraduate-program/calculus-classes/calculus-iii/",
+      "source_title": "Calculus III | Columbia University",
+      "source_course_code": "MATHUN1201",
+      "source_course_title": "Calculus III",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "MATH UN1201 Calculus III",
+      "source_kind": "official-department-course-textbook-page",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:MATH UN1201:031d291bf9f8",
+          "code": "MATH UN1201",
+          "title": "CALCULUS III",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Calculus: Early Transcendentals",
+          "authors": "James Stewart",
+          "edition": "9th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "James Stewart, Calculus: Early Transcendentals, 9th edition.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Undated department textbook page is not a complete instructor reading list and does not establish a current course version."
+      ]
+    },
+    {
+      "evidence_id": "c-columbia-mathun1202-undated",
+      "institution": "Columbia University",
+      "source_url": "https://www.math.columbia.edu/programs-math/undergraduate-program/calculus-classes/calculus-iv/",
+      "source_title": "Calculus IV | Columbia University",
+      "source_course_code": "MATHUN1202",
+      "source_course_title": "Calculus IV",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "MATH UN1202 Calculus IV",
+      "source_kind": "official-department-course-textbook-page",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:MATH UN1202:c0c23804fd09",
+          "code": "MATH UN1202",
+          "title": "CALCULUS IV",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Calculus: Early Transcendentals",
+          "authors": "James Stewart",
+          "edition": "9th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "James Stewart, Calculus: Early Transcendentals, 9th edition.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Undated department textbook page is not a complete instructor reading list and does not establish a current course version."
+      ]
+    },
+    {
+      "evidence_id": "c-columbia-mathun1205-undated",
+      "institution": "Columbia University",
+      "source_url": "https://www.math.columbia.edu/programs-math/undergraduate-program/calculus-classes/accelerated-multivariable-calculus/",
+      "source_title": "Accelerated Multivariable Calculus | Columbia University",
+      "source_course_code": "MATHUN1205",
+      "source_course_title": "Accelerated Multivariable Calculus",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "MATH UN1205 Accelerated Multivariable Calculus",
+      "source_kind": "official-department-course-textbook-page",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:MATH UN1205:730380533e34",
+          "code": "MATH UN1205",
+          "title": "ACCELERATED MULTIVARIABLE CALC",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Calculus: Early Transcendentals",
+          "authors": "James Stewart",
+          "edition": "9th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "James Stewart, Calculus: Early Transcendentals, 9th edition.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "Undated department textbook page is not a complete instructor reading list and does not establish a current course version."
+      ]
+    },
+    {
+      "evidence_id": "c-columbia-mathun2010-2022",
+      "institution": "Columbia University",
+      "source_url": "https://www.math.columbia.edu/~bayer/F22/LinearAlgebra/",
+      "source_title": "Linear Algebra | Columbia University",
+      "source_course_code": "MATHUN2010",
+      "source_course_title": "Linear Algebra",
+      "source_year": "2022",
+      "source_course_identity_excerpt": "MATH UN2010 Linear Algebra Fall 2022",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "The most recent edition of Bretscher is the text required by our department for Linear Algebra.",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:MATH UN2010:ff39276750b4",
+          "code": "MATH UN2010",
+          "title": "LINEAR ALGEBRA",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Linear Algebra with Applications (Classic Version)",
+          "authors": "Otto Bretscher",
+          "edition": "5th Edition",
+          "isbn": "9780135162972",
+          "assignment_role": "required",
+          "citation": "Linear Algebra with Applications (Classic Version), 5th Edition, by Otto Bretscher. Pearson, 2019. ISBN-13: 9780135162972 (Print), 9780321916914 (eText).",
+          "role_evidence": "required"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "ISBN selected for the source's explicitly identified print format; electronic ISBN differs."
+      ]
+    },
+    {
+      "evidence_id": "c-columbia-mathun2030-2021",
+      "institution": "Columbia University",
+      "source_url": "https://www.math.columbia.edu/~kyn/UN2030%20syllabus%20Summer%202021_003.pdf",
+      "source_title": "Ordinary Differential Equation | Columbia University",
+      "source_course_code": "MATHUN2030",
+      "source_course_title": "Ordinary Differential Equation",
+      "source_year": "2021",
+      "source_course_identity_excerpt": "MATH UN2030 Ordinary Differential Equation Summer 2021 Section 3",
+      "source_kind": "official-instructor-syllabus",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:MATH UN2030:526b7209b250",
+          "code": "MATH UN2030",
+          "title": "ORDINARY DIFFERENTIAL EQUATIONS",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elementary Differential Equations and Boundary Value Problems",
+          "authors": "Boyce and DiPrima",
+          "edition": "10th Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Elementary Differential Equations and Boundary Value Problems, 10th Edition (2012), by Boyce and DiPrima Publisher: Wiley ISBN 10: 0470458313 ISBN-13: 978-1118157381",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "The listed ISBN10 and ISBN13 do not form an equivalent identifier pair. They are preserved in the citation but not selected as a verified edition ISBN."
+      ]
+    },
+    {
+      "evidence_id": "c-columbia-mathgu4051-2016",
+      "institution": "Columbia University",
+      "source_url": "https://www.math.columbia.edu/department/neumann/teaching/F2016/topology.html",
+      "source_title": "TOPOLOGY | Columbia University",
+      "source_course_code": "MATHGU4051",
+      "source_course_title": "TOPOLOGY",
+      "source_year": "2016",
+      "source_course_identity_excerpt": "MATH GU4051 TOPOLOGY Fall 2016",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Text Also recommended are:",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:MATH GU4051:0d386ce7aac4",
+          "code": "MATH GU4051",
+          "title": "TOPOLOGY",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "TOPOLOGY",
+          "authors": "James R Munkres",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "James R Munkres, TOPOLOGY, 2nd edition, Pearson 2000.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Topology",
+          "authors": "Klaus Jänich",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Klaus Jänich. Topology. Springer, 1984,1995",
+          "role_evidence": "recommended"
+        },
+        {
+          "title": "Basic Topology",
+          "authors": "M A Armstrong",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "M A Armstrong. Basic Topology. Springer, 1983,1997",
+          "role_evidence": "recommended"
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    },
+    {
+      "evidence_id": "c-columbia-comsw3203-undated",
+      "institution": "Columbia University",
+      "source_url": "https://www.cs.columbia.edu/~janak/teaching/d04-cs3203/info.html",
+      "source_title": "Discrete Mathematics: Introduction To Combinatorics and Graph Theory | Columbia University",
+      "source_course_code": "COMSW3203",
+      "source_course_title": "Discrete Mathematics: Introduction To Combinatorics and Graph Theory",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "COMS W3203 - Discrete Mathematics: Introduction To Combinatorics and Graph Theory",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:COMS W3203:6631c4ebfc00",
+          "code": "COMS W3203",
+          "title": "DISCRETE MATHEMATICS",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Discrete Mathematics and Its Applications",
+          "authors": "Rosen, Kenneth H.",
+          "edition": "5th Edition",
+          "isbn": "0-07-293033-0",
+          "assignment_role": "not-stated",
+          "citation": "Rosen, Kenneth H. Discrete Mathematics and Its Applications, 5th Edition. McGraw-Hill, 2003. ISBN: 0-07-293033-0.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified.",
+        "No explicit source year was verified; publication year of the book is not treated as the course year."
+      ]
+    },
+    {
+      "evidence_id": "c-columbia-comsw4701-2013",
+      "institution": "Columbia University",
+      "source_url": "https://www.cs.columbia.edu/~sal/AI-Spring13.htm",
+      "source_title": "Artificial Intelligence | Columbia University",
+      "source_course_code": "COMSW4701",
+      "source_course_title": "Artificial Intelligence",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "COMS W4701 Artificial Intelligence Spring 2013",
+      "source_kind": "official-course-page",
+      "evidence_excerpt": "Text Book",
+      "evidence_location": "Named textbook or reference section; course identity in page header",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:COMS W4701:d6ef320b2e80",
+          "code": "COMS W4701",
+          "title": "ARTIFICIAL INTELLIGENCE",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source retains this course code but uses the stated historical or abbreviated title. This is course-version evidence, not a claim of current reading adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Artificial Intelligence, A Modern Approach",
+          "authors": "Russell and Norvig",
+          "edition": "THIRD EDITION",
+          "isbn": "0558881173",
+          "assignment_role": "not-stated",
+          "citation": "Artificial Intelligence, A Modern Approach, Russell and Norvig, (Prentice Hall), THIRD EDITION, ISBN: 0558881173",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Current adoption and exact course-version equivalence are unverified."
+      ]
+    }
+  ],
+  "quarantined_evidence": [
+    {
+      "evidence_id": "c-stanford-math21-2024-missing-title",
+      "institution": "Stanford University",
+      "source_url": "https://edit-summer.stanford.edu/sites/summer/files/media/file/math21_syllabus_summer_2024.pdf",
+      "source_title": "Math 21 – Summer 2024",
+      "source_course_code": "Math 21",
+      "source_course_title": null,
+      "source_year": "2024",
+      "source_course_identity_excerpt": "Math 21 – Summer 2024",
+      "source_kind": "official-summer-syllabus",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Page1 course heading and Textbook field",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Calculus, Volume 2",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Calculus, Volume 2, OpenStax.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "The inspected syllabus names Math21 but does not explicitly state the course title. This bibliography remains unlinked until course-title evidence is available.",
+        "Current adoption is unverified."
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "institution": "UC Berkeley",
+      "scope": "institution-wide course reading lists",
+      "status": "partial-public-evidence",
+      "gap": "Public philosophy archives and selected instructor syllabi do not establish institution-wide or current reading-list coverage. Registrar textbook links require further inspection; blank links are not evidence of no books."
+    },
+    {
+      "institution": "Stanford University",
+      "scope": "institution-wide course reading lists",
+      "status": "partial-public-evidence",
+      "gap": "Public course archives cover selected mathematics, statistics and computer-science courses. Login-restricted resources were not accessed. Summer MATH21 has a named textbook but no explicit course title in the inspected syllabus."
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "scope": "institution-wide course reading lists",
+      "status": "partial-public-evidence",
+      "gap": "Selected public instructor syllabi supply metadata, not complete department reading lists. Bookstore-only listings and 36-350 historical Data Mining/current Statistical Computing identity need further investigation."
+    },
+    {
+      "institution": "Columbia University",
+      "scope": "institution-wide course reading lists",
+      "status": "partial-public-evidence",
+      "gap": "Mathematics department textbook pages and two computing syllabi are partial evidence. Core literature reading lists still need public-source and registered course-identity verification; this pass does not establish their coverage."
+    }
+  ]
+}

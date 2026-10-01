@@ -1,6 +1,6 @@
 # Topclass
 
-Topclass maps university courses to documented books and other reading materials. It helps you select material for an AI agent. You supply the materials. Topclass helps your existing agent read them, organize their knowledge, and prepare useful references.
+Topclass maps university courses to documented books and other reading materials. It helps you select material for an AI agent. It is not a book library. You supply your own materials. Topclass helps your existing agent read them, organize their knowledge, and prepare useful references.
 
 ## What you can use
 
@@ -18,6 +18,8 @@ The current priority is university → catalog-listed course → documented read
 The [reading-enrichment guide](docs/reading-enrichment.md) explains how to add official course-linked book evidence and preserve older reading-list versions.
 
 To see a direct course → book title → ISBN list, use `python3 scripts/book_matches.py --format csv`. The default list covers the latest reading-enrichment sample. Add `--all-saved` to include all saved named-book evidence. Missing ISBNs stay blank. Publisher matches do not change the original course citations.
+
+Use `python3 scripts/reading_coverage.py --format json` to check reading evidence by university. The report separates named books, inspected reading sources, and unresolved source coverage. It does not claim complete reading lists.
 
 ## Quick start
 
@@ -90,6 +92,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/catalog.py verify
 .venv/bin/python scripts/reading_enrichment.py verify
 .venv/bin/python scripts/book_matches.py --format json > /dev/null
+.venv/bin/python scripts/reading_coverage.py --format json > /dev/null
 .venv/bin/python scripts/verify_expansion.py
 .venv/bin/python scripts/catalog_coverage.py --as-of 2026-10-01 --out derived_private/coverage.json
 ```

@@ -12,6 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from book_matches import build_matches, load_readings, load_resolutions, main, render, summarize
+from materials_ledger import is_book_material
 
 SAVED_ROOT = Path(__file__).resolve().parents[2] / "data" / "expansion"
 
@@ -176,10 +177,23 @@ class BookMatchTests(unittest.TestCase):
             main(["--root", str(self.root), "--out", str(output)])
         self.assertEqual(output.read_bytes(), before)
 
-    def test_saved_supplement_has_103_reading_mappings_and_no_knowledge_claims(self):
-        rows = build_matches(load_readings(SAVED_ROOT))
-        self.assertEqual(len(rows), 103)
-        self.assertEqual(len({row["course_key"] for row in rows}), 31)
+    def test_saved_supplement_preserves_original_readings_and_has_no_knowledge_claims(self):
+        source_rows = load_readings(SAVED_ROOT)
+        rows = build_matches(source_rows)
+        folder = SAVED_ROOT / "reading-enrichment-2026-10-01"
+        manifest = json.loads((folder / "manifest.json").read_text())
+        self.assertEqual(sum(len(source["materials"]) for source in source_rows), manifest["material_records"])
+        self.assertEqual(len(rows), sum(is_book_material(material) for source in source_rows for material in source["materials"]))
+        self.assertEqual(len({row["course_key"] for row in rows}), len({row["course_key"] for row in source_rows}))
+        original = set()
+        for name in ("evidence-a.json", "evidence-b.json"):
+            for evidence in json.loads((folder / name).read_text())["evidence"]:
+                for match in evidence["matches"]:
+                    for index, material in enumerate(evidence["materials"]):
+                        original.add((match["course_key"], evidence["evidence_id"], index, material["title"], material["citation"]))
+        actual = {(row["course_key"], row["evidence_id"], row["material_index"], row["book_title"], row["course_citation"]) for row in rows}
+        self.assertGreaterEqual(len(original), 103)
+        self.assertTrue(original.issubset(actual))
         self.assertFalse(any(row["current_adoption_verified"] for row in rows))
         self.assertFalse(any(row["knowledge_processed"] for row in rows))
 
@@ -236,7 +250,9 @@ class BookMatchTests(unittest.TestCase):
         source_rows = load_readings(SAVED_ROOT)
         resolutions = load_resolutions(SAVED_ROOT / "reading-enrichment-2026-10-01", source_rows)
         rows = build_matches(source_rows, resolutions)
-        self.assertEqual(len(rows), 103)
+        manifest = json.loads((SAVED_ROOT / "reading-enrichment-2026-10-01" / "manifest.json").read_text())
+        self.assertEqual(sum(len(source["materials"]) for source in source_rows), manifest["material_records"])
+        self.assertEqual(len(rows), sum(is_book_material(material) for source in source_rows for material in source["materials"]))
         for row in rows:
             if row["bibliographic_source_url"]:
                 self.assertTrue(row["match_rationale"])

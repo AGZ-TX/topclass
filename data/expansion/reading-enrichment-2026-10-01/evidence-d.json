@@ -1,0 +1,1988 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "collection_scope": "Official course-to-reading metadata only. Users supply their own books. Historical citations remain dated candidates, not claims of current adoption.",
+  "evidence": [
+    {
+      "evidence_id": "harvard-math112-readings-undated",
+      "institution": "Harvard University",
+      "source_url": "https://people.math.harvard.edu/~wboney/112/112-syllabus.pdf",
+      "source_title": "MATH 112: REAL ANALYSIS",
+      "source_course_code": "MATH 112",
+      "source_course_title": "REAL ANALYSIS",
+      "source_year": "undated",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "MATH 112: REAL ANALYSIS",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course header and Textbook/Textbooks/Suggested Books sections",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:MATH 112:3450c7d49303",
+          "code": "MATH 112",
+          "title": "Introductory Real Analysis",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source uses the same course code with a shorter or historical title. The reading list is evidence only for its saved source version; current content and adoption are not established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elementary Classical Analysis",
+          "citation": "Marsden and Hoffman, Elementary Classical Analysis, 2nd ed.",
+          "authors": "Marsden and Hoffman",
+          "edition": "2nd ed.",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "harvard-math113-readings-undated",
+      "institution": "Harvard University",
+      "source_url": "https://people.math.harvard.edu/~wboney/113/",
+      "source_title": "Math 113 Analysis I: Complex Function Theory",
+      "source_course_code": "MATH 113",
+      "source_course_title": "Analysis I: Complex Function Theory",
+      "source_year": "undated",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 113 Analysis I: Complex Function Theory",
+      "evidence_excerpt": "Above is the required textbook.",
+      "evidence_location": "Course header and Textbook/Textbooks/Suggested Books sections",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:MATH 113:913b25c8b82b",
+          "code": "MATH 113",
+          "title": "Complex Analysis",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source uses the same course code with a shorter or historical title. The reading list is evidence only for its saved source version; current content and adoption are not established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Basic Complex Analysis",
+          "citation": "Marsden and Hoffman, Basic Complex Analysis, 3rd ed.",
+          "authors": "Marsden and Hoffman",
+          "edition": "3rd ed.",
+          "isbn": null,
+          "assignment_role": "required",
+          "role_evidence": "required textbook",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Complex Analysis",
+          "citation": "Bak and Newman, Complex Analysis",
+          "authors": "Bak and Newman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Complex Analysis",
+          "citation": "Gamelin, Complex Analysis",
+          "authors": "Gamelin",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Complex Analysis",
+          "citation": "Howie, Complex Analysis",
+          "authors": "Howie",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "harvard-math122-readings-2023",
+      "institution": "Harvard University",
+      "source_url": "https://people.math.harvard.edu/~elkies/M122.23/info.pdf",
+      "source_title": "Math 122: Algebra I, Fall 2023",
+      "source_course_code": "MATH 122",
+      "source_course_title": "Algebra I",
+      "source_year": "2023",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 122: Algebra I, Fall 2023",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course header and Textbook/Textbooks/Suggested Books sections",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:MATH 122:c31d5c201dc2",
+          "code": "MATH 122",
+          "title": "Algebra I: Theory of Groups and Vector Spaces",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source uses the same course code with a shorter or historical title. The reading list is evidence only for its saved source version; current content and adoption are not established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Abstract Algebra",
+          "citation": "Dummit and Foote, Abstract Algebra, 3rd edition (Wiley 2004)",
+          "authors": "Dummit and Foote",
+          "edition": "3rd edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "harvard-math124-readings-2003",
+      "institution": "Harvard University",
+      "source_url": "https://legacy-www.math.harvard.edu/archive/124_fall_03/index.html",
+      "source_title": "Math 124, Number Theory",
+      "source_course_code": "MATH 124",
+      "source_course_title": "Number Theory",
+      "source_year": "2003",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 124, Number Theory",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course header and Textbook/Textbooks/Suggested Books sections",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:MATH 124:044a65b721c9",
+          "code": "MATH 124",
+          "title": "Number Theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Higher Arithmetic",
+          "citation": "\"The Higher Arithmetic\" by Davenport.",
+          "authors": "Davenport",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "harvard-math131-readings-2003",
+      "institution": "Harvard University",
+      "source_url": "https://legacy-www.math.harvard.edu/archive/131_spring_03/syllabus.html",
+      "source_title": "Math 131, Topology",
+      "source_course_code": "MATH 131",
+      "source_course_title": "Topology",
+      "source_year": "2003",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 131, Topology",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course header and Textbook/Textbooks/Suggested Books sections",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:MATH 131:7920c2184409",
+          "code": "MATH 131",
+          "title": "Topological Spaces and Fundamental Group",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source uses the same course code with a shorter or historical title. The reading list is evidence only for its saved source version; current content and adoption are not established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Topology",
+          "citation": "J. Munkres, Topology, 2nd ed.Pentice-Hall 2000.",
+          "authors": "J. Munkres",
+          "edition": "2nd ed.",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "harvard-math136-readings-2021",
+      "institution": "Harvard University",
+      "source_url": "https://people.math.harvard.edu/~bejleri/teaching/math136fa21/",
+      "source_title": "Math 136: Differential Geometry (Fall 2021)",
+      "source_course_code": "MATH 136",
+      "source_course_title": "Differential Geometry",
+      "source_year": "2021",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 136: Differential Geometry (Fall 2021)",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course header and Textbook/Textbooks/Suggested Books sections",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:MATH 136:829a4556eb4e",
+          "code": "MATH 136",
+          "title": "Differential Geometry",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Differential Geometry: Curves-Surfaces-Manifolds",
+          "citation": "[Kü] Kühnel, Differential Geometry: Curves-Surfaces-Manifolds. Third Edition, 2015",
+          "authors": "Kühnel",
+          "edition": "Third Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Differential Geometry of Curves and Surfaces",
+          "citation": "[DC] Do Carmo, Differential Geometry of Curves and Surfaces. Second Edition, 2016",
+          "authors": "Do Carmo",
+          "edition": "Second Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "harvard-math25a-readings-2005",
+      "institution": "Harvard University",
+      "source_url": "https://people.math.harvard.edu/archive/25a_fall_05/index.html",
+      "source_title": "MATH 25a Honors Multivariable Calculus and Linear Algebra",
+      "source_course_code": "MATH 25A",
+      "source_course_title": "Honors Multivariable Calculus and Linear Algebra",
+      "source_year": "2005",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "MATH 25a Honors Multivariable Calculus and Linear Algebra",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Course header and Textbook/Textbooks/Suggested Books sections",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:MATH 25A:b006ed8c3e47",
+          "code": "MATH 25A",
+          "title": "Theoretical Linear Algebra and Real Analysis I",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source uses the same course code with a shorter or historical title. The reading list is evidence only for its saved source version; current content and adoption are not established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Principles of Mathematical Analysis",
+          "citation": "Principles of Mathematical Analysis by Walter Rudin, third edition, published by McGraw-Hill.",
+          "authors": "Walter Rudin",
+          "edition": "third edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Linear Algebra Done Right",
+          "citation": "Linear Algebra Done Right by Sheldon Axler, Second Edition, published by Springer.",
+          "authors": "Sheldon Axler",
+          "edition": "Second Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Linear Algebra with Applications",
+          "citation": "Linear Algebra with Applications by Otto Bretscher, third edition published by Prentice Hall.",
+          "authors": "Otto Bretscher",
+          "edition": "third edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Finite-dimensional vector spaces",
+          "citation": "Finite-dimensional vector spaces By Paul. R. Halmos, published by Springer-Verlag.",
+          "authors": "Paul. R. Halmos",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "harvard-math25b-readings-2014",
+      "institution": "Harvard University",
+      "source_url": "https://people.math.harvard.edu/~elkies/M25b.13/index.html",
+      "source_title": "Math 25b: Honors Linear Algebra and Real Analysis II",
+      "source_course_code": "MATH 25B",
+      "source_course_title": "Honors Linear Algebra and Real Analysis II",
+      "source_year": "2014",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 25b: Honors Linear Algebra and Real Analysis II",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Course header and Textbook/Textbooks/Suggested Books sections",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:MATH 25B:b5fe2596956e",
+          "code": "MATH 25B",
+          "title": "Theoretical Linear Algebra and Real Analysis II",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source uses the same course code with a shorter or historical title. The reading list is evidence only for its saved source version; current content and adoption are not established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Topology and Modern Analysis",
+          "citation": "Simmons, G.F.: Introduction to Topology and Modern Analysis, McGraw-Hill 1963",
+          "authors": "Simmons, G.F.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Advanced Calculus of Several Variables",
+          "citation": "Edwards C.H.: Advanced Calculus of Several Variables, Dover 1994 (Academic Press 1973).",
+          "authors": "Edwards C.H.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "harvard-neuro240-suggested-2025",
+      "institution": "Harvard University",
+      "source_url": "https://klab.tch.harvard.edu/academia/classes/BAI/bai.html",
+      "source_title": "Biological and Artificial Intelligence Neuro 140 | Neuro 240",
+      "source_course_code": "NEURO 240",
+      "source_course_title": "Biological and Artificial Intelligence",
+      "source_year": "2025",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Biological and Artificial Intelligence Neuro 140 | Neuro 240",
+      "evidence_excerpt": "Suggested Books",
+      "evidence_location": "Course header and Textbook/Textbooks/Suggested Books sections",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:NEURO 240:99926fa8f50b",
+          "code": "NEURO 240",
+          "title": "Biological & Artificial Intelligence",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source uses the same course code with a shorter or historical title. The reading list is evidence only for its saved source version; current content and adoption are not established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Biological and Computer Vision",
+          "citation": "Kreiman G (2021). Biological and Computer Vision. Cambridge University Press.",
+          "authors": "Kreiman G",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "High-level vision",
+          "citation": "Ullman S (1996) High-level vision. MIT Press.",
+          "authors": "Ullman S",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Pattern recognition and neural networks",
+          "citation": "Ripley. Pattern recognition and neural networks (1996). Cambridge University Press.",
+          "authors": "Ripley",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Probabilistic models of the brain",
+          "citation": "Rao, Olshausen and Lewicki (eds) (2002). Probabilistic models of the brain. MIT Press.",
+          "authors": "Rao, Olshausen and Lewicki",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "The quest for consciousness",
+          "citation": "Koch C (2005) The quest for consciousness. Roberts & Company Publishers.",
+          "authors": "Koch C",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Theoretical Neuroscience",
+          "citation": "Dayan and Abbott (2002). Theoretical Neuroscience. MIT Press.",
+          "authors": "Dayan and Abbott",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Machine Vision, Third Edition: Theory, Algorithms, Practicalities",
+          "citation": "Davies ER. (2005). Machine Vision, Third Edition: Theory, Algorithms, Practicalities (Signal Processing and its Applications). Elsevier.",
+          "authors": "Davies ER",
+          "edition": "Third Edition",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Reinforcement Learning: An Introduction",
+          "citation": "Sutton RS, Barto AG. (2018) Reinforcement Learning: An Introduction. MIT Press",
+          "authors": "Sutton RS, Barto AG",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "The Nature of Statistical Learning Theory",
+          "citation": "Vapnik, V. (1998). The Nature of Statistical Learning Theory. Springer.",
+          "authors": "Vapnik, V.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Artificial Intelligence: foundations of computational agents",
+          "citation": "Poole D, Mackworth, A. (2017) Artificial Intelligence: foundations of computational agents, 2nd edition, Cambridge University Press.",
+          "authors": "Poole D, Mackworth, A.",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Deep learning",
+          "citation": "Goodfellow I, Bengio Y, Courville A. (2016) Deep learning. MIT Press.",
+          "authors": "Goodfellow I, Bengio Y, Courville A.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Visual Cortex and Deep Networks",
+          "citation": "Poggio TA, Anselmi F. Visual Cortex and Deep Networks (2016).",
+          "authors": "Poggio TA, Anselmi F.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "Suggested Books",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list.",
+        "The official search-index result supplied the course header and the Suggested Books bibliography; no live page body was acquired.",
+        "Live retrieval was unavailable at the 2026-10-01 recheck: DNS resolution / HTTP 502 retrieval failure. Indexed evidence does not verify present page availability, present adoption, or current course-version equivalence."
+      ],
+      "acquisition_provenance": {
+        "acquired_on": "2026-10-01",
+        "source_url": "https://klab.tch.harvard.edu/academia/classes/BAI/bai.html",
+        "method": "official-search-index-result",
+        "live_content_verified": false,
+        "live_recheck_on": "2026-10-01",
+        "live_recheck_status": "DNS resolution / HTTP 502 retrieval failure",
+        "details": "The official search-index result supplied the course header and the Suggested Books bibliography; no live page body was acquired."
+      }
+    },
+    {
+      "evidence_id": "dartmouth-math24-readings-2025",
+      "institution": "Dartmouth College",
+      "source_url": "https://math.dartmouth.edu/~m24w25/general.phtml",
+      "source_title": "Math 24 Linear Algebra",
+      "source_course_code": "MATH 24",
+      "source_course_title": "Linear Algebra",
+      "source_year": "2025",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 24 Linear Algebra",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course header and textbook/reading sections",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:math 24",
+          "code": "MATH 24",
+          "title": "Linear Algebra",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Linear Algebra",
+          "citation": "Linear Algebra by Friedberg, Insel, and Spence (5th Edition).",
+          "authors": "Friedberg, Insel, and Spence",
+          "edition": "5th Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "dartmouth-math31-readings-2024",
+      "institution": "Dartmouth College",
+      "source_url": "https://math.dartmouth.edu/~m31x24/",
+      "source_title": "Math 31, Summer 2024 Topics in Algebra",
+      "source_course_code": "MATH 31",
+      "source_course_title": "Topics in Algebra",
+      "source_year": "2024",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 31, Summer 2024 Topics in Algebra",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course header and textbook/reading sections",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:math 31",
+          "code": "MATH 31",
+          "title": "Topics in Algebra",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Abstract Algebra: Theory and Applications",
+          "citation": "Thomas W. Judson, Abstract Algebra: Theory and Applications",
+          "authors": "Thomas W. Judson",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "dartmouth-math35-readings-2024",
+      "institution": "Dartmouth College",
+      "source_url": "https://math.dartmouth.edu/~m35x24/",
+      "source_title": "Math 35, Summer 2024 Real Analysis",
+      "source_course_code": "MATH 35",
+      "source_course_title": "Real Analysis",
+      "source_year": "2024",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 35, Summer 2024 Real Analysis",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course header and textbook/reading sections",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:math 35",
+          "code": "MATH 35",
+          "title": "Real Analysis",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Real Analysis: A First Course",
+          "citation": "Russell A. Gordon, Real Analysis: A First Course, 2nd Edition",
+          "authors": "Russell A. Gordon",
+          "edition": "2nd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "dartmouth-math54-readings-2025",
+      "institution": "Dartmouth College",
+      "source_url": "https://math.dartmouth.edu/~m54f25/",
+      "source_title": "Math 54, Fall 2025 Topology I",
+      "source_course_code": "MATH 54",
+      "source_course_title": "Topology I",
+      "source_year": "2025",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 54, Fall 2025 Topology I",
+      "evidence_excerpt": "Course Textbook",
+      "evidence_location": "Course header and textbook/reading sections",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:math 54",
+          "code": "MATH 54",
+          "title": "Topology I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Topology",
+          "citation": "Course Textbook: James Munkres, Topology, Second Edition",
+          "authors": "James Munkres",
+          "edition": "Second Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "dartmouth-math71-readings-2025",
+      "institution": "Dartmouth College",
+      "source_url": "https://math.dartmouth.edu/~auel/courses/71f25/syllabus.html",
+      "source_title": "Math 71 Algebra",
+      "source_course_code": "MATH 71",
+      "source_course_title": "Algebra",
+      "source_year": "2025",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 71 Algebra",
+      "evidence_excerpt": "The course textbook",
+      "evidence_location": "Course header and textbook/reading sections",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:math 71",
+          "code": "MATH 71",
+          "title": "Algebra",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Abstract Algebra",
+          "citation": "Abstract Algebra, 3rd Edition by Dummit and Foote",
+          "authors": "Dummit and Foote",
+          "edition": "3rd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "dartmouth-math73-readings-2025",
+      "institution": "Dartmouth College",
+      "source_url": "https://math.dartmouth.edu/~m73f25/",
+      "source_title": "Math 73/103, Fall 2025 Metric Spaces adn Measure Theory",
+      "source_course_code": "MATH 73",
+      "source_course_title": "Metric Spaces adn Measure Theory",
+      "source_year": "2025",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 73/103, Fall 2025 Metric Spaces adn Measure Theory",
+      "evidence_excerpt": "The following books are recommendations, but not required:",
+      "evidence_location": "Course header and textbook/reading sections",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:math 73",
+          "code": "MATH 73",
+          "title": "Metric Spaces and Measure Theory",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source uses the same course code with a shorter, historical, or topic-specific title. Only this source version's reading evidence is established; current adoption is not verified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Real Analysis, Modern techniques and their applications",
+          "citation": "Real Analysis, Modern techniques and their applications (Second edition) by G.B. Folland",
+          "authors": "G.B. Folland",
+          "edition": "Second edition",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "recommendations",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Real Analysis",
+          "citation": "Real Analysis (fourth edition) by H.L. Royden and P.M. Fitzpatrick",
+          "authors": "H.L. Royden and P.M. Fitzpatrick",
+          "edition": "fourth edition",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "recommendations",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Linear Functional Analysis",
+          "citation": "Linear Functional Analysis, by B.P. Rynne and M.A. Youngson (Chapter 1)",
+          "authors": "B.P. Rynne and M.A. Youngson",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "recommendations",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list."
+      ]
+    },
+    {
+      "evidence_id": "penn-math4250-readings-2024",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://www2.math.upenn.edu/~chai/425s2024/math425s24.html",
+      "source_title": "Math 4250 (Partial Differential Equations) Spring 2024",
+      "source_course_code": "MATH 4250",
+      "source_course_title": "Partial Differential Equations",
+      "source_year": "2024",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 4250 (Partial Differential Equations) Spring 2024",
+      "evidence_excerpt": "official textbook",
+      "evidence_location": "Course header and textbook/reading sections",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:MATH 4250:a646e7b72c",
+          "code": "MATH 4250",
+          "title": "Partial Differential Equations",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Partial Differential Equations",
+          "citation": "Walter Strauss, Partial Differential Equations, second edition, John Wiley and Sons, 2008",
+          "authors": "Walter Strauss",
+          "edition": "second edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Partial Differential Equations for Scientists and Engineers",
+          "citation": "Stanley Farlow, Partial Differential Equations for Scientists and Engineers, Dover republication of the 1982 edition by John Wiley and Sons.",
+          "authors": "Stanley Farlow",
+          "edition": "1982 edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "An Introduction to Partial Differential Equations",
+          "citation": "Yehuda Pinchover and Jacob Rubinstein, An Introduction to Partial Differential Equations CUP 2005",
+          "authors": "Yehuda Pinchover and Jacob Rubinstein",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Partial Differential Equations, a first course",
+          "citation": "Rustum Choksi, Partial Differential Equations, a first course",
+          "authors": "Rustum Choksi",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "The official indexed course page supplied the saved citation; direct page retrieval returned HTTP 403 during this check.",
+        "The first book is called the official textbook; the others are supplementary texts. This does not establish required or recommended status.",
+        "Historical reading evidence does not establish current adoption."
+      ]
+    },
+    {
+      "evidence_id": "penn-math5200-readings-2024",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://www2.math.upenn.edu/~hartmann/5200.html",
+      "source_title": "Fall 2024 Math 5200 Invariant Theory",
+      "source_course_code": "MATH 5200",
+      "source_course_title": "Invariant Theory",
+      "source_year": "2024",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Fall 2024 Math 5200 Invariant Theory",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course header and textbook/reading sections",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:MATH 5200:dbef6fd484",
+          "code": "MATH 5200",
+          "title": "Selections from Algebra",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source uses the same course code with a shorter, historical, or topic-specific title. Only this source version's reading evidence is established; current adoption is not verified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Computational Invariant Theory",
+          "citation": "Computational Invariant Theory Harm Derksen and Gregor Kemper 2nd Edition, Springer Verlag 2015",
+          "authors": "Harm Derksen and Gregor Kemper",
+          "edition": "2nd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical or undated reading evidence does not prove current adoption or a complete current reading list.",
+        "The web reader supplied the indexed official Fall 2024 course page, including the textbook title, authors and edition; a direct live page body was not acquired.",
+        "Live retrieval was unavailable at the 2026-10-01 recheck: HTTP 403. Indexed evidence does not verify present page availability, present adoption, or current course-version equivalence."
+      ],
+      "acquisition_provenance": {
+        "acquired_on": "2026-10-01",
+        "source_url": "https://www2.math.upenn.edu/~hartmann/5200.html",
+        "method": "indexed-official-page-text-returned-by-web-reader",
+        "live_content_verified": false,
+        "live_recheck_on": "2026-10-01",
+        "live_recheck_status": "HTTP 403",
+        "details": "The web reader supplied the indexed official Fall 2024 course page, including the textbook title, authors and edition; a direct live page body was not acquired."
+      }
+    },
+    {
+      "evidence_id": "yale-cpsc4370-readings-2025",
+      "institution": "Yale University",
+      "source_url": "https://zoo.cs.yale.edu/classes/cs437/fall/index.html",
+      "source_title": "CPSC 4370/5370: Database Systems (Fall 2025)",
+      "source_course_code": "CPSC 4370",
+      "source_course_title": "Database Systems",
+      "source_year": "2025",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "CPSC 4370/5370: Database Systems (Fall 2025)",
+      "evidence_excerpt": "The textbook is required",
+      "evidence_location": "Course identity and textbook sections",
+      "matches": [
+        {
+          "inventory": "yale-catalog-2026-27",
+          "course_key": "yale:CPSC 4370a:5aa37e4e8e1d",
+          "code": "CPSC 4370a",
+          "title": "Database Systems",
+          "match_basis": "official-yale-term-suffix",
+          "identity_rationale": "The official catalog entry proves the same four-digit course and title. Yale explicitly defines a and b as term suffixes. The source's unsuffixed course number refers to the same course; saved historical evidence does not verify current adoption.",
+          "identity_sources": [
+            {
+              "source_url": "https://catalog.yale.edu/ycps/courses/cpsc/",
+              "evidence_excerpt": "CPSC 4370a, Database Systems"
+            },
+            {
+              "source_url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/",
+              "evidence_excerpt": "Fall-term courses are indicated by the letter “a,” spring-term courses by the letter “b”; summer courses"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Database System Concepts",
+          "citation": "Database System Concepts, Seventh Edition.",
+          "authors": null,
+          "edition": "Seventh Edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "role_evidence": "The textbook is required",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Current adoption is not verified. A public source's book list does not establish a complete reading list.",
+        "The web reader supplied indexed official course text with the Fall 2025 header, Database System Concepts, Seventh Edition, and 'The textbook is required'; no independently fetched live body was acquired.",
+        "The same dated reading evidence is independently corroborated by the indexed official URL https://zoo.cs.yale.edu/classes/cs437/fall/; direct retrieval also returned HTTP 404.",
+        "Live retrieval was unavailable at the 2026-10-01 recheck: HTTP 404 on direct retrieval and subsequent web-reader recheck. Indexed evidence does not verify present page availability, present adoption, or current course-version equivalence."
+      ],
+      "acquisition_provenance": {
+        "acquired_on": "2026-10-01",
+        "source_url": "https://zoo.cs.yale.edu/classes/cs437/fall/index.html",
+        "method": "indexed-official-page-text-returned-by-web-reader",
+        "live_content_verified": false,
+        "live_recheck_on": "2026-10-01",
+        "live_recheck_status": "HTTP 404 on direct retrieval and subsequent web-reader recheck",
+        "details": "The web reader supplied indexed official course text with the Fall 2025 header, Database System Concepts, Seventh Edition, and 'The textbook is required'; no independently fetched live body was acquired."
+      }
+    },
+    {
+      "evidence_id": "yale-cpsc2010-readings-2026",
+      "institution": "Yale University",
+      "source_url": "https://zoo.cs.yale.edu/classes/cs201/fall_2026/syllabus.html",
+      "source_title": "Introduction to Computer Science, Fall 2026; Use the course identifier CPSC 2010",
+      "source_course_code": "CPSC 2010",
+      "source_course_title": "Introduction to Computer Science",
+      "source_year": "2026",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Introduction to Computer Science, Fall 2026; Use the course identifier CPSC 2010",
+      "evidence_excerpt": "Optional:",
+      "evidence_location": "Course identity and textbook sections",
+      "matches": [
+        {
+          "inventory": "yale-catalog-2026-27",
+          "course_key": "yale:CPSC 2010a:c477bc4cc4e4",
+          "code": "CPSC 2010a",
+          "title": "or b, Introduction to Computer Science",
+          "match_basis": "official-yale-term-suffix",
+          "identity_rationale": "The official catalog entry proves the same four-digit course and title. Yale explicitly defines a and b as term suffixes. The source's unsuffixed course number refers to the same course; saved historical evidence does not verify current adoption.",
+          "identity_sources": [
+            {
+              "source_url": "https://catalog.yale.edu/ycps/courses/cpsc/",
+              "evidence_excerpt": "CPSC 2010a or b, Introduction to Computer Science"
+            },
+            {
+              "source_url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/",
+              "evidence_excerpt": "Fall-term courses are indicated by the letter “a,” spring-term courses by the letter “b”; summer courses"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Racket Guide",
+          "citation": "The Racket Guide",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "resource_type": "online-guide"
+        },
+        {
+          "title": "How To Design Programs",
+          "citation": "Optional: How To Design Programs (online copy)",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "role_evidence": "Optional",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Current adoption is not verified. A public source's book list does not establish a complete reading list."
+      ]
+    },
+    {
+      "evidence_id": "yale-math1200-readings-2026",
+      "institution": "Yale University",
+      "source_url": "https://summer.yale.edu/sites/default/files/uploaded-files/syllabi/2026/math-s1200.pdf",
+      "source_title": "MATH 1200: Multivariable Calculus",
+      "source_course_code": "MATH 1200",
+      "source_course_title": "Multivariable Calculus",
+      "source_year": "2026",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "MATH 1200: Multivariable Calculus",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course identity and textbook sections",
+      "matches": [
+        {
+          "inventory": "yale-catalog-2026-27",
+          "course_key": "yale:MATH 1200a:448ba0725699",
+          "code": "MATH 1200a",
+          "title": "or b, Calculus of Functions of Several Variables",
+          "match_basis": "official-yale-term-suffix",
+          "identity_rationale": "The official catalog entry proves the same four-digit course and title. Yale explicitly defines a and b as term suffixes. The source's unsuffixed course number refers to the same course; saved historical evidence does not verify current adoption.",
+          "identity_sources": [
+            {
+              "source_url": "https://catalog.yale.edu/ycps/courses/math/",
+              "evidence_excerpt": "MATH 1200a or b, Calculus of Functions of Several Variables"
+            },
+            {
+              "source_url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/",
+              "evidence_excerpt": "Fall-term courses are indicated by the letter “a,” spring-term courses by the letter “b”; summer courses"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Multivariable Calculus Early Transcendentals",
+          "citation": "James Stewart’s Multivariable Calculus Early Transcendentals, 8th edition, Cengage Learning.",
+          "authors": "James Stewart",
+          "edition": "8th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Current adoption is not verified. A public source's book list does not establish a complete reading list."
+      ]
+    },
+    {
+      "evidence_id": "penn-math3610-readings-2026",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://www2.math.upenn.edu/~jhaglund/3610/index.html",
+      "source_title": "Math 3610, Advanced Calculus II, Fall 2026",
+      "source_course_code": "MATH 3610",
+      "source_course_title": "Advanced Calculus II",
+      "source_year": "2026",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 3610, Advanced Calculus II, Fall 2026",
+      "evidence_excerpt": "The primary text for the course",
+      "evidence_location": "Page title, course header and Course paragraph",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:MATH 3610:89d965ffcf",
+          "code": "MATH 3610",
+          "title": "Real Analysis II",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official course page identifies Math 3610 with its historical title Advanced Calculus II; the catalog calls the same number Real Analysis II. Only the saved source's reading list is established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elementary Classical Analysis",
+          "citation": "\"Elementary Classical Analysis\" by Marsden and Hoffman, 2nd edition, ISBN-10. 0716721058, ISBN-13. 978-0716721055.",
+          "authors": "Marsden and Hoffman",
+          "edition": "2nd edition",
+          "isbn": "978-0716721055",
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "The official indexed page supplied the citation; direct retrieval returned HTTP 403. Current adoption has not been independently verified."
+      ]
+    },
+    {
+      "evidence_id": "dartmouth-math43-readings-2023",
+      "institution": "Dartmouth College",
+      "source_url": "https://math.dartmouth.edu/~m43s23/general.phtml",
+      "source_title": "Math 43 Spring 2023 Functions of a Complex Variable",
+      "source_course_code": "MATH 43",
+      "source_course_title": "Functions of a Complex Variable",
+      "source_year": "2023",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 43 Spring 2023 Functions of a Complex Variable",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Course identity header and textbook/reference section",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:math 43",
+          "code": "MATH 43",
+          "title": "Functions of a Complex Variable",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source uses the same course code with a title variant. Only its saved source version's reading evidence is established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Fundamentals of Complex Analysis",
+          "citation": "Fundamentals of Complex Analysis (Third Edition) by E. B. Saff and A. D. Snider",
+          "authors": "E. B. Saff and A. D. Snider",
+          "edition": "Third Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical reading evidence does not verify current adoption or a complete current reading list.",
+        "Reference status is retained as not-stated unless the course source explicitly states required, optional or recommended."
+      ]
+    },
+    {
+      "evidence_id": "dartmouth-math75-readings-2020",
+      "institution": "Dartmouth College",
+      "source_url": "https://math.dartmouth.edu/~auel/courses/75s20/syllabus.html",
+      "source_title": "Math 75 Mathematics of Cryptography",
+      "source_course_code": "MATH 75",
+      "source_course_title": "Mathematics of Cryptography",
+      "source_year": "2020",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 75 Mathematics of Cryptography",
+      "evidence_excerpt": "Textbooks:",
+      "evidence_location": "Course identity header and textbook/reference section",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:math 75",
+          "code": "MATH 75",
+          "title": "Mathematical Cryptography",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official source uses the same course code with a title variant. Only its saved source version's reading evidence is established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Cryptography",
+          "citation": "[RS] Simon Rubinstein-Salzedo Cryptography Springer.",
+          "authors": "Simon Rubinstein-Salzedo",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "The Code Book",
+          "citation": "[S] Simon Singh The Code Book Anchor Books, 1999.",
+          "authors": "Simon Singh",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "An Introduction to Mathematical Cryptography",
+          "citation": "[HPS] Jeffrey Hoffstein, Jill Pipher, and Joseph Silverman An Introduction to Mathematical Cryptography, Second edition Springer.",
+          "authors": "Jeffrey Hoffstein, Jill Pipher, and Joseph Silverman",
+          "edition": "Second edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical reading evidence does not verify current adoption or a complete current reading list.",
+        "Reference status is retained as not-stated unless the course source explicitly states required, optional or recommended."
+      ]
+    },
+    {
+      "evidence_id": "penn-math5020-readings-2017",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://www2.math.upenn.edu/~harbater/502f17.html",
+      "source_title": "Math 502, Fall 2017 Abstract Algebra",
+      "source_course_code": "MATH 502",
+      "source_course_title": "Abstract Algebra",
+      "source_year": "2017",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 502, Fall 2017 Abstract Algebra",
+      "evidence_excerpt": "Textbook:",
+      "evidence_location": "Course identity header and textbook/reference section",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:MATH 5020:10a2b164d3",
+          "code": "MATH 5020",
+          "title": "Abstract Algebra",
+          "match_basis": "official-renumbering",
+          "identity_rationale": "The official Penn advising handbook explicitly maps the old source code to the current catalog code. Historical reading evidence is retained without asserting present adoption.",
+          "identity_sources": [
+            {
+              "source_url": "https://advising.cis.upenn.edu/tech-electives/",
+              "evidence_excerpt": "MATH 5020 formerly MATH 502 Abstract Algebra"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Algebra",
+          "citation": "\"Algebra\" by Michael Artin, second edition, Addison Wesley, 2010.",
+          "authors": "Michael Artin",
+          "edition": "second edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Linear Algebra",
+          "citation": "\"Linear Algebra\" by Lipschutz and Lipson in the Schaum Outline series",
+          "authors": "Lipschutz and Lipson",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Linear Algebra",
+          "citation": "\"Linear Algebra\" by Hoffman and Kunze",
+          "authors": "Hoffman and Kunze",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical reading evidence does not verify current adoption or a complete current reading list.",
+        "Reference status is retained as not-stated unless the course source explicitly states required, optional or recommended.",
+        "The web reader supplied indexed official Fall 2017 course text with the Abstract Algebra header, Artin textbook citation and two named linear-algebra references; no independently fetched live body was acquired.",
+        "Live retrieval was unavailable at the 2026-10-01 recheck: HTTP 403 on direct retrieval and subsequent web-reader recheck. Indexed evidence does not verify present page availability, present adoption, or current course-version equivalence."
+      ],
+      "acquisition_provenance": {
+        "acquired_on": "2026-10-01",
+        "source_url": "https://www2.math.upenn.edu/~harbater/502f17.html",
+        "method": "indexed-official-page-text-returned-by-web-reader",
+        "live_content_verified": false,
+        "live_recheck_on": "2026-10-01",
+        "live_recheck_status": "HTTP 403 on direct retrieval and subsequent web-reader recheck",
+        "details": "The web reader supplied indexed official Fall 2017 course text with the Abstract Algebra header, Artin textbook citation and two named linear-algebra references; no independently fetched live body was acquired."
+      }
+    },
+    {
+      "evidence_id": "penn-math3710-readings-2013",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://www2.math.upenn.edu/~aaronsil/Math371Spring2013/",
+      "source_title": "Math 371, Spring 2013 Algebra",
+      "source_course_code": "MATH 371",
+      "source_course_title": "Algebra",
+      "source_year": "2013",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 371, Spring 2013 Algebra",
+      "evidence_excerpt": "Textbook:",
+      "evidence_location": "Course identity header and textbook/reference section",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:MATH 3710:c50812fd45",
+          "code": "MATH 3710",
+          "title": "Algebra",
+          "match_basis": "official-renumbering",
+          "identity_rationale": "The official Penn advising handbook explicitly maps the old source code to the current catalog code. Historical reading evidence is retained without asserting present adoption.",
+          "identity_sources": [
+            {
+              "source_url": "https://advising.cis.upenn.edu/tech-electives/",
+              "evidence_excerpt": "MATH 3710 formerly MATH 371 Algebra"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Algebra, Abstract and Concrete",
+          "citation": "Algebra, Abstract and Concrete, by Frederick M. Goodman",
+          "authors": "Frederick M. Goodman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Linear Algebra",
+          "citation": "\"Linear Algebra\" by K. Hoffman and R. Kunze",
+          "authors": "K. Hoffman and R. Kunze",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "A First Course in Abstract Algebra",
+          "citation": "\"A First Course in Abstract Algebra\" by John Fraleigh",
+          "authors": "John Fraleigh",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Schaum's Outline of Abstract Algebra",
+          "citation": "\"Schaum's Outline of Abstract Algebra\" by Lloyd Jaisingh",
+          "authors": "Lloyd Jaisingh",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical reading evidence does not verify current adoption or a complete current reading list.",
+        "Reference status is retained as not-stated unless the course source explicitly states required, optional or recommended."
+      ]
+    },
+    {
+      "evidence_id": "penn-math3700-readings-2012",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://www2.math.upenn.edu/~pop/Teaching/2012_Math370/2012_Math370.html",
+      "source_title": "Florian Pop: Math 370 (Algebra)",
+      "source_course_code": "MATH 370",
+      "source_course_title": "Algebra",
+      "source_year": "2012",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Florian Pop: Math 370 (Algebra)",
+      "evidence_excerpt": "Further suggested Reading:",
+      "evidence_location": "Course identity header and textbook/reference section",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:MATH 3700:afc2bab94f",
+          "code": "MATH 3700",
+          "title": "Algebra",
+          "match_basis": "official-renumbering",
+          "identity_rationale": "The official Penn advising handbook explicitly maps the old source code to the current catalog code. Historical reading evidence is retained without asserting present adoption.",
+          "identity_sources": [
+            {
+              "source_url": "https://advising.cis.upenn.edu/tech-electives/",
+              "evidence_excerpt": "MATH 3700 formerly MATH 370 Algebra"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Algebra: Abstract and Concrete",
+          "citation": "Algebra: Abstract and Concrete, Edition 2.5, by Frederick M. Goodman",
+          "authors": "Frederick M. Goodman",
+          "edition": "Edition 2.5",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Abstract Algebra",
+          "citation": "Dummit & Foote, Abstract Algebra.",
+          "authors": "Dummit & Foote",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "suggested",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Algebra",
+          "citation": "Serge Lang, Algebra, Springer Verlag.",
+          "authors": "Serge Lang",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "role_evidence": "suggested",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical reading evidence does not verify current adoption or a complete current reading list.",
+        "Reference status is retained as not-stated unless the course source explicitly states required, optional or recommended.",
+        "Official search-index content supplied this citation; direct retrieval returned HTTP 403."
+      ]
+    },
+    {
+      "evidence_id": "penn-math6020-readings-2022",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://www2.math.upenn.edu/~hartmann/6020.html",
+      "source_title": "Fall 2022 Math 6020 Algebra",
+      "source_course_code": "MATH 6020",
+      "source_course_title": "Algebra",
+      "source_year": "2022",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Fall 2022 Math 6020 Algebra",
+      "evidence_excerpt": "Book:",
+      "evidence_location": "Course identity header and textbook/reference section",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:MATH 6020:86a57a7bf4",
+          "code": "MATH 6020",
+          "title": "Algebra",
+          "match_basis": "exact-code-and-title",
+          "identity_rationale": "The official source uses the same course code with a title variant. Only its saved source version's reading evidence is established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Algebra",
+          "citation": "Algebra Thomas W. Hungerford Springer Verlag 2003, ISBN 978-0387905181",
+          "authors": "Thomas W. Hungerford",
+          "edition": null,
+          "isbn": "978-0387905181",
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical reading evidence does not verify current adoption or a complete current reading list.",
+        "Reference status is retained as not-stated unless the course source explicitly states required, optional or recommended."
+      ]
+    },
+    {
+      "evidence_id": "penn-math3500-readings-2015",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://www2.math.upenn.edu/~chai/350f15/math350f15.html",
+      "source_title": "Math 350 (Number Theory) Fall 2015",
+      "source_course_code": "MATH 350",
+      "source_course_title": "Number Theory",
+      "source_year": "2015",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 350 (Number Theory) Fall 2015",
+      "evidence_excerpt": "Some References:",
+      "evidence_location": "Course identity header and textbook/reference section",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:MATH 3500:7b01848f92",
+          "code": "MATH 3500",
+          "title": "Number Theory",
+          "match_basis": "official-renumbering",
+          "identity_rationale": "The official Penn advising handbook explicitly maps the old source code to the current catalog code. Historical reading evidence is retained without asserting present adoption.",
+          "identity_sources": [
+            {
+              "source_url": "https://advising.cis.upenn.edu/tech-electives/",
+              "evidence_excerpt": "MATH 3500 formerly MATH 350 Number Theory"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Friendly Introduction to Number Theory",
+          "citation": "J. H. Silverman, A Friendly Introduction to Number Theory, 4th edition, 2012.",
+          "authors": "J. H. Silverman",
+          "edition": "4th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "The Higher Arithmetic",
+          "citation": "H. Davenport, The Higher Arithmetic, 1952.",
+          "authors": "H. Davenport",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "An Introduction to the Theory of Numbers",
+          "citation": "G. H. Hardy and E. M. Wright, An Introduction to the Theory of Numbers, 5th ed., Oxford University Press, Oxford, 1979.",
+          "authors": "G. H. Hardy and E. M. Wright",
+          "edition": "5th ed.",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Number Theory I, Fermat's Dream",
+          "citation": "K. Kato, N. Kurokawa and T. Saito, Number Theory I, Fermat's Dream, Amer. Math. Soc., 2000.",
+          "authors": "K. Kato, N. Kurokawa and T. Saito",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Foundations of Analysis",
+          "citation": "E. Landau, Foundations of Analysis, Chelsea, 1960.",
+          "authors": "E. Landau",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Elementary Number Theory",
+          "citation": "E. Landau, Elementary Number Theory, Chelsea, 1958.",
+          "authors": "E. Landau",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "An Introduction to The Theory of Numbers",
+          "citation": "I. Niven, H. Zuckerman and H. Montgomery, An Introduction to The Theory of Numbers, 5th ed., 1991.",
+          "authors": "I. Niven, H. Zuckerman and H. Montgomery",
+          "edition": "5th ed.",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Elementary Number Theory",
+          "citation": "Kenneth Rosen, Elementary Number Theory, Addison Wesley, 6th edition, 2010.",
+          "authors": "Kenneth Rosen",
+          "edition": "6th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Number Theory for Beginners",
+          "citation": "Andre Weil, Number Theory for Beginners.",
+          "authors": "Andre Weil",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Number Theory: An Approach Through History : From Hammurapi to Legendre",
+          "citation": "Andre Weil, Number Theory: An Approach Through History : From Hammurapi to Legendre.",
+          "authors": "Andre Weil",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Introduction to cryptography",
+          "citation": "Johannes Buchmann, Introduction to cryptography, Springer, 2001.",
+          "authors": "Johannes Buchmann",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "A Course in Number Theory and Cryptography",
+          "citation": "Neal Koblitz, A Course in Number Theory and Cryptography",
+          "authors": "Neal Koblitz",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Cryptography, Theory and Practice",
+          "citation": "Douglas Stinson, Cryptography, Theory and Practice, second edition, Chapman and Hall/CRC, 2002.",
+          "authors": "Douglas Stinson",
+          "edition": "second edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Applied Cryptography",
+          "citation": "Bruce Schneier, Applied Cryptography, second edition, John Wiley & Sons, 1996.",
+          "authors": "Bruce Schneier",
+          "edition": "second edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "Historical reading evidence does not verify current adoption or a complete current reading list.",
+        "Reference status is retained as not-stated unless the course source explicitly states required, optional or recommended."
+      ]
+    },
+    {
+      "evidence_id": "yale-cpsc2000-readings-2026",
+      "institution": "Yale University",
+      "source_url": "https://zoo.cs.yale.edu/classes/cs200/syllabus.html",
+      "source_title": "Syllabus for Computer Science 2000",
+      "source_course_code": "CPSC 2000",
+      "source_course_title": "Introduction to Information Systems",
+      "source_year": "2026",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Introduction to Information Systems, Fall 2026; Use the course identifier CPSC 2000",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Course title, explicit identifier sentence and Textbooks section",
+      "matches": [
+        {
+          "inventory": "yale-catalog-2026-27",
+          "course_key": "yale:CPSC 2000a:3ee07ed78641",
+          "code": "CPSC 2000a",
+          "title": "or b, Introduction to Information Systems",
+          "match_basis": "official-yale-term-suffix",
+          "identity_rationale": "The official catalog proves this same four-digit number and course title; Yale defines a/b as term suffixes. The stored title's 'or b' prefix comes from catalog term wording, not from a different course.",
+          "identity_sources": [
+            {
+              "source_url": "https://catalog.yale.edu/ycps/courses/cpsc/",
+              "evidence_excerpt": "CPSC 2000a or b, Introduction to Information Systems"
+            },
+            {
+              "source_url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/",
+              "evidence_excerpt": "Fall-term courses are indicated by the letter “a,” spring-term courses by the letter “b”; summer courses"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Learning Python",
+          "citation": "Learning Python, 5th Edition. By Mark Lutz. Publisher: O'Reilly Media. June 2013. Pages: 1540",
+          "authors": "Mark Lutz",
+          "edition": "5th Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Python Cookbook",
+          "citation": "Python Cookbook, 3rd Edition. Recipes for Mastering Python 3. By David Beazley, Brian K. Jones. Publisher: O'Reilly Media. Final Release Date: May 2013. Pages: 706",
+          "authors": "David Beazley, Brian K. Jones",
+          "edition": "3rd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Effective Python",
+          "citation": "Effective Python. Brett Slatkin. Paperback: 480 pages. Publisher: Addison-Wesley Professional; 2nd edition (November 25, 2019).",
+          "authors": "Brett Slatkin",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Fluent Python",
+          "citation": "Fluent Python, Luciano Ramalho, Second Edition, 2022.",
+          "authors": "Luciano Ramalho",
+          "edition": "Second Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "The Algorithm Design Manual",
+          "citation": "The Algorithm Design Manual Steven Skiena",
+          "authors": "Steven Skiena",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "ISBN values are not stated in the course citations.",
+        "The course's Effective Python library link is labeled 1st edition while the printed citation states 2nd edition; editions are not interchangeable.",
+        "Current adoption and full reading-list completeness are not verified."
+      ]
+    },
+    {
+      "evidence_id": "yale-hist0737a-catalog-readings-2026",
+      "institution": "Yale University",
+      "source_url": "https://catalog.yale.edu/ycps/courses/hist/",
+      "source_title": "Yale College Programs of Study 2026–2027: History of Indian Ocean Crossings",
+      "source_course_code": "HIST 0737a",
+      "source_course_title": "History of Indian Ocean Crossings",
+      "source_year": "2026",
+      "source_kind": "official-catalog-named-reading-description",
+      "source_course_identity_excerpt": "HIST 0737a, History of Indian Ocean Crossings",
+      "evidence_excerpt": "History of Indian Ocean Crossings",
+      "evidence_location": "Named course entry: header and explicit study/reading description",
+      "matches": [
+        {
+          "inventory": "yale-catalog-2026-27",
+          "course_key": "yale:HIST 0737a:42a3b1e94758",
+          "code": "HIST 0737a",
+          "title": "History of Indian Ocean Crossings",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "In an Antique Land",
+          "citation": "In an Antique Land",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Sea of Poppies",
+          "citation": "Sea of Poppies",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "This catalog course description explicitly identifies studied books; it is not a full syllabus or a complete required-textbook list.",
+        "Edition, ISBN and required/optional role are not stated. Current adoption is not independently verified."
+      ]
+    },
+    {
+      "evidence_id": "yale-engl0767a-catalog-readings-2026",
+      "institution": "Yale University",
+      "source_url": "https://catalog.yale.edu/ycps/courses/engl/",
+      "source_title": "Yale College Programs of Study 2026–2027: Reading Victorians",
+      "source_course_code": "ENGL 0767a",
+      "source_course_title": "Reading Victorians",
+      "source_year": "2026",
+      "source_kind": "official-catalog-named-reading-description",
+      "source_course_identity_excerpt": "ENGL 0767a, Reading Victorians",
+      "evidence_excerpt": "Reading Victorians",
+      "evidence_location": "Named course entry: header and explicit study/reading description",
+      "matches": [
+        {
+          "inventory": "yale-catalog-2026-27",
+          "course_key": "yale:ENGL 0767a:509b0ad934aa",
+          "code": "ENGL 0767a",
+          "title": "Reading Victorians",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "North and South",
+          "citation": "Elizabeth Gaskell’s North and South",
+          "authors": "Elizabeth Gaskell",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        },
+        {
+          "title": "Middlemarch",
+          "citation": "George Eliot’s Middlemarch",
+          "authors": "George Eliot",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "This catalog course description explicitly identifies studied books; it is not a full syllabus or a complete required-textbook list.",
+        "Edition, ISBN and required/optional role are not stated. Current adoption is not independently verified."
+      ]
+    },
+    {
+      "evidence_id": "yale-engl0776a-catalog-readings-2026",
+      "institution": "Yale University",
+      "source_url": "https://catalog.yale.edu/ycps/courses/engl/",
+      "source_title": "Yale College Programs of Study 2026–2027: Edward Gibbon's Decline and Fall of the Roman Empire",
+      "source_course_code": "ENGL 0776a",
+      "source_course_title": "Edward Gibbon's Decline and Fall of the Roman Empire",
+      "source_year": "2026",
+      "source_kind": "official-catalog-named-reading-description",
+      "source_course_identity_excerpt": "ENGL 0776a, Edward Gibbon's Decline and Fall of the Roman Empire",
+      "evidence_excerpt": "Edward Gibbon's Decline and Fall of the Roman Empire",
+      "evidence_location": "Named course entry: header and explicit study/reading description",
+      "matches": [
+        {
+          "inventory": "yale-catalog-2026-27",
+          "course_key": "yale:ENGL 0776a:50d3c4d8d76e",
+          "code": "ENGL 0776a",
+          "title": "Edward Gibbon's Decline and Fall of the Roman Empire",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The History of the Decline and Fall of the Roman Empire",
+          "citation": "The History of the Decline and Fall of the Roman Empire",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "This catalog course description explicitly identifies studied books; it is not a full syllabus or a complete required-textbook list.",
+        "Edition, ISBN and required/optional role are not stated. Current adoption is not independently verified."
+      ]
+    },
+    {
+      "evidence_id": "yale-engl2772a-catalog-readings-2026",
+      "institution": "Yale University",
+      "source_url": "https://catalog.yale.edu/ycps/courses/engl/",
+      "source_title": "Yale College Programs of Study 2026–2027: George Eliot's Middlemarch",
+      "source_course_code": "ENGL 2772a",
+      "source_course_title": "George Eliot's Middlemarch",
+      "source_year": "2026",
+      "source_kind": "official-catalog-named-reading-description",
+      "source_course_identity_excerpt": "ENGL 2772a, George Eliot's Middlemarch",
+      "evidence_excerpt": "George Eliot's Middlemarch",
+      "evidence_location": "Named course entry: header and explicit study/reading description",
+      "matches": [
+        {
+          "inventory": "yale-catalog-2026-27",
+          "course_key": "yale:ENGL 2772a:4697206798f8",
+          "code": "ENGL 2772a",
+          "title": "George Eliot's Middlemarch",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Middlemarch",
+          "citation": "George Eliot’s Middlemarch (1871-72)",
+          "authors": "George Eliot",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "This catalog course description explicitly identifies studied books; it is not a full syllabus or a complete required-textbook list.",
+        "Edition, ISBN and required/optional role are not stated. Current adoption is not independently verified."
+      ]
+    },
+    {
+      "evidence_id": "yale-engl4838a-catalog-readings-2026",
+      "institution": "Yale University",
+      "source_url": "https://catalog.yale.edu/ycps/courses/engl/",
+      "source_title": "Yale College Programs of Study 2026–2027: The Novel and the Nation: Reading India in Vikram Seth’s A Suitable Boy",
+      "source_course_code": "ENGL 4838a",
+      "source_course_title": "The Novel and the Nation: Reading India in Vikram Seth’s A Suitable Boy",
+      "source_year": "2026",
+      "source_kind": "official-catalog-named-reading-description",
+      "source_course_identity_excerpt": "ENGL 4838a, The Novel and the Nation: Reading India in Vikram Seth’s A Suitable Boy",
+      "evidence_excerpt": "The Novel and the Nation: Reading India in Vikram Seth’s A Suitable Boy",
+      "evidence_location": "Named course entry: header and explicit study/reading description",
+      "matches": [
+        {
+          "inventory": "yale-catalog-2026-27",
+          "course_key": "yale:ENGL 4838a:db78e8e216bf",
+          "code": "ENGL 4838a",
+          "title": "The Novel and the Nation: Reading India in Vikram Seth’s A Suitable Boy",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Suitable Boy",
+          "citation": "Vikram Seth’s A Suitable Boy (1993)",
+          "authors": "Vikram Seth",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "role_evidence": "",
+          "current_adoption_verified": false
+        }
+      ],
+      "gaps": [
+        "This catalog course description explicitly identifies studied books; it is not a full syllabus or a complete required-textbook list.",
+        "Edition, ISBN and required/optional role are not stated. Current adoption is not independently verified."
+      ]
+    }
+  ],
+  "quarantined_evidence": [],
+  "research_gaps": [
+    {
+      "institution": "Harvard University",
+      "source_url": "https://klab.tch.harvard.edu/academia/classes/BAI/bai.html",
+      "status": "indexed-public-evidence-with-live-fetch-failure",
+      "gap": "The official search index supplied the course header and suggested-book bibliography. The live web reader and normal hostname retrieval failed during this check; current adoption is not verified."
+    },
+    {
+      "institution": "Yale University",
+      "source_url": "https://registrar.yale.edu/sites/default/files/files/Equivalency_YCGS_3_24_25.pdf",
+      "status": "unavailable",
+      "gap": "Official search-index results expose a historical renumber table, but direct retrieval returned HTTP 404. Do not use indexed snippets to infer mappings for historical Yale reading lists."
+    },
+    {
+      "institution": "Yale University",
+      "source_url": "https://www.stat.yale.edu/~zf59/sds2420/index.html",
+      "status": "unavailable",
+      "gap": "Normal HTTPS retrieval failed certificate verification and the web reader timed out. No certificate check bypass was used."
+    },
+    {
+      "institution": "University of Pennsylvania",
+      "source_url": "https://apps.wharton.upenn.edu/syllabi/?course=FNCE1000",
+      "status": "access-restricted",
+      "gap": "The official department's syllabus application returned HTTP 401. Public course descriptions alone do not establish assigned book titles."
+    },
+    {
+      "institution": "University of Pennsylvania",
+      "source_url": "https://www.cis.upenn.edu/~cis1210/current/resources.html",
+      "status": "inspected-without-named-book-list",
+      "gap": "The public resources page lists tools and guides, not a supported named book list. No course books were inferred."
+    },
+    {
+      "institution": "Dartmouth College",
+      "source_url": "https://math.dartmouth.edu/~m63w24/",
+      "status": "inspected-without-named-book-list",
+      "gap": "The public schedule gives chapter abbreviations but no explicit named book citation. The reading abbreviations were not guessed."
+    },
+    {
+      "institution": "Dartmouth College",
+      "source_url": "https://math.dartmouth.edu/~m74s23/Math74Syllabus2023.pdf",
+      "status": "unavailable",
+      "gap": "Official course landing page redirects to this syllabus, but retrieval returned HTTP 403."
+    }
+  ]
+}

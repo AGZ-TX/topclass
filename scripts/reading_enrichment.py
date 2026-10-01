@@ -51,6 +51,23 @@ def supported(value, citation):
     return bool(plain(value)) and (" " + plain(value) + " ") in (" " + plain(citation) + " ")
 
 
+def positive_role_evidence(role, evidence, sources):
+    wording = {"required": r"\brequired\b", "optional": r"\boptional\b",
+               "recommended": r"\b(?:recommended|recommendations?|suggested)\b"}[role]
+    if not isinstance(evidence, str) or not plain(evidence) or not re.search(wording, plain(evidence)):
+        return False
+    phrase = r"(?<!\w)" + re.escape(plain(evidence)) + r"(?!\w)"
+    for source in sources:
+        for fragment in re.split(r"[.!?;\n]|\b(?:but|however)\b", source, flags=re.I):
+            normalized = plain(fragment)
+            for occurrence in re.finditer(phrase, normalized):
+                for keyword in re.finditer(wording, occurrence[0]):
+                    prefix = normalized[:occurrence.start() + keyword.start()]
+                    if not re.search(r"\b(?:not|never|no|none)\b", prefix):
+                        return True
+    return False
+
+
 def code_supported(value, excerpt):
     pattern = r"[\s-]*".join(re.escape(char) for char in code(value))
     return bool(re.search(r"(?<![\w.])" + pattern + r"(?![\w.])", excerpt, re.I))
@@ -90,10 +107,11 @@ def read_evidence(folder):
     files = []
     dates = set()
     seen = set()
-    for name in ("evidence-a.json", "evidence-b.json"):
+    for name in sorted(path.name for path in folder.glob("evidence-*.json")):
+        candidate = folder / name
+        if candidate.is_symlink() or not candidate.is_file():
+            raise ValueError("Reading evidence must be regular files, not links or directories")
         path = child(folder, name)
-        if not path.exists():
-            continue
         raw = path.read_bytes()
         payload = json.loads(raw)
         if not isinstance(payload, dict) or payload.get("format") != FORMAT or not isinstance(payload.get("evidence"), list):
@@ -187,10 +205,8 @@ def checked_material(material, record, match):
     if role not in {"required", "optional", "recommended", "not-stated"}:
         raise ValueError("Unknown assignment_role")
     role_evidence = material.get("role_evidence", "")
-    role_sources = " ".join([record["evidence_excerpt"], citation])
     if role != "not-stated":
-        wording = {"required": r"\brequired\b", "optional": r"\boptional\b", "recommended": r"\b(?:recommended|suggested)\b"}[role]
-        if not isinstance(role_evidence, str) or not supported(role_evidence, role_sources) or not re.search(wording, role_evidence, re.I):
+        if not positive_role_evidence(role, role_evidence, [record["evidence_excerpt"], citation]):
             raise ValueError("Assignment role requires exact supporting role_evidence")
     temporal = "undated" if record["source_year"] == "undated" else "source-year " + record["source_year"]
     result = {"resource_type": material.get("resource_type", "book"), "exact_source_title_or_citation": title,
@@ -239,6 +255,32 @@ def checked_record(record, *, quarantined=False):
     return institution
 
 
+def checked_yale_term_suffix(record, match, institution):
+    source_code = code(record["source_course_code"])
+    catalog_code = code(match["code"])
+    if institution["institution_id"] != "yale" or not re.fullmatch(r"[a-z]{2,}\d{4}", source_code) or catalog_code not in {source_code + "a", source_code + "b"}:
+        raise ValueError("Yale term suffix requires the same four-digit subject and number with an explicit a/b catalog suffix")
+    text(match.get("identity_rationale"), "identity_rationale")
+    sources = match.get("identity_sources")
+    if not isinstance(sources, list) or not sources:
+        raise ValueError("Yale term suffix requires official identity_sources")
+    catalog_found = False
+    convention_found = False
+    for source in sources:
+        if not isinstance(source, dict):
+            raise ValueError("Each identity mapping source must be an object")
+        url = checked_url(source.get("source_url"), {"yale.edu"})
+        excerpt = text(source.get("evidence_excerpt"), "identity mapping excerpt")
+        parsed = urlsplit(url)
+        if parsed.hostname == "catalog.yale.edu":
+            catalog_found |= code_supported(match["code"], excerpt) and supported(match["title"], excerpt)
+            if parsed.path.rstrip("/") == "/gsas/degree-granting-departments-programs":
+                convention_found |= (supported("Fall-term courses are indicated by the letter a", excerpt)
+                                     and supported("spring-term courses by the letter b", excerpt))
+    if not catalog_found or not convention_found:
+        raise ValueError("Yale term suffix requires the exact catalog code/title and official fall-a/spring-b convention")
+
+
 def compile_evidence(root, folder):
     records, quarantined, evidence_files, checked_on = read_evidence(folder)
     targets = course_targets(root, records)
@@ -264,7 +306,9 @@ def compile_evidence(root, folder):
                        and code(row["code"]) == code(match.get("code")) and plain(row["title"]) == plain(match.get("title")) for row in candidates):
                 raise ValueError("Unknown or conflicting saved course match: " + match["course_key"])
             basis = match.get("match_basis", "exact-code-and-title")
-            if basis in {"official-renumbering", "official-code-alias"}:
+            if basis == "official-yale-term-suffix":
+                checked_yale_term_suffix(record, match, institution)
+            elif basis in {"official-renumbering", "official-code-alias"}:
                 text(match.get("identity_rationale"), "identity_rationale")
                 identity_sources = match.get("identity_sources")
                 if not isinstance(identity_sources, list) or not identity_sources:
@@ -285,7 +329,7 @@ def compile_evidence(root, folder):
                     raise ValueError("Source and catalog titles differ without an explicit title-variant rationale")
             elif basis == "official-code-with-title-variant":
                 text(match.get("identity_rationale"), "identity_rationale")
-            elif basis not in {"official-renumbering", "official-code-alias"}:
+            elif basis not in {"official-renumbering", "official-code-alias", "official-yale-term-suffix"}:
                 raise ValueError("Unsupported course match basis")
             gaps = record.get("gaps", [])
             if not isinstance(gaps, list) or any(not isinstance(value, str) for value in gaps):
@@ -297,6 +341,8 @@ def compile_evidence(root, folder):
                          "evidence_location": record["evidence_location"], "checked_on": checked_on,
                          "evidence_id": record["evidence_id"], "inventory": match["inventory"],
                          "identity_sources": match.get("identity_sources", []),
+                         "reading_source_inspected": True,
+                         "reading_source_scope": "official-named-reading-evidence", "reading_list_complete": False,
                          "current_adoption_verified": False, "gaps": gaps + ["Current adoption and exact course-version equivalence remain unverified."],
                          "materials": [checked_material(item, record, match) for item in materials]})
     rows.sort(key=lambda row: (row["course_key"], row["evidence_id"], row["inventory"]))

@@ -4,7 +4,9 @@ This directory stores the **complete, byte-exact canonical JSON** from the compl
 
 The separate `expansion/` folder stores 2026-27 course catalogs, selected term snapshots, classification indexes, and course-keyed materials evidence. See [the source-by-source scope and gaps](../docs/catalog-expansion.md). The expanded map can be filtered or exported with `python3 scripts/course_map.py`; the consolidated books/materials and recurrence evidence are written by `python3 scripts/materials_ledger.py`.
 
-The `expansion/reading-enrichment-2026-10-01/` supplement adds public university reading evidence to existing course keys. Its two evidence files preserve exact citations, roles, source years, and course-matching rationale. Its manifest records hashes and counts. Run `python3 scripts/reading_enrichment.py verify` to check reproducibility without network access. See the [reading-enrichment guide](../docs/reading-enrichment.md). Historical sources do not establish current book adoption.
+The `expansion/reading-enrichment-2026-10-01/` supplement adds public university reading evidence to existing course keys. Its `evidence-*.json` files preserve exact citations, roles, source years, and course-matching rationale. Its manifest records hashes and counts. Run `python3 scripts/reading_enrichment.py verify` to check reproducibility without network access. See the [reading-enrichment guide](../docs/reading-enrichment.md). Historical sources do not establish current book adoption.
+
+These are reading metadata and source links, not a book library. Users supply their own books. `scripts/reading_coverage.py` reports named books, inspected curated reading sources, unresolved source coverage, and earlier lookup statuses separately. It does not establish complete university reading lists.
 
 Separate `isbn-evidence-*.json` files resolve book metadata against primary publisher records without changing the course citations. Run `python3 scripts/book_matches.py --format csv` for the latest course-to-book-to-ISBN sample, or add `--all-saved` for all saved named-book evidence. Missing and unconfirmed ISBNs remain visible.
 

@@ -1,0 +1,3057 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "evidence": [
+    {
+      "evidence_id": "mit-18-100b-2025-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/18-100b-real-analysis-spring-2025/pages/syllabus/",
+      "source_title": "Syllabus | Real Analysis | MIT OpenCourseWare",
+      "source_course_code": "18.100B",
+      "source_course_title": "Real Analysis",
+      "source_year": "2025",
+      "source_course_identity_excerpt": "18.100B | Real Analysis",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Main Textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:732c3c5c468a",
+          "code": "18.100B",
+          "title": "Real Analysis",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elementary Real Analysis",
+          "authors": "Brian S. Thomson, Judith B. Bruckner, and Andrew M. Bruckner",
+          "edition": "2nd ed.",
+          "isbn": "9781434843678",
+          "assignment_role": "not-stated",
+          "citation": "Brian S. Thomson, Judith B. Bruckner, and Andrew M. Bruckner. 2008. Elementary Real Analysis . 2nd ed. ISBN: 9781434843678.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Principles of Mathematical Analysis (International Series in Pure and Applied Mathematics)",
+          "authors": "Rudin, Walter",
+          "edition": "3rd ed.",
+          "isbn": "9780070542358",
+          "assignment_role": "not-stated",
+          "citation": "Rudin, Walter. 1976. Principles of Mathematical Analysis (International Series in Pure and Applied Mathematics) . 3rd ed. McGraw-Hill. ISBN: 9780070542358.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-18-783-2025-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/pages/syllabus/",
+      "source_title": "Syllabus | Elliptic Curves | MIT OpenCourseWare",
+      "source_course_code": "18.783",
+      "source_course_title": "Elliptic Curves",
+      "source_year": "2025",
+      "source_course_identity_excerpt": "18.783 | Elliptic Curves",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbook and Notes",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:a58e6124dfb7",
+          "code": "18.783",
+          "title": "Elliptic Curves",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elliptic Curves: Number Theory and Cryptography",
+          "authors": "Washington, Lawrence C",
+          "edition": "Second edition",
+          "isbn": "9781420071467",
+          "assignment_role": "not-stated",
+          "citation": "Washington, Lawrence C. Elliptic Curves: Number Theory and Cryptography . Second edition. Chapman & Hall / CRC, 2008. ISBN: 9781420071467.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Elliptic Curves",
+          "authors": "Milne, James S",
+          "edition": null,
+          "isbn": "9781419652578",
+          "assignment_role": "not-stated",
+          "citation": "Milne, James S. Elliptic Curves . BookSurge Publishing, 2006. ISBN: 9781419652578.",
+          "role_evidence": ""
+        },
+        {
+          "title": "The Arithmetic of Elliptic Curves",
+          "authors": "Silverman, Joseph H",
+          "edition": null,
+          "isbn": "9780387094939",
+          "assignment_role": "not-stated",
+          "citation": "Silverman, Joseph H. The Arithmetic of Elliptic Curves . Springer-Verlag, 2009. ISBN: 9780387094939.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Advanced Topics in the Arithmetic of Elliptic Curves",
+          "authors": null,
+          "edition": null,
+          "isbn": "9780387943251",
+          "assignment_role": "not-stated",
+          "citation": "———. Advanced Topics in the Arithmetic of Elliptic Curves . Springer-Verlag, 1994. ISBN: 9780387943251.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Elliptic Curves in Cryptography",
+          "authors": "Blake, Ian F., Gadiel Seroussi, and Nigel P. Smart",
+          "edition": null,
+          "isbn": "9780521653749",
+          "assignment_role": "not-stated",
+          "citation": "Blake, Ian F., Gadiel Seroussi, and Nigel P. Smart. Elliptic Curves in Cryptography . Cambridge University Press, 1999. ISBN: 9780521653749.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Rational Points on Elliptic Curves",
+          "authors": "Silverman, Joseph H., and John T. Tate",
+          "edition": null,
+          "isbn": "9780387978253",
+          "assignment_role": "not-stated",
+          "citation": "Silverman, Joseph H., and John T. Tate. Rational Points on Elliptic Curves . Springer-Verlag, 1994. ISBN: 9780387978253.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Complex Analysis",
+          "authors": "Lang, Serge",
+          "edition": null,
+          "isbn": "9780387985923",
+          "assignment_role": "not-stated",
+          "citation": "Lang, Serge. Complex Analysis . Springer-Verlag, 2003. ISBN: 9780387985923.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-18-225-2023-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/18-225-graph-theory-and-additive-combinatorics-fall-2023/pages/syllabus/",
+      "source_title": "Syllabus | Graph Theory and Additive Combinatorics | MIT OpenCourseWare",
+      "source_course_code": "18.225",
+      "source_course_title": "Graph Theory and Additive Combinatorics",
+      "source_year": "2023",
+      "source_course_identity_excerpt": "18.225 | Graph Theory and Additive Combinatorics",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:f5f2811e8409",
+          "code": "18.225",
+          "title": "Graph Theory and Additive Combinatorics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Graph Theory and Additive Combinatorics: Exploring Structure and Randomness",
+          "authors": "Zhao, Yufei",
+          "edition": null,
+          "isbn": "9781009310949",
+          "assignment_role": "not-stated",
+          "citation": "Zhao, Yufei. Graph Theory and Additive Combinatorics: Exploring Structure and Randomness . Cambridge University Press, 2023. ISBN: 9781009310949.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-8-033-2024-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/8-033-introduction-to-relativity-and-spacetime-physics-fall-2024/pages/syllabus/",
+      "source_title": "Syllabus | Introduction to Relativity and Spacetime Physics | MIT OpenCourseWare",
+      "source_course_code": "8.033",
+      "source_course_title": "Introduction to Relativity and Spacetime Physics",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "8.033 | Introduction to Relativity and Spacetime Physics",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbook and Lecture Notes",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:042c5b8266a2",
+          "code": "8.033",
+          "title": "Relativity",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Special Relativity",
+          "authors": "French, A. P",
+          "edition": null,
+          "isbn": "9780393097931",
+          "assignment_role": "not-stated",
+          "citation": "French, A. P. 1968. Special Relativity . New York: Norton. ISBN: 9780393097931.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Introduction to Special Relativity",
+          "authors": "Resnick, Robert",
+          "edition": null,
+          "isbn": "9780471717256",
+          "assignment_role": "not-stated",
+          "citation": "Resnick, Robert. 1968. Introduction to Special Relativity . New York: Wiley. ISBN: 9780471717256.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Exploring Black Holes: Introduction to General Relativity",
+          "authors": "Taylor, Edwin F., John Archibald Wheeler, and Edmund William Bertschinger",
+          "edition": "2nd ed.",
+          "isbn": "9780321512864",
+          "assignment_role": "not-stated",
+          "citation": "Taylor, Edwin F., John Archibald Wheeler, and Edmund William Bertschinger. 2010. Exploring Black Holes: Introduction to General Relativity . 2nd ed. Boston, Mass.: Addison-Wesley. ISBN: 9780321512864.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-8-323-2023-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/8-323-relativistic-quantum-field-theory-i-spring-2023/pages/syllabus/",
+      "source_title": "Syllabus | Relativistic Quantum Field Theory I | MIT OpenCourseWare",
+      "source_course_code": "8.323",
+      "source_course_title": "Relativistic Quantum Field Theory I",
+      "source_year": "2023",
+      "source_course_identity_excerpt": "8.323 | Relativistic Quantum Field Theory I",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Textbooks",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:de68bd486ab1",
+          "code": "8.323",
+          "title": "Relativistic Quantum Field Theory I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Peskin, Michael E., and Daniel V. Schroeder",
+          "edition": null,
+          "isbn": "9780201503975",
+          "assignment_role": "required",
+          "citation": "Peskin, Michael E., and Daniel V. Schroeder. An Introduction to Quantum Field Theory . CRC Press, 1995. ISBN: 9780201503975.",
+          "role_evidence": "Required Textbooks"
+        },
+        {
+          "title": "The Quantum Theory of Fields, Volume 1: Foundations",
+          "authors": "Weinberg, Steven",
+          "edition": null,
+          "isbn": "9780521670531",
+          "assignment_role": "required",
+          "citation": "Weinberg, Steven. The Quantum Theory of Fields, Volume 1: Foundations. Cambridge University Press, 2005. ISBN: 9780521670531.",
+          "role_evidence": "Required Textbooks"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-8-902-2023-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/pages/syllabus/",
+      "source_title": "Syllabus | Astrophysics II | MIT OpenCourseWare",
+      "source_course_code": "8.902",
+      "source_course_title": "Astrophysics II",
+      "source_year": "2023",
+      "source_course_identity_excerpt": "8.902 | Astrophysics II",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Recommended Textbooks",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:9c85c7ac2dfb",
+          "code": "8.902",
+          "title": "Astrophysics II",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Galactic Dynamics ",
+          "authors": "Binney, James, and Scott Tremaine",
+          "edition": "2 nd edition",
+          "isbn": "9780691130279",
+          "assignment_role": "recommended",
+          "citation": "Binney, James, and Scott Tremaine. 2011. Galactic Dynamics , 2 nd edition . Princeton University Press. ISBN: 9780691130279.",
+          "role_evidence": "Recommended Textbooks"
+        },
+        {
+          "title": "Galaxy Formation and Evolution",
+          "authors": "Mo, Houjun, Frank Van den Bosch, and Simon D. M White",
+          "edition": null,
+          "isbn": "9780521857932",
+          "assignment_role": "recommended",
+          "citation": "Mo, Houjun, Frank Van den Bosch, and Simon D. M White. 2012. Galaxy Formation and Evolution . Cambridge University Press. ISBN: 9780521857932.",
+          "role_evidence": "Recommended Textbooks"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-8-20-2021-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/syllabus/",
+      "source_title": "Syllabus | Introduction to Special Relativity | MIT OpenCourseWare",
+      "source_course_code": "8.20",
+      "source_course_title": "Introduction to Special Relativity",
+      "source_year": "2021",
+      "source_course_identity_excerpt": "8.20 | Introduction to Special Relativity",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:a5fd47260c67",
+          "code": "8.20",
+          "title": "Introduction to Special Relativity",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Special Relativity",
+          "authors": "French, Anthony Philip",
+          "edition": "1st ed.",
+          "isbn": "9780393097931",
+          "assignment_role": "not-stated",
+          "citation": "French, Anthony Philip. Special Relativity . 1st ed. W. W. Norton & Company, 1968. ISBN: 9780393097931.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Introduction to Special Relativity",
+          "authors": "Resnick, Robert",
+          "edition": "1st ed.",
+          "isbn": "9780471717256",
+          "assignment_role": "not-stated",
+          "citation": "Resnick, Robert. Introduction to Special Relativity . 1st ed. Wiley, 1968. ISBN: 9780471717256.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Special Relativity: An Introduction with 200 Problems and Solutions",
+          "authors": "Tsamparlis, Michael",
+          "edition": null,
+          "isbn": "9783642038365",
+          "assignment_role": "not-stated",
+          "citation": "Tsamparlis, Michael. Special Relativity: An Introduction with 200 Problems and Solutions . Springer, 2010. ISBN: 9783642038365.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Relativity: The Special and the General Theory",
+          "authors": "Einstein, Albert",
+          "edition": null,
+          "isbn": "9780517884416",
+          "assignment_role": "not-stated",
+          "citation": "Einstein, Albert. Relativity: The Special and the General Theory. Translated by Robert W. Lawson. New York, NY: Three Rivers Press/Random House, 1995. ISBN: 9780517884416.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-8-701-2020-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/syllabus/",
+      "source_title": "Syllabus | Introduction to Nuclear and Particle Physics | MIT OpenCourseWare",
+      "source_course_code": "8.701",
+      "source_course_title": "Introduction to Nuclear and Particle Physics",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "8.701 | Introduction to Nuclear and Particle Physics",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Recommended Textbooks",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:0773dde0cbfe",
+          "code": "8.701",
+          "title": "Introduction to Nuclear and Particle Physics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to High Energy Physics",
+          "authors": "Perkins, Donald H",
+          "edition": null,
+          "isbn": "9780521621960",
+          "assignment_role": "recommended",
+          "citation": "Perkins, Donald H. Introduction to High Energy Physics . Cambridge University Press, 2014. ISBN: 9780521621960.",
+          "role_evidence": "Recommended Textbooks"
+        },
+        {
+          "title": "Introductory Nuclear Physics",
+          "authors": "Wong, Samuel S. M",
+          "edition": null,
+          "isbn": "9780134715667",
+          "assignment_role": "recommended",
+          "citation": "Wong, Samuel S. M. Introductory Nuclear Physics . Prentice-Hall, 1990. ISBN: 9780134715667.",
+          "role_evidence": "Recommended Textbooks"
+        },
+        {
+          "title": "Introduction to Elementary Particles",
+          "authors": "Griffiths, David J",
+          "edition": null,
+          "isbn": "9783527406012",
+          "assignment_role": "recommended",
+          "citation": "Griffiths, David J. Introduction to Elementary Particles . Wiley-VCH, 2017. ISBN: 9783527406012.",
+          "role_evidence": "Recommended Textbooks"
+        },
+        {
+          "title": "Introductory Nuclear Physics",
+          "authors": "Krane, Kenneth",
+          "edition": null,
+          "isbn": "9788126517855",
+          "assignment_role": "not-stated",
+          "citation": "Krane, Kenneth. Introductory Nuclear Physics . Wiley, 2008. ISBN: 9788126517855.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Foundations of Nuclear and Particle Physics",
+          "authors": "Donnelly, Thomas W., Joseph A. Formaggio, Barry R. Holstein, Richard Gerard Milner, and Bernd Surrow",
+          "edition": null,
+          "isbn": "9780521765114",
+          "assignment_role": "not-stated",
+          "citation": "Donnelly, Thomas W., Joseph A. Formaggio, Barry R. Holstein, Richard Gerard Milner, and Bernd Surrow. Foundations of Nuclear and Particle Physics . The MIT Press, 2017. ISBN: 9780521765114.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Techniques for Nuclear and Particle Physics Experiments",
+          "authors": "Leo, William R",
+          "edition": null,
+          "isbn": "9783540572800",
+          "assignment_role": "not-stated",
+          "citation": "Leo, William R. Techniques for Nuclear and Particle Physics Experiments . Springer, 1994. ISBN: 9783540572800.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Modern Particle Physics",
+          "authors": "Thomson, Mark",
+          "edition": null,
+          "isbn": "9781107034266",
+          "assignment_role": "not-stated",
+          "citation": "Thomson, Mark. Modern Particle Physics . Cambridge University Press, 2013. ISBN: 9781107034266.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-8-962-2020-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/pages/syllabus/",
+      "source_title": "Syllabus | General Relativity | MIT OpenCourseWare",
+      "source_course_code": "8.962",
+      "source_course_title": "General Relativity",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "8.962 | General Relativity",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:efc00e0a4071",
+          "code": "8.962",
+          "title": "General Relativity",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Spacetime and Geometry: An Introduction to General Relativity",
+          "authors": "Carroll, Sean M",
+          "edition": null,
+          "isbn": "9781108488396",
+          "assignment_role": "required",
+          "citation": "Carroll, Sean M. Spacetime and Geometry: An Introduction to General Relativity . Cambridge University Press, 2019. ISBN: 9781108488396.",
+          "role_evidence": "Required Textbook"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-14-41-2024-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/syllabus/",
+      "source_title": "Syllabus | Public Finance and Public Policy | MIT OpenCourseWare",
+      "source_course_code": "14.41",
+      "source_course_title": "Public Finance and Public Policy",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "14.41 | Public Finance and Public Policy",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "required reading",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:024f051bc090",
+          "code": "14.41",
+          "title": "Public Finance and Public Policy",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Public Finance and Public Policy, Seventh Edition",
+          "authors": "Gruber, Jon",
+          "edition": "Seventh Edition",
+          "isbn": "9781319281106",
+          "assignment_role": "required",
+          "citation": "The only required reading is my textbook: Gruber, Jon. Public Finance and Public Policy, Seventh Edition . Worth Publishers, 2022. ISBN: 9781319281106.",
+          "role_evidence": "required reading"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-14-01-2023-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/pages/syllabus/",
+      "source_title": "Syllabus | Principles of Microeconomics | MIT OpenCourseWare",
+      "source_course_code": "14.01",
+      "source_course_title": "Principles of Microeconomics",
+      "source_year": "2023",
+      "source_course_identity_excerpt": "14.01 | Principles of Microeconomics",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "recommended",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:b88e3230a415",
+          "code": "14.01",
+          "title": "Principles of Microeconomics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Microeconomics, 7th Edition",
+          "authors": "Perloff, Jeffrey M",
+          "edition": "7th Edition",
+          "isbn": "9780321160737",
+          "assignment_role": "recommended",
+          "citation": "If students are interested in further reading, the following book is recommended: Perloff, Jeffrey M. Microeconomics, 7th Edition. Addison-Wesley, 2012. ISBN: 9780321160737.",
+          "role_evidence": "recommended"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-15-773-2024-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/syllabus/",
+      "source_title": "Syllabus | Hands-On Deep Learning | MIT OpenCourseWare",
+      "source_course_code": "15.773",
+      "source_course_title": "Hands-On Deep Learning",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "15.773 | Hands-On Deep Learning",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Course Textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:6eca37e61edd",
+          "code": "15.773",
+          "title": "Hands-on Deep Learning",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Deep Learning with Python",
+          "authors": "Francois Chollet",
+          "edition": "second edition",
+          "isbn": "9781617296864",
+          "assignment_role": "not-stated",
+          "citation": "Deep Learning with Python by Francois Chollet, second edition, October 2021. ISBN: 9781617296864.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-17-41-2023-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/syllabus/",
+      "source_title": "Syllabus | Introduction to International Relations | MIT OpenCourseWare",
+      "source_course_code": "17.41",
+      "source_course_title": "Introduction to International Relations",
+      "source_year": "2023",
+      "source_course_identity_excerpt": "17.41 | Introduction to International Relations",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Readings",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:55ccc238a087",
+          "code": "17.41",
+          "title": "Introduction to International Relations",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "World Politics: Interests, Interactions, and Institutions",
+          "authors": "Jeffrey Frieden, David Lake and Kenneth Schultz",
+          "edition": "5 th ed.",
+          "isbn": "9780393872231",
+          "assignment_role": "not-stated",
+          "citation": "Jeffrey Frieden, David Lake and Kenneth Schultz, World Politics: Interests, Interactions, and Institutions . 5 th ed. Norton, 2021. ISBN: 9780393872231.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-24-904-2022-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/pages/syllabus/",
+      "source_title": "Syllabus | Language Acquisition | MIT OpenCourseWare",
+      "source_course_code": "24.904",
+      "source_course_title": "Language Acquisition",
+      "source_year": "2022",
+      "source_course_identity_excerpt": "24.904 | Language Acquisition",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Readings",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:6c772ef2d9af",
+          "code": "24.904",
+          "title": "Language Acquisition",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Language Acquisition: The Growth of Grammar",
+          "authors": "Guasti, Maria Teresa",
+          "edition": "2 nd edition",
+          "isbn": "9780262529389",
+          "assignment_role": "not-stated",
+          "citation": "Guasti, Maria Teresa (2017). Language Acquisition: The Growth of Grammar (2 nd edition). MIT Press. ISBN: 9780262529389.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-21a-01-2019-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/21a-01-how-culture-works-fall-2019/pages/syllabus/",
+      "source_title": "Syllabus | How Culture Works | MIT OpenCourseWare",
+      "source_course_code": "21A.01",
+      "source_course_title": "How Culture Works",
+      "source_year": "2019",
+      "source_course_identity_excerpt": "21A.01 | How Culture Works",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Readings",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:9f26b23b0deb",
+          "code": "21A.01",
+          "title": "How Culture Works",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Argonauts of the Western Pacific: An Account of Native Enterprise and Adventure in the Archipelagoes of Melanesian New Guinea",
+          "authors": "Malinowski, Bronislaw",
+          "edition": null,
+          "isbn": "9780881330847",
+          "assignment_role": "not-stated",
+          "citation": "Malinowski, Bronislaw. Argonauts of the Western Pacific: An Account of Native Enterprise and Adventure in the Archipelagoes of Melanesian New Guinea . Waveland Press Inc., 1984. ISBN: 9780881330847.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Exit Zero: Family and Class in Postindustrial Chicago",
+          "authors": "Walley, Christine J",
+          "edition": null,
+          "isbn": "9780226871806",
+          "assignment_role": "not-stated",
+          "citation": "Walley, Christine J. Exit Zero: Family and Class in Postindustrial Chicago . University of Chicago Press, 2013. ISBN: 9780226871806.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-21a-155-2019-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/21a-155-food-culture-politics-fall-2019/pages/syllabus/",
+      "source_title": "Syllabus | Food, Culture & Politics | MIT OpenCourseWare",
+      "source_course_code": "21A.155",
+      "source_course_title": "Food, Culture & Politics",
+      "source_year": "2019",
+      "source_course_identity_excerpt": "21A.155 | Food, Culture & Politics",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Text",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:ac251cdc7d02",
+          "code": "21A.155",
+          "title": "Food, Culture, and Politics",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Cheap Meat: Flap Food Nations in the Pacific Islands",
+          "authors": "Gewertz, Deborah, and Frederick Errington",
+          "edition": null,
+          "isbn": "9780520260931",
+          "assignment_role": "required",
+          "citation": "Gewertz, Deborah, and Frederick Errington. Cheap Meat: Flap Food Nations in the Pacific Islands . University of California Press, 2010. ISBN: 9780520260931.",
+          "role_evidence": "Required Text"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-21a-157-2019-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/21a-157-the-meaning-of-life-spring-2019/pages/syllabus/",
+      "source_title": "Syllabus | The Meaning of Life | MIT OpenCourseWare",
+      "source_course_code": "21A.157",
+      "source_course_title": "The Meaning of Life",
+      "source_year": "2019",
+      "source_course_identity_excerpt": "21A.157 | The Meaning of Life",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Text",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:4d815cc8bf41",
+          "code": "21A.157",
+          "title": "The Meaning of Life",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Lissa: A Story about Medical Promise, Friendship, and Revolution",
+          "authors": "Hamdy, Sherine, and Coleman Nye",
+          "edition": null,
+          "isbn": "9781487593476",
+          "assignment_role": "not-stated",
+          "citation": "Hamdy, Sherine, and Coleman Nye. Lissa: A Story about Medical Promise, Friendship, and Revolution . University of Toronto Press, 2017. ISBN: 9781487593476.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Values of Happiness: Toward an Anthropology of Purpose in Life",
+          "authors": "Kavedžija, Iza, and Harry Walker, eds",
+          "edition": null,
+          "isbn": "9780986132575",
+          "assignment_role": "not-stated",
+          "citation": "Kavedžija, Iza, and Harry Walker, eds. Values of Happiness: Toward an Anthropology of Purpose in Life . HAU, 2017. ISBN: 9780986132575.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-21h-266-2020-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/21h-266-apartheid-and-south-africa-spring-2020/pages/syllabus/",
+      "source_title": "Syllabus | Apartheid and South Africa | MIT OpenCourseWare",
+      "source_course_code": "21H.266",
+      "source_course_title": "Apartheid and South Africa",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "21H.266 | Apartheid and South Africa",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Texts",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:778875edc8b6",
+          "code": "21H.266",
+          "title": "South Africa and Apartheid",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Making of Modern South Africa",
+          "authors": "Worden, Nigel",
+          "edition": "5th ed.",
+          "isbn": "9780470656334",
+          "assignment_role": "required",
+          "citation": "Worden, Nigel. The Making of Modern South Africa . 5th ed. Wiley-Blackwell, 2012. ISBN: 9780470656334.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Not Either an Experimental Doll: The Separate Worlds of Three South African Women",
+          "authors": "Marks, Shula, ed",
+          "edition": null,
+          "isbn": "9780253348432",
+          "assignment_role": "required",
+          "citation": "Marks, Shula, ed. Not Either an Experimental Doll: The Separate Worlds of Three South African Women . Indiana University Press, 1988. ISBN: 9780253348432.",
+          "role_evidence": "Required Texts"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-21h-165-2019-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/21h-165-modern-african-history-spring-2019/pages/syllabus/",
+      "source_title": "Syllabus | Modern African History | MIT OpenCourseWare",
+      "source_course_code": "21H.165",
+      "source_course_title": "Modern African History",
+      "source_year": "2019",
+      "source_course_identity_excerpt": "21H.165 | Modern African History",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Student Responsibilities",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:599fea4e5fdd",
+          "code": "21H.165",
+          "title": "A Survey of Modern African History",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "History of Africa",
+          "authors": "Shillington, Kevin",
+          "edition": "3 rd ed.",
+          "isbn": "9780230308473",
+          "assignment_role": "not-stated",
+          "citation": "Shillington, Kevin. History of Africa . 3 rd ed. Palgrave Macmillan, 2012. ISBN: 9780230308473.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Africa and the West: A Documentary History, Volume Two: From Colonialism to Independence, 1875 to the Present",
+          "authors": "Worger, William H., Nancy L. Clark, and Edward A. Alpers",
+          "edition": "2 nd ed.",
+          "isbn": "9780195373134",
+          "assignment_role": "not-stated",
+          "citation": "Worger, William H., Nancy L. Clark, and Edward A. Alpers. Africa and the West: A Documentary History, Volume Two: From Colonialism to Independence, 1875 to the Present . 2 nd ed. Oxford University Press, 2010. ISBN: 9780195373134.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-21l-021-2022-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/21l-021-comedy-spring-2022/pages/syllabus/",
+      "source_title": "Syllabus | Comedy | MIT OpenCourseWare",
+      "source_course_code": "21L.021",
+      "source_course_title": "Comedy",
+      "source_year": "2022",
+      "source_course_identity_excerpt": "21L.021 | Comedy",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Texts",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:669c843f0dc7",
+          "code": "21L.021",
+          "title": "Comedy",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Four Plays by Aristophanes: The Clouds / the Birds / Lysistrata / the Frogs",
+          "authors": "Aristophanes",
+          "edition": null,
+          "isbn": "9780452007178",
+          "assignment_role": "required",
+          "citation": "Aristophanes. Four Plays by Aristophanes: The Clouds / the Birds / Lysistrata / the Frogs . London: Plume, 1994. ISBN: 9780452007178.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Plautus",
+          "authors": null,
+          "edition": null,
+          "isbn": "9780674996786",
+          "assignment_role": "required",
+          "citation": "Plautus. “The Two Menaechmuses” in Plautus. Cambridge, MA: Loeb Classical Library. ISBN: 9780674996786.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Four Comedies: The Taming of the Shrew ; A Midsummer Night’s Dream ; as You like It ; Twelfth Night",
+          "authors": "Shakespeare, William",
+          "edition": null,
+          "isbn": "9780140434545",
+          "assignment_role": "required",
+          "citation": "Shakespeare, William. Four Comedies: The Taming of the Shrew ; A Midsummer Night’s Dream ; as You like It ; Twelfth Night. Penguin Publishing Group, 1995. ISBN: 9780140434545.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "The Rover and Other Plays",
+          "authors": "Behn, Aphra",
+          "edition": null,
+          "isbn": "9780199540204",
+          "assignment_role": "required",
+          "citation": "Behn, Aphra. The Rover and Other Plays . Oxford: Oxford Univ. Press, 2008. ISBN: 9780199540204.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Pride and Prejudice",
+          "authors": "Austen, Jane",
+          "edition": null,
+          "isbn": "9780198826736",
+          "assignment_role": "required",
+          "citation": "Austen, Jane. Pride and Prejudice . Edited by James Kinsley and Christina Lupton. New York, NY: Oxford University Press, 2019. ISBN: 9780198826736.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "The Importance of Being Earnest and Other Plays",
+          "authors": "Wilde, Oscar",
+          "edition": null,
+          "isbn": "9780199535972",
+          "assignment_role": "required",
+          "citation": "Wilde, Oscar. The Importance of Being Earnest and Other Plays . Edited by Peter Raby. Oxford England: Oxford University Press, 2008. ISBN: 9780199535972.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Fun Home: A Family Tragicomic",
+          "authors": "Bechdel, Alison",
+          "edition": null,
+          "isbn": "9780544709041",
+          "assignment_role": "required",
+          "citation": "Bechdel, Alison. Fun Home: A Family Tragicomic . Mariner Books, 2007. ISBN: 9780544709041.",
+          "role_evidence": "Required Texts"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-21l-310-2018-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/21l-310-bestsellers-out-for-the-count-fall-2018/pages/syllabus/",
+      "source_title": "Syllabus | Bestsellers: Out for the Count | MIT OpenCourseWare",
+      "source_course_code": "21L.310",
+      "source_course_title": "Bestsellers: Out for the Count",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "21L.310 | Bestsellers: Out for the Count",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:f45af1447fda",
+          "code": "21L.310",
+          "title": "Bestsellers",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Wake Not the Dead",
+          "authors": "Tieck, Johann Ludwig",
+          "edition": null,
+          "isbn": "9781406539295",
+          "assignment_role": "not-stated",
+          "citation": "Tieck, Johann Ludwig. Wake Not the Dead . Dodo Press, 2008. ISBN: 9781406539295.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Penguin Book of Vampire Stories",
+          "authors": "Ryan, Alan, ed",
+          "edition": null,
+          "isbn": "9780140124453",
+          "assignment_role": "not-stated",
+          "citation": "Ryan, Alan, ed. Penguin Book of Vampire Stories . Penguin, 1989. ISBN: 9780140124453.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Dracula (Norton Critical Edition)",
+          "authors": "Stoker, Bram",
+          "edition": null,
+          "isbn": "9780393970128",
+          "assignment_role": "not-stated",
+          "citation": "Stoker, Bram. Dracula (Norton Critical Edition) . Edited by Nina Auerbach and David Skal. W.W. Norton & Company, 1996. ISBN: 9780393970128.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-21l-488-2018-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-street-haunting-in-the-global-city-spring-2018/pages/syllabus/",
+      "source_title": "Syllabus | Contemporary Literature: Street Haunting in the Global City | MIT OpenCourseWare",
+      "source_course_code": "21L.488",
+      "source_course_title": "Contemporary Literature: Street Haunting in the Global City",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "21L.488 | Contemporary Literature: Street Haunting in the Global City",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:1752d4aa2936",
+          "code": "21L.488",
+          "title": "Contemporary Literature",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Americanah",
+          "authors": "Adichie, Chimamanda Ngozie",
+          "edition": null,
+          "isbn": "9780307455925",
+          "assignment_role": "not-stated",
+          "citation": "Adichie, Chimamanda Ngozie. Americanah . Knopf, 2014. ISBN: 9780307455925.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Open City",
+          "authors": "Cole, Teju",
+          "edition": null,
+          "isbn": "9780812980097",
+          "assignment_role": "not-stated",
+          "citation": "Cole, Teju. Open City . Random House, 2012. ISBN: 9780812980097.",
+          "role_evidence": ""
+        },
+        {
+          "title": "10:04",
+          "authors": "Lerner, Ben",
+          "edition": null,
+          "isbn": "9781250081339",
+          "assignment_role": "not-stated",
+          "citation": "Lerner, Ben. 10:04 . Picador, 2015. ISBN: 9781250081339.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Saturday",
+          "authors": "McEwan, Ian",
+          "edition": null,
+          "isbn": "9780007218295",
+          "assignment_role": "not-stated",
+          "citation": "McEwan, Ian. Saturday . Anchor, 2006. ISBN: 9780007218295.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Calcutta",
+          "authors": "Chaudhuri, Amit",
+          "edition": null,
+          "isbn": "9780307270245",
+          "assignment_role": "not-stated",
+          "citation": "Chaudhuri, Amit. Calcutta . Knopf, 2013. ISBN: 9780307270245.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-2-008-2025-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/pages/syllabus/",
+      "source_title": "Syllabus | Design and Manufacturing II | MIT OpenCourseWare",
+      "source_course_code": "2.008",
+      "source_course_title": "Design and Manufacturing II",
+      "source_year": "2025",
+      "source_course_identity_excerpt": "2.008 | Design and Manufacturing II",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:c037ca75b3d4",
+          "code": "2.008",
+          "title": "Design and Manufacturing II",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Manufacturing Engineering and Technology",
+          "authors": "Kalpakjian, S",
+          "edition": "8th ed.",
+          "isbn": "9780135228609",
+          "assignment_role": "not-stated",
+          "citation": "Kalpakjian, S. Manufacturing Engineering and Technology. 8th ed. Upper Saddle River, NJ: Prentice Hall, 2001. ISBN: 9780135228609.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-2-43-2024-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/pages/syllabus/",
+      "source_title": "Syllabus | Advanced Thermodynamics | MIT OpenCourseWare",
+      "source_course_code": "2.43",
+      "source_course_title": "Advanced Thermodynamics",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "2.43 | Advanced Thermodynamics",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Reference Textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:dd1405200901",
+          "code": "2.43",
+          "title": "Advanced Thermodynamics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Thermodynamics: Foundations and Applications",
+          "authors": "Gyftopoulos, Elias P. and Gian Paolo Beretta",
+          "edition": null,
+          "isbn": "9780486439327",
+          "assignment_role": "not-stated",
+          "citation": "Proofs and examples to complement the first two parts of the course can be found in the reference textbook: Gyftopoulos, Elias P. and Gian Paolo Beretta. Thermodynamics: Foundations and Applications . Dover Publications, 2010. ISBN: 9780486439327.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-2-61-2017-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/syllabus/",
+      "source_title": "Syllabus | Internal Combustion Engines | MIT OpenCourseWare",
+      "source_course_code": "2.61",
+      "source_course_title": "Internal Combustion Engines",
+      "source_year": "2017",
+      "source_course_identity_excerpt": "2.61 | Internal Combustion Engines",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:eb1f9256a775",
+          "code": "2.61",
+          "title": "Internal Combustion Engines",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Internal Combustion Engine Fundamentals",
+          "authors": "Heywood, J. B",
+          "edition": null,
+          "isbn": "9780070286375",
+          "assignment_role": "required",
+          "citation": "Heywood, J. B. Internal Combustion Engine Fundamentals . New York, NY: McGraw-Hill, 1988. ISBN: 9780070286375.",
+          "role_evidence": "Required Textbook"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-3-020-2021-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/syllabus/",
+      "source_title": "Syllabus | Thermodynamics of Materials | MIT OpenCourseWare",
+      "source_course_code": "3.020",
+      "source_course_title": "Thermodynamics of Materials",
+      "source_year": "2021",
+      "source_course_identity_excerpt": "3.020 | Thermodynamics of Materials",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Texts for the Course",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:bd88057b7298",
+          "code": "3.020",
+          "title": "Thermodynamics of Materials",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Thermodynamics in Materials Science",
+          "authors": "Robert DeHoff",
+          "edition": "2nd edition",
+          "isbn": "9780849340659",
+          "assignment_role": "not-stated",
+          "citation": "Robert DeHoff, Thermodynamics in Materials Science , 2nd edition, CRC Press, 2006. ISBN: 9780849340659.",
+          "role_evidence": ""
+        },
+        {
+          "title": "The Principles of Chemical Equilibrium",
+          "authors": "Kenneth Denbigh",
+          "edition": "4th edition",
+          "isbn": "9780521281508",
+          "assignment_role": "not-stated",
+          "citation": "Chapter 4: “Equilibria of Reactions Involving Gases.” Kenneth Denbigh, The Principles of Chemical Equilibrium , 4th edition, Cambridge, 1981. ISBN: 9780521281508.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Materials Science and Engineering",
+          "authors": "William D. Callister, Jr., and David G. Rethwisch",
+          "edition": "8th edition",
+          "isbn": "9780470419977",
+          "assignment_role": "not-stated",
+          "citation": "Chapter 9: “Phase Diagrams.” William D. Callister, Jr., and David G. Rethwisch, Materials Science and Engineering , 8th edition, Wiley, 2009. ISBN: 9780470419977.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Introduction to Modern Statistical Mechanics",
+          "authors": "David Chandler",
+          "edition": null,
+          "isbn": "9780195042771",
+          "assignment_role": "not-stated",
+          "citation": "Chapter 3: “Statistical Mechanics.” David Chandler, Introduction to Modern Statistical Mechanics , Oxford, 1987. ISBN: 9780195042771.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-3-054-2015-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/syllabus/",
+      "source_title": "Syllabus | Cellular Solids: Structure, Properties and Applications | MIT OpenCourseWare",
+      "source_course_code": "3.054",
+      "source_course_title": "Cellular Solids: Structure, Properties and Applications",
+      "source_year": "2015",
+      "source_course_identity_excerpt": "3.054 | Cellular Solids: Structure, Properties and Applications",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Text",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:c500965f822d",
+          "code": "3.054",
+          "title": "Cellular Solids: Structure, Properties, Applications",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Cellular Solids: Structure and Properties",
+          "authors": "Gibson, L. J., and M. F. Ashby",
+          "edition": "2nd ed.",
+          "isbn": "9780521495608",
+          "assignment_role": "not-stated",
+          "citation": "Gibson, L. J., and M. F. Ashby. Cellular Solids: Structure and Properties . 2nd ed. Cambridge University Press, 1997. ISBN: 9780521495608.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Cellular Materials in Nature and Medicine",
+          "authors": "Gibson, L. J., M. F. Ashby, and B. A. Harley",
+          "edition": null,
+          "isbn": "9780521195447",
+          "assignment_role": "not-stated",
+          "citation": "Gibson, L. J., M. F. Ashby, and B. A. Harley. Cellular Materials in Nature and Medicine . Cambridge University Press, 2010. ISBN: 9780521195447.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-4-601-2018-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/4-601-introduction-to-art-history-fall-2018/pages/syllabus/",
+      "source_title": "Syllabus | Introduction to Art History | MIT OpenCourseWare",
+      "source_course_code": "4.601",
+      "source_course_title": "Introduction to Art History",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "4.601 | Introduction to Art History",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Readings",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:25cf06c17f98",
+          "code": "4.601",
+          "title": "Introduction to Art History",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Visual Arts: A History",
+          "authors": "Hugh Honour and John F. Fleming",
+          "edition": null,
+          "isbn": "9781780671178",
+          "assignment_role": "not-stated",
+          "citation": "Hugh Honour and John F. Fleming, The Visual Arts: A History . Laurence King Publishing, 2009. ISBN: 9781780671178.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-7-05-2020-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/syllabus/",
+      "source_title": "Syllabus | General Biochemistry | MIT OpenCourseWare",
+      "source_course_code": "7.05",
+      "source_course_title": "General Biochemistry",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "7.05 | General Biochemistry",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:a66452c47dd6",
+          "code": "7.05",
+          "title": "General Biochemistry",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Biochemistry",
+          "authors": "Berg, Jeremy M., John L. Tymoczko, Gregory J. Gatto, and Lubert Stryer",
+          "edition": "8th ed.",
+          "isbn": "9781464126109",
+          "assignment_role": "not-stated",
+          "citation": "Berg, Jeremy M., John L. Tymoczko, Gregory J. Gatto, and Lubert Stryer. Biochemistry . 8th ed. W. H. Freeman & Co., 2015. ISBN: 9781464126109.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Biochemistry",
+          "authors": "Miesfeld, Roger L., and Megan M. McEvoy",
+          "edition": null,
+          "isbn": "9780393614022",
+          "assignment_role": "not-stated",
+          "citation": "Miesfeld, Roger L., and Megan M. McEvoy. Biochemistry . W. W. Norton & Company, 2017. ISBN: 9780393614022.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-7-016-2018-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/pages/syllabus/",
+      "source_title": "Syllabus | Introductory Biology | MIT OpenCourseWare",
+      "source_course_code": "7.016",
+      "source_course_title": "Introductory Biology",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "7.016 | Introductory Biology",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "required textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:672c212afd27",
+          "code": "7.016",
+          "title": "Introductory Biology",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Life: The Science of Biology",
+          "authors": "Sadava, D. E., D. M. Hillis, et al",
+          "edition": "11th ed.",
+          "isbn": "9781319145446",
+          "assignment_role": "required",
+          "citation": "The required textbook is: Sadava, D. E., D. M. Hillis, et al. Life: The Science of Biology . 11th ed. W. H. Freeman, 2016. ISBN: 9781319145446.",
+          "role_evidence": "required textbook"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-7-014-2005-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/syllabus/",
+      "source_title": "Syllabus | Introductory Biology | MIT OpenCourseWare",
+      "source_course_code": "7.014",
+      "source_course_title": "Introductory Biology",
+      "source_year": "2005",
+      "source_course_identity_excerpt": "7.014 | Introductory Biology",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Text",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:8c588ebd0d92",
+          "code": "7.014",
+          "title": "Introductory Biology",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Biological Science",
+          "authors": "Freeman, Scott",
+          "edition": null,
+          "isbn": "9780130819239",
+          "assignment_role": "not-stated",
+          "citation": "Freeman, Scott. Biological Science . Upper Saddle River, NJ: Prentice Hall, 2002. ISBN: 9780130819239.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-9-35-2024-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/syllabus/",
+      "source_title": "Syllabus | Perception | MIT OpenCourseWare",
+      "source_course_code": "9.35",
+      "source_course_title": "Perception",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "9.35 | Perception",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Readings",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:bd7eec9b783a",
+          "code": "9.35",
+          "title": "Perception",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Sense of Hearing",
+          "authors": "Chris Plack",
+          "edition": null,
+          "isbn": "9781032299471",
+          "assignment_role": "not-stated",
+          "citation": "The Sense of Hearing by Chris Plack, Routledge, 2023. ISBN: 9781032299471.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Foundations of Vision",
+          "authors": "Brian Wandell",
+          "edition": null,
+          "isbn": "9780878938537",
+          "assignment_role": "not-stated",
+          "citation": "Foundations of Vision by Brian Wandell, Sinauer, 1995. ISBN: 9780878938537.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Sensation & Perception",
+          "authors": "Jeremy Wolfe et al.",
+          "edition": null,
+          "isbn": "9780197663813",
+          "assignment_role": "not-stated",
+          "citation": "Sensation & Perception by Jeremy Wolfe et al., Oxford, 2024. ISBN: 9780197663813.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-10-34-2015-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/pages/syllabus/",
+      "source_title": "Syllabus | Numerical Methods Applied to Chemical Engineering | MIT OpenCourseWare",
+      "source_course_code": "10.34",
+      "source_course_title": "Numerical Methods Applied to Chemical Engineering",
+      "source_year": "2015",
+      "source_course_identity_excerpt": "10.34 | Numerical Methods Applied to Chemical Engineering",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:8123d6496749",
+          "code": "10.34",
+          "title": "Numerical Methods Applied to Chemical Engineering",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Numerical Methods for Chemical Engineering: Applications in MATLAB",
+          "authors": "Beers, Kenneth J",
+          "edition": null,
+          "isbn": "9780521859714",
+          "assignment_role": "required",
+          "citation": "Required textbook: Beers, Kenneth J. Numerical Methods for Chemical Engineering: Applications in MATLAB . Cambridge University Press, 2006. ISBN: 9780521859714.",
+          "role_evidence": "Required textbook"
+        },
+        {
+          "title": "Numerical Recipes 3rd Edition: The Art of Scientific Computing",
+          "authors": "Press, W. H",
+          "edition": "3rd Edition",
+          "isbn": "9780521880688",
+          "assignment_role": "not-stated",
+          "citation": "Press, W. H. Numerical Recipes 3rd Edition: The Art of Scientific Computing . Cambridge University Press, 2007. ISBN: 9780521880688.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Numerical Methods with MATLAB: Implementations and Applications",
+          "authors": "Rektenwald, G",
+          "edition": null,
+          "isbn": "9780201308600",
+          "assignment_role": "not-stated",
+          "citation": "Rektenwald, G. Numerical Methods with MATLAB: Implementations and Applications . Pearson, 2000. ISBN: 9780201308600.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Scientific Computing",
+          "authors": "Heath, Michael T",
+          "edition": null,
+          "isbn": "9780072399103",
+          "assignment_role": "not-stated",
+          "citation": "Heath, Michael T. Scientific Computing . The McGraw-Hill Companies, Incorporation, 2002. ISBN: 9780072399103.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-10-626-2014-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/10-626-electrochemical-energy-systems-spring-2014/pages/syllabus/",
+      "source_title": "Syllabus | Electrochemical Energy Systems | MIT OpenCourseWare",
+      "source_course_code": "10.626",
+      "source_course_title": "Electrochemical Energy Systems",
+      "source_year": "2014",
+      "source_course_identity_excerpt": "10.626 | Electrochemical Energy Systems",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Readings",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:390eda1a4838",
+          "code": "10.626",
+          "title": "Electrochemical Energy Systems",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Electrochemical Systems",
+          "authors": "Newman, John, and Karen E. Thomas-Alyea",
+          "edition": "3rd ed.",
+          "isbn": "9780471477563",
+          "assignment_role": "not-stated",
+          "citation": "Newman, John, and Karen E. Thomas-Alyea. Electrochemical Systems . 3rd ed. Wiley-Interscience, 2004. ISBN: 9780471477563.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Electrochemical Methods: Fundamentals and Applications",
+          "authors": "Bard, Allen J., and Larry R. Faulkner",
+          "edition": "2nd ed.",
+          "isbn": "9780471043720",
+          "assignment_role": "not-stated",
+          "citation": "Bard, Allen J., and Larry R. Faulkner. Electrochemical Methods: Fundamentals and Applications . 2nd ed. Wiley, 2000. ISBN: 9780471043720.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Fuel Cell Fundamentals",
+          "authors": "O’ Hayre, Ryan, Suk-Won Cha, et al",
+          "edition": "2nd ed.",
+          "isbn": "9780470258439",
+          "assignment_role": "not-stated",
+          "citation": "O’ Hayre, Ryan, Suk-Won Cha, et al. Fuel Cell Fundamentals . 2nd ed. Wiley, 2009. ISBN: 9780470258439.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Advanced Batteries: Materials Science Aspects",
+          "authors": "Huggins, Robert A",
+          "edition": null,
+          "isbn": "9780387764238",
+          "assignment_role": "not-stated",
+          "citation": "Huggins, Robert A. Advanced Batteries: Materials Science Aspects . Springer, 2008. ISBN: 9780387764238.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-10-450-2006-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/10-450-process-dynamics-operations-and-control-spring-2006/pages/syllabus/",
+      "source_title": "Syllabus | Process Dynamics, Operations, and Control | MIT OpenCourseWare",
+      "source_course_code": "10.450",
+      "source_course_title": "Process Dynamics, Operations, and Control",
+      "source_year": "2006",
+      "source_course_identity_excerpt": "10.450 | Process Dynamics, Operations, and Control",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:9687704ae525",
+          "code": "10.450",
+          "title": "Process Dynamics, Operations, and Control",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Process Control",
+          "authors": "Marlin, Thomas E",
+          "edition": "2nd ed.",
+          "isbn": "9780070393622",
+          "assignment_role": "not-stated",
+          "citation": "Marlin, Thomas E. Process Control. 2nd ed. Boston, MA: McGraw-Hill, 2000. ISBN: 9780070393622.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Process Dynamics and Control",
+          "authors": "Seborg, Dale, Thomas Edgar, and Duncan Mellichamp",
+          "edition": "2nd ed.",
+          "isbn": "9780471000778",
+          "assignment_role": "not-stated",
+          "citation": "Seborg, Dale, Thomas Edgar, and Duncan Mellichamp. Process Dynamics and Control. 2nd ed. Hoboken, NJ: Wiley, 2003. ISBN: 9780471000778.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-10-490-2006-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/pages/syllabus/",
+      "source_title": "Syllabus | Integrated Chemical Engineering I | MIT OpenCourseWare",
+      "source_course_code": "10.490",
+      "source_course_title": "Integrated Chemical Engineering I",
+      "source_year": "2006",
+      "source_course_identity_excerpt": "10.490 | Integrated Chemical Engineering I",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Recommended Texts",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:58a30adeff6a",
+          "code": "10.490",
+          "title": "Integrated Chemical Engineering",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Separation Processes",
+          "authors": "King, C. J",
+          "edition": "2nd ed.",
+          "isbn": "9780070346123",
+          "assignment_role": "recommended",
+          "citation": "King, C. J. Separation Processes . 2nd ed. New York, NY: McGraw-Hill, 1980. ISBN: 9780070346123.",
+          "role_evidence": "Recommended Texts"
+        },
+        {
+          "title": "Introduction to Chemical Engineering Thermodynamics",
+          "authors": "Smith, J. M., H. C. Van Ness, and M. M. Abbott",
+          "edition": "7th ed.",
+          "isbn": "9780073104454",
+          "assignment_role": "recommended",
+          "citation": "Smith, J. M., H. C. Van Ness, and M. M. Abbott. Introduction to Chemical Engineering Thermodynamics . 7th ed. Boston, MA: McGraw-Hill, 2004. ISBN: 9780073104454.",
+          "role_evidence": "Recommended Texts"
+        },
+        {
+          "title": "Elements of Chemical Reaction Engineering",
+          "authors": "Fogler, H. S",
+          "edition": "4th ed.",
+          "isbn": "9780130473943",
+          "assignment_role": "recommended",
+          "citation": "Fogler, H. S. Elements of Chemical Reaction Engineering . 4th ed. Upper Saddle River, NJ: Prentice Hall PTR, 2005. ISBN: 9780130473943.",
+          "role_evidence": "Recommended Texts"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-10-52-2006-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/10-52-mechanics-of-fluids-spring-2006/pages/syllabus/",
+      "source_title": "Syllabus | Mechanics of Fluids | MIT OpenCourseWare",
+      "source_course_code": "10.52",
+      "source_course_title": "Mechanics of Fluids",
+      "source_year": "2006",
+      "source_course_identity_excerpt": "10.52 | Mechanics of Fluids",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Texts",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:c21aee54925d",
+          "code": "10.52",
+          "title": "Mechanics of Fluids",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Incompressible Flow",
+          "authors": "Panton, Ronald L",
+          "edition": "3rd ed.",
+          "isbn": "9780471261223",
+          "assignment_role": "not-stated",
+          "citation": "Panton, Ronald L. Incompressible Flow. 3rd ed. Hoboken, NJ: John Wiley & Sons, Inc, 2005. ISBN: 9780471261223.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-11-255-2021-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/11-255-negotiation-and-dispute-resolution-in-the-public-sector-spring-2021/pages/syllabus/",
+      "source_title": "Syllabus | Negotiation and Dispute Resolution in the Public Sector | MIT OpenCourseWare",
+      "source_course_code": "11.255",
+      "source_course_title": "Negotiation and Dispute Resolution in the Public Sector",
+      "source_year": "2021",
+      "source_course_identity_excerpt": "11.255 | Negotiation and Dispute Resolution in the Public Sector",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Texts",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:fd4c0b8d043b",
+          "code": "11.255",
+          "title": "Negotiation and Dispute Resolution in the Public Sector",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Getting to Yes",
+          "authors": "Roger Fisher and William Ury",
+          "edition": "3 rd edition",
+          "isbn": "9780143118756",
+          "assignment_role": "required",
+          "citation": "Roger Fisher and William Ury, Getting to Yes , 3 rd edition (Penguin, New York), 2011. ISBN: 9780143118756.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Breaking the Impasse: Consensual Approaches to Resolving Public Disputes",
+          "authors": "Lawrence Susskind and Jeffrey Cruikshank",
+          "edition": null,
+          "isbn": "9780465007509",
+          "assignment_role": "required",
+          "citation": "Lawrence Susskind and Jeffrey Cruikshank, Breaking the Impasse: Consensual Approaches to Resolving Public Disputes (Basic Books, New York), 1987. ISBN: 9780465007509.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Breaking Robert’s Rules",
+          "authors": "Lawrence Susskind and Jeffrey Cruikshank",
+          "edition": null,
+          "isbn": "9780195308365",
+          "assignment_role": "required",
+          "citation": "Lawrence Susskind and Jeffrey Cruikshank, Breaking Robert’s Rules (Oxford University Press, New York) 2006. ISBN: 9780195308365.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Good for You, Great for Me: Finding the Trading Zone and Winning at Win-Win Negotiation",
+          "authors": "Lawrence Susskind",
+          "edition": null,
+          "isbn": "9781610394253",
+          "assignment_role": "required",
+          "citation": "Lawrence Susskind, Good for You, Great for Me: Finding the Trading Zone and Winning at Win-Win Negotiation (Public Affairs, New York), 2015. ISBN: 9781610394253.",
+          "role_evidence": "Required Texts"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-11-382-2021-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/11-382-water-diplomacy-spring-2021/pages/syllabus/",
+      "source_title": "Syllabus | Water Diplomacy | MIT OpenCourseWare",
+      "source_course_code": "11.382",
+      "source_course_title": "Water Diplomacy",
+      "source_year": "2021",
+      "source_course_identity_excerpt": "11.382 | Water Diplomacy",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Text",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:b778d87c0f47",
+          "code": "11.382",
+          "title": "Water Diplomacy: The Science, Policy, and Politics of Managing Shared Resources",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Water Diplomacy: A Negotiated Approach to Managing Complex Water Networks",
+          "authors": "Shafiqul Islam and Lawrence Susskind",
+          "edition": null,
+          "isbn": "9781617261039",
+          "assignment_role": "required",
+          "citation": "Shafiqul Islam and Lawrence Susskind, Water Diplomacy: A Negotiated Approach to Managing Complex Water Networks , Resources for the Future (Routledge), 2012. ISBN: 9781617261039.",
+          "role_evidence": "Required Text"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-11-438-2020-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/11-438-economic-development-planning-spring-2020/pages/syllabus/",
+      "source_title": "Syllabus | Economic Development Planning | MIT OpenCourseWare",
+      "source_course_code": "11.438",
+      "source_course_title": "Economic Development Planning",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "11.438 | Economic Development Planning",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Texts",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:4e79f14cdfe1",
+          "code": "11.438",
+          "title": "Economic Development Planning",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Globalization, Planning and Local Economic Development",
+          "authors": "Beer, Andrew, and Terry L. Clower",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Beer, Andrew, and Terry L. Clower. Globalization, Planning and Local Economic Development (Routledge, 2020). ISBN: 978113881031.",
+          "role_evidence": ""
+        },
+        {
+          "title": "The Economy of Cities",
+          "authors": "Jacobs, Jane",
+          "edition": null,
+          "isbn": "9780394705842",
+          "assignment_role": "not-stated",
+          "citation": "Jacobs, Jane. The Economy of Cities (Vintage, 2016). ISBN: 9780394705842.",
+          "role_evidence": ""
+        },
+        {
+          "title": "The Rise of the Creative Class, Revisited",
+          "authors": "Florida, Richard",
+          "edition": null,
+          "isbn": "9780465042487",
+          "assignment_role": "not-stated",
+          "citation": "Florida, Richard. The Rise of the Creative Class, Revisited (Basic Books, 2012). ISBN: 9780465042487.",
+          "role_evidence": ""
+        },
+        {
+          "title": "The New Urban Crisis",
+          "authors": "Florida, Richard",
+          "edition": null,
+          "isbn": "9781541644120",
+          "assignment_role": "not-stated",
+          "citation": "Florida, Richard. The New Urban Crisis (Basic Books, 2017). ISBN: 9781541644120.",
+          "role_evidence": ""
+        },
+        {
+          "title": "The Surprising Design of Market Economies",
+          "authors": "Marshall, Alex",
+          "edition": null,
+          "isbn": "9780292756755",
+          "assignment_role": "not-stated",
+          "citation": "Marshall, Alex. The Surprising Design of Market Economies (University of Texas Press, 2012). ISBN: 9780292756755.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-12-810-2023-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/pages/syllabus/",
+      "source_title": "Syllabus | Dynamics of the Atmosphere | MIT OpenCourseWare",
+      "source_course_code": "12.810",
+      "source_course_title": "Dynamics of the Atmosphere",
+      "source_year": "2023",
+      "source_course_identity_excerpt": "12.810 | Dynamics of the Atmosphere",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:dda5c5a42d09",
+          "code": "12.810",
+          "title": "Dynamics of the Atmosphere",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "An Introduction to Dynamic Meteorology",
+          "authors": "James R. Holton and Gregory J. Hakim",
+          "edition": "5th edition",
+          "isbn": "9780123848666",
+          "assignment_role": "not-stated",
+          "citation": "James R. Holton and Gregory J. Hakim. An Introduction to Dynamic Meteorology , 5th edition. Academic Press, 2012. ISBN: 9780123848666.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Atmospheric and Oceanic Fluid Dynamics: Fundamentals and Large-Scale Circulation",
+          "authors": "Geoffrey K. Vallis",
+          "edition": "2nd edition",
+          "isbn": "9781107065505",
+          "assignment_role": "not-stated",
+          "citation": "Geoffrey K. Vallis. Atmospheric and Oceanic Fluid Dynamics: Fundamentals and Large-Scale Circulation , 2nd edition. Cambridge University Press, 2017. ISBN: 9781107065505.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Physics of Climate",
+          "authors": "Jose P. Peixoto and Abraham H. Oort",
+          "edition": null,
+          "isbn": "9780883187128",
+          "assignment_role": "not-stated",
+          "citation": "Jose P. Peixoto and Abraham H. Oort. Physics of Climate. American Institute of Physics, 1992. ISBN: 9780883187128.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-12-001-2013-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/12-001-introduction-to-geology-fall-2013/pages/syllabus/",
+      "source_title": "Syllabus | Introduction to Geology | MIT OpenCourseWare",
+      "source_course_code": "12.001",
+      "source_course_title": "Introduction to Geology",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "12.001 | Introduction to Geology",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:b595f25c33c4",
+          "code": "12.001",
+          "title": "Introduction to Geology",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Understanding Earth",
+          "authors": "Grotzinger, ﻿John and Thomas H. Jordan",
+          "edition": null,
+          "isbn": "9780716766827",
+          "assignment_role": "not-stated",
+          "citation": "Grotzinger, ﻿John and Thomas H. Jordan. Understanding Earth . W. H. Freeman and Company, 2006. ISBN: 9780716766827.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-12-540-2012-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/12-540-principles-of-the-global-positioning-system-spring-2012/pages/syllabus/",
+      "source_title": "Syllabus | Principles of the Global Positioning System | MIT OpenCourseWare",
+      "source_course_code": "12.540",
+      "source_course_title": "Principles of the Global Positioning System",
+      "source_year": "2012",
+      "source_course_identity_excerpt": "12.540 | Principles of the Global Positioning System",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Text Books",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:2087d31f552d",
+          "code": "12.540",
+          "title": "Principles of Global Positioning System",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "GPS Theory and Practice",
+          "authors": "Hofmann-Wellenhof, B., H. Lichtenegger, and J. Collins",
+          "edition": null,
+          "isbn": "9780387824772",
+          "assignment_role": "not-stated",
+          "citation": "Hofmann-Wellenhof, B., H. Lichtenegger, and J. Collins. GPS Theory and Practice . Springer, 1994. ISBN: 9780387824772.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Global Positioning System: Theory and Applications",
+          "authors": "Parkinson, B. W., J. Spilker, et al",
+          "edition": null,
+          "isbn": "9781563471063",
+          "assignment_role": "not-stated",
+          "citation": "Parkinson, B. W., J. Spilker, et al. Global Positioning System: Theory and Applications . Vol. 1. American Institute of Aeronautics & Ast, 1996. ISBN: 9781563471063.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Global Positioning System: Theory and Applications",
+          "authors": null,
+          "edition": null,
+          "isbn": "9781563471070",
+          "assignment_role": "not-stated",
+          "citation": "———. Global Positioning System: Theory and Applications . Vol. 2. American Institute of Aeronautics & Ast, 1996. ISBN: 9781563471070.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-16-001-2021-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/pages/syllabus/",
+      "source_title": "Syllabus | Unified Engineering: Materials and Structures | MIT OpenCourseWare",
+      "source_course_code": "16.001",
+      "source_course_title": "Unified Engineering: Materials and Structures",
+      "source_year": "2021",
+      "source_course_identity_excerpt": "16.001 | Unified Engineering: Materials and Structures",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:fb456e5a42fa",
+          "code": "16.001",
+          "title": "Unified Engineering: Materials and Structures",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "An Introduction to the Mechanics of Solids (In SI Units)",
+          "authors": "S. Crandall, N. Dahl, et al",
+          "edition": null,
+          "isbn": "9781259006531",
+          "assignment_role": "not-stated",
+          "citation": "S. Crandall, N. Dahl, et al., An Introduction to the Mechanics of Solids (In SI Units) , McGraw-Hill, 1978. ISBN: 9781259006531.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Engineering Materials 1: An Introduction to Their Properties and Applications",
+          "authors": "M. F. Ashby and D. R. H. Jones",
+          "edition": null,
+          "isbn": "9780080261393",
+          "assignment_role": "not-stated",
+          "citation": "M. F. Ashby and D. R. H. Jones, Engineering Materials 1: An Introduction to Their Properties and Applications , Pergamon Press, 1980. ISBN: 9780080261393.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Engineering Mechanics: Statics",
+          "authors": "R. Hibbeler",
+          "edition": null,
+          "isbn": "9780132915540",
+          "assignment_role": "not-stated",
+          "citation": "R. Hibbeler, Engineering Mechanics: Statics (any recent edition), Pearson. ISBN: 9780132915540.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Mechanics of Materials",
+          "authors": "R. Hibbeler",
+          "edition": null,
+          "isbn": "9780134319650",
+          "assignment_role": "not-stated",
+          "citation": "R. Hibbeler, Mechanics of Materials (any recent edition), Pearson. ISBN: 9780134319650.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Engineering Materials 2: An Introduction to Microstructures and Processing",
+          "authors": "M. F. Ashby and D. R. H. Jones",
+          "edition": null,
+          "isbn": "9780080325323",
+          "assignment_role": "not-stated",
+          "citation": "M. F. Ashby and D. R. H. Jones, Engineering Materials 2: An Introduction to Microstructures and Processing , Pergamon Press, 1986. ISBN: 9780080325323.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Materials Selection in Mechanical Design",
+          "authors": "M. F. Ashby",
+          "edition": null,
+          "isbn": "9780750627276",
+          "assignment_role": "not-stated",
+          "citation": "M. F. Ashby, Materials Selection in Mechanical Design , Pergamon Press, 1992. ISBN: 9780750627276.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Mechanics of Solids: Concepts and Applications",
+          "authors": "W. Bickford",
+          "edition": null,
+          "isbn": "9780256114256",
+          "assignment_role": "not-stated",
+          "citation": "W. Bickford, Mechanics of Solids: Concepts and Applications , Irwin, 1993. ISBN: 9780256114256.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-16-485-2020-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/16-485-visual-navigation-for-autonomous-vehicles-vnav-fall-2020/pages/syllabus/",
+      "source_title": "Syllabus | Visual Navigation for Autonomous Vehicles (VNAV) | MIT OpenCourseWare",
+      "source_course_code": "16.485",
+      "source_course_title": "Visual Navigation for Autonomous Vehicles (VNAV)",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "16.485 | Visual Navigation for Autonomous Vehicles (VNAV)",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Resources",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:6d9c1d244593",
+          "code": "16.485",
+          "title": "Visual Navigation for Autonomous Vehicles",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "State Estimation for Robotics",
+          "authors": "Barfoot, Timothy",
+          "edition": null,
+          "isbn": "9781107159396",
+          "assignment_role": "not-stated",
+          "citation": "Barfoot, Timothy. State Estimation for Robotics . Cambridge University Press, 2017. ISBN: 9781107159396.",
+          "role_evidence": ""
+        },
+        {
+          "title": "An Invitation to 3-D Vision: From Images to Geometric Models",
+          "authors": "Ma, Yi et al",
+          "edition": null,
+          "isbn": "9780387008936",
+          "assignment_role": "not-stated",
+          "citation": "Ma, Yi et al. An Invitation to 3-D Vision: From Images to Geometric Models . Springer, 2003. ISBN: 9780387008936.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-16-522-2015-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/16-522-space-propulsion-spring-2015/pages/syllabus/",
+      "source_title": "Syllabus | Space Propulsion | MIT OpenCourseWare",
+      "source_course_code": "16.522",
+      "source_course_title": "Space Propulsion",
+      "source_year": "2015",
+      "source_course_identity_excerpt": "16.522 | Space Propulsion",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbook and Additional Resources",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:57c64fd669df",
+          "code": "16.522",
+          "title": "Space Propulsion",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Physics of Electric Propulsion",
+          "authors": "Jahn, Robert G",
+          "edition": null,
+          "isbn": "9780486450407",
+          "assignment_role": "not-stated",
+          "citation": "Jahn, Robert G. Physics of Electric Propulsion . Dover Publications, 2006. ISBN: 9780486450407.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-16-842-2015-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/16-842-fundamentals-of-systems-engineering-fall-2015/pages/syllabus/",
+      "source_title": "Syllabus | Fundamentals of Systems Engineering | MIT OpenCourseWare",
+      "source_course_code": "16.842",
+      "source_course_title": "Fundamentals of Systems Engineering",
+      "source_year": "2015",
+      "source_course_identity_excerpt": "16.842 | Fundamentals of Systems Engineering",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Motivation",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:67f1fca29e6a",
+          "code": "16.842",
+          "title": "Fundamentals of Systems Engineering",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "NASA Systems Engineering Handbook, NASA/SP-2007–6105 Rev 1",
+          "authors": "NASA Headquarters",
+          "edition": null,
+          "isbn": "9781780391380",
+          "assignment_role": "not-stated",
+          "citation": "NASA Headquarters. NASA Systems Engineering Handbook, NASA/SP-2007–6105 Rev 1 . Military Bookshop, 2007. ISBN: 9781780391380.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Systems Engineering Handbook: A Guide for System Life Cycle Processes and Activities",
+          "authors": "INCOSE",
+          "edition": "4th ed.",
+          "isbn": "9781118999400",
+          "assignment_role": "not-stated",
+          "citation": "INCOSE. Systems Engineering Handbook: A Guide for System Life Cycle Processes and Activities . 4th ed. Wiley, 2015. p. 304. ISBN: 9781118999400.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-16-06-2012-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/syllabus/",
+      "source_title": "Syllabus | Principles of Automatic Control | MIT OpenCourseWare",
+      "source_course_code": "16.06",
+      "source_course_title": "Principles of Automatic Control",
+      "source_year": "2012",
+      "source_course_identity_excerpt": "16.06 | Principles of Automatic Control",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:48cafcfd3473",
+          "code": "16.06",
+          "title": "Principles of Automatic Control",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Feedback Control of Dynamic Systems",
+          "authors": "Franklin, Gene, J. David Powell, and Abbas Emami-Naeini",
+          "edition": "6th ed.",
+          "isbn": "9780136019695",
+          "assignment_role": "not-stated",
+          "citation": "Franklin, Gene, J. David Powell, and Abbas Emami-Naeini. Feedback Control of Dynamic Systems . 6th ed. Prentice Hall, 2009. ISBN: 9780136019695.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Feedback Control Systems",
+          "authors": "Van de Vegte, John",
+          "edition": "3rd ed.",
+          "isbn": "9780002085069",
+          "assignment_role": "not-stated",
+          "citation": "Van de Vegte, John. Feedback Control Systems . 3rd ed. Prentice Hall, 1994. ISBN: 9780002085069.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Automatic Control Systems",
+          "authors": "Kuo, Benjamin",
+          "edition": "8th ed.",
+          "isbn": "9780471381488",
+          "assignment_role": "not-stated",
+          "citation": "Kuo, Benjamin. Automatic Control Systems . 8th ed. John Wiley & Sons, 2003. ISBN: 9780471381488.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Solving Control Engineering Problems with MATLAB",
+          "authors": "Ogata, Katsuhiko",
+          "edition": null,
+          "isbn": "9780130459077",
+          "assignment_role": "not-stated",
+          "citation": "Ogata, Katsuhiko. Solving Control Engineering Problems with MATLAB . Prentice Hall, 1993. ISBN: 9780130459077.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    },
+    {
+      "evidence_id": "mit-20-440-2004-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/20-440-analysis-of-biological-networks-be-440-fall-2004/pages/syllabus/",
+      "source_title": "Syllabus | Analysis of Biological Networks (BE.440) | MIT OpenCourseWare",
+      "source_course_code": "20.440",
+      "source_course_title": "Analysis of Biological Networks (BE.440)",
+      "source_year": "2004",
+      "source_course_identity_excerpt": "20.440 | Analysis of Biological Networks (BE.440)",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Course Description",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:7eb176cb051c",
+          "code": "20.440",
+          "title": "Analysis of Biological Networks",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The same official MIT subject number has an expanded or shortened title in this dated OCW source. Current course-version equivalence and adoption remain unverified."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Biochemistry",
+          "authors": "Voet, Donald and Judith G. Voet",
+          "edition": null,
+          "isbn": "9780471193500",
+          "assignment_role": "not-stated",
+          "citation": "Voet, Donald and Judith G. Voet. Biochemistry. New York, NY: Wiley, 2004. ISBN: 9780471193500.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Textbook of Biochemistry with Clinical Corrections",
+          "authors": "Devlin, Thomas M",
+          "edition": null,
+          "isbn": "9780471411369",
+          "assignment_role": "not-stated",
+          "citation": "Devlin, Thomas M. Textbook of Biochemistry with Clinical Corrections. New York, NY: Wiley, 2001. ISBN: 9780471411369.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption."
+      ]
+    }
+  ],
+  "quarantined_evidence": [
+    {
+      "evidence_id": "mit-15-071-2017-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/15-071-the-analytics-edge-spring-2017/pages/syllabus/",
+      "source_title": "Syllabus | The Analytics Edge | MIT OpenCourseWare",
+      "source_course_code": "15.071",
+      "source_course_title": "The Analytics Edge",
+      "source_year": "2017",
+      "source_course_identity_excerpt": "15.071 | The Analytics Edge",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Readings",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [],
+      "materials": [
+        {
+          "title": "The Analytics Edge",
+          "authors": "Dimitris Bertsimas, Allison O’Hair and Bill Pulleyblank",
+          "edition": null,
+          "isbn": "978-0989910897",
+          "assignment_role": "not-stated",
+          "citation": "Dimitris Bertsimas, Allison O’Hair and Bill Pulleyblank, The Analytics Edge , Dynamic Ideas, 2016. ISBN: 978-0989910897.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption.",
+        "The same subject number has a different saved catalog title; no official title-change or course-version equivalence evidence was established."
+      ]
+    },
+    {
+      "evidence_id": "mit-21l-434-2024-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/21l-434-the-science-fiction-of-freedom-fall-2024/pages/syllabus/",
+      "source_title": "Syllabus | The Science Fiction of Freedom | MIT OpenCourseWare",
+      "source_course_code": "21L.434",
+      "source_course_title": "The Science Fiction of Freedom",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "21L.434 | The Science Fiction of Freedom",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Texts",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Do Androids Dream of Electric Sheep?",
+          "authors": "Dick, Philip K",
+          "edition": null,
+          "isbn": "9780345404473",
+          "assignment_role": "required",
+          "citation": "Dick, Philip K. Do Androids Dream of Electric Sheep? Ballantine Books, 2008. ISBN: 9780345404473.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Future Home of the Living God",
+          "authors": "Erdrich, Louise",
+          "edition": null,
+          "isbn": "9780062694065",
+          "assignment_role": "required",
+          "citation": "Erdrich, Louise. Future Home of the Living God. Harper Perennial, 2018. ISBN: 9780062694065.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "How to Live Safely in a Science Fictional Universe",
+          "authors": "Yu, Charles",
+          "edition": null,
+          "isbn": "9780307739452",
+          "assignment_role": "required",
+          "citation": "Yu, Charles. How to Live Safely in a Science Fictional Universe. Vintage Books, 2011. ISBN: 9780307739452.",
+          "role_evidence": "Required Texts"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption.",
+        "The same subject number has a different saved catalog title; no official title-change or course-version equivalence evidence was established."
+      ]
+    },
+    {
+      "evidence_id": "mit-21l-707-2017-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/21l-707-reading-cookbooks-from-the-forme-of-cury-to-the-smitten-kitchen-spring-2017/pages/syllabus/",
+      "source_title": "Syllabus | Reading Cookbooks: from The Forme of Cury to The Smitten Kitchen | MIT OpenCourseWare",
+      "source_course_code": "21L.707",
+      "source_course_title": "Reading Cookbooks: from The Forme of Cury to The Smitten Kitchen",
+      "source_year": "2017",
+      "source_course_identity_excerpt": "21L.707 | Reading Cookbooks: from The Forme of Cury to The Smitten Kitchen",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Secondary Sources",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [],
+      "materials": [
+        {
+          "title": "The Forme of Cury: A Roll of Ancient English Cookery Compiled, about A.D. 1390",
+          "authors": "Pegge, Samuel",
+          "edition": null,
+          "isbn": "9781470074852",
+          "assignment_role": "not-stated",
+          "citation": "Pegge, Samuel. The Forme of Cury: A Roll of Ancient English Cookery Compiled, about A.D. 1390 . CreateSpace Independent Publishing Platform, 2012. ISBN: 9781470074852.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Delightes for Ladies to Adorn their Persons, Tables, Closets, and Distillatories: with Beauties, Banquets, Perfumes and Waters",
+          "authors": "Plat, Hugh",
+          "edition": null,
+          "isbn": "9781171310464",
+          "assignment_role": "not-stated",
+          "citation": "Plat, Hugh. Delightes for Ladies to Adorn their Persons, Tables, Closets, and Distillatories: with Beauties, Banquets, Perfumes and Waters . EEBO Editions, ProQuest, 2010. ISBN: 9781171310464.",
+          "role_evidence": ""
+        },
+        {
+          "title": "The English Housewife",
+          "authors": "Markham, Gervase",
+          "edition": null,
+          "isbn": "9780773511033",
+          "assignment_role": "not-stated",
+          "citation": "Markham, Gervase. The English Housewife . Edited by Michael R. Best. McGill-Queen’s University Press, 1994. ISBN: 9780773511033.",
+          "role_evidence": ""
+        },
+        {
+          "title": "The Accomplisht Cook: or the Art & Mystery of Cookery",
+          "authors": "May, Robert",
+          "edition": null,
+          "isbn": "9781516986583",
+          "assignment_role": "not-stated",
+          "citation": "May, Robert. The Accomplisht Cook: or the Art & Mystery of Cookery . CreateSpace Independent Publishing Platform, 2015. ISBN: 9781516986583.",
+          "role_evidence": ""
+        },
+        {
+          "title": "The Art of Cookery Made Plain and Easy: The Revolutionary 1805 Classic",
+          "authors": "Glasse, Hannah",
+          "edition": "Reprint edition",
+          "isbn": "9780486795768",
+          "assignment_role": "not-stated",
+          "citation": "Glasse, Hannah. The Art of Cookery Made Plain and Easy: The Revolutionary 1805 Classic . Reprint edition. Dover Publications, 2015. ISBN: 9780486795768.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Modern Cookery for Private Families",
+          "authors": "Acton, Eliza",
+          "edition": null,
+          "isbn": "9781844009596",
+          "assignment_role": "not-stated",
+          "citation": "Acton, Eliza. Modern Cookery for Private Families . Quadrille Publishing, 2011. ISBN: 9781844009596.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Charitable Cookery; or, The Poor Man’s Regenerator",
+          "authors": "Soyer, Alexis Benoît",
+          "edition": null,
+          "isbn": "9781293760000",
+          "assignment_role": "not-stated",
+          "citation": "Soyer, Alexis Benoît. Charitable Cookery; or, The Poor Man’s Regenerator . Nabu Press, 2014. ISBN: 9781293760000.",
+          "role_evidence": ""
+        },
+        {
+          "title": "A Plain Cookery Book for the Working Classes",
+          "authors": "Francatelli, Charles Elmé",
+          "edition": "Reprint edition",
+          "isbn": "9780752459059",
+          "assignment_role": "not-stated",
+          "citation": "Francatelli, Charles Elmé. A Plain Cookery Book for the Working Classes . Reprint edition. The History Press, 2011. ISBN: 9780752459059.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Mrs. Beeton’s Book of Household Management",
+          "authors": "Beeton, Isabella",
+          "edition": "Abridged edition",
+          "isbn": "9780199536337",
+          "assignment_role": "not-stated",
+          "citation": "Beeton, Isabella. Mrs. Beeton’s Book of Household Management . Edited by Nicola Humble. Abridged edition. Oxford World’s Classics, 2008. ISBN: 9780199536337.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Culinary Jottings for Madras",
+          "authors": "Kenney-Herbert, Wyvern",
+          "edition": null,
+          "isbn": "9781903018538",
+          "assignment_role": "not-stated",
+          "citation": "Kenney-Herbert, Wyvern. Culinary Jottings for Madras . Facsimile edition. Prospect Books, 2007. ISBN: 9781903018538.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Good Things in England: A Practical Cookery Book for Everyday Use",
+          "authors": "White, Florence",
+          "edition": null,
+          "isbn": "9781903155004",
+          "assignment_role": "not-stated",
+          "citation": "White, Florence. Good Things in England: A Practical Cookery Book for Everyday Use . Persephone Books Ltd., 1999. ISBN: 9781903155004.",
+          "role_evidence": ""
+        },
+        {
+          "title": "A Book of Mediterranean Food",
+          "authors": "David, Elizabeth",
+          "edition": "2nd edition",
+          "isbn": "9781590170038",
+          "assignment_role": "not-stated",
+          "citation": "David, Elizabeth. A Book of Mediterranean Food . 2nd edition. New York Review Books, 2002. ISBN: 9781590170038.",
+          "role_evidence": ""
+        },
+        {
+          "title": "English Food",
+          "authors": "Grigson, Jane",
+          "edition": "4th edition",
+          "isbn": "9780140273243",
+          "assignment_role": "not-stated",
+          "citation": "Grigson, Jane. English Food . 4th edition. Penguin UK, 1998. ISBN: 9780140273243.",
+          "role_evidence": ""
+        },
+        {
+          "title": "How to Eat: The Pleasures and Principles of Good Food",
+          "authors": "Lawson, Nigella",
+          "edition": null,
+          "isbn": "9780471257509",
+          "assignment_role": "not-stated",
+          "citation": "Lawson, Nigella. How to Eat: The Pleasures and Principles of Good Food . Houghton Mifflin Harcourt, 2002. ISBN: 9780471257509.",
+          "role_evidence": ""
+        },
+        {
+          "title": "The River Cottage Cookbook",
+          "authors": "Fearnley-Whittingstall, Hugh",
+          "edition": null,
+          "isbn": "9781580089098",
+          "assignment_role": "not-stated",
+          "citation": "Fearnley-Whittingstall, Hugh. The River Cottage Cookbook . Ten Speed Press, 2008. ISBN: 9781580089098.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Taste: The Story of Britain Through Its Cooking",
+          "authors": "Colquhoun, Kate",
+          "edition": null,
+          "isbn": "9781596914100",
+          "assignment_role": "required",
+          "citation": "Colquhoun, Kate. Taste: The Story of Britain Through Its Cooking . Bloomsbury, 2007. ISBN: 9781596914100.",
+          "role_evidence": "Required Secondary Sources"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption.",
+        "The same subject number has a different saved catalog title; no official title-change or course-version equivalence evidence was established."
+      ]
+    },
+    {
+      "evidence_id": "mit-4-609-2014-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/pages/syllabus/",
+      "source_title": "Syllabus | The Art Museum: History, Theory, Controversy | MIT OpenCourseWare",
+      "source_course_code": "4.609",
+      "source_course_title": "The Art Museum: History, Theory, Controversy",
+      "source_year": "2014",
+      "source_course_identity_excerpt": "4.609 | The Art Museum: History, Theory, Controversy",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Books",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Art Museum from Boullee to Bilbao",
+          "authors": "McClellan, Andrew",
+          "edition": null,
+          "isbn": "9780520251267",
+          "assignment_role": "required",
+          "citation": "McClellan, Andrew. Art Museum from Boullee to Bilbao . University of California Press, 2008. ISBN: 9780520251267.",
+          "role_evidence": "Required Books"
+        },
+        {
+          "title": "Civilizing Rituals: Inside Public Art Museums",
+          "authors": "Duncan, Carol",
+          "edition": null,
+          "isbn": "9780415070126",
+          "assignment_role": "required",
+          "citation": "Duncan, Carol. Civilizing Rituals: Inside Public Art Museums . Routledge, 1995. ISBN: 9780415070126.",
+          "role_evidence": "Required Books"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption.",
+        "The same subject number has a different saved catalog title; no official title-change or course-version equivalence evidence was established."
+      ]
+    },
+    {
+      "evidence_id": "mit-7-012-2004-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/7-012-introduction-to-biology-fall-2004/pages/syllabus/",
+      "source_title": "Syllabus | Introduction to Biology | MIT OpenCourseWare",
+      "source_course_code": "7.012",
+      "source_course_title": "Introduction to Biology",
+      "source_year": "2004",
+      "source_course_identity_excerpt": "7.012 | Introduction to Biology",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Text",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Biological Science",
+          "authors": "Freeman, Scott",
+          "edition": null,
+          "isbn": "9780130819239",
+          "assignment_role": "not-stated",
+          "citation": "Freeman, Scott. Biological Science . Upper Saddle River, NJ: Prentice Hall, 2002. ISBN: 9780130819239.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Genetic Testimony: a Guide to Forensic DNA Profiling",
+          "authors": "Spencer, Charlotte A",
+          "edition": null,
+          "isbn": "9780131423381",
+          "assignment_role": "not-stated",
+          "citation": "Spencer, Charlotte A. Genetic Testimony: a Guide to Forensic DNA Profiling . San Francisco, CA: Benjamin Cummings, 2003. ISBN: 9780131423381.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption.",
+        "The same subject number has a different saved catalog title; no official title-change or course-version equivalence evidence was established."
+      ]
+    },
+    {
+      "evidence_id": "mit-10-37-2007-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/10-37-chemical-and-biological-reaction-engineering-spring-2007/pages/syllabus/",
+      "source_title": "Syllabus | Chemical and Biological Reaction Engineering | MIT OpenCourseWare",
+      "source_course_code": "10.37",
+      "source_course_title": "Chemical and Biological Reaction Engineering",
+      "source_year": "2007",
+      "source_course_identity_excerpt": "10.37 | Chemical and Biological Reaction Engineering",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Texts Recommended Texts",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Elements of Chemical Reaction Engineering",
+          "authors": "Fogler, H. S",
+          "edition": "4th ed.",
+          "isbn": "9780130473943",
+          "assignment_role": "required",
+          "citation": "Fogler, H. S. Elements of Chemical Reaction Engineering . 4th ed. Upper Saddle River, NJ: Prentice-Hall PTR, 2006. ISBN: 9780130473943.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Chemical Reaction Engineering",
+          "authors": "Levenspiel, O",
+          "edition": "3rd ed.",
+          "isbn": "9780471254249",
+          "assignment_role": "recommended",
+          "citation": "Levenspiel, O. Chemical Reaction Engineering . 3rd ed. New York, NY: Wiley, 1999. ISBN: 9780471254249.",
+          "role_evidence": "Recommended Texts"
+        },
+        {
+          "title": "Chemical Engineering Kinetics",
+          "authors": "Smith, J",
+          "edition": "3rd ed.",
+          "isbn": "9780070587106",
+          "assignment_role": "recommended",
+          "citation": "Smith, J. Chemical Engineering Kinetics . 3rd ed. New York, NY: McGraw-Hill, 1981. ISBN: 9780070587106.",
+          "role_evidence": "Recommended Texts"
+        },
+        {
+          "title": "Chemical Kinetics and Dynamics",
+          "authors": "Steinfeld, J. I., J. S. Francisco, and W. L. Hase",
+          "edition": "2nd ed.",
+          "isbn": "9780137371235",
+          "assignment_role": "recommended",
+          "citation": "Steinfeld, J. I., J. S. Francisco, and W. L. Hase. Chemical Kinetics and Dynamics . 2nd ed. Upper Saddle River, NJ: Prentice Hall, 1999. ISBN: 9780137371235.",
+          "role_evidence": "Recommended Texts"
+        },
+        {
+          "title": "Biochemical Engineering Fundamentals",
+          "authors": "Bailey, J. E., and D. F. Ollis",
+          "edition": "2nd ed.",
+          "isbn": "9780070032125",
+          "assignment_role": "recommended",
+          "citation": "Bailey, J. E., and D. F. Ollis. Biochemical Engineering Fundamentals . 2nd ed. New York, NY: McGraw-Hill, 1986. ISBN: 9780070032125.",
+          "role_evidence": "Recommended Texts"
+        },
+        {
+          "title": "Metabolic Engineering: Principles and Methodologies",
+          "authors": "Stephanopoulos, G., A. Aristidou, and J. Nielsen",
+          "edition": null,
+          "isbn": "9780126662603",
+          "assignment_role": "recommended",
+          "citation": "Stephanopoulos, G., A. Aristidou, and J. Nielsen. Metabolic Engineering: Principles and Methodologies . San Diego, CA: Academic Press, 1998. ISBN: 9780126662603.",
+          "role_evidence": "Recommended Texts"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption.",
+        "The same subject number has a different saved catalog title; no official title-change or course-version equivalence evidence was established."
+      ]
+    },
+    {
+      "evidence_id": "mit-16-50-2012-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/syllabus/",
+      "source_title": "Syllabus | Introduction to Propulsion Systems | MIT OpenCourseWare",
+      "source_course_code": "16.50",
+      "source_course_title": "Introduction to Propulsion Systems",
+      "source_year": "2012",
+      "source_course_identity_excerpt": "16.50 | Introduction to Propulsion Systems",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Recommended Texts",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Aircraft Engines and Gas Turbines",
+          "authors": "Buy at MIT Press Kerrebrock, J. L",
+          "edition": "2nd ed.",
+          "isbn": "9780262111621",
+          "assignment_role": "recommended",
+          "citation": "Buy at MIT Press Kerrebrock, J. L. Aircraft Engines and Gas Turbines . 2nd ed. MIT Press, 1992. ISBN: 9780262111621.",
+          "role_evidence": "Recommended Texts"
+        },
+        {
+          "title": "Rocket Propulsion Elements",
+          "authors": "Sutton, G. P., and O. Biblarz",
+          "edition": "7th ed.",
+          "isbn": "9780471326427",
+          "assignment_role": "recommended",
+          "citation": "Sutton, G. P., and O. Biblarz. Rocket Propulsion Elements . 7th ed. Wiley Interscience, 2000. ISBN: 9780471326427.",
+          "role_evidence": "Recommended Texts"
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption.",
+        "The same subject number has a different saved catalog title; no official title-change or course-version equivalence evidence was established."
+      ]
+    },
+    {
+      "evidence_id": "mit-20-201-2013-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/20-201-mechanisms-of-drug-actions-fall-2013/pages/syllabus/",
+      "source_title": "Syllabus | Mechanisms of Drug Actions | MIT OpenCourseWare",
+      "source_course_code": "20.201",
+      "source_course_title": "Mechanisms of Drug Actions",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "20.201 | Mechanisms of Drug Actions",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Required Other Recommended Texts",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Principles of Pharmacology: The Pathophysiologic Basis of Drug Therapy",
+          "authors": "Golan, David E., Armen H. Tashjian, and Ehrin J. Armstrong, eds",
+          "edition": null,
+          "isbn": "9781608312702",
+          "assignment_role": "required",
+          "citation": "Golan, David E., Armen H. Tashjian, and Ehrin J. Armstrong, eds. Principles of Pharmacology: The Pathophysiologic Basis of Drug Therapy . Lippincott Williams & Wilkins, 2011. ISBN: 9781608312702.",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Casarett & Doull’s Toxicology: The Basic Science of Poisons",
+          "authors": "Klaassen, Curtis",
+          "edition": "8th ed.",
+          "isbn": "9780071769235",
+          "assignment_role": "required",
+          "citation": "Klaassen, Curtis. Casarett & Doull’s Toxicology: The Basic Science of Poisons . 8th ed. McGraw-Hill Professional, 2013. ISBN: 9780071769235.",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Goodman and Gilman’s The Pharmacological Basis of Therapeutics",
+          "authors": "Gilman, A. G., T. W. Rall, et al",
+          "edition": null,
+          "isbn": "9780070262669",
+          "assignment_role": "recommended",
+          "citation": "Gilman, A. G., T. W. Rall, et al. Goodman and Gilman’s The Pharmacological Basis of Therapeutics . McGraw-Hill Professional, 1996. ISBN: 9780070262669.",
+          "role_evidence": "Other Recommended Texts"
+        },
+        {
+          "title": "Textbook of Medical Physiology",
+          "authors": "Guyton, Arthur C., and John E. Hall",
+          "edition": "10th ed.",
+          "isbn": "9780721686776",
+          "assignment_role": "not-stated",
+          "citation": "Guyton, Arthur C., and John E. Hall. Textbook of Medical Physiology . 10th ed. Saunders, 2000. ISBN: 9780721686776.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Human Physiology: The Mechanisms of Body Function",
+          "authors": "Widmaier, Eric, Hershel Raff, and Kevin Strang",
+          "edition": null,
+          "isbn": "9780070670655",
+          "assignment_role": "not-stated",
+          "citation": "Widmaier, Eric, Hershel Raff, and Kevin Strang. Human Physiology: The Mechanisms of Body Function . 7 Sub ed. William C Brown Pubulication, 1998. ISBN: 9780070670655.",
+          "role_evidence": ""
+        },
+        {
+          "title": "Junqueira’s Basic Histology: Text and Atlas",
+          "authors": "Mescher, Anthony",
+          "edition": "13th ed.",
+          "isbn": "9780071780339",
+          "assignment_role": "not-stated",
+          "citation": "Mescher, Anthony. Junqueira’s Basic Histology: Text and Atlas . 13th ed. McGraw-Hill Medical, 2013. ISBN: 9780071780339.",
+          "role_evidence": ""
+        },
+        {
+          "title": "A Textbook of Histology",
+          "authors": "Bloom, William, and Don W. Fawcett",
+          "edition": "10th ed.",
+          "isbn": "9780721617572",
+          "assignment_role": "not-stated",
+          "citation": "Bloom, William, and Don W. Fawcett. A Textbook of Histology . 10th ed. W. B. Saunders, 1975. ISBN: 9780721617572.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption.",
+        "The same subject number has a different saved catalog title; no official title-change or course-version equivalence evidence was established."
+      ]
+    },
+    {
+      "evidence_id": "mit-20-450-2005-ocw-reading-coverage",
+      "institution": "Massachusetts Institute of Technology",
+      "source_url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/syllabus/",
+      "source_title": "Syllabus | Molecular and Cellular Pathophysiology (BE.450) | MIT OpenCourseWare",
+      "source_course_code": "20.450",
+      "source_course_title": "Molecular and Cellular Pathophysiology (BE.450)",
+      "source_year": "2005",
+      "source_course_identity_excerpt": "20.450 | Molecular and Cellular Pathophysiology (BE.450)",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "Text",
+      "evidence_location": "Syllabus reading and textbook sections; exact bibliographic entries with stated ISBNs",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Robbins and Cotran Pathologic Basis of Disease",
+          "authors": "Kumar, Vinay, Abul K. Abbas, and Nelson Fausto, eds",
+          "edition": "7th ed.",
+          "isbn": "9780721601878",
+          "assignment_role": "not-stated",
+          "citation": "Kumar, Vinay, Abul K. Abbas, and Nelson Fausto, eds. Robbins and Cotran Pathologic Basis of Disease . 7th ed. Philadelphia, PA: Elsevier Saunders, 2004. ISBN: 9780721601878.",
+          "role_evidence": ""
+        }
+      ],
+      "gaps": [
+        "Only readable ISBN-bearing bibliographic entries are included; this is not a complete reading-list audit.",
+        "The dated OpenCourseWare source does not verify current book adoption.",
+        "The same subject number has a different saved catalog title; no official title-change or course-version equivalence evidence was established."
+      ]
+    }
+  ]
+}
