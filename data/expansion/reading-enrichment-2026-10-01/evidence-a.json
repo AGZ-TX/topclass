@@ -1,0 +1,1071 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "evidence": [
+    {
+      "evidence_id": "mit-17-810-2021-ocw",
+      "institution": "MIT",
+      "source_url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/syllabus/",
+      "source_title": "Syllabus | Game Theory | MIT OpenCourseWare",
+      "source_course_code": "17.810",
+      "source_course_title": "Game Theory",
+      "source_year": "2021",
+      "source_course_identity_excerpt": "17.810 Game Theory Spring 2021",
+      "source_kind": "official-ocw-syllabus",
+      "evidence_excerpt": "The following textbook is required and will be used throughout the course. Optional Books",
+      "evidence_location": "Syllabus: Required Book and Optional Books headings",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:fe8f2f22aedd",
+          "code": "17.810",
+          "title": "Game Theory and Political Theory",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official 2021 OCW archive identifies 17.810 as Game Theory. The saved catalog retains that code with the expanded title Game Theory and Political Theory; this evidence is limited to the 2021 archive."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Game Theory for Applied Economists",
+          "authors": "Gibbons, Robert S.",
+          "edition": null,
+          "isbn": "9780691003955",
+          "assignment_role": "required",
+          "citation": "Gibbons, Robert S. Game Theory for Applied Economists. Princeton University Press, 1992. ISBN: 9780691003955.",
+          "role_evidence": "required"
+        },
+        {
+          "title": "An Introduction to Game Theory",
+          "authors": "Osborne, Martin J.",
+          "edition": null,
+          "isbn": "9780195128956",
+          "assignment_role": "optional",
+          "citation": "Osborne, Martin J. An Introduction to Game Theory. Oxford University Press, 2003. ISBN: 9780195128956.",
+          "role_evidence": "Optional Books"
+        },
+        {
+          "title": "Game Theory",
+          "authors": "Fudenberg, Drew, and Jean Tirole",
+          "edition": null,
+          "isbn": "9780262061414",
+          "assignment_role": "optional",
+          "citation": "Fudenberg, Drew, and Jean Tirole. Game Theory. MIT Press, 1991. ISBN: 9780262061414.",
+          "role_evidence": "Optional Books"
+        },
+        {
+          "title": "Microeconomic Theory",
+          "authors": "Mas-Colell, Andreu, Michael D. Whinston, and Jerry R. Green",
+          "edition": null,
+          "isbn": "9780195073409",
+          "assignment_role": "optional",
+          "citation": "Mas-Colell, Andreu, Michael D. Whinston, and Jerry R. Green. Microeconomic Theory. Oxford University Press, 1995. ISBN: 9780195073409.",
+          "role_evidence": "Optional Books"
+        },
+        {
+          "title": "Political Economics: Explaining Economic Policy",
+          "authors": "Persson, Torsten, and Guido Tabellini",
+          "edition": null,
+          "isbn": "9780262661317",
+          "assignment_role": "optional",
+          "citation": "Persson, Torsten, and Guido Tabellini. Political Economics: Explaining Economic Policy. MIT Press, 2002. ISBN: 9780262661317.",
+          "role_evidence": "Optional Books"
+        },
+        {
+          "title": "Political Game Theory: An Introduction",
+          "authors": "McCarty, Nolan, and Adam Meirowitz",
+          "edition": null,
+          "isbn": "9780521841078",
+          "assignment_role": "optional",
+          "citation": "McCarty, Nolan, and Adam Meirowitz. Political Game Theory: An Introduction. Cambridge University Press, 2007. ISBN: 9780521841078.",
+          "role_evidence": "Optional Books"
+        },
+        {
+          "title": "Essential Mathematics for Political and Social Research",
+          "authors": "Gill, Jeff",
+          "edition": null,
+          "isbn": "9780521684033",
+          "assignment_role": "optional",
+          "citation": "Gill, Jeff. Essential Mathematics for Political and Social Research. Cambridge University Press, 2006. ISBN: 9780521684033.",
+          "role_evidence": "Optional Books"
+        },
+        {
+          "title": "Mathematics for Economists",
+          "authors": "Simon, Carl P., and Lawrence Blume",
+          "edition": null,
+          "isbn": "9780393957334",
+          "assignment_role": "optional",
+          "citation": "Simon, Carl P., and Lawrence Blume. Mathematics for Economists. W. W. Norton & Company, 1994. ISBN: 9780393957334.",
+          "role_evidence": "Optional Books"
+        }
+      ],
+      "gaps": [
+        "Historical Spring 2021 reading evidence; current adoption is not verified.",
+        "Book editions are not specified; ISBNs remain source claims, not verified bibliographic identities."
+      ]
+    },
+    {
+      "evidence_id": "mit-21l-003-2015-ocw",
+      "institution": "MIT",
+      "source_url": "https://ocw.mit.edu/courses/21l-003-reading-fiction-imaginary-journeys-fall-2015/pages/readings/",
+      "source_title": "Readings | Reading Fiction: Imaginary Journeys | MIT OpenCourseWare",
+      "source_course_code": "21L.003",
+      "source_course_title": "Reading Fiction: Imaginary Journeys",
+      "source_year": "2015",
+      "source_course_identity_excerpt": "21L.003 Reading Fiction: Imaginary Journeys Fall 2015",
+      "source_kind": "official-ocw-reading-list",
+      "evidence_excerpt": "Required Texts. You should use the editions specified here.",
+      "evidence_location": "Readings: Required Texts; Books on order",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:2ea2a32a30fe",
+          "code": "21L.003",
+          "title": "Reading Fiction",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official 21L.003 archive names the Fall 2015 topic Imaginary Journeys after the saved Reading Fiction title. These readings describe that historical topic only."
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Odyssey of Homer",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Lattimore, Richmond. The Odyssey of Homer. Translated by Richmond Lattimore. Harper Colophon Books, 1975.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Arthurian Romances",
+          "authors": "Troyes, Chrétien de",
+          "edition": null,
+          "isbn": "9780140445213",
+          "assignment_role": "required",
+          "citation": "Troyes, Chrétien de. Arthurian Romances. Translated by William W. Kibler. Penguin Classics, 2004. ISBN: 9780140445213.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Don Quixote",
+          "authors": "Saavedra, Miguel de Cervantes",
+          "edition": null,
+          "isbn": "9780142437230",
+          "assignment_role": "required",
+          "citation": "Saavedra, Miguel de Cervantes. Don Quixote. Translated by John Rutherford. Penguin Classics, 2003. ISBN: 9780142437230.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Gulliver’s Travels",
+          "authors": "Swift, Jonathan",
+          "edition": null,
+          "isbn": "9781439586204",
+          "assignment_role": "required",
+          "citation": "Swift, Jonathan. Gulliver’s Travels. Oxford World’s Classics, 2009. ISBN: 9781439586204.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Frankenstein",
+          "authors": "Shelley, Mary",
+          "edition": null,
+          "isbn": "9780143105039",
+          "assignment_role": "required",
+          "citation": "Shelley, Mary. Frankenstein. Penguin Classics, 2007. ISBN: 9780143105039.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "Heart of Darkness",
+          "authors": "Conrad, Joseph",
+          "edition": null,
+          "isbn": "9780143106586",
+          "assignment_role": "required",
+          "citation": "Conrad, Joseph. Heart of Darkness. Penguin Classics, 2012. ISBN: 9780143106586.",
+          "role_evidence": "Required Texts"
+        },
+        {
+          "title": "To the Lighthouse",
+          "authors": "Woolf, Virginia",
+          "edition": null,
+          "isbn": "9780156907392",
+          "assignment_role": "required",
+          "citation": "Woolf, Virginia. To the Lighthouse. Harcourt Brace Jovanovich, 1989. ISBN: 9780156907392.",
+          "role_evidence": "Required Texts"
+        }
+      ],
+      "gaps": [
+        "Historical Fall 2015 theme; no current adoption claim.",
+        "Translations and publication details remain in exact citations; numbered editions were not stated.",
+        "The Odyssey citation names its translator first; an author identity was not independently resolved.",
+        "The Gulliver’s Travels ISBN and publisher are retained as stated, without publisher verification."
+      ]
+    },
+    {
+      "evidence_id": "mit-18-03-2010-ocw",
+      "institution": "MIT",
+      "source_url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/readings/",
+      "source_title": "Readings | Differential Equations | MIT OpenCourseWare",
+      "source_course_code": "18.03",
+      "source_course_title": "Differential Equations",
+      "source_year": "2010",
+      "source_course_identity_excerpt": "18.03 Differential Equations Spring 2010",
+      "source_kind": "official-ocw-reading-list",
+      "evidence_excerpt": "[EP] refers to the course textbook:",
+      "evidence_location": "Readings: introductory bibliography before the reading table",
+      "matches": [
+        {
+          "inventory": "mit-catalog-2026-27",
+          "course_key": "mit:a39e8e50872f",
+          "code": "18.03",
+          "title": "Differential Equations",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elementary Differential Equations with Boundary Value Problems",
+          "authors": "Edwards, C., and D. Penney",
+          "edition": "6th ed.",
+          "isbn": "9780136006138",
+          "assignment_role": "not-stated",
+          "citation": "Edwards, C., and D. Penney. Elementary Differential Equations with Boundary Value Problems. 6th ed. Upper Saddle River, NJ: Prentice Hall, 2003. ISBN: 9780136006138",
+          "role_evidence": "course textbook"
+        }
+      ],
+      "gaps": [
+        "Historical Spring 2010 textbook; current adoption is not verified.",
+        "The source edition, publication year and ISBN have not been independently reconciled.",
+        "The textbook label does not explicitly state an acquisition requirement."
+      ]
+    },
+    {
+      "evidence_id": "cmu-21-241-2013-iovino",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.math.cmu.edu/~iovino/spring13/linearalgebra-description.html",
+      "source_title": "Matrices and Linear Transformations 21-214 - Iovino",
+      "source_course_code": "21-241",
+      "source_course_title": "Matrices and Linear Transformations",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "Matrices and Linear Transformations 21-241 Spring, 2013",
+      "source_kind": "official-faculty-course-site",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "Visible course header and Textbook heading",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:21-241:bfc43f012d0b",
+          "code": "21-241",
+          "title": "Matrices and Linear Transformations",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Linear Algebra and its Applications",
+          "authors": "Gilbert Strang",
+          "edition": "Fourth Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Gilbert Strang, Linear Algebra and its Applications, Fourth Edition, Thompson Brooks/Cole, 2005.",
+          "role_evidence": "Textbook"
+        }
+      ],
+      "gaps": [
+        "Historical Spring 2013 faculty course page; current adoption is not verified.",
+        "The HTML document title says 21-214, but the visible course header explicitly says 21-241; the saved match uses the visible header."
+      ]
+    },
+    {
+      "evidence_id": "cmu-36-401-2012-nugent",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.stat.cmu.edu/~rnugent/PUBLIC/teaching/401syllabus.pdf",
+      "source_title": "36-401 Modern Regression syllabus, Fall 2012",
+      "source_course_code": "36-401",
+      "source_course_title": "Modern Regression",
+      "source_year": "2012",
+      "source_course_identity_excerpt": "36-401 MODERN REGRESSION Fall 2012",
+      "source_kind": "official-faculty-syllabus",
+      "evidence_excerpt": "R References: manuals available on R website;",
+      "evidence_location": "Physical PDF page 1: Textbook; physical page 3: R References",
+      "matches": [
+        {
+          "inventory": "cmu-catalog-2026-27",
+          "course_key": "cmu:36-401:e2ae262a1b2b",
+          "code": "36-401",
+          "title": "Modern Regression",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Applied Linear Regression Models",
+          "authors": "M. H. Kutner, C. J. Nachtsheim and J. Neter",
+          "edition": "Fourth Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Applied Linear Regression Models by M. H. Kutner, C. J. Nachtsheim and J. Neter, McGraw-Hill (Fourth Edition, 2004)",
+          "role_evidence": "Textbook"
+        },
+        {
+          "title": "Introductory Statistics with R",
+          "authors": "Peter Dalgaard",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Introductory Statistics with R, Peter Dalgaard; Springer-Verlag",
+          "role_evidence": "R References"
+        },
+        {
+          "title": "Modern Applied Statistics with S-Plus",
+          "authors": "Venables, Ripley",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Modern Applied Statistics with S-Plus Venables, Ripley; Springer",
+          "role_evidence": "R References"
+        }
+      ],
+      "gaps": [
+        "Historical Fall 2012 syllabus; current adoption is not verified.",
+        "R-reference editions and expanded author names are unresolved.",
+        "Textbook/reference labels do not explicitly distinguish required acquisition from optional use."
+      ]
+    },
+    {
+      "evidence_id": "brown-engn-2790-2024-pacifici",
+      "institution": "Brown University",
+      "source_url": "https://coursetools.brown.edu/syllabus/ENGN:2790:2024-Spring:S01",
+      "source_title": "ENGN/PHYS 1790/2790 Quantum Optics syllabus, Spring 2024",
+      "source_course_code": "ENGN 2790",
+      "source_course_title": "Quantum Optics",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "ENGN:2790:2024-Spring:S01; ENGN/PHYS 1790/2790 – Quantum Optics",
+      "source_kind": "official-course-syllabus",
+      "evidence_excerpt": "Electronic copies of at least two of the recommended reference textbooks are available through Brown University’s Library services.",
+      "evidence_location": "Physical PDF page 1: REFERENCE TEXTBOOKS; official endpoint identifies ENGN 2790 S01",
+      "matches": [
+        {
+          "inventory": "brown-cab-2026-27",
+          "course_key": "brown:ENGN 2790:1fa7f8db1c",
+          "code": "ENGN 2790",
+          "title": "Quantum Optics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Getting Started in Quantum Optics",
+          "authors": "Ray LaPierre",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "\"Getting Started in Quantum Optics\" by Ray LaPierre, Springer (2022).",
+          "role_evidence": "recommended reference textbooks"
+        },
+        {
+          "title": "Quantum Optics: An Introduction",
+          "authors": "Mark Fox",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "“Quantum Optics: An Introduction” by Mark Fox, Oxford University Press (2006).",
+          "role_evidence": "recommended reference textbooks"
+        },
+        {
+          "title": "The Quantum Theory of Light",
+          "authors": "R. Loudon",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "“The Quantum Theory of Light” by R. Loudon, Oxford University Press (2010).",
+          "role_evidence": "recommended reference textbooks"
+        },
+        {
+          "title": "Quantum Optics and Quantum Computation: An introduction",
+          "authors": "D. Bhattacharyya and J. Guha",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "“Quantum Optics and Quantum Computation: An introduction” by D. Bhattacharyya and J. Guha, IOP Publishing (2022).",
+          "role_evidence": "recommended reference textbooks"
+        },
+        {
+          "title": "Quantum Electronics",
+          "authors": "A. Yariv",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "“Quantum Electronics” by A. Yariv, John Wiley and Sons, Inc., NY (1989).",
+          "role_evidence": "recommended reference textbooks"
+        },
+        {
+          "title": "Photonics: Optical Electronics in Modern Communications",
+          "authors": "A. Yariv and P. Yeh",
+          "edition": "6th ed.",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "“Photonics: Optical Electronics in Modern Communications” by A. Yariv and P. Yeh, Oxford University Press, 6th ed. (2007).",
+          "role_evidence": "recommended reference textbooks"
+        },
+        {
+          "title": "Waves and Fields in Optoelectronics",
+          "authors": "H.A. Haus",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "“Waves and Fields in Optoelectronics” by H.A. Haus, Prentice-Hall, Inc. (1984).",
+          "role_evidence": "recommended reference textbooks"
+        },
+        {
+          "title": "Modern Quantum Mechanics",
+          "authors": "J.J. Sakurai and J. Napolitano",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "“Modern Quantum Mechanics” by J.J. Sakurai and J. Napolitano, Cambridge University Press (2020).",
+          "role_evidence": "recommended reference textbooks"
+        },
+        {
+          "title": "Quantum Mechanics",
+          "authors": "C. Cohen-Tannoudji, Bernard Diu, Frank Laloe",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "“Quantum Mechanics” by C. Cohen-Tannoudji, Bernard Diu, Frank Laloe, Vol. I and II, Wiley (1991).",
+          "role_evidence": "recommended reference textbooks"
+        }
+      ],
+      "gaps": [
+        "Historical Spring 2024 S01 source; no current adoption claim.",
+        "This evidence is attached only to the explicit ENGN 2790 endpoint, not to every cross-listed or undergraduate course.",
+        "The public indexed syllabus was readable during initial capture; a later direct retrieval redirected to Brown SSO. No login was bypassed.",
+        "References are recommended, not nine required purchases; many exact editions and all ISBNs are unstated."
+      ]
+    },
+    {
+      "evidence_id": "brown-phil-0110-2023-kress",
+      "institution": "Brown University",
+      "source_url": "https://coursetools.brown.edu/syllabus/PHIL:0110:2023-Fall:S01",
+      "source_title": "PHIL 0110 Ancient Greek Philosophy syllabus",
+      "source_course_code": "PHIL 0110",
+      "source_course_title": "Ancient Greek Philosophy",
+      "source_year": "2023",
+      "source_course_identity_excerpt": "PHIL 0110: Ancient Greek Philosophy",
+      "source_kind": "official-course-syllabus",
+      "evidence_excerpt": "It is very important that you get copies of these specific translations.",
+      "evidence_location": "Physical PDF page 2: Course Materials; term retained from official syllabus endpoint",
+      "matches": [
+        {
+          "inventory": "brown-cab-2026-27",
+          "course_key": "brown:PHIL 0110:11ce63f8f8",
+          "code": "PHIL 0110",
+          "title": "Ancient Greek Philosophy",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Plato Reader: Eight Essential Dialogues",
+          "authors": "Plato",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Plato, A Plato Reader: Eight Essential Dialogues. Edited by C.D.C. Reeve. Hackett, 2012.",
+          "role_evidence": "specific translations"
+        },
+        {
+          "title": "Protagoras",
+          "authors": "Plato",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Plato, Protagoras. Translated by Stanley Lombardo and Karen Bell, with introduction by Michael Frede. Hackett, 1992.",
+          "role_evidence": "specific translations"
+        },
+        {
+          "title": "Aristotle: Introductory Readings",
+          "authors": "Aristotle",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Aristotle, Aristotle: Introductory Readings. Translated and Edited by Terence Irwin and Gail Fine. Hackett, 1992.",
+          "role_evidence": "specific translations"
+        }
+      ],
+      "gaps": [
+        "Historical Fall 2023 S01 syllabus; current adoption is not verified.",
+        "The source stresses obtaining specific translations but does not label these three entries with a required/optional heading; acquisition role is left unstated.",
+        "Translation and editor details are retained in citations without guessing numbered editions or ISBNs."
+      ]
+    },
+    {
+      "evidence_id": "brown-math-0520-2013-abramovich",
+      "institution": "Brown University",
+      "source_url": "https://www.math.brown.edu/dabramov/MA/s1213/52/",
+      "source_title": "Math 0520 Spring 2013",
+      "source_course_code": "MATH 0520",
+      "source_course_title": "Linear Algebra",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "Math 0520 Spring 2013; MA 052 0 Linear Algebra",
+      "source_kind": "official-faculty-course-site",
+      "evidence_excerpt": "Text: David Lay, Linear algebra and its applications.",
+      "evidence_location": "HTML document title and visible header; Text paragraph",
+      "matches": [
+        {
+          "inventory": "brown-cab-2026-27",
+          "course_key": "brown:MATH 0520:57d49038d3",
+          "code": "MATH 0520",
+          "title": "Linear Algebra",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Linear algebra and its applications",
+          "authors": "David Lay",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Text: David Lay, Linear algebra and its applications.",
+          "role_evidence": "Text"
+        }
+      ],
+      "gaps": [
+        "Historical Spring 2013 preliminary syllabus; current adoption is not verified.",
+        "The source applies to sections 1, 2 and 4; section 3 is explicitly taught independently.",
+        "Edition and ISBN are not stated, and no required-purchase label is present."
+      ]
+    },
+    {
+      "evidence_id": "stanford-physics-130-2013-peskin",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics130/",
+      "source_title": "Physics 130",
+      "source_course_code": "PHYSICS 130",
+      "source_course_title": "Quantum Mechanics",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "Physics 130 -- Quantum Mechanics",
+      "source_kind": "official-faculty-course-site",
+      "evidence_excerpt": "Recommended reading for Physics 130:",
+      "evidence_location": "Recommended reading heading; introduction identifies Winter 2013 at Stanford",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1226821-2026-08-01:a933e69c",
+          "code": "PHYSICS130",
+          "title": "Quantum Mechanics I",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official Stanford/SLAC page explicitly identifies Physics 130 as the first quarter of Stanford's undergraduate quantum-mechanics sequence. The saved code has the title Quantum Mechanics I; this evidence remains Winter 2013 only."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Quantum Mechanics",
+          "authors": "David Griffiths",
+          "edition": "2nd ed.",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Introduction to Quantum Mechanics, 2nd ed., by David Griffiths",
+          "role_evidence": "Recommended reading"
+        },
+        {
+          "title": "Quantum Physics",
+          "authors": "Stephen Gasiorowicz",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Quantum Physics, by Stephen Gasiorowicz",
+          "role_evidence": "Recommended reading"
+        },
+        {
+          "title": "Quantum Mechanics",
+          "authors": "Claude Cohen-Tannoudji, Barnard Diu, and Franck Laloe",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Quantum Mechanics, by Claude Cohen-Tannoudji, Barnard Diu, and Franck Laloe",
+          "role_evidence": "Recommended reading"
+        },
+        {
+          "title": "Principles of Quantum Mechanics",
+          "authors": "Ramamurti Shankar",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Principles of Quantum Mechanics, by Ramamurti Shankar",
+          "role_evidence": "Recommended reading"
+        },
+        {
+          "title": "The Feynman Lectures in Physics",
+          "authors": "Richard P. Feynman, Ralph Leighton, and Matthew Sands",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "The Feynman Lectures in Physics, vol. 3, by Richard P. Feynman, Ralph Leighton, and Matthew Sands",
+          "role_evidence": "Recommended reading"
+        },
+        {
+          "title": "A Modern Approach to Quantum Mechanics",
+          "authors": "John Townsend",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "A Modern Approach to Quantum Mechanics, by John Townsend",
+          "role_evidence": "Recommended reading"
+        },
+        {
+          "title": "Quantum Mechanics: Fundamentals",
+          "authors": "Kurt Gottfried and Tung-Mow Yan",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Quantum Mechanics: Fundamentals, by Kurt Gottfried and Tung-Mow Yan",
+          "role_evidence": "Recommended reading"
+        },
+        {
+          "title": "Lectures on Quantum Mechanics",
+          "authors": "Gordon Baym",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Lectures on Quantum Mechanics, by Gordon Baym",
+          "role_evidence": "Recommended reading"
+        },
+        {
+          "title": "Quantum Mechanics",
+          "authors": "Leonard Schiff",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Quantum Mechanics, by Leonard Schiff",
+          "role_evidence": "Recommended reading"
+        }
+      ],
+      "gaps": [
+        "Historical Winter 2013 course page; current adoption is not verified.",
+        "The heading recommends reading; it does not require all nine purchases.",
+        "Only the Griffiths edition and Feynman volume are explicit. Author spellings are retained as stated; bibliography remains unverified."
+      ]
+    },
+    {
+      "evidence_id": "stanford-econ-152-2026-auclert",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/~aauclert/econ152_syllabus.pdf",
+      "source_title": "Econ 152 - Advanced Macroeconomics",
+      "source_course_code": "ECON 152",
+      "source_course_title": "Advanced Macroeconomics",
+      "source_year": "2026",
+      "source_course_identity_excerpt": "Econ 152 - Advanced Macroeconomics Winter 2026",
+      "source_kind": "official-faculty-syllabus",
+      "evidence_excerpt": "We will also make use of the following textbook:",
+      "evidence_location": "Physical PDF page 1: Class material and additional background textbooks",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2264641-2026-08-01:5cef982f",
+          "code": "ECON152",
+          "title": "Advanced Macroeconomics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Course in Modern Macroeconomics",
+          "authors": "Kurlat, Pablo",
+          "edition": null,
+          "isbn": "1073566714",
+          "assignment_role": "not-stated",
+          "citation": "Kurlat, Pablo. A Course in Modern Macroeconomics (2020). ISBN:1073566714.",
+          "role_evidence": "make use of the following textbook"
+        },
+        {
+          "title": "Advanced Macroeconomics",
+          "authors": "Romer, David",
+          "edition": "5th edition",
+          "isbn": "1260185214",
+          "assignment_role": "not-stated",
+          "citation": "Romer, David. Advanced Macroeconomics, 5th edition (2019). ISBN: 1260185214.",
+          "role_evidence": "additional background reading"
+        },
+        {
+          "title": "Macroeconomics",
+          "authors": "Williamson, Stephen",
+          "edition": "6th edition",
+          "isbn": "013447211X",
+          "assignment_role": "not-stated",
+          "citation": "Williamson, Stephen. Macroeconomics, 6th edition (2021). ISBN: 013447211X.",
+          "role_evidence": "additional background reading"
+        },
+        {
+          "title": "Fiscal Policy Under Low Interest rates",
+          "authors": "Blanchard, Olivier",
+          "edition": null,
+          "isbn": "0262544873",
+          "assignment_role": "not-stated",
+          "citation": "Blanchard, Olivier. Fiscal Policy Under Low Interest rates (2023). ISBN: 0262544873.",
+          "role_evidence": "additional background reading"
+        }
+      ],
+      "gaps": [
+        "Winter 2026 evidence predates the saved 2026-27 inventory; current adoption is not verified.",
+        "The primary materials are lecture slides and supplementary readings. The first book is used; the other three are described as useful additional background, without literal required/optional/recommended labels.",
+        "The bounded pass does not capture every paper or book chapter later in the syllabus."
+      ]
+    },
+    {
+      "evidence_id": "berkeley-math-104-2015-kozai",
+      "institution": "UC Berkeley",
+      "source_url": "https://math.berkeley.edu/~kozai/m104f15/syllabus.shtml",
+      "source_title": "Math 104, Fall 2015: Syllabus",
+      "source_course_code": "MATH 104",
+      "source_course_title": "Introduction to Analysis",
+      "source_year": "2015",
+      "source_course_identity_excerpt": "Math 104: Introduction to Analysis Section 1, Fall 2015",
+      "source_kind": "official-faculty-syllabus",
+      "evidence_excerpt": "Required Textbook. Useful References:",
+      "evidence_location": "Required Textbook and Useful References headings",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1145091-2020-05-26:fccb04bc",
+          "code": "MATH104",
+          "title": "Introduction to Analysis",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elementary Analysis: The Theory of Calculus",
+          "authors": "Ross",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Ross, Elementary Analysis: The Theory of Calculus (2nd edition)",
+          "role_evidence": "Required Textbook"
+        },
+        {
+          "title": "Basic Analysis: Introduction to Real Analysis",
+          "authors": "Lebl",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Lebl, Basic Analysis: Introduction to Real Analysis",
+          "role_evidence": "Useful References"
+        },
+        {
+          "title": "Principles of Mathematical Analysis",
+          "authors": "Rudin",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Rudin, Principles of Mathematical Analysis",
+          "role_evidence": "Useful References"
+        }
+      ],
+      "gaps": [
+        "Historical Fall 2015 section 1; current adoption is not verified.",
+        "Useful-reference roles remain literal evidence rather than required acquisitions.",
+        "The page's last-modified date is not used as the reading-list year; complete author names and reference editions are not inferred."
+      ]
+    },
+    {
+      "evidence_id": "berkeley-math-110-2020-ribet",
+      "institution": "UC Berkeley",
+      "source_url": "https://math.berkeley.edu/~ribet/110/",
+      "source_title": "Linear Algebra",
+      "source_course_code": "MATH 110",
+      "source_course_title": "Mathematics 110",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "Mathematics 110 Spring, 2020; I seem to have taught Math 110 six times before:",
+      "source_kind": "official-faculty-course-site",
+      "evidence_excerpt": "Textbook. Linear Algebra Done Right by Sheldon Axler.",
+      "evidence_location": "Textbook heading after Catalog description",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1145111-2024-01-09:b5f9e415",
+          "code": "MATH110",
+          "title": "Abstract Linear Algebra",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official faculty page identifies Mathematics 110 and quotes its catalog description. The saved MATH110 title is Abstract Linear Algebra; the source header uses the course number instead of a formal name. The association is limited to Spring 2020."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Linear Algebra Done Right",
+          "authors": "Sheldon Axler",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Linear Algebra Done Right by Sheldon Axler",
+          "role_evidence": "Textbook"
+        }
+      ],
+      "gaps": [
+        "Historical Spring 2020 course page; current adoption is not verified.",
+        "No edition is stated in this textbook paragraph; linked current publisher editions are not assumed to be the 2020 edition."
+      ]
+    },
+    {
+      "evidence_id": "berkeley-math-113-2010-agol",
+      "institution": "UC Berkeley",
+      "source_url": "https://math.berkeley.edu/~ianagol/113.F10/",
+      "source_title": "Math 113 Home Page",
+      "source_course_code": "MATH 113",
+      "source_course_title": "Abstract algebra",
+      "source_year": "2010",
+      "source_course_identity_excerpt": "Math 113: Abstract algebra UC Berkeley, Fall 2010",
+      "source_kind": "official-faculty-course-site",
+      "evidence_excerpt": "The textbook for this course is John B. Fraleigh",
+      "evidence_location": "Textbook heading; Fall 2010 course header",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "berkeley:1145141-2025-08-20:8edadb95",
+          "code": "MATH113",
+          "title": "Introduction to Abstract Algebra",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official Fall 2010 page identifies Math 113 as Abstract algebra, while the saved catalog calls the same code Introduction to Abstract Algebra. The reading evidence is restricted to the historical faculty page, sections 2 and 4."
+        }
+      ],
+      "materials": [
+        {
+          "title": "A first course in abstract algebra",
+          "authors": "John B. Fraleigh",
+          "edition": "7th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "John B. Fraleigh, A first course in abstract algebra, 7th edition, Addison-Wesley.",
+          "role_evidence": "textbook for this course"
+        }
+      ],
+      "gaps": [
+        "Historical Fall 2010 sections 2 and 4; current adoption is not verified.",
+        "Additional references are outside this bounded capture; textbook wording does not state a required-purchase role."
+      ]
+    },
+    {
+      "evidence_id": "harvard-math-1b-2006-judson",
+      "institution": "Harvard University",
+      "source_url": "https://abel.math.harvard.edu/archive/1b_spring_06/syllabus/syllabus.pdf",
+      "source_title": "Math 1b syllabus, Spring 2006",
+      "source_course_code": "MATH 1B",
+      "source_course_title": "Calculus, Series, and Differential Equations",
+      "source_year": "2006",
+      "source_course_identity_excerpt": "Math 1b. Calculus, Series, and Differential Equations - Spring 2006; Upon successfully completing Math 1b",
+      "source_kind": "official-course-syllabus",
+      "evidence_excerpt": "The textbook for this course is",
+      "evidence_location": "Physical PDF page 2: Textbooks",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:MATH 1B:08e6318f6181",
+          "code": "MATH 1B",
+          "title": "Integration, Series and Differential Equations",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official Spring 2006 archive identifies Math 1b with the title Calculus, Series, and Differential Equations. The saved offering has the same code with Integration in place of Calculus; historical book use is retained without a current-adoption assertion."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Single Variable Calculus: Concepts & Context",
+          "authors": "James Stewart",
+          "edition": "third edition",
+          "isbn": "0-534-41022-7",
+          "assignment_role": "not-stated",
+          "citation": "James Stewart. Single Variable Calculus: Concepts & Context, third edition. Brooks/Cole, Belmont CA, 2005. ISBN 0-534-41022-7.",
+          "role_evidence": "textbook for this course"
+        }
+      ],
+      "gaps": [
+        "Historical Spring 2006 textbook; current adoption is not verified.",
+        "The source spells Context in the singular; the citation is preserved rather than silently corrected.",
+        "The alternative combined-volume ISBN is not added because that paragraph does not state its exact book title."
+      ]
+    },
+    {
+      "evidence_id": "harvard-math-21a-2003-syllabus",
+      "institution": "Harvard University",
+      "source_url": "https://legacy-www.math.harvard.edu/archive/21a_fall_03/21a_syllabus.html",
+      "source_title": "Math 21a Fall 2003 Syllabus",
+      "source_course_code": "MATH 21A",
+      "source_course_title": "Multivariable Calculus",
+      "source_year": "2003",
+      "source_course_identity_excerpt": "Math 21a Multivariable Calculus Fall 2003",
+      "source_kind": "official-course-syllabus",
+      "evidence_excerpt": "Our main course book this semester will be Stewart's Multivariable Calculus: Concepts and Contexts",
+      "evidence_location": "Textbook paragraph",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:MATH 21A:7a89cf5b606a",
+          "code": "MATH 21A",
+          "title": "Multivariable Calculus",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Multivariable Calculus: Concepts and Contexts",
+          "authors": "Stewart",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Stewart's Multivariable Calculus: Concepts and Contexts",
+          "role_evidence": "main course book"
+        }
+      ],
+      "gaps": [
+        "Historical Fall 2003 syllabus; current adoption is not verified.",
+        "Exact edition, ISBN and full author name are not specified.",
+        "Extra BioChem-section texts were not yet named in this source and remain unresolved."
+      ]
+    },
+    {
+      "evidence_id": "harvard-stat-110-undated-resource",
+      "institution": "Harvard University",
+      "source_url": "https://stat110.hsites.harvard.edu/",
+      "source_title": "Statistics 110: Probability",
+      "source_course_code": "STAT 110",
+      "source_course_title": "Probability",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "Statistics 110: Probability; Stat 110",
+      "source_kind": "official-course-resource-page",
+      "evidence_excerpt": "second edition of the book based on Stat 110, Introduction to Probability by Joe Blitzstein and Jessica Hwang",
+      "evidence_location": "Home page: online book paragraph",
+      "matches": [
+        {
+          "inventory": "harvard-offerings-2026-27",
+          "course_key": "harvard:FAS:STAT 110:5f002e25020d",
+          "code": "STAT 110",
+          "title": "Introduction to Probability",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "Harvard's official course resource page identifies Stat 110 as Probability and directly describes its book. The saved code is Introduction to Probability. This undated resource association is not a claim of required or current adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Probability",
+          "authors": "Joe Blitzstein and Jessica Hwang",
+          "edition": "second edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "second edition of the book based on Stat 110, Introduction to Probability by Joe Blitzstein and Jessica Hwang",
+          "role_evidence": "book based on Stat 110"
+        }
+      ],
+      "gaps": [
+        "The official resource page is undated; no adoption year or acquisition requirement is inferred.",
+        "The named second edition is retained; ISBN and publisher were not captured.",
+        "The book is not downloaded or processed."
+      ]
+    }
+  ],
+  "quarantined_evidence": [
+    {
+      "evidence_id": "cmu-80-100-2001-carrier",
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.andrew.cmu.edu/course/80-100/syllabus.html",
+      "source_title": "80-100 Syllabus",
+      "source_course_code": "80-100",
+      "source_course_title": null,
+      "source_year": "2001",
+      "source_course_identity_excerpt": "80-100 Syllabus",
+      "source_kind": "official-course-syllabus",
+      "evidence_excerpt": "Required:",
+      "evidence_location": "Texts: Required heading; page begins Spring 2001",
+      "matches": [],
+      "materials": [
+        {
+          "title": "The Subjection of Women",
+          "authors": "Mill",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Mill, The Subjection of Women (MIT)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "A Vindication of the Rights of Woman",
+          "authors": "Mary Wollstonecraft",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Mary Wollstonecraft, A Vindication of the Rights of Woman (Dent)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Introduction to Philosophy",
+          "authors": "Perry and Bratman",
+          "edition": "Third Edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Perry and Bratman, eds, Introduction to Philosophy (Oxford). Third Edition",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "On the Genealogy of Morals",
+          "authors": "Nietzsche",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Nietzsche, On the Genealogy of Morals (Vintage)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Social Contract",
+          "authors": "Rousseau",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Rousseau, Social Contract (Penguin)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Race Matters",
+          "authors": "Cornel West",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Cornel West, Race Matters (Vintage)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Course title is absent from this historical source; the course code alone does not establish title/version equivalence. Reading evidence is preserved without a catalog association.",
+        "Historical Spring 2001 archive; current adoption is not verified.",
+        "The archived header omits the formal course name; the code-based title variant is explicit.",
+        "Perry and Bratman are identified as editors, not original authors of all readings.",
+        "Most editions, full author names, translators and ISBNs are not specified."
+      ]
+    },
+    {
+      "evidence_id": "stanford-econ-50-2020-makler",
+      "institution": "Stanford University",
+      "source_url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=W20-ECON-50-01",
+      "source_title": "Econ 50 Syllabus",
+      "source_course_code": "ECON 50",
+      "source_course_title": null,
+      "source_year": "2020",
+      "source_course_identity_excerpt": "Econ 50 Syllabus Stanford University, Winter 2020",
+      "source_kind": "official-course-syllabus",
+      "evidence_excerpt": "The required textbook for the class is Varian, Intermediate Microeconomics. Any edition will do;",
+      "evidence_location": "Physical PDF page 2: Readings; header on physical page 1",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Intermediate Microeconomics",
+          "authors": "Varian",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Varian, Intermediate Microeconomics",
+          "role_evidence": "required textbook"
+        }
+      ],
+      "gaps": [
+        "Course title is absent from this historical source; the course code alone does not establish title/version equivalence. Reading evidence is preserved without a catalog association.",
+        "Historical Winter 2020 section 01; current adoption is not verified.",
+        "Any edition was allowed by this source, so no exact edition/ISBN is inferred.",
+        "The source gives only the author's surname and the course code rather than its formal title."
+      ]
+    }
+  ]
+}

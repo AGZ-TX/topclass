@@ -1,16 +1,16 @@
 {
   "catalog_year": "2026-27",
-  "checked_on": "2026-09-28",
+  "checked_on": "2026-10-01",
   "course_identity_entries": 95023,
   "status_counts": {
     "ambiguous": 6653,
     "explicit-no-textbook-stated": 191,
-    "found": 2748,
+    "found": 2774,
     "has-saved-reference-records": 64,
-    "not-researched": 12788,
-    "searched-no-book-evidence": 38940,
-    "searched-no-public-material": 2442,
-    "source-access-limited": 31197
+    "not-researched": 12785,
+    "searched-no-book-evidence": 38927,
+    "searched-no-public-material": 2441,
+    "source-access-limited": 31188
   },
   "institutions": {
     "Berkeley": {
@@ -37,11 +37,11 @@
       "course_identity_entries": 2754,
       "status_counts": {
         "ambiguous": 516,
-        "found": 399,
-        "source-access-limited": 1839
+        "found": 400,
+        "source-access-limited": 1838
       },
-      "entries_with_material_records": 399,
-      "entries_with_named_resource_evidence": 399
+      "entries_with_material_records": 400,
+      "entries_with_named_resource_evidence": 400
     },
     "Carnegie Mellon": {
       "course_identity_entries": 50,
@@ -59,14 +59,14 @@
       "course_identity_entries": 5670,
       "status_counts": {
         "ambiguous": 21,
-        "found": 48,
+        "found": 50,
         "not-researched": 1519,
-        "searched-no-book-evidence": 4014,
+        "searched-no-book-evidence": 4012,
         "searched-no-public-material": 42,
         "source-access-limited": 26
       },
-      "entries_with_material_records": 259,
-      "entries_with_named_resource_evidence": 17
+      "entries_with_material_records": 261,
+      "entries_with_named_resource_evidence": 19
     },
     "Columbia": {
       "course_identity_entries": 27,
@@ -82,14 +82,14 @@
     "Columbia University": {
       "course_identity_entries": 3648,
       "status_counts": {
-        "found": 138,
+        "found": 141,
         "not-researched": 239,
-        "searched-no-book-evidence": 2327,
+        "searched-no-book-evidence": 2324,
         "searched-no-public-material": 941,
         "source-access-limited": 3
       },
-      "entries_with_material_records": 175,
-      "entries_with_named_resource_evidence": 21
+      "entries_with_material_records": 178,
+      "entries_with_named_resource_evidence": 24
     },
     "Cornell": {
       "course_identity_entries": 17,
@@ -106,11 +106,11 @@
       "course_identity_entries": 13253,
       "status_counts": {
         "ambiguous": 4647,
-        "found": 1264,
-        "not-researched": 7342
+        "found": 1266,
+        "not-researched": 7340
       },
-      "entries_with_material_records": 3154,
-      "entries_with_named_resource_evidence": 1262
+      "entries_with_material_records": 3156,
+      "entries_with_named_resource_evidence": 1264
     },
     "Dartmouth": {
       "course_identity_entries": 68,
@@ -127,13 +127,13 @@
       "status_counts": {
         "ambiguous": 1,
         "explicit-no-textbook-stated": 182,
-        "found": 356,
-        "searched-no-book-evidence": 3613,
+        "found": 358,
+        "searched-no-book-evidence": 3611,
         "searched-no-public-material": 904,
         "source-access-limited": 152
       },
-      "entries_with_material_records": 930,
-      "entries_with_named_resource_evidence": 158
+      "entries_with_material_records": 932,
+      "entries_with_named_resource_evidence": 160
     },
     "Harvard": {
       "course_identity_entries": 33,
@@ -147,11 +147,11 @@
     "Harvard University": {
       "course_identity_entries": 8753,
       "status_counts": {
-        "found": 32,
-        "source-access-limited": 8721
+        "found": 35,
+        "source-access-limited": 8718
       },
-      "entries_with_material_records": 341,
-      "entries_with_named_resource_evidence": 32
+      "entries_with_material_records": 344,
+      "entries_with_named_resource_evidence": 35
     },
     "MIT": {
       "course_identity_entries": 67,
@@ -168,12 +168,12 @@
       "course_identity_entries": 6004,
       "status_counts": {
         "explicit-no-textbook-stated": 1,
-        "found": 7,
-        "searched-no-book-evidence": 2832,
-        "source-access-limited": 3164
+        "found": 10,
+        "searched-no-book-evidence": 2831,
+        "source-access-limited": 3162
       },
-      "entries_with_material_records": 1278,
-      "entries_with_named_resource_evidence": 7
+      "entries_with_material_records": 1279,
+      "entries_with_named_resource_evidence": 10
     },
     "Penn": {
       "course_identity_entries": 16,
@@ -199,13 +199,13 @@
       "status_counts": {
         "ambiguous": 306,
         "explicit-no-textbook-stated": 1,
-        "found": 428,
-        "not-researched": 1989,
-        "searched-no-public-material": 555,
+        "found": 430,
+        "not-researched": 1988,
+        "searched-no-public-material": 554,
         "source-access-limited": 38
       },
-      "entries_with_material_records": 441,
-      "entries_with_named_resource_evidence": 428
+      "entries_with_material_records": 443,
+      "entries_with_named_resource_evidence": 430
     },
     "Stanford": {
       "course_identity_entries": 6,
@@ -223,34 +223,34 @@
       "course_identity_entries": 15911,
       "status_counts": {
         "ambiguous": 876,
-        "found": 38,
+        "found": 40,
         "not-researched": 158,
-        "searched-no-book-evidence": 14839
+        "searched-no-book-evidence": 14837
       },
-      "entries_with_material_records": 914,
-      "entries_with_named_resource_evidence": 38
+      "entries_with_material_records": 916,
+      "entries_with_named_resource_evidence": 40
     },
     "UC Berkeley": {
       "course_identity_entries": 10797,
       "status_counts": {
         "ambiguous": 285,
-        "found": 13,
+        "found": 16,
         "not-researched": 219,
-        "searched-no-book-evidence": 10278,
+        "searched-no-book-evidence": 10275,
         "source-access-limited": 2
       },
-      "entries_with_material_records": 298,
-      "entries_with_named_resource_evidence": 13
+      "entries_with_material_records": 301,
+      "entries_with_named_resource_evidence": 16
     },
     "University of Pennsylvania": {
       "course_identity_entries": 13200,
       "status_counts": {
         "explicit-no-textbook-stated": 1,
-        "found": 19,
-        "source-access-limited": 13180
+        "found": 22,
+        "source-access-limited": 13177
       },
-      "entries_with_material_records": 39,
-      "entries_with_named_resource_evidence": 19
+      "entries_with_material_records": 42,
+      "entries_with_named_resource_evidence": 22
     },
     "Weill Cornell Medicine": {
       "course_identity_entries": 58,
@@ -284,35 +284,35 @@
       "entries_with_named_resource_evidence": 4
     }
   },
-  "entries_with_material_records": 8326,
-  "entries_with_specific_or_descriptive_resource_evidence": 2462,
+  "entries_with_material_records": 8350,
+  "entries_with_specific_or_descriptive_resource_evidence": 2488,
   "entries_with_unidentified_material_evidence": 6344,
-  "material_record_count": 17674,
-  "named_book_material_record_count": 7912,
-  "deduplicated_course_book_link_count": 6847,
-  "distinct_book_identity_candidate_count": 5077,
-  "courses_with_named_book_evidence": 2154,
-  "repeated_book_candidate_groups_across_distinct_courses": 935,
+  "material_record_count": 17777,
+  "named_book_material_record_count": 8015,
+  "deduplicated_course_book_link_count": 6948,
+  "distinct_book_identity_candidate_count": 5176,
+  "courses_with_named_book_evidence": 2180,
+  "repeated_book_candidate_groups_across_distinct_courses": 936,
   "repeated_book_candidate_groups_within_same_course_identity": 2,
   "book_candidate_identity_basis_counts": {
-    "checksum-valid ISBN": 3018,
+    "checksum-valid ISBN": 3040,
     "normalized exact title and edition": 12,
-    "normalized exact title/citation": 96,
-    "normalized title, author, and edition": 1951
+    "normalized exact title/citation": 104,
+    "normalized title, author, and edition": 2020
   },
   "book_metrics_by_scope": {
     "2026-27_expansion": {
-      "named_book_material_record_count": 7725,
-      "deduplicated_course_book_link_count": 6662,
-      "distinct_book_identity_candidate_count": 4897,
-      "courses_with_named_book_evidence": 2097,
-      "repeated_book_candidate_groups_across_distinct_courses": 932,
+      "named_book_material_record_count": 7828,
+      "deduplicated_course_book_link_count": 6763,
+      "distinct_book_identity_candidate_count": 4996,
+      "courses_with_named_book_evidence": 2124,
+      "repeated_book_candidate_groups_across_distinct_courses": 933,
       "repeated_book_candidate_groups_within_same_course_identity": 0,
       "book_candidate_identity_basis_counts": {
-        "checksum-valid ISBN": 2931,
+        "checksum-valid ISBN": 2953,
         "normalized exact title and edition": 12,
-        "normalized exact title/citation": 96,
-        "normalized title, author, and edition": 1858
+        "normalized exact title/citation": 104,
+        "normalized title, author, and edition": 1927
       }
     },
     "v0.4_baseline": {
@@ -328,8 +328,8 @@
       }
     }
   },
-  "recurrent_resource_candidate_groups": 1060,
-  "repeated_resource_groups_across_distinct_courses": 1058,
+  "recurrent_resource_candidate_groups": 1061,
+  "repeated_resource_groups_across_distinct_courses": 1059,
   "same_course_identity_resource_groups": 2,
   "knowledge_corpus_processed": false,
   "knowledge_recurrence_count": 0,
@@ -349,8 +349,8 @@
       "file": "course-materials.json.xz",
       "collection": "entries",
       "records": 95023,
-      "compressed_bytes": 8841552,
-      "compressed_sha256": "05d470305fb5f00289eaa8aab4d4a19b87a3abe4104ad8b67bf137a509364444"
+      "compressed_bytes": 17218320,
+      "compressed_sha256": "729ddb6132fd4b9626edde54db78ea24b881fb4eac060d44b9b70f14a8d74212"
     }
   ]
 }

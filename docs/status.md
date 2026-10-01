@@ -22,6 +22,10 @@ The consolidated course-materials index creates one evidence/status row for ever
 
 Named records include books and other learning resources where official course descriptions, term fields, or public course sources exposed them. Bibliographic candidates are grouped without deleting each course's assignment relationship. Unparsed compound lists are preserved as evidence but excluded from recurrence. The per-course file and its manifest are under data/expansion/course-materials-2026-27; [resource overlap and recurrence](resource-recurrence.md) explains identity confidence and current findings.
 
+The [1 October reading-enrichment pass](reading-enrichment.md) adds 103 book mentions from public university sources to 31 course keys at 11 universities. The combined index gains 101 course-to-book candidate links and 26 course identities with their first named-book evidence. Five additional sources with 20 mentions remain unlinked: three Yale sources lack a supported course-code mapping, and two historical CMU/Stanford sources do not state an actual course title. All 12 universities were researched; this is a bounded sample, not complete reading-list coverage. Historical and undated sources do not prove current adoption.
+
+Degree and graduate-program requirements remain useful context for required and elective courses. The current enrichment does not collect term schedules, class times, or full graduation plans. Existing source dates and versions remain preserved.
+
 **No book, lecture, or paper corpus has been processed into knowledge records.** Repeated citations are mentions, not evidence that the underlying concepts were extracted, repeated across books, or used by an agent. This branch adds reading jobs, reference packaging, and an opt-in embedding index as described below. Unattended extraction, automatic skill generation, and installed agent hooks remain unimplemented.
 
 ## What is implemented

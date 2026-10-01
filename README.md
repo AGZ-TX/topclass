@@ -1,6 +1,6 @@
 # Topclass
 
-Topclass helps you plan an education for an AI agent. It uses documented university courses to find relevant books and other materials. You supply the materials. Topclass helps your existing agent read them, organize their knowledge, and prepare useful references.
+Topclass maps university courses to documented books and other reading materials. It helps you select material for an AI agent. You supply the materials. Topclass helps your existing agent read them, organize their knowledge, and prepare useful references.
 
 ## What you can use
 
@@ -12,6 +12,10 @@ Topclass helps you plan an education for an AI agent. It uses documented univers
 - Import source-linked results, review the knowledge, and export private references.
 
 Course matches are candidates for review. No real textbook corpus has been processed, and no improvement in agent performance has been measured.
+
+The current priority is university → catalog-listed course → documented reading material. Degree requirements help explain required and elective courses; a complete graduation plan is not needed. Term schedules and class times are not part of the enrichment work. Dates on saved reading lists remain source provenance.
+
+The [reading-enrichment guide](docs/reading-enrichment.md) explains how to add official course-linked book evidence and preserve older reading-list versions.
 
 ## Quick start
 
@@ -82,6 +86,7 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-checks.txt
 .venv/bin/python -m unittest discover -s scripts/tests
 .venv/bin/python scripts/catalog.py verify
+.venv/bin/python scripts/reading_enrichment.py verify
 .venv/bin/python scripts/verify_expansion.py
 .venv/bin/python scripts/catalog_coverage.py --as-of 2026-10-01 --out derived_private/coverage.json
 ```

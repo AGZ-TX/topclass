@@ -50,6 +50,14 @@ Earlier discussion gave too much priority to assignments, benchmarking, and auto
 
 Course expansion does not replace the source-first knowledge pipeline. No books have been processed. When material is supplied, map the actual source regions, revisit gaps in the original, and then draft useful reference resources with source lineage.
 
+## Course and reading enrichment, 1 October 2026
+
+The immediate priority is a map of catalog-listed courses at the same 12 universities and their documented reading materials. Degree and graduate-program requirements are useful context for required courses, elective groups, and prerequisites. They are not a requirement to build a complete graduation plan.
+
+Do not collect term-by-term schedules, class times, or section planning for this work. Preserve the dates, terms, and course versions already saved, and those needed to identify a reading-list source. A historical syllabus can provide a useful reading candidate, but it does not prove current book adoption.
+
+Enrich course-linked books through official public catalogs, syllabi, reading lists, and course pages. Keep required, optional, recommended, and unstated roles separate. Keep exact source citations, authors and editions when stated, dates, and unresolved matches. Do not assign a book to a course only because their topics look similar. Book downloads and source-knowledge processing remain separate actions.
+
 ## PageIndex selection, 1 October 2026
 
 The user selected VectifyAI/PageIndex for document navigation. Add it as an optional local PDF-tree tool. Keep SQL as the catalog and evidence store. Bind trees to registered source hashes and physical pages. Keep generated summaries unreviewed and return to the original pages before deriving knowledge.

@@ -4,6 +4,8 @@ This directory stores the **complete, byte-exact canonical JSON** from the compl
 
 The separate `expansion/` folder stores 2026-27 course catalogs, selected term snapshots, classification indexes, and course-keyed materials evidence. See [the source-by-source scope and gaps](../docs/catalog-expansion.md). The expanded map can be filtered or exported with `python3 scripts/course_map.py`; the consolidated books/materials and recurrence evidence are written by `python3 scripts/materials_ledger.py`.
 
+The `expansion/reading-enrichment-2026-10-01/` supplement adds public university reading evidence to existing course keys. Its two evidence files preserve exact citations, roles, source years, and course-matching rationale. Its manifest records hashes and counts. Run `python3 scripts/reading_enrichment.py verify` to check reproducibility without network access. See the [reading-enrichment guide](../docs/reading-enrichment.md). Historical sources do not establish current book adoption.
+
 ## Read or export it
 
 From the repository root, with Python 3.10 or newer:

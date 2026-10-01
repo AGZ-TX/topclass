@@ -1,0 +1,1166 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "collection_scope": "Bounded official course-to-reading metadata pass. No semester schedules or book contents collected.",
+  "evidence": [
+    {
+      "evidence_id": "cornell-math1340-textbooks-2026",
+      "institution": "Cornell University",
+      "source_url": "https://math.cornell.edu/textbooks",
+      "source_course_code": "MATH 1340",
+      "source_course_title": "Strategy, Cooperation, and Conflict",
+      "source_year": "2026",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "MATH 1340 - Strategy, Cooperation, and Conflict",
+      "evidence_excerpt": "Textbooks",
+      "evidence_location": "MATH 1340 heading",
+      "matches": [
+        {
+          "inventory": "cornell-catalog-2026-27",
+          "course_key": "cornell:MATH:1340",
+          "code": "MATH 1340",
+          "title": "Strategy, Cooperation, and Conflict",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Game Theory Through Examples",
+          "authors": "Prisner, Erich",
+          "edition": null,
+          "isbn": "978-1-61444-115-1",
+          "assignment_role": "not-stated",
+          "citation": "Prisner, Erich, Game Theory Through Examples, Mathematical Association of America, 2014 (ISBN: 978-1-61444-115-1).",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2026"
+        },
+        {
+          "title": "Mathematics and Politics",
+          "authors": "Taylor, Alan D.",
+          "edition": "1st edition",
+          "isbn": "0-387-94500-8",
+          "assignment_role": "not-stated",
+          "citation": "Taylor, Alan D., Mathematics and Politics, 1st edition, Springer-Verlag, 1995 (ISBN: 0-387-94500-8)",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2026"
+        }
+      ],
+      "gaps": [
+        "The list does not state an assignment role for these two entries."
+      ]
+    },
+    {
+      "evidence_id": "cornell-math5250-textbooks-2026",
+      "institution": "Cornell University",
+      "source_url": "https://math.cornell.edu/textbooks",
+      "source_course_code": "MATH 5250",
+      "source_course_title": "Numerical Analysis and Differential Equations",
+      "source_year": "2026",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "MATH 5250 - Numerical Analysis and Differential Equations",
+      "evidence_excerpt": "(optional)",
+      "evidence_location": "MATH 5250 heading",
+      "matches": [
+        {
+          "inventory": "cornell-catalog-2026-27",
+          "course_key": "cornell:MATH:5250",
+          "code": "MATH 5250",
+          "title": "Numerical Analysis and Differential Equations",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Numerical Analysis: Mathematics of Scientific Computing",
+          "authors": "Kincaid and Cheney",
+          "edition": "3 (revised)",
+          "isbn": "978-0-8218-4788-6",
+          "assignment_role": "not-stated",
+          "citation": "Kincaid and Cheney, Numerical Analysis: Mathematics of Scientific Computing 3 (revised), American Mathematical Society, 2009 (ISBN: 978-0-8218-4788-6).",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2026"
+        },
+        {
+          "title": "Numerical Computing with MATLAB",
+          "authors": "Moler, Cleve",
+          "edition": null,
+          "isbn": "0-89871-560-1",
+          "assignment_role": "optional",
+          "citation": "(optional) Moler, Cleve, Numerical Computing with MATLAB, SIAM, 2004 (ISBN: 0-89871-560-1)",
+          "role_evidence": "optional",
+          "current_adoption_verified": false,
+          "source_year": "2026"
+        }
+      ],
+      "gaps": [
+        "The first entry has no explicit required or recommended label."
+      ]
+    },
+    {
+      "evidence_id": "cornell-math6720-reading-2018",
+      "institution": "Cornell University",
+      "source_url": "https://pi.math.cornell.edu/~levine/6720/6720-syllabus-2018.pdf",
+      "source_course_code": "Math 6720",
+      "source_course_title": "Probability II",
+      "source_year": "2018",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Math 6720: Probability II",
+      "evidence_excerpt": "Textbooks, with links to the electronic versions if available",
+      "evidence_location": "Page 1, section 2",
+      "matches": [
+        {
+          "inventory": "cornell-catalog-2026-27",
+          "course_key": "cornell:MATH:6720",
+          "code": "MATH 6720",
+          "title": "Probability Theory II",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official 2018 syllabus uses the same MATH 6720 code and the shorter title Probability II. The current catalog title is Probability Theory II. Exact course-version equivalence is not established."
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Probabilistic Method",
+          "authors": "Alon,Spencer",
+          "edition": "3rd edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "[AS] Alon,Spencer, The Probabilistic Method, 3rd edition.",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2018"
+        },
+        {
+          "title": "Probability: Theory & Examples",
+          "authors": "Durrett",
+          "edition": "4th edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "[D] Durrett, Probability: Theory & Examples, 4th edition.",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2018"
+        },
+        {
+          "title": "Probability on trees and networks",
+          "authors": "Lyons,Peres",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "[LP] Lyons,Peres, Probability on trees and networks.",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2018"
+        },
+        {
+          "title": "Markov chains and mixing times",
+          "authors": "Levin,Peres,Wilmer",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "[LPW] Levin,Peres,Wilmer, Markov chains and mixing times, 2nd edition.",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2018"
+        },
+        {
+          "title": "Brownian Motion",
+          "authors": "Morters,Peres",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "[MP] Morters,Peres, Brownian Motion.",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2018"
+        },
+        {
+          "title": "Probability with Martingales",
+          "authors": "Williams",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "[W] Williams, Probability with Martingales.",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2018"
+        }
+      ],
+      "gaps": [
+        "Historical syllabus. Source uses surname-only author identities. Assignment roles are not explicitly stated."
+      ]
+    },
+    {
+      "evidence_id": "dartmouth-qss54-reading-2023",
+      "institution": "Dartmouth College",
+      "source_url": "https://sociology.dartmouth.edu/sites/sociology/files/department_sociology/wysiwyg/socy_54_syllabus_fall_23.pdf",
+      "source_course_code": "QSS 54",
+      "source_course_title": "Change, Context, and Causality: Intermediate Quantitative Data Analysis for Sociologists",
+      "source_year": "2023",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "SOCY / QSS 54\nCHANGE, CONTEXT, AND CAUSALITY: Intermediate Quantitative Data Analysis for Sociologists",
+      "evidence_excerpt": "Required Texts Optional Texts",
+      "evidence_location": "Page 2, required and optional texts",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:qss 54",
+          "code": "QSS 54",
+          "title": "Change, Context, and Causality: Intermediate Quantitative Data Analysis for Sociologists",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Seven Rules for Social Research",
+          "authors": "Firebaugh, Glenn",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Firebaugh, Glenn. 2008. Seven Rules for Social Research. Princeton: Princeton University Press.",
+          "role_evidence": "Required Texts",
+          "current_adoption_verified": false,
+          "source_year": "2023"
+        },
+        {
+          "title": "Statistics: A Tool for Social Research",
+          "authors": "Healey, Joseph",
+          "edition": "10th edition",
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Healey, Joseph. 2014. Statistics: A Tool for Social Research, 10th edition. Stamford, CT: Cengage.",
+          "role_evidence": "Optional Texts",
+          "current_adoption_verified": false,
+          "source_year": "2023"
+        },
+        {
+          "title": "Naked Statistics: Stripping the Dread from the Data",
+          "authors": "Wheelan, Charles",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Wheelan, Charles (Dartmouth ’88). 2013. Naked Statistics: Stripping the Dread from the Data. New York: WW Norton.",
+          "role_evidence": "Optional Texts",
+          "current_adoption_verified": false,
+          "source_year": "2023"
+        },
+        {
+          "title": "The Cult of Statistical Significance: How the Standard Error Costs Us Jobs, Justice, and Lives",
+          "authors": "Ziliak, Stephen T. and Deirdre N. McCloskey",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Ziliak, Stephen T. and Deirdre N. McCloskey. 2008. The Cult of Statistical Significance: How the Standard Error Costs Us Jobs, Justice, and Lives. Ann Arbor: University of Michigan Press.",
+          "role_evidence": "Optional Texts",
+          "current_adoption_verified": false,
+          "source_year": "2023"
+        },
+        {
+          "title": "A Gentle Introduction to Stata",
+          "authors": "Acock, Alan",
+          "edition": "Revised Third Edition",
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Acock, Alan. 2012. A Gentle Introduction to Stata (Revised Third Edition). College Station, TX: Stata Press.",
+          "role_evidence": "Optional Texts",
+          "current_adoption_verified": false,
+          "source_year": "2023"
+        },
+        {
+          "title": "Fixed Effects Regression Models",
+          "authors": "Allison, Paul",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Allison, Paul. 2009. Fixed Effects Regression Models. Thousand Oaks: Sage.",
+          "role_evidence": "Optional Texts",
+          "current_adoption_verified": false,
+          "source_year": "2023"
+        },
+        {
+          "title": "Mostly Harmless Econometrics",
+          "authors": "Angrist, Joshua and Jörn-Steffen Pischke",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Angrist, Joshua and Jörn-Steffen Pischke. 2009. Mostly Harmless Econometrics. Princeton: Princeton University Press.",
+          "role_evidence": "Optional Texts",
+          "current_adoption_verified": false,
+          "source_year": "2023"
+        }
+      ],
+      "gaps": [
+        "Cross-listed with SOCY 54. Only the QSS catalog record is linked in this bounded pass. Historical syllabus."
+      ]
+    },
+    {
+      "evidence_id": "dartmouth-pbpl7-reading-2013",
+      "institution": "Dartmouth College",
+      "source_url": "https://rockefeller.dartmouth.edu/sites/rockefeller.prod/files/pbpl_7_revised_syllabus_13w.pdf",
+      "source_course_code": "PBPL 7",
+      "source_course_title": "FYS: LEADERSHIP & FOREIGN POLICY DECISION-MAKING",
+      "source_year": "2013",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "PBPL 7\nFYS: LEADERSHIP & FOREIGN POLICY DECISION-MAKING",
+      "evidence_excerpt": "following required texts",
+      "evidence_location": "Required texts section",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:pbpl 7",
+          "code": "PBPL 7",
+          "title": "Leadership in Foreign Policy Decision-making",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official syllabus identifies PBPL 7 and the foreign-policy leadership seminar. The catalog omits the FYS prefix and uses 'in' instead of '&'. This links a historical course identity, not current adoption."
+        }
+      ],
+      "materials": [
+        {
+          "title": "U.S. Presidents & Foreign Policy Mistakes",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "U.S. Presidents & Foreign Policy Mistakes",
+          "role_evidence": "following required texts",
+          "current_adoption_verified": false,
+          "source_year": "2013"
+        },
+        {
+          "title": "Risk-Taking in International Politics: Prospect Theory in American Foreign Policy",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Risk-Taking in International Politics: Prospect Theory in American Foreign Policy",
+          "role_evidence": "following required texts",
+          "current_adoption_verified": false,
+          "source_year": "2013"
+        },
+        {
+          "title": "Groupthink vs. High-Quality Decision Making in International Relations",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Groupthink vs. High-Quality Decision Making in International Relations",
+          "role_evidence": "following required texts",
+          "current_adoption_verified": false,
+          "source_year": "2013"
+        },
+        {
+          "title": "Style: The Basics of Clarity and Grace",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Style: The Basics of Clarity and Grace",
+          "role_evidence": "following required texts",
+          "current_adoption_verified": false,
+          "source_year": "2013"
+        }
+      ],
+      "gaps": [
+        "Official search-index extract available; direct document retrieval returned an internal error. Full author, edition, and ISBN identities remain unverified."
+      ]
+    },
+    {
+      "evidence_id": "dartmouth-engs20-interactive-texts-undated",
+      "institution": "Dartmouth College",
+      "source_url": "https://engs20book.thayer.dartmouth.edu/",
+      "source_course_code": "ENGS 20",
+      "source_course_title": "Introduction to Scientific Computing",
+      "source_year": "undated",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Used in ENGS 20, “Introduction to Scientific Computing” and ENGS 28, “Embedded Systems Programming”",
+      "evidence_excerpt": "Used in ENGS 20",
+      "evidence_location": "Introduction to C Programming and Introduction to Matlab Programming headings",
+      "matches": [
+        {
+          "inventory": "dartmouth-catalog-2026-27",
+          "course_key": "dartmouth:engs 20",
+          "code": "ENGS 20",
+          "title": "Introduction to Scientific Computing",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to C Programming",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Introduction to C Programming",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "undated"
+        },
+        {
+          "title": "Introduction to Matlab Programming",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Introduction to Matlab Programming",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "undated"
+        }
+      ],
+      "gaps": [
+        "The page identifies use, not required or optional status. Bibliographic author/edition/ISBN are not stated in either title citation. Only metadata was collected; linked textbook content was not opened."
+      ]
+    },
+    {
+      "evidence_id": "princeton-ast403-reading-2011",
+      "institution": "Princeton University",
+      "source_url": "https://www.astro.princeton.edu/~gk/A403/syllabus.pdf",
+      "source_course_code": "AST 403",
+      "source_course_title": "Stars and Star Formation",
+      "source_year": "2011",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "AST 403 / PHY 402 Stars and Star Formation",
+      "evidence_excerpt": "Textbooks Additional Books",
+      "evidence_location": "Page 1, Textbooks and Additional Books",
+      "matches": [
+        {
+          "inventory": "princeton-ua-catalog-2026-27",
+          "course_key": "princeton:ast 403",
+          "code": "AST 403",
+          "title": "Stars and Star Formation",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Formation of Stars",
+          "authors": "Stahler and Palla",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The Formation of Stars (Stahler and Palla)",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2011"
+        },
+        {
+          "title": "An Introduction to Modern Stellar Astrophysics",
+          "authors": "Ostlie and Carroll",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "An Introduction to Modern Stellar Astrophysics (Ostlie and Carroll)",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2011"
+        },
+        {
+          "title": "Radiative Processes in Astrophysics",
+          "authors": "Rybicki and Lightman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Radiative Processes in Astrophysics (Rybicki and Lightman)",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2011"
+        },
+        {
+          "title": "Principles of Astrophysical Fluid Dynamics",
+          "authors": "Clarke and Carswell",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Principles of Astrophysical Fluid Dynamics (Clarke and Carswell)",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2011"
+        },
+        {
+          "title": "Theoretical Astrophysics I. Astrophysical Processes",
+          "authors": "Padmanabhan",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Theoretical Astrophysics I. Astrophysical Processes (Padmanabhan)",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2011"
+        },
+        {
+          "title": "The Physics and Chemistry of the Interstellar Medium",
+          "authors": "Tielens",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "*The Physics and Chemistry of the Interstellar Medium (Tielens)",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2011"
+        },
+        {
+          "title": "Physical Processes in the Interstellar Medium",
+          "authors": "Spitzer",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "*Physical Processes in the Interstellar Medium (Spitzer)",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2011"
+        },
+        {
+          "title": "Physics of the Interstellar and Intergalactic Medium",
+          "authors": "Draine",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Physics of the Interstellar and Intergalactic Medium (Draine)",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2011"
+        }
+      ],
+      "gaps": [
+        "Historical syllabus. Textbooks and additional library-reserve books are distinguished by location, but no explicit required/optional label is printed. Editions and ISBNs are unstated."
+      ]
+    },
+    {
+      "evidence_id": "princeton-cos333-reading-2026",
+      "institution": "Princeton University",
+      "source_url": "https://www.cs.princeton.edu/courses/archive/fall26/cos333/",
+      "source_course_code": "COS 333",
+      "source_course_title": "Advanced Programming Techniques",
+      "source_year": "2026",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "COS 333: Advanced Programming Techniques",
+      "evidence_excerpt": "Required Textbook Recommended Textbooks",
+      "evidence_location": "Textbooks section",
+      "matches": [
+        {
+          "inventory": "princeton-ua-catalog-2026-27",
+          "course_key": "princeton:cos 333",
+          "code": "COS 333",
+          "title": "Advanced Programming Techniques",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Practice of Programming",
+          "authors": "Brian W. Kernighan and Rob Pike",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "The Practice of Programming, Brian W. Kernighan and Rob Pike, Addison-Wesley, 1999.",
+          "role_evidence": "Required Textbook",
+          "current_adoption_verified": false,
+          "source_year": "2026"
+        },
+        {
+          "title": "Python in a Nutshell",
+          "authors": "Alex Martelli, Anna Ravenscroft, and Steve Holden",
+          "edition": "Third Edition",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Python in a Nutshell (Third Edition), Alex Martelli, Anna Ravenscroft, and Steve Holden, O'Reilly, 2017.",
+          "role_evidence": "Recommended Textbooks",
+          "current_adoption_verified": false,
+          "source_year": "2026"
+        },
+        {
+          "title": "Flask Web Development: Developing Web Applications with Python",
+          "authors": "Miguel Ginberg",
+          "edition": "Second Edition",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Flask Web Development: Developing Web Applications with Python (Second Edition), Miguel Ginberg, O'Reilly, 2018.",
+          "role_evidence": "Recommended Textbooks",
+          "current_adoption_verified": false,
+          "source_year": "2026"
+        },
+        {
+          "title": "JavaScript: The Definitive Guide",
+          "authors": "David Flanagan",
+          "edition": "Seventh Edition",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "JavaScript: The Definitive Guide (Seventh Edition), David Flanagan, O'Reilly, 2020.",
+          "role_evidence": "Recommended Textbooks",
+          "current_adoption_verified": false,
+          "source_year": "2026"
+        },
+        {
+          "title": "Beginning Software Engineering",
+          "authors": "Rod Stephens",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Beginning Software Engineering, Rod Stephens, Wiley, 2015.",
+          "role_evidence": "Recommended Textbooks",
+          "current_adoption_verified": false,
+          "source_year": "2026"
+        }
+      ],
+      "gaps": [
+        "Official search-index page extract was available; direct retrieval subsequently returned an internal error. Source spelling 'Miguel Ginberg' is preserved, not silently corrected. Exact bibliographic editions are candidates pending publisher confirmation."
+      ]
+    },
+    {
+      "evidence_id": "princeton-soc560-reading-2020",
+      "institution": "Princeton University",
+      "source_url": "https://www.princeton.edu/~starr/560syl2020.html",
+      "source_course_code": "SOC560",
+      "source_course_title": "Sociology of Elites",
+      "source_year": "2020",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "SOC560: Syllabus\nSociology 560. Fall 2020\nSociology of Elites",
+      "evidence_excerpt": "required reading Related supplementary readings",
+      "evidence_location": "Weeks One and Two reading lists",
+      "matches": [
+        {
+          "inventory": "princeton-graduate-catalog-2026-27",
+          "course_key": "princeton:soc 560",
+          "code": "SOC 560",
+          "title": "Topics in Social Stratification (Half-Term)",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The official 2020 page title identifies SOC560, a six-week sociology-of-elites mini-seminar. The permanent catalog lists SOC 560 as half-term Topics in Social Stratification. The same code connects a historical topical offering; exact present course-version equivalence remains unknown."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Privilege: The Making of an Adolescent Elite at St. Paul's School",
+          "authors": "Shamus Khan",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Shamus Khan, Privilege: The Making of an Adolescent Elite at St. Paul's School (Princeton, NJ: Princeton University Press, 2011), 1-113, 151-92, 201-05.",
+          "role_evidence": "required reading",
+          "current_adoption_verified": false,
+          "source_year": "2020"
+        },
+        {
+          "title": "The Chosen: The Hidden History of Admission and Exclusion at Harvard, Yale, and Princeton",
+          "authors": "Jerome Karabel",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Jerome Karabel, The Chosen: The Hidden History of Admission and Exclusion at Harvard, Yale, and Princeton (Boston, MA: Houghton Mifflin Harcourt, 2006), 1-76, 536-557.",
+          "role_evidence": "required reading",
+          "current_adoption_verified": false,
+          "source_year": "2020"
+        },
+        {
+          "title": "The Power Elite",
+          "authors": "C. Wright Mills",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "C. Wright Mills, The Power Elite (New York: Oxford University Press, 1956), 3-9.",
+          "role_evidence": "required reading",
+          "current_adoption_verified": false,
+          "source_year": "2020"
+        },
+        {
+          "title": "Oligarchy",
+          "authors": "Jeffrey A. Winters",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Jeffrey A. Winters, Oligarchy (New York: Cambridge University Press, 2011), 1-40.",
+          "role_evidence": "required reading",
+          "current_adoption_verified": false,
+          "source_year": "2020"
+        },
+        {
+          "title": "The Fracturing of the American Corporate Elite",
+          "authors": "Mark Mizruchi",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Mark Mizruchi, The Fracturing of the American Corporate Elite (Cambridge, MA: Harvard University Press, 2013), 266-72.",
+          "role_evidence": "required reading",
+          "current_adoption_verified": false,
+          "source_year": "2020"
+        },
+        {
+          "title": "Pedigree: How Elite Students Get Elite Jobs",
+          "authors": "Lauren A. Rivera",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Lauren A. Rivera, Pedigree: How Elite Students Get Elite Jobs (Princeton, NJ: Princeton University Press, 2016).",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2020"
+        },
+        {
+          "title": "The Privileged Poor: How Elite Colleges Are Failing Disadvantaged Students",
+          "authors": "Anthony Abraham Jack",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Anthony Abraham Jack, The Privileged Poor: How Elite Colleges Are Failing Disadvantaged Students (Cambridge, MA: Harvard University Press, 2019).",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2020"
+        }
+      ],
+      "gaps": [
+        "Required book readings are assigned selections, not requirements to read every page. Supplementary books do not receive an inferred optional assignment role."
+      ]
+    },
+    {
+      "evidence_id": "penn-eesc1000-reading-2022",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://summer.sas.upenn.edu/sites/default/files/2022-03/EESC-1000-910-syllabus.pdf",
+      "source_course_code": "EESC 1000",
+      "source_course_title": "INTRODUCTION TO GEOLOGY",
+      "source_year": "2022",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "INTRODUCTION TO GEOLOGY\nEESC 1000-910",
+      "evidence_excerpt": "Textbook",
+      "evidence_location": "First page, Textbook heading",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:EESC 1000:2666056b61",
+          "code": "EESC 1000",
+          "title": "Earth Systems Science",
+          "match_basis": "official-code-with-title-variant",
+          "identity_rationale": "The historical official syllabus prints EESC 1000-910, where 910 is a section suffix. The saved catalog uses EESC 1000 with the title Earth Systems Science. The code is stable, but a title and possible content change is explicit; no current-version equivalence is asserted."
+        }
+      ],
+      "materials": [
+        {
+          "title": "Earth. An Introduction to Physical Geology",
+          "authors": "Tarbuck, E.J. and Lutgens, F.K.",
+          "edition": "13th edition",
+          "isbn": "0135188318",
+          "assignment_role": "not-stated",
+          "citation": "Tarbuck, E.J. and Lutgens, F.K. (2020) Earth. An Introduction to Physical Geology, 13th edition. Pearson. ISBN-10: 0135188318",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2022"
+        }
+      ],
+      "gaps": [
+        "Official indexed extract available; direct PDF retrieval returned an internal error. The source is a draft historical syllabus. Required status is not explicit."
+      ]
+    },
+    {
+      "evidence_id": "penn-econ2300-reading-2024",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://economics.sas.upenn.edu/sites/default/files/penncourse/2024c_econ2300_adusumilli.pdf",
+      "source_course_code": "Econ 2300",
+      "source_course_title": "Statistics for Economists",
+      "source_year": "2024",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Econ 2300 - Statistics for Economists",
+      "evidence_excerpt": "Required Text",
+      "evidence_location": "Required Text section",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:ECON 2300:4f894168f1",
+          "code": "ECON 2300",
+          "title": "Statistics for Economists",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introductory Statistics",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Introductory Statistics",
+          "role_evidence": "Required Text",
+          "current_adoption_verified": false,
+          "source_year": "2024"
+        }
+      ],
+      "gaps": [
+        "Official indexed syllabus extract available; direct document retrieval returned an internal error. Author, edition and ISBN need full-citation confirmation. The second listed textbook is not included because its exact citation and role could not be confirmed."
+      ]
+    },
+    {
+      "evidence_id": "penn-econ0200-reading-2025",
+      "institution": "University of Pennsylvania",
+      "source_url": "https://summer.sas.upenn.edu/sites/default/files/2025-03/ECON-0200-920-syllabus.pdf",
+      "source_course_code": "Econ 0200",
+      "source_course_title": "Introductory Economics: Macro",
+      "source_year": "2025",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Econ 0200, Introductory Economics: Macro",
+      "evidence_excerpt": "Textbook and Online Learning System",
+      "evidence_location": "Textbook and Online Learning System section",
+      "matches": [
+        {
+          "inventory": "penn-catalog-2026-27",
+          "course_key": "penn:ECON 0200:b49e7d8c56",
+          "code": "ECON 0200",
+          "title": "Introductory Economics: Macro",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Principles of Macroeconomics",
+          "authors": "N. Gregory Mankiw",
+          "edition": "9th edition",
+          "isbn": "9780357133491",
+          "assignment_role": "not-stated",
+          "citation": "Principles of Macroeconomics, 9th edition, ISBN 9780357133491, N. Gregory Mankiw.",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2025"
+        }
+      ],
+      "gaps": [
+        "Official indexed syllabus extract available; direct document retrieval returned an internal error. No claim about present adoption or access to an online platform is made."
+      ]
+    },
+    {
+      "evidence_id": "columbia-germun1101-reading-2024",
+      "institution": "Columbia University",
+      "source_url": "https://germanic.columbia.edu/sites/germanic.columbia.edu/files/content/UN1101-Syll-FA24.pdf",
+      "source_course_code": "UN1101",
+      "source_course_title": "ELEMENTARY GERMAN I",
+      "source_year": "2024",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "UN1101-Syllabus Fall 2024\nELEMENTARY GERMAN I (UN1101)",
+      "evidence_excerpt": "Required Texts",
+      "evidence_location": "Page 1, Required Texts",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:GERM UN1101:e782ffa96c04",
+          "code": "GERM UN1101",
+          "title": "ELEMENTARY GERMAN I",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The official department syllabus uses the short UN course identifier. The official Columbia Germanic Languages catalog prints the full GERM UN identifier with the same title. The department context is explicit.",
+          "identity_sources": [
+            {
+              "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/germanic-languages/",
+              "evidence_excerpt": "GERM UN1101 ELEMENTARY GERMAN I"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Kontakte: A Communicative Approach",
+          "authors": "Tschirner/Nikolai",
+          "edition": "9th Edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Kontakte: A Communicative Approach. Tschirner/Nikolai. 9th Edition, 2021.",
+          "role_evidence": "Required Texts",
+          "current_adoption_verified": false,
+          "source_year": "2024"
+        }
+      ],
+      "gaps": [
+        "Historical syllabus. Full author names, ISBN and publisher are not supplied in this citation."
+      ]
+    },
+    {
+      "evidence_id": "columbia-germun1102-reading-2017",
+      "institution": "Columbia University",
+      "source_url": "https://germanic.columbia.edu/sites/germanic.columbia.edu/files/content/syllabi/UN1102-Syll-2-Day-FA17.pdf",
+      "source_course_code": "UN1102",
+      "source_course_title": "Elementary German II",
+      "source_year": "2017",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Elementary German II - Course Introduction\nIn Fall 2017, the three sections of UN1102 are as follows:",
+      "evidence_excerpt": "Required Texts",
+      "evidence_location": "First page, Required Texts",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:GERM UN1102:de24946c197c",
+          "code": "GERM UN1102",
+          "title": "ELEMENTARY GERMAN II",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The official department syllabus uses the short UN course identifier. The official Columbia Germanic Languages catalog prints the full GERM UN identifier with the same title. The department context is explicit.",
+          "identity_sources": [
+            {
+              "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/germanic-languages/",
+              "evidence_excerpt": "GERM UN1102 ELEMENTARY GERMAN II"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Kontakte: A Communicative Approach",
+          "authors": "Terrell/Tschirner/Nikolai",
+          "edition": "8th Edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Kontakte: A Communicative Approach. Terrell/Tschirner/Nikolai. 8th Edition, 2017.",
+          "role_evidence": "Required Texts",
+          "current_adoption_verified": false,
+          "source_year": "2017"
+        }
+      ],
+      "gaps": [
+        "Historical syllabus; edition differs from the 2024 elementary German I list and must remain a separate candidate."
+      ]
+    },
+    {
+      "evidence_id": "columbia-germun2101-reading-2025",
+      "institution": "Columbia University",
+      "source_url": "https://germanic.columbia.edu/sites/germanic.columbia.edu/files/content/UN2101-Syllabus-FA25%20%281%29.pdf",
+      "source_course_code": "UN2101",
+      "source_course_title": "INTERMEDIATE GERMAN I",
+      "source_year": "2025",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "UN2101-Syllabus-Fall 2025\nINTERMEDIATE GERMAN I (2101)",
+      "evidence_excerpt": "Required Text",
+      "evidence_location": "First page, Required Text",
+      "matches": [
+        {
+          "inventory": "columbia-other-schools-catalog-2026-27",
+          "course_key": "columbia:fas:GERM UN2101:876127605668",
+          "code": "GERM UN2101",
+          "title": "INTERMEDIATE GERMAN I",
+          "match_basis": "official-code-alias",
+          "identity_rationale": "The official department syllabus uses the short UN course identifier. The official Columbia Germanic Languages catalog prints the full GERM UN identifier with the same title. The department context is explicit.",
+          "identity_sources": [
+            {
+              "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/germanic-languages/",
+              "evidence_excerpt": "GERM UN2101 INTERMEDIATE GERMAN I"
+            }
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "title": "Anders gedacht",
+          "authors": "Motyl, Späinghaus",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Anders gedacht. Motyl, Späinghaus, 2013.",
+          "role_evidence": "Required Text",
+          "current_adoption_verified": false,
+          "source_year": "2025"
+        }
+      ],
+      "gaps": [
+        "Historical syllabus. Edition and ISBN are not stated."
+      ]
+    }
+  ],
+  "quarantined_evidence": [
+    {
+      "evidence_id": "yale-phil176-reading-2007-quarantined",
+      "institution": "Yale University",
+      "source_url": "https://oyc.yale.edu/death/phil-176",
+      "source_course_code": "PHIL 176",
+      "source_course_title": "Death",
+      "source_year": "2007",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Death\nCourse Number\nPHIL 176",
+      "evidence_excerpt": "Texts",
+      "evidence_location": "Syllabus, Texts",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Phaedo",
+          "authors": "Plato",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Plato, Phaedo",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2007"
+        },
+        {
+          "title": "A Dialogue on Personal Identity and Immortality",
+          "authors": "John Perry",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "John Perry, A Dialogue on Personal Identity and Immortality",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2007"
+        },
+        {
+          "title": "The Death of Ivan Ilych",
+          "authors": "Leo Tolstoy",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Leo Tolstoy, The Death of Ivan Ilych",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2007"
+        }
+      ],
+      "gaps": [
+        "Historical course reading evidence is confirmed, but no current catalog join is made.",
+        "Official Yale renumbering PDF URLs returned 404; search snippets are not accepted as identity proof.",
+        "Current adoption is unverified."
+      ]
+    },
+    {
+      "evidence_id": "yale-plsc114-reading-2006-quarantined",
+      "institution": "Yale University",
+      "source_url": "https://oyc.yale.edu/political-science/plsc-114",
+      "source_course_code": "PLSC 114",
+      "source_course_title": "Introduction to Political Philosophy",
+      "source_year": "2006",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Introduction to Political Philosophy\nCourse Number\nPLSC 114",
+      "evidence_excerpt": "Texts",
+      "evidence_location": "Syllabus, Texts",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Trial and Death of Socrates",
+          "authors": "Plato",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Plato, Trial and Death of Socrates",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2006"
+        },
+        {
+          "title": "Republic",
+          "authors": "Plato",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Plato, Republic",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2006"
+        },
+        {
+          "title": "Politics",
+          "authors": "Aristotle",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Aristotle, Politics",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2006"
+        },
+        {
+          "title": "The Prince",
+          "authors": "Machiavelli",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Machiavelli, The Prince",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2006"
+        },
+        {
+          "title": "Leviathan",
+          "authors": "Thomas Hobbes",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Thomas Hobbes, Leviathan",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2006"
+        },
+        {
+          "title": "Second Treatise of Government",
+          "authors": "John Locke",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "John Locke, Second Treatise of Government",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2006"
+        },
+        {
+          "title": "Political Writings",
+          "authors": "Jean-Jacques Rousseau",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Jean-Jacques Rousseau, Political Writings",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2006"
+        },
+        {
+          "title": "Democracy in America",
+          "authors": "Alexis de Tocqueville",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Alexis de Tocqueville, Democracy in America",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2006"
+        }
+      ],
+      "gaps": [
+        "Historical course reading evidence is confirmed, but no current catalog join is made.",
+        "Official Yale renumbering PDF URLs returned 404; search snippets are not accepted as identity proof.",
+        "Current adoption is unverified."
+      ]
+    },
+    {
+      "evidence_id": "yale-psyc110-reading-2007-quarantined",
+      "institution": "Yale University",
+      "source_url": "https://oyc.yale.edu/introduction-psychology/psyc-110",
+      "source_course_code": "PSYC 110",
+      "source_course_title": "Introduction to Psychology",
+      "source_year": "2007",
+      "source_kind": "official-public-course-reading-list",
+      "source_course_identity_excerpt": "Introduction to Psychology\nCourse Number\nPSYC 110",
+      "evidence_excerpt": "Texts",
+      "evidence_location": "Syllabus, Texts",
+      "matches": [],
+      "materials": [
+        {
+          "title": "Psychology",
+          "authors": "Gray, Peter",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Gray, Peter. Psychology. New York: Worth Publishers, 2007.",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2007"
+        },
+        {
+          "title": "The Norton Psychology Reader",
+          "authors": "Marcus, Gary",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Marcus, Gary, ed. The Norton Psychology Reader. New York: W. W. Norton & Company, 2006.",
+          "role_evidence": "",
+          "current_adoption_verified": false,
+          "source_year": "2007"
+        }
+      ],
+      "gaps": [
+        "Historical course reading evidence is confirmed, but no current catalog join is made.",
+        "Official Yale renumbering PDF URLs returned 404; search snippets are not accepted as identity proof.",
+        "Current adoption is unverified."
+      ]
+    }
+  ]
+}

@@ -64,6 +64,32 @@ Dartmouth's combined materials ledger covers its 5,208 mapped identities. The Fa
 
 MIT's Fall 2026 Online Subject Listing was checked across all 48 official department pages and exact-code joined 3,168 entries to the catalog; the MIT textbook popup for 15.269 listed seven items (three required and four unspecified), while 1,110 other entries stated only “No textbook information available.” That wording remains an information gap, not a no-books result. A separate MIT OCW ledger records 44 historical resources and 56 mentions for 21L.017, As Taught In Spring 2008; these are not current adoptions. CMU's bookstore route returned HTTP 403, and prior public course-site checks retain their rate-limit stop and unvisited pages. See `data/expansion/mit-cmu-materials-2026-27/`.
 
+### Public reading enrichment, 1 October 2026
+
+The bounded supplement at `data/expansion/reading-enrichment-2026-10-01/` adds 103 book mentions to 31 existing course keys. It researches the same 12 universities and several fields without collecting term schedules or adding courses. Degree requirements remain useful course-selection context, not a dependency on a complete graduation plan.
+
+| University | Linked courses | Added book mentions | Unlinked reading sources |
+|---|---:|---:|---:|
+| Berkeley | 3 | 5 | 0 |
+| Brown | 3 | 13 | 0 |
+| Carnegie Mellon | 2 | 4 | 1 |
+| Columbia | 3 | 3 | 0 |
+| Cornell | 3 | 10 | 0 |
+| Dartmouth | 3 | 13 | 0 |
+| Harvard | 3 | 3 | 0 |
+| MIT | 3 | 16 | 0 |
+| Penn | 3 | 3 | 0 |
+| Princeton | 3 | 20 | 0 |
+| Stanford | 2 | 13 | 1 |
+| Yale | 0 | 0 | 3 |
+| Total | 31 | 103 | 5 |
+
+Each course link is checked against a registered raw course identity. Exact citations, reading roles, source years, title differences, and unknown metadata remain visible. Examples include [MIT's 2021 Game Theory reading list](https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/syllabus/), [Dartmouth's 2023 quantitative sociology syllabus](https://sociology.dartmouth.edu/sites/sociology/files/department_sociology/wysiwyg/socy_54_syllabus_fall_23.pdf), and [Berkeley's 2020 linear algebra course page](https://math.berkeley.edu/~ribet/110/). These versions are reading candidates, not current section adoptions. Brown's quantum-optics citations came from an indexed official syllabus; its live endpoint later required SSO, which remains an access gap.
+
+The five unlinked sources preserve 20 book mentions but do not change course coverage. Yale's historical Open Yale Courses codes lack a verified match to the saved current codes: the official renumbering PDF returned HTTP 404. The two other unlinked sources identify course codes but omit actual course titles. No uncertain match is forced to meet a school quota.
+
+The combined materials index gains 101 course-to-book candidate links, 99 bibliographic identity candidates, and 26 course identities with their first named-book evidence. The expansion-only count gains 27 such course identities; one already had baseline book evidence. All earlier course keys and material records remain preserved. The [enrichment guide](reading-enrichment.md) gives the offline reproduction steps and limits.
+
 Repeated book or resource candidates are grouped by validated ISBN or normalized title/author/edition evidence. Candidate groups preserve the separate course links, assignment roles, editions, source URLs, and excerpts. Course identities use university plus the primary course code, so repeated mentions from two saved catalog versions of the same course are reported separately from cross-course recurrence. ISBN checks validate number format only; they do not prove title, author, or edition identity. Compound or unparsed reading-list text stays in the course record and is excluded from resource recurrence until it can be separated reliably.
 
 No book or lecture corpus has been processed into knowledge records. Therefore the project can report repeated material mentions, but cannot claim that concepts or methods recur in books that have not been read, or that an agent has used them. See [resource overlap and recurrence](resource-recurrence.md) for the evidence boundaries.
@@ -72,6 +98,7 @@ No book or lecture corpus has been processed into knowledge records. Therefore t
 
 ~~~sh
 python3 scripts/verify_expansion.py
+python3 scripts/reading_enrichment.py verify
 python3 scripts/course_map.py --institution Massachusetts --expertise ai-data --format csv --out /tmp/mit-ai.csv
 python3 scripts/course_map.py --resource "The Color of Money" --format json --out /tmp/color-of-money-courses.json
 python3 scripts/materials_ledger.py --out /tmp/course-materials-snapshot

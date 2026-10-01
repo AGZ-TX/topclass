@@ -3,7 +3,7 @@
 1. Read README.md, docs/decisions.md, and docs/status.md before changing scope. Keep the root limited to data/, docs/, scripts/, and essential repository files. Keep report templates in docs/. Do not add a prompts folder.
 2. Preserve the original C001-C366 identifiers, source URLs, course versions, and book assignment relationships. Do not turn an unresolved lookup into a no-textbook finding.
 3. The saved baseline is release 0.4. Later conversational claims of an all-366 audit are not a recovered dataset.
-4. The immediate product maps a requested expert to courses/electives and a materials-to-source report. The user obtains materials. Do not download books or call paid model services without authorization.
+4. The immediate product maps university courses to documented reading materials, then helps select courses/electives for a requested expert. Degree requirements are useful context; full graduation plans and term-by-term schedules are not required. Preserve existing dates as source provenance. The user obtains materials. Do not download books or call paid model services without authorization.
 5. Derive knowledge only after reading the actual supplied source. Course names and book titles do not support invented processes, tips, or skills.
 6. Knowledge is not instructions-only. Preserve concepts, examples, visuals, methods, caveats, disagreements, and new kinds of content.
 7. Keep source claims, cross-source synthesis, and proposed agent applications visibly separate.

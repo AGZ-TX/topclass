@@ -1,0 +1,35 @@
+{
+  "format": "topclass-reading-supplement-v1",
+  "checked_on": "2026-10-01",
+  "evidence_records": 31,
+  "quarantined_evidence_records": 5,
+  "materials_rows": 31,
+  "material_records": 103,
+  "current_adoption_verified": false,
+  "knowledge_processed": false,
+  "files": [
+    {
+      "file": "evidence-a.json",
+      "collection": "evidence",
+      "records": 18,
+      "linked_evidence_records": 16,
+      "quarantined_evidence_records": 2,
+      "sha256": "2ec34373f2ea56209228553dd6b6cff6affe043869b26fa0c3bb7005f4d26347"
+    },
+    {
+      "file": "evidence-b.json",
+      "collection": "evidence",
+      "records": 18,
+      "linked_evidence_records": 15,
+      "quarantined_evidence_records": 3,
+      "sha256": "172912763b941a57f14521bee6ed3df4059b5d3435d7fc621d2519d0dbb7c94b"
+    },
+    {
+      "file": "reading-materials.json.xz",
+      "collection": "materials",
+      "records": 31,
+      "compressed_sha256": "abc68010c0a25b2836585f86414feabc6ddcd614d6de42e8dc81e28e4a7b05af",
+      "compressed_bytes": 16556
+    }
+  ]
+}

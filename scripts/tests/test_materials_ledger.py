@@ -4,6 +4,7 @@ import lzma
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from scripts.materials_ledger import (book_metrics, is_book_material, is_nonresource_statement,
                                       material_entry, read_source_rows, is_resource_record,
@@ -11,6 +12,16 @@ from scripts.materials_ledger import (book_metrics, is_book_material, is_nonreso
 
 
 class MaterialsLedgerTests(unittest.TestCase):
+    def test_material_rebuild_does_not_load_previous_consolidated_materials(self):
+        from scripts.materials_ledger import build_material_index
+        with patch("scripts.materials_ledger.load_course_map", return_value=[]) as load_map, \
+             patch("scripts.materials_ledger.read_source_rows", return_value={}), \
+             patch("scripts.materials_ledger.baseline_material_entries", return_value=[]):
+            payload, manifest = build_material_index(Path("synthetic-expansion"))
+        load_map.assert_called_once_with(Path("synthetic-expansion"), include_materials=False)
+        self.assertEqual(payload["entries"], [])
+        self.assertEqual(manifest["course_identity_entries"], 0)
+
     def test_discovers_explicit_material_collection_and_keeps_source_status(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

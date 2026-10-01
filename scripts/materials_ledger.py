@@ -642,7 +642,7 @@ def recurrence(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 
 def build_material_index(root: Path = ROOT / "data" / "expansion") -> tuple[dict[str, Any], dict[str, Any]]:
-    courses = load_course_map(root)
+    courses = load_course_map(root, include_materials=False)
     source_ledgers = read_source_rows(root)
     entries = [material_entry(course, source_ledgers.get(course["course_key"], [])) for course in courses]
     entries.extend(baseline_material_entries())
