@@ -4,6 +4,14 @@ The runtime is implemented in `scripts/provider_runtime.py`. It owns HTTP calls,
 
 Use the same runtime database and project ID for all workers that use one Google project. Google quotas apply to the project, not the API key. Separate runtime database files cannot coordinate with each other or observe requests made by other applications. Local limits are guards, not measurements of the provider's remaining quota. The runtime reports that remaining quota and the billing total as unknown.
 
+## Provider ownership
+
+Course matching uses Topclass's internal Google and optional TypeSafe credentials. The operator CLI names these profiles with `--internal-google-profile` and `--internal-jev-profile`; older flags remain aliases. Course selection does not require a user key.
+
+Users supply a Google key only after choosing courses and supplying source books. That private source-processing process uses its own project profile, budget and runtime state. Embedding, reading and visual inspection use the user's Google project. Users do not need a TypeSafe key. Jev is an optional internally operated decision tool; its CLI profiles are operator configuration.
+
+Keep internal matching and user book-processing processes separate. Do not pass internal keys to HTML, plans or user-facing clients. Profiles are nonsecret. The runtime uses `GEMINI_API_KEY` and `TYPESAFE_API_KEY` from each process's environment; it does not guess ownership or select credentials from a plan. If multiple workers share the same provider project, coordinate that project's limits in one private runtime database even when they serve different tasks.
+
 ## Configuration
 
 Create a private profile file, for example `derived_private/google-profile.json`:
@@ -24,7 +32,7 @@ Create a private profile file, for example `derived_private/google-profile.json`
 }
 ```
 
-These numbers are examples of local limits, not advertised provider quotas. Set them from your project's active limits and your own budget. Set `enabled` to true when you want processing to run. CLI commands also require their model-call opt-in. Set `GEMINI_API_KEY` in the runtime environment. A TypeSafe profile uses `provider: "typesafe"`, a stable account/project identifier, the user's actual account mode and configured limits, and `TYPESAFE_API_KEY`. Jev is optional; offline catalog and source commands do not import an external SDK.
+These numbers are examples of local limits, not advertised provider quotas. Set them from your project's active limits and your own budget. Set `enabled` to true when you want processing to run. CLI commands also require their model-call opt-in. Set `GEMINI_API_KEY` in the runtime environment. A TypeSafe profile uses `provider: "typesafe"`, a stable account/project identifier, the operator's actual account mode and configured limits, and `TYPESAFE_API_KEY`. Jev is optional; offline catalog and source commands do not import an external SDK.
 
 Free and paid modes share the evidence and retry contracts. The runtime never switches tiers, increases budgets, rotates keys, or assumes that a key grants free access. Standard synchronous embedding and reading requests are supported. Paid asynchronous batch submission is not implemented by this runtime.
 

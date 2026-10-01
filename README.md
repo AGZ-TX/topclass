@@ -4,7 +4,7 @@ Topclass helps agents guide users with the best practices, methods, and workflow
 
 Topclass can turn an expert description into a book-backed education plan and materials report. You supply your own materials. Source reading and retrieval tools are implemented; real-book quality remains untested.
 
-The [education guide](docs/expert-education.md) explains the implemented beginning flow. The earlier [beginning-flow review](docs/reports/2026-10-01-beginning-flow-review.md) and [provider review](docs/reports/2026-10-01-provider-review.md) record the problems that prompted this work. The [implementation plan](docs/plans/2026-10-01-tech-proposal-001-expert-education-flow.md) tracks delivered work and remaining validation.
+The [editable course planner](docs/education-planner.md) lets you keep, remove, add, and change course priorities before preparing the final book list. [Subject-strength evidence](docs/subject-strength.md) helps compare equally suitable book-backed courses. The [education guide](docs/expert-education.md) explains the implemented beginning flow. The earlier [beginning-flow review](docs/reports/2026-10-01-beginning-flow-review.md) and [provider review](docs/reports/2026-10-01-provider-review.md) record the problems that prompted this work. The [implementation plan](docs/plans/2026-10-01-tech-proposal-001-expert-education-flow.md) tracks delivered work and remaining validation.
 
 ## Target experience
 
@@ -12,7 +12,7 @@ Describe the domain expert your agent needs to be and the work it must do. The a
 
 The agent's memory must lead back to original passages, pages, figures, equations, and context. Book summaries are not the intended output or the authoritative retrieval corpus. Search, semantic graph links, and PageIndex should help agents find the original teachings, apply them to the current task, and check proposed work against the relevant source advice and conditions.
 
-The selected embedding model is Google's multimodal `gemini-embedding-2`, using the user's own key with support for free and paid account limits. A user-selected Gemini reading model uses the same Google key for reading and visual inspection. TypeSafe Jev is an optional decision tool using the user's own TypeSafe key. The [workflow decisions](docs/notes/2026-10-01-expert-education-workflow.md) and [provider research](docs/provider-research.md) describe confirmed requirements, documented provider behavior, and implementation gaps.
+The selected embedding model is Google's multimodal `gemini-embedding-2`, using the user's own key with support for free and paid account limits. A user-selected Gemini reading model uses the same Google key for reading and visual inspection. Gemini and optional TypeSafe Jev support course matching with Topclass's internal credentials. Users supply a Google key only for their private book-processing tools; they do not need a Jev key. The [workflow decisions](docs/notes/2026-10-01-expert-education-workflow.md) and [provider research](docs/provider-research.md) describe confirmed requirements, documented provider behavior, and implementation gaps.
 
 ## What you can use
 

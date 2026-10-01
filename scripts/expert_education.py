@@ -30,7 +30,7 @@ def requirements_for(brief):
             [(kind, value) for kind, field in (("specialty", "specialties"), ("deliverable", "deliverables")) for value in brief.get(field, [])])
 
 
-def review_courses(catalog, brief, reader=None, jev=None, max_candidates=30, min_confidence=.8):
+def review_courses(catalog, brief, reader=None, jev=None, max_candidates=30, min_confidence=.8, subject_strength=None):
     if isinstance(max_candidates, bool) or not isinstance(max_candidates, int) or not 1 <= max_candidates <= 100:
         raise ValueError("Review shortlist limit must be between 1 and 100")
     if isinstance(min_confidence, bool) or not isinstance(min_confidence, (int, float)) or not math.isfinite(min_confidence) or not 0 <= min_confidence <= 1:
@@ -90,7 +90,7 @@ def review_courses(catalog, brief, reader=None, jev=None, max_candidates=30, min
         decisions.append({"provider": "google", "model": getattr(reader, "model", "user-selected"),
                           "shortlisted": len(shortlisted), "reviewed": len(output["reviews"]), "source_anchors_validated": True})
     if jev:
-        provisional = education_plan(catalog, brief | {"course_reviews": reviews, "require_course_review": bool(reader)})
+        provisional = education_plan(catalog, brief | {"course_reviews": reviews, "require_course_review": bool(reader)}, subject_strength=subject_strength)
         decision_count = 0
         for course in provisional["courses"]:
             for match in course["matches"]:
@@ -130,20 +130,23 @@ def main(argv=None):
     inputs.add_argument("--brief", type=Path, help="Validated host-agent or structured brief JSON")
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--format", choices=("markdown", "json"), default="markdown")
+    parser.add_argument("--format", choices=("markdown", "json", "html"), default="markdown")
     parser.add_argument("--brief-out", type=Path)
     parser.add_argument("--plan-out", type=Path)
     parser.add_argument("--per-capability", type=int, default=2)
     parser.add_argument("--baseline-only", action="store_true")
     parser.add_argument("--include-nondegree", action="store_true")
     parser.add_argument("--research-gaps", action="store_true", help="Inspect bookless course leads for later enrichment; they remain unusable")
-    parser.add_argument("--profile", type=Path, help="Google project profile JSON; keys stay in GEMINI_API_KEY")
-    parser.add_argument("--model", help="Explicit user-selected Gemini reading model for brief and course review")
-    parser.add_argument("--jev-profile", type=Path, help="Optional TypeSafe project profile JSON")
-    parser.add_argument("--jev-model", default="jev-1.13.0")
+    parser.add_argument("--internal-google-profile", "--profile", dest="profile", type=Path, help="Operator-owned Google matching profile; internal process key stays in GEMINI_API_KEY")
+    parser.add_argument("--internal-google-model", "--model", dest="model", help="Operator-selected Gemini model for internal brief and course review")
+    parser.add_argument("--internal-jev-profile", "--jev-profile", dest="jev_profile", type=Path, help="Optional operator-owned TypeSafe matching profile")
+    parser.add_argument("--internal-jev-model", "--jev-model", dest="jev_model", default="jev-1.13.0")
     parser.add_argument("--runtime-db", type=Path, default=Path("derived_private/providers.db"))
     parser.add_argument("--allow-model-calls", action="store_true")
     parser.add_argument("--review-limit", type=int, default=30)
+    parser.add_argument("--selection", type=Path, help="Apply an exported editable-planner selection manifest")
+    parser.add_argument("--candidate-limit", type=int, default=12, help="Eligible alternatives per capability for the editable plan (1 to 20)")
+    parser.add_argument("--subject-strength", type=Path, help="Verified subject-strength evidence JSON; defaults to saved evidence")
     args = parser.parse_args(argv)
     targets = [path for path in (args.out, args.brief_out, args.plan_out) if path]
     if len({path.resolve() for path in targets}) != len(targets):
@@ -151,9 +154,16 @@ def main(argv=None):
     if any(path.exists() or path.is_symlink() for path in targets):
         raise FileExistsError("Output path already exists; choose a new report path")
     if bool(args.profile) != bool(args.model):
-        raise ValueError("Google processing requires both --profile and --model")
+        raise ValueError("Internal Google matching requires both --internal-google-profile and --internal-google-model")
     if (args.profile or args.jev_profile) and not args.allow_model_calls:
         raise ValueError("Pass --allow-model-calls to explicitly enable provider calls")
+    if not 1 <= args.candidate_limit <= 20:
+        raise ValueError("Candidate limit must be between 1 and 20")
+    if not 1 <= args.per_capability <= 20:
+        raise ValueError("Courses per capability must be between 1 and 20")
+    from subject_strength import annotate_plan, load_subject_strength
+    strengths = load_subject_strength(args.subject_strength)
+    selection = json.loads(args.selection.read_text(encoding="utf-8")) if args.selection else None
     reader = jev = None
     if args.profile:
         from gemini_reader import GeminiReader
@@ -172,10 +182,27 @@ def main(argv=None):
                              research_brief=brief if args.research_gaps else None)
     print("Usable course groups: " + str(catalog.snapshot["usable_course_groups"]) + "; load seconds: " + str(catalog.snapshot["build_seconds"]), file=sys.stderr)
     if reader or jev:
-        brief = review_courses(catalog, brief, reader, jev, args.review_limit)
-    plan = education_plan(catalog, brief, per_specialty=args.per_capability)
+        brief = review_courses(catalog, brief, reader, jev, args.review_limit, subject_strength=strengths)
+    plan = education_plan(catalog, brief, per_specialty=args.per_capability, subject_strength=strengths)
     plan["provider_review"] = brief.get("provider_review", [])
-    output = json.dumps(plan, ensure_ascii=False, indent=2) + "\n" if args.format == "json" else render_report(plan)
+    plan["provider_ownership"] = {
+        "course_matching": "topclass_internal", "book_processing": "user_google",
+        "user_key_required_for_course_selection": False, "user_jev_key_required": False,
+        "book_processing_stage": "after_course_selection_and_source_supply"}
+    plan = annotate_plan(plan, strengths)
+    recommendation_plan = plan
+    candidates = None
+    if args.format == "html" or args.selection:
+        from education_planner import apply_selection, render_planner
+        candidates = annotate_plan(education_plan(catalog, brief, per_specialty=args.candidate_limit, subject_strength=strengths), strengths)
+        if args.selection:
+            plan = apply_selection(plan, selection, candidates=candidates)
+    if args.format == "json":
+        output = json.dumps(plan, ensure_ascii=False, indent=2) + "\n"
+    elif args.format == "html":
+        output = render_planner(recommendation_plan, candidates=candidates, selection=selection)
+    else:
+        output = render_report(plan)
     for path, content in ((args.out, output), (args.brief_out, json.dumps(brief, ensure_ascii=False, indent=2) + "\n"),
                           (args.plan_out, json.dumps(plan, ensure_ascii=False, indent=2) + "\n")):
         if path:

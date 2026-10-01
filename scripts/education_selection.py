@@ -7,6 +7,7 @@ from collections import OrderedDict
 from catalog_identity import resolve_institution
 from materials_ledger import resource_identity, is_book_material
 from expert_brief import normalize_brief
+from subject_strength import rerank_candidates
 from universe import explicitly_nondegree
 
 
@@ -282,7 +283,7 @@ def rank_candidates(graph, candidates, requirements, brief):
     return ranked
 
 
-def selected_courses(ranked, requirements, similarities, per_specialty, brief):
+def selected_courses(ranked, requirements, similarities, per_specialty, brief, subject_strength=None):
     chosen = OrderedDict()
     priorities = {item["description"]: item["priority"] for item in brief.get("capabilities", [])}
     tiers = {}
@@ -297,7 +298,9 @@ def selected_courses(ranked, requirements, similarities, per_specialty, brief):
                     -similarities.get((item["node"]["id"], requirement), -1),
                     not item["named_material"], item["node"]["id"])
 
-        for index, item in enumerate(sorted(eligible, key=order)[:per_specialty]):
+        ordered = rerank_candidates(sorted(eligible, key=order), requirement, lambda item: order(item)[:-1],
+                                    index=subject_strength)
+        for index, item in enumerate(ordered[:per_specialty]):
             node_id = item["node"]["id"]
             match = item["matches"][kind, requirement]
             direct = match["coverage_fraction"] == 1
@@ -406,7 +409,7 @@ def validate_course_reviews(graph, brief, requirements):
     return reviews
 
 
-def education_plan(graph, brief, per_specialty=3, semantic_candidates=None):
+def education_plan(graph, brief, per_specialty=3, semantic_candidates=None, subject_strength=None):
     brief = normalize_brief(brief)
     validate_brief(brief, per_specialty, semantic_candidates)
     requirements = ([("capability", item["description"]) for item in brief["capabilities"]] +
@@ -425,7 +428,7 @@ def education_plan(graph, brief, per_specialty=3, semantic_candidates=None):
     for review in reviews:
         candidates[review["course_id"]] = graph.get(review["course_id"])
     ranked = rank_candidates(graph, candidates, requirements, brief)
-    courses = selected_courses(ranked, requirements, similarities, per_specialty, brief)
+    courses = selected_courses(ranked, requirements, similarities, per_specialty, brief, subject_strength)
     gaps = []
     coverage = requirement_coverage(courses, requirements, gaps)
     acquisitions, unresolved = acquisition_plan(courses, gaps)

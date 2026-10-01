@@ -2,7 +2,7 @@
 
 Topclass keeps the supplied original book and its source regions. Search returns the original passage, page image, edition, source hash, page or character location, and adjacent source context. Generated records help agents find the material. They do not replace the book. No book summaries are used as the retrieval corpus.
 
-The Gemini reader uses a model selected by the user. Google Embedding 2 builds multimodal search vectors. Optional TypeSafe Jev checks textual support and routes uncertain candidates for review. Each provider uses the user's own environment key. Profiles contain limits and project identifiers, never keys. See the [provider configuration guide](provider-runtime.md).
+After choosing courses and supplying books, users add their Google key for private source processing. A configured Gemini reading model uses that key to inspect original text and visuals. Google Embedding 2 uses the same project to build multimodal search vectors. Reading derives source-anchored navigation and semantic relationships; embeddings alone do not reason about book content. Optional TypeSafe Jev checks are internally operated and do not require a user Jev key. Profiles contain limits and project identifiers, never keys. See the [provider configuration guide](provider-runtime.md).
 
 ## Supply and process a source
 
@@ -23,7 +23,7 @@ python3 scripts/gemini_reader.py --db derived_private/education.db \
   SOURCE_ID --phase all
 ```
 
-Add `--jev-profile derived_private/typesafe-profile.json` to run optional support routing. Jev does not inspect page images. Records with visual anchors retain a visual review requirement. Confidence is a decision statistic, not proof that a claim is correct.
+An operator can add `--jev-profile derived_private/internal-typesafe-profile.json` to run optional support routing with Topclass's internal TypeSafe credentials. This is an operator option, not a user setup step. Jev does not inspect page images. Records with visual anchors retain a visual review requirement. Confidence is a decision statistic, not proof that a claim is correct.
 
 The full command maps source regions, refines them against the original, routes candidates when Jev is enabled, and indexes original source regions when embedding is enabled. Use `--max-regions` to bound a reading run. Use `--phase map` or `--phase refine` for a separate pass. Refinement requires a map result or an explicit blocked state for every source region.
 
