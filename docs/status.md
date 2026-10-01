@@ -39,6 +39,8 @@ Program-specific core/elective requirement maps are still limited; only roles ex
 
 The processing documents describe the source-first method. They are not evidence that any textbook has been digested. Agent integrations and performance benchmarks remain deferred.
 
+The user selected [PageIndex](pageindex.md) for optional PDF-tree navigation on 1 October 2026. It does not replace SQL, resolve missing catalog evidence, or prove that material has been read. Setup uses no paid model calls or cloud uploads. Actual document indexing remains an explicit later action.
+
 ## Education graph implementation
 
 The [education map](education-map.md) adds stable IDs for the same 12 universities, a Cornell/Weill Cornell school relationship, versioned SQL migration, transactional refresh, checked backups, evidence-bound label reviews, and a coverage/research report. Specialties and deliverables now drive grounded selection with explicit missing requirements and unchecked free-form constraints. Missing school/program denominators, source coverage, prerequisites, and representative label review remain open work. No new catalogs or supplied materials were collected by this hardening pass.

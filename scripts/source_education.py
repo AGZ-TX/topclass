@@ -236,13 +236,15 @@ def link_knowledge(graph, src, relation, dst, reviewer, rationale):
 def forget_source(graph, source_id):
     source=graph.get(source_id)
     if source["kind"]!="source":raise ValueError("Expected a supplied source")
-    ids=[n["id"] for n in records(graph,source_id)+regions(graph,source_id)]+[source_id]
+    trees=[row["id"] for row in graph.db.execute("SELECT id,payload FROM nodes WHERE kind='document-tree'")
+           if json.loads(row["payload"]).get("source_id")==source_id]
+    ids=[n["id"] for n in records(graph,source_id)+regions(graph,source_id)]+trees+[source_id]
     with graph.db:
         for nid in ids:
             graph.db.execute("DELETE FROM search WHERE id=?",(nid,))
             graph.db.execute("DELETE FROM nodes WHERE id=?",(nid,))
     return {"removed_nodes":len(ids),"original_retained":source["payload"]["original_path"],
-            "note":"Original files and previously exported packages are retained; remove them separately if desired"}
+            "note":"Original files, SDK storage, and previously exported packages are retained; remove them separately if desired"}
 
 
 def package(graph, source_ids, out):

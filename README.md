@@ -41,6 +41,8 @@ The [education map](docs/education-map.md) explains stable university IDs, the S
 
 PDF processing needs the packages in `requirements-education.txt`. The [education workflow](docs/education-graph.md) explains source registration, reading jobs, review, and optional embeddings.
 
+[PageIndex](docs/pageindex.md) is the selected optional tool for navigating supplied PDFs by their document tree. SQL still stores the course map and source evidence. PageIndex setup does not start book processing. Local indexing needs an explicit model-call opt-in; generated summaries are not reviewed knowledge.
+
 ## Workflow
 
 1. Describe the work your agent must do, its tools, and its limits.

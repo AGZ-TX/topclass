@@ -49,3 +49,9 @@ Earlier discussion gave too much priority to assignments, benchmarking, and auto
 ## Separate knowledge-processing work
 
 Course expansion does not replace the source-first knowledge pipeline. No books have been processed. When material is supplied, map the actual source regions, revisit gaps in the original, and then draft useful reference resources with source lineage.
+
+## PageIndex selection, 1 October 2026
+
+The user selected VectifyAI/PageIndex for document navigation. Add it as an optional local PDF-tree tool. Keep SQL as the catalog and evidence store. Bind trees to registered source hashes and physical pages. Keep generated summaries unreviewed and return to the original pages before deriving knowledge.
+
+This selection does not authorize paid calls, cloud uploads, supplied-material trials, or agent hooks. Indexing is an explicit opt-in command. The catalog map, classification review, and coverage work remain the immediate priority.

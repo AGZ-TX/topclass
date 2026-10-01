@@ -7,6 +7,17 @@ on:
 permissions:
   contents: read
 jobs:
+  pageindex:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-checks.txt -r scripts/requirements-pageindex.txt
+      - run: python3 -m pip check
+      - run: python3 -m unittest discover -s scripts/tests -p 'test_pageindex*.py' -v
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 20

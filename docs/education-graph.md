@@ -69,6 +69,8 @@ python3 scripts/source_education.py --db derived_private/education.db package SO
 
 Job execution and review are explicit actions performed by the host agent/person; no unattended model worker is implemented. A valid quote proves an anchor exists, not that a paraphrase is faithful. The review gate exists for that reason. Complete region processing is never reported as complete understanding. Three passes do not guarantee that every useful idea was recovered.
 
+The optional [PageIndex tool](pageindex.md) adds a nested document map for PDFs. It links tree entries to the original start pages. It does not perform the map/refine jobs, approve generated summaries, or replace image inspection. Catalog work remains independent of the SDK.
+
 `forget SOURCE_ID` removes its knowledge, regions, graph edges, and vectors from active retrieval. It retains originals and previously exported packages, identifies this in its response, and does not falsely promise complete deletion of outside exports. Re-register a retained original in a new private registration directory if desired.
 
 ## Gemini multimodal embeddings
