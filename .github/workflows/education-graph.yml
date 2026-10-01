@@ -1,0 +1,23 @@
+name: Education graph
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-education.txt beautifulsoup4
+      - run: python3 -m unittest discover -s scripts/tests -v
+      - run: python3 scripts/catalog.py verify
+      - run: python3 scripts/verify_expansion.py
+      - name: Build the complete graph from the checked snapshot
+        run: python3 scripts/education_graph.py --db /tmp/education.db build
+      - name: Produce a candidate plan without provider calls
+        run: python3 scripts/education_graph.py --db /tmp/education.db plan --brief docs/agent-education-brief.json --out /tmp/education-plan.json

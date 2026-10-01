@@ -1,0 +1,28 @@
+{
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "course_specific_results": 0,
+  "files": [
+    {
+      "bytes": 2757,
+      "collection": "source-captures",
+      "file": "bookstore-access-outcomes.json",
+      "records": 2,
+      "sha256": "1a8e5f1765a07d845017680e8bb9f0c7c00e44fb177b0c485eba1fdfe068928a"
+    }
+  ],
+  "institution_group": [
+    "University of Pennsylvania",
+    "Yale University"
+  ],
+  "notes": [
+    "The Penn reader response is a stale page-shell capture, not a current offering or adoption result.",
+    "Each official route received one direct HTTP request; both returned 403 and were not retried.",
+    "This source-capture collection intentionally contains no course rows and must not be merged into the course materials ledger."
+  ],
+  "scope_note": "Official bookstore landing/form routes only. No term selector was submitted and no course-specific result card was retrieved.",
+  "status_counts": {
+    "source-access-limited": 2
+  },
+  "term_queries_attempted": 0
+}

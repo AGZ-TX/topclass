@@ -1,0 +1,59 @@
+{
+  "institution": "Columbia University",
+  "catalog_name": "Columbia Engineering Bulletin 2026-27",
+  "catalog_year": "2026-27",
+  "catalog_url": "https://bulletin.columbia.edu/columbia-engineering/",
+  "catalog_index_url": "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/",
+  "checked_on": "2026-09-27",
+  "department_pages_in_snapshot": 14,
+  "empty_department_pages": [
+    "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/computer-engineering-program/",
+    "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/data-science/",
+    "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/engineering/"
+  ],
+  "source_course_blocks": 1094,
+  "deduplicated_course_records": 937,
+  "duplicate_blocks_merged_on_exact_code_title_description": 157,
+  "records_needing_course_block_parse_review": 0,
+  "current_year_term_rows_observed": 652,
+  "term_absence_is_not_negative_offering_evidence": true,
+  "catalog_scope": "Columbia Engineering department and interdisciplinary course description pages only; not the university-wide Directory of Classes or other Columbia schools.",
+  "feed_restriction": "The Columbia Registrar Course Information and Textbooks Open Data feeds are not redistributed; their published terms prohibit modification or redistribution without permission.",
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "columbia-engineering.json.xz",
+      "institution": "Columbia University",
+      "records": 937,
+      "primary_area_counts": {
+        "business-economics-management": 146,
+        "computing-data-information": 139,
+        "engineering-applied-technology": 585,
+        "mathematics-statistics": 67
+      },
+      "expertise_tag_counts": {
+        "ai-data": 73,
+        "business-strategy": 29,
+        "design-hci": 7,
+        "electrical-embedded": 66,
+        "finance-accounting": 25,
+        "law-compliance": 35,
+        "marketing-product": 6,
+        "math-foundations": 140,
+        "mechanical-manufacturing": 72,
+        "operations-management": 25,
+        "robotics-controls": 18,
+        "security-privacy": 4,
+        "software-systems": 15
+      },
+      "classification_status_counts": {
+        "candidate": 937
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 36392,
+      "compressed_sha256": "e470b2d00f6e46f7fa5a4ec7438cadb0ab140efed1afc6bd671246a4e3ac67fc"
+    }
+  ]
+}

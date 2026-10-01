@@ -1,0 +1,214 @@
+{
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "institution_course_counts": {
+    "MIT": 6004,
+    "CMU": 4051
+  },
+  "total_course_keys": 10055,
+  "unique_course_keys": 10055,
+  "status_counts": {
+    "found": 16,
+    "searched-no-book-evidence": 10038,
+    "source-access-limited": 1
+  },
+  "courses_with_catalog_resource_evidence": 445,
+  "resource_records": 492,
+  "named_material_records": 28,
+  "recurrence_eligible_named_material_records": 25,
+  "unique_named_material_identity_keys": 27,
+  "catalog_descriptions_with_course_site_urls": 633,
+  "unique_linked_course_site_urls": 327,
+  "course_site_followup_status_counts": {
+    "not-researched": 10054,
+    "source-access-limited": 1
+  },
+  "syllabus_search_rows": 10055,
+  "syllabi_systematically_searched": 0,
+  "catalog_material_check_scope": "Official MIT Bulletin and CMU undergraduate catalog descriptions only. Named sources have explicit title/citation evidence; generic material types retain short excerpts without invented titles.",
+  "gap_note": "searched-no-book-evidence means no named book citation was found in the checked catalog description. Course-specific syllabi, instructor sites, LMS content, and current class sections were not systematically searched.",
+  "no_books_downloaded": true,
+  "restricted_feeds_used": false,
+  "files": [
+    {
+      "file": "mit-cmu-materials.json.xz",
+      "records": 10055,
+      "compressed_bytes": 325212,
+      "compressed_sha256": "038e145f7ad35a3bbe63f09b31d28ec9bbe39f590d99fc41fd6e35b2979c46f2"
+    },
+    {
+      "file": "linked-course-site-checks.json.xz",
+      "records": 327,
+      "compressed_bytes": 33352,
+      "compressed_sha256": "1ea658aaf76621f6dced70a92d9a22492fb2ac400f473293115e8d4906750d86"
+    },
+    {
+      "file": "mit-online-subject-listing-fall-2026/subject-listing-materials.json.xz",
+      "records": 3168,
+      "compressed_bytes": 496084,
+      "compressed_sha256": "ac139933517dcb8350a868c1727d6df8536ec2752dade9151ef4dbdd535330a0",
+      "collection": "materials"
+    },
+    {
+      "file": "mit-ocw-21l017-spring-2008/historical-materials.json.xz",
+      "records": 1,
+      "compressed_bytes": 7720,
+      "compressed_sha256": "9c52bd45c5fc9a77446300d1fdc901719afe17b3e07a977d6c9286d8de1160cf",
+      "collection": "materials"
+    }
+  ],
+  "course_site_scan": {
+    "unique_urls": 327,
+    "eligible_urls_before_scan": 173,
+    "requests_sent": 79,
+    "classified_urls": 327,
+    "status_counts": {
+      "checked-no-material-entry": 41,
+      "material-evidence-found": 15,
+      "not-researched": 245,
+      "rate-limited": 1,
+      "source-access-limited": 25
+    },
+    "hosts_blocked_after_401_403": [
+      "americas.uli.org"
+    ],
+    "stopped_reason": "Stopped on rate-limit signal from soa.cmu.edu; no retries or further requests were made.",
+    "minimum_same_host_delay_seconds": 1.0,
+    "timeout_seconds_per_request": 12,
+    "requests_retried": 0,
+    "redirects_followed": 0,
+    "response_body_cap_bytes": 2000000,
+    "prechecked_urls_not_retried": 1,
+    "course_pages_with_material_evidence": 15,
+    "course_pages_checked_without_material_entries": 41
+  },
+  "course_site_page_evidence_file": "linked-course-site-checks.json.xz",
+  "consolidated_course_status_counts": {
+    "found": 35,
+    "searched-no-book-evidence": 10019,
+    "source-access-limited": 1
+  },
+  "course_site_followup_row_status_counts": {
+    "ambiguous": 21,
+    "found": 19,
+    "not-researched": 9947,
+    "searched-no-public-material": 42,
+    "source-access-limited": 26
+  },
+  "consolidated_material_record_count": 551,
+  "consolidated_named_material_record_count": 67,
+  "consolidated_recurrence_eligible_named_material_record_count": 64,
+  "consolidated_unique_named_material_identity_candidates": 51,
+  "linked_course_site_material_record_count": 59,
+  "linked_course_site_named_material_record_count": 39,
+  "baseline_catalog_checked_on": "2026-09-27",
+  "supplemental_material_collections": [
+    {
+      "name": "MIT Online Subject Listing and Academic Textbooks popup",
+      "file": "mit-online-subject-listing-fall-2026/subject-listing-materials.json.xz",
+      "catalog_year": "2026-27",
+      "source_term": "Fall 2026",
+      "checked_on": "2026-09-28",
+      "course_rows": 3168,
+      "status_counts": {
+        "ambiguous": 1101,
+        "found": 1,
+        "searched-no-book-evidence": 2066
+      },
+      "explicit_information_gap_statements": 1110,
+      "named_book_records": 7,
+      "scope": "All 48 official Fall 2026 MIT Online Subject Listing department pages; exact course-code joins only. The current public source does not establish other 2026-27 terms.",
+      "limitations": [
+        "The exact phrase “No textbook information available” is retained as an information gap, not a no-textbook statement.",
+        "The official Course Reserves search returned a JavaScript app shell without course item records.",
+        "The linked Coop site did not provide retrievable public course item data."
+      ],
+      "catalog_course_keys_without_fall_listing_match": 2836
+    },
+    {
+      "name": "MIT OpenCourseWare historical 21L.017 readings",
+      "file": "mit-ocw-21l017-spring-2008/historical-materials.json.xz",
+      "catalog_year": "2026-27",
+      "source_term": "Spring 2008",
+      "checked_on": "2026-09-28",
+      "course_rows": 1,
+      "unique_resource_rows": 44,
+      "material_occurrences": 56,
+      "text_to_be_purchased_occurrences": 9,
+      "optional_reading_occurrences": 3,
+      "scope": "Historical MIT OCW syllabus and readings matched to the same exact 21L.017 catalog code. This is not current 2026-27 adoption evidence.",
+      "limitations": [
+        "Spring 2008 source term is kept separate from Fall 2026 current Subject Listing.",
+        "OCW pages say exact section readings may vary; linked PDFs/books were not downloaded."
+      ],
+      "applies_to_2026_27_current_adoption": false
+    }
+  ],
+  "material_source_route_audit": [
+    {
+      "institution": "MIT",
+      "source": "MIT Online Subject Listing & Schedule",
+      "url": "https://student.mit.edu/catalog/index.cgi",
+      "status": "checked",
+      "checked_on": "2026-09-28",
+      "scope": "All 48 Fall 2026 department pages; 3,218 source entries, 3,168 exact MIT catalog-key rows."
+    },
+    {
+      "institution": "MIT",
+      "source": "MIT Academic Textbooks popup",
+      "url": "http://eduapps.mit.edu/textbook/books.html?Term=2027FA&Subject=15.269",
+      "status": "checked",
+      "checked_on": "2026-09-28",
+      "scope": "One popup linked from the official Fall 2026 15.269 listing; cached HTTP 200 response, 7 item rows (3 Required, 4 Unspecified)."
+    },
+    {
+      "institution": "MIT",
+      "source": "MIT Libraries Course Reserves search",
+      "url": "https://libraries.mit.edu/search-reserves",
+      "status": "source-access-limited",
+      "checked_on": "2026-09-28",
+      "scope": "MIT Libraries documentation says required texts are in reserves and searchable by course number/title/instructor; public search exposed a JavaScript app shell without course-item results."
+    },
+    {
+      "institution": "MIT",
+      "source": "MIT Coop textbook site",
+      "url": "https://store.thecoop.com/mit-course-materials-textbook-ordering/",
+      "status": "source-access-limited",
+      "checked_on": "2026-09-28",
+      "scope": "Official Libraries page links to this site; checked public route redirected to www.thecoop.com but no course-item metadata was retrievable."
+    },
+    {
+      "institution": "MIT",
+      "source": "MIT OpenCourseWare 21L.017 syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-017-the-art-of-the-probable-literature-and-probability-spring-2008/pages/syllabus/",
+      "status": "historical-material-evidence-found",
+      "checked_on": "2026-09-28",
+      "scope": "Page explicitly says As Taught In Spring 2008 and lists nine editions under “The following texts are to be purchased”."
+    },
+    {
+      "institution": "MIT",
+      "source": "MIT OpenCourseWare 21L.017 readings",
+      "url": "https://ocw.mit.edu/courses/21l-017-the-art-of-the-probable-literature-and-probability-spring-2008/pages/readings/",
+      "status": "historical-material-evidence-found",
+      "checked_on": "2026-09-28",
+      "scope": "Page explicitly says As Taught In Spring 2008 and lists weekly readings; it says section-level details can vary."
+    },
+    {
+      "institution": "CMU",
+      "source": "Carnegie Mellon University Stores bookstore",
+      "url": "https://bookstore.web.cmu.edu/home",
+      "status": "source-access-limited",
+      "checked_on": "2026-09-28",
+      "scope": "The checked public bookstore route returned HTTP 403; no course-specific material results were retrieved."
+    },
+    {
+      "institution": "CMU",
+      "source": "Linked public course-site scan",
+      "url": "See linked-course-site-checks.json.xz and course_site_scan in this manifest",
+      "status": "partial-scan-stopped-on-rate-limit",
+      "checked_on": "2026-09-27",
+      "scope": "79 requests across 327 unique URLs; 15 pages had material evidence, 41 were checked without material entries, 25 were access-limited, 245 not researched; stopped at soa.cmu.edu rate-limit signal, with no retries."
+    }
+  ],
+  "supplemental_materials_scope_note": "Supplemental materials collections are separate from the original catalog-description ledger counts above. The historical OCW collection uses source term Spring 2008 and is not current 2026-27 adoption data."
+}

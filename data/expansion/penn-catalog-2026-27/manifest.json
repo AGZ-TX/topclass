@@ -1,0 +1,22 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "University of Pennsylvania",
+  "catalog_name": "University of Pennsylvania 2026-27 University Catalog",
+  "catalog_url": "https://catalog.upenn.edu/courses/",
+  "checked_on": "2026-09-27",
+  "source_subject_pages": 243,
+  "source_course_blocks": 13200,
+  "deduplicated_course_records": 13200,
+  "duplicate_page_records_merged": 0,
+  "course_page_parse_review_needed": 0,
+  "catalog_term_labels_are_not_section_schedules": true,
+  "files": [
+    {
+      "file": "penn.json.xz",
+      "institution": "University of Pennsylvania",
+      "records": 13200,
+      "compressed_bytes": 2180524,
+      "compressed_sha256": "37ee06c600a4954457e0e10752b7aea6925b30fd89adbb9abf42e4115bdc8947"
+    }
+  ]
+}

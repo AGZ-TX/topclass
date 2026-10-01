@@ -1,0 +1,62 @@
+{
+  "institution": "Dartmouth College",
+  "school": "Geisel School of Medicine",
+  "program": "MD curriculum",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-27",
+  "source_title": "Geisel School of Medicine 2026-2027 Courses and Credits",
+  "source_url": "https://geiselmed.dartmouth.edu/registrar/wp-content/uploads/sites/143/2026/04/2026-27-Geisel-Curriculum-Current-Rev-4-20-2026_with-credits-002.pdf",
+  "source_updated": "2026-04-20",
+  "source_pages_visually_checked": [
+    1,
+    2
+  ],
+  "deduplicated_course_records": 31,
+  "course_occurrences": 39,
+  "program_curriculum_categories_without_course_codes": [
+    {
+      "name": "Sub-Internship",
+      "phase": "Phase 3",
+      "credits": "4"
+    },
+    {
+      "name": "Clinical Electives",
+      "phase": "Phase 3",
+      "credits": "12"
+    },
+    {
+      "name": "Additional Electives",
+      "phase": "Phase 3",
+      "credits": "8"
+    }
+  ],
+  "phase_credit_totals_as_printed": {
+    "Phase 1 M1": "38",
+    "Phase 1 M2": "20",
+    "Phase 2": "44",
+    "Phase 3": "41",
+    "Current MD Curriculum": "143"
+  },
+  "materials_scope": "The curriculum matrix contains no book list or source reading assignments. OASIS course detail links did not return publicly viewable course records during this check.",
+  "offering_scope": "MD curriculum sequence only; this is not the term section schedule or a list of every clinical elective section.",
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "geisel-md.json.xz",
+      "institution": "Dartmouth College",
+      "records": 31,
+      "primary_area_counts": {
+        "health-medicine": 31
+      },
+      "expertise_tag_counts": {},
+      "classification_status_counts": {
+        "candidate": 31
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 1628,
+      "compressed_sha256": "d1149158e9168ffeb31b9a43c28e4e98bd8974b8c23c27fe51d6a2e2954fdd31"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-27",
+  "institution_course_rows": 26708,
+  "unique_course_keys": 26708,
+  "status_counts": {
+    "ambiguous": 1161,
+    "found": 51,
+    "not-researched": 377,
+    "searched-no-book-evidence": 25117,
+    "source-access-limited": 2
+  },
+  "institutions": {
+    "Stanford University": {
+      "course_rows": 15911,
+      "status_counts": {
+        "ambiguous": 876,
+        "found": 38,
+        "not-researched": 158,
+        "searched-no-book-evidence": 14839
+      },
+      "description_only_rows": 15911,
+      "course_specific_material_items_from_description": 105
+    },
+    "UC Berkeley": {
+      "course_rows": 10797,
+      "status_counts": {
+        "ambiguous": 285,
+        "found": 13,
+        "not-researched": 219,
+        "searched-no-book-evidence": 10278,
+        "source-access-limited": 2
+      },
+      "description_only_rows": 10797,
+      "course_specific_material_items_from_description": 21
+    }
+  },
+  "catalog_inventory_source_manifest": "data/expansion/course-inventory-2026-27/manifest.json",
+  "coverage_statement": "One materials research-status row is written for every imported UC Berkeley and Stanford course_key. Course descriptions were checked for explicit material mentions. Catalog descriptions are annual catalog evidence, not term-specific syllabus or textbook adoptions.",
+  "no_material_inference": true,
+  "material_source_tests": {
+    "berkeley_class_search": {
+      "url": "https://classes.berkeley.edu/content/2026-fall-compsci-168-001-lec-001",
+      "http_status": 200,
+      "textbook_field": "Generic text: See class syllabus or Cal Student Store for the most current information.",
+      "official_script_behavior": "The Class Search page's bn_link method builds a BNC virtual bookstore URL from the term, department, course number, and class number.",
+      "cal_student_store_lookup": {
+        "url": "https://calstudentstore.berkeley.edu/textbooks",
+        "result": "Connection timed out in direct requests and web retrieval during this run."
+      },
+      "tested_section_queries": [
+        {
+          "term": "Fall 2026",
+          "term_code": "2268",
+          "section": "001",
+          "class_section": "001 LEC 001",
+          "class_search_url": "https://classes.berkeley.edu/content/2026-fall-compsci-168-001-lec-001",
+          "textbook_page_url": "https://bncvirtual.com/vb_buy2.php?ACTION=registrar&FVGRP=BER&TERMCOURSES=2268%7CBERKELEY%7CCOMPSCI%20168%20001",
+          "course_number": "168",
+          "department": "COMPSCI",
+          "section_id": "28960"
+        },
+        {
+          "term": "Fall 2026",
+          "term_code": "2268",
+          "section": "001",
+          "class_section": "001 LEC 001",
+          "class_search_url": "https://classes.berkeley.edu/content/2026-fall-stat-135-001-lec-001",
+          "textbook_page_url": "https://bncvirtual.com/vb_buy2.php?ACTION=registrar&FVGRP=BER&TERMCOURSES=2268%7CBERKELEY%7CSTAT%20135%20001",
+          "course_number": "135",
+          "department": "STAT",
+          "section_id": "20761"
+        }
+      ],
+      "interpretation": "The BNC page was reachable, but its official registrar-passed course lookup returned 'Course ... was not located' for two tested Fall 2026 sections. This does not establish that no textbook or course material exists."
+    },
+    "stanford_bookstore": {
+      "store_url": "https://www.bkstr.com/stanfordstore/shop/textbooks-and-course-materials",
+      "catalog_research_url": "https://explorecourses.stanford.edu/",
+      "official_catalog_course_materials_url": "https://arthandbook.stanford.edu/teaching/course-preparation",
+      "evidence_from_official_guidance": "Stanford describes Canvas as its preferred method for distributing course materials; textbook requests are submitted through the Stanford Bookstore, with required/recommended status.",
+      "public_store_api_tests": [
+        {
+          "endpoint": "https://svc.bkstr.com/store/config?storeName=stanfordstore&storeNumber=670&langId=en_US",
+          "http_status": 200,
+          "result": "Store ID 10161; catalog ID 11077."
+        },
+        {
+          "endpoint": "https://svc.bkstr.com/courseMaterial/info?storeId=10161",
+          "http_status": 200,
+          "result": "Stanford University program, Autumn 2026 term ID 100093258."
+        },
+        {
+          "endpoint": "https://svc.bkstr.com/courseMaterial/courses?storeId=10161&termId=100093258",
+          "http_status": 200,
+          "result": "One successful public course-section roster response (290,010 bytes)."
+        },
+        {
+          "endpoint": "https://svc.bkstr.com/courseMaterial/courses?storeId=10161&termId=100093258",
+          "http_status": 403,
+          "result": "PerimeterX response with appId PX6tnJz910 and challenge script; no per-course material response was collected."
+        }
+      ],
+      "bookstore_results_api": "https://svc.bkstr.com/courseMaterial/results (identified in the public bookstore application; not called because the term course lookup was blocked).",
+      "interpretation": "The Stanford Bookstore source is the official course-adoption path, but this run could not consistently retrieve the per-course list. No absence-of-textbook claims are made from the failed lookup."
+    },
+    "stanford_law_textbook_lists": {
+      "url": "https://law.stanford.edu/education/courses/stanford-law-textbook-lists/",
+      "indexed_coverage": "Stanford Law page identifies 2026-27 Autumn lists for 1L and 2L/3L/Advanced Degree courses.",
+      "access_test": "HTTP 403 from web retrieval and requests; guessed direct PDFs returned 404. No Law titles were imported from search snippets."
+    }
+  },
+  "files": [
+    {
+      "file": "berkeley-stanford-materials.json.xz",
+      "records": 26708,
+      "compressed_bytes": 922908,
+      "compressed_sha256": "f004180ed6d5963ddd57e54eb3bbd1ac3804668e238dcb65c8c0071b7a4ebe6b"
+    }
+  ]
+}

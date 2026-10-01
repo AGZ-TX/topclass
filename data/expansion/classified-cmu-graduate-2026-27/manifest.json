@@ -1,0 +1,283 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Carnegie Mellon University",
+  "catalog_name": "Carnegie Mellon graduate course lists and Fall 2026 public graduate schedule",
+  "checked_on": "2026-09-27",
+  "undergraduate_baseline": {
+    "inventory": "cmu-catalog-2026-27",
+    "records": 4051,
+    "source_url": "https://coursecatalog.web.cmu.edu/",
+    "exact_match_rule": "Reused a baseline course_key only for one unique exact normalized course-code/title identity. Code-only conflicts and multi-key exact matches keep an independent graduate key and are flagged for review."
+  },
+  "catalog_scope": "Graduate-only course lists and course-level offerings from public CMU school/department pages; this is not a single centralized graduate catalog.",
+  "source_page_count": 8,
+  "source_course_identity_count": 2152,
+  "source_record_count": 2355,
+  "graduate_identities_overlapping_undergraduate_snapshot": 533,
+  "graduate_identities_with_ambiguous_undergraduate_baseline_matches": 0,
+  "graduate_identities_with_undergraduate_code_title_conflicts": 83,
+  "new_graduate_identities_not_in_undergraduate_snapshot": 1536,
+  "course_identities_with_Fall_2026_offerings": 1669,
+  "Fall_2026_offering_rows": 1669,
+  "Fall_2026_cancelled_schedule_rows": 77,
+  "term_schedule_filter": "GRAD_UNDER=G; MINI=NO; all departments and locations; public Schedule of Classes search",
+  "term_schedule_available_terms": {
+    "F26": "Fall 2026",
+    "M26": "Summer 2026",
+    "S26": "Spring 2026",
+    "F25": "Fall 2025"
+  },
+  "term_schedule_terms_imported": [
+    "F26"
+  ],
+  "term_schedule_course_detail_failures": [],
+  "course_detail_rows_requested": 0,
+  "course_detail_rows_captured": 0,
+  "source_record_counts_by_source": {
+    "bme-grad-catalog": {
+      "source_records": 144,
+      "exact_unique_undergraduate_match": 90,
+      "ambiguous_baseline_identity": 0,
+      "undergraduate_code_title_conflict": 12,
+      "new_identity": 42
+    },
+    "cee-grad-2026-27": {
+      "source_records": 74,
+      "exact_unique_undergraduate_match": 39,
+      "ambiguous_baseline_identity": 0,
+      "undergraduate_code_title_conflict": 10,
+      "new_identity": 25
+    },
+    "chem-grad-list": {
+      "source_records": 60,
+      "exact_unique_undergraduate_match": 14,
+      "ambiguous_baseline_identity": 0,
+      "undergraduate_code_title_conflict": 4,
+      "new_identity": 42
+    },
+    "cheme-grad-core": {
+      "source_records": 9,
+      "exact_unique_undergraduate_match": 8,
+      "ambiguous_baseline_identity": 0,
+      "undergraduate_code_title_conflict": 0,
+      "new_identity": 1
+    },
+    "ece-grad-list": {
+      "source_records": 300,
+      "exact_unique_undergraduate_match": 84,
+      "ambiguous_baseline_identity": 0,
+      "undergraduate_code_title_conflict": 22,
+      "new_identity": 194
+    },
+    "math-grad-list": {
+      "source_records": 14,
+      "exact_unique_undergraduate_match": 0,
+      "ambiguous_baseline_identity": 0,
+      "undergraduate_code_title_conflict": 2,
+      "new_identity": 12
+    },
+    "meche-grad-list": {
+      "source_records": 85,
+      "exact_unique_undergraduate_match": 55,
+      "ambiguous_baseline_identity": 0,
+      "undergraduate_code_title_conflict": 11,
+      "new_identity": 19
+    },
+    "soc-graduate-term-search": {
+      "source_records": 1669,
+      "exact_unique_undergraduate_match": 392,
+      "ambiguous_baseline_identity": 0,
+      "undergraduate_code_title_conflict": 22,
+      "new_identity": 1255
+    }
+  },
+  "source_pages": [
+    {
+      "source_id": "cee-grad-2026-27",
+      "url": "https://cee.engineering.cmu.edu/education/graduate/courses.html",
+      "school": "College of Engineering",
+      "department": "Civil and Environmental Engineering",
+      "source_scope": "2026-27 graduate course list",
+      "record_scope": "graduate-course-listing",
+      "parser": "table",
+      "catalog_year": "2026-27",
+      "candidate_source_rows": 74,
+      "imported_source_records": 74
+    },
+    {
+      "source_id": "meche-grad-list",
+      "url": "https://www.meche.engineering.cmu.edu/education/graduate-programs/graduate-courses.html",
+      "school": "College of Engineering",
+      "department": "Mechanical Engineering",
+      "source_scope": "graduate course listing; year not stated",
+      "record_scope": "graduate-course-listing",
+      "parser": "table",
+      "catalog_year": "not-stated-by-source",
+      "candidate_source_rows": 85,
+      "imported_source_records": 85
+    },
+    {
+      "source_id": "math-grad-list",
+      "url": "https://www.cmu.edu/math/grad/courses.html",
+      "school": "Mellon College of Science",
+      "department": "Mathematical Sciences",
+      "source_scope": "graduate and selected program course lists; year not stated",
+      "record_scope": "graduate-course-listing",
+      "parser": "math-sequences",
+      "catalog_year": "not-stated-by-source",
+      "candidate_source_rows": 14,
+      "imported_source_records": 14
+    },
+    {
+      "source_id": "chem-grad-list",
+      "url": "https://www.cmu.edu/chemistry/grad/courses.html",
+      "school": "Mellon College of Science",
+      "department": "Chemistry",
+      "source_scope": "graduate course descriptions; year not stated",
+      "record_scope": "graduate-course-listing",
+      "parser": "chem-headings",
+      "catalog_year": "not-stated-by-source",
+      "candidate_source_rows": 60,
+      "imported_source_records": 60
+    },
+    {
+      "source_id": "cheme-grad-core",
+      "url": "https://www.cheme.engineering.cmu.edu/education/graduate-programs/core-courses.html",
+      "school": "College of Engineering",
+      "department": "Chemical Engineering",
+      "source_scope": "master's and Ph.D. core course lists; year not stated",
+      "record_scope": "graduate-program-core-course-listing",
+      "parser": "table-core",
+      "catalog_year": "not-stated-by-source",
+      "candidate_source_rows": 9,
+      "imported_source_records": 9
+    },
+    {
+      "source_id": "bme-grad-catalog",
+      "url": "https://www.cmu.edu/bme/Academics/graduate-programs/Resources/catalog.html",
+      "school": "College of Engineering",
+      "department": "Biomedical Engineering",
+      "source_scope": "graduate course catalog; year not stated",
+      "record_scope": "graduate-course-listing",
+      "parser": "bme-cards",
+      "catalog_year": "not-stated-by-source",
+      "candidate_source_rows": 144,
+      "imported_source_records": 144
+    },
+    {
+      "source_id": "ece-grad-list",
+      "url": "https://courses.apps.ece.cmu.edu/",
+      "school": "College of Engineering",
+      "department": "Electrical and Computer Engineering",
+      "source_scope": "graduate course list; year not stated",
+      "record_scope": "graduate-course-listing",
+      "parser": "ece-table",
+      "catalog_year": "not-stated-by-source",
+      "candidate_source_rows": 300,
+      "imported_source_records": 300
+    },
+    {
+      "source_id": "soc-graduate-term-search",
+      "url": "https://enr-apps.andrew.cmu.edu/open/SOC/SOCServlet/search",
+      "school": "Carnegie Mellon University",
+      "department": "All departments",
+      "source_scope": "Public graduate-only Schedule of Classes search",
+      "record_scope": "term-offering-listing",
+      "parser": "schedule",
+      "catalog_year": "not-stated-by-source",
+      "term_academic_year": "2026-27",
+      "available_terms": {
+        "F26": "Fall 2026",
+        "M26": "Summer 2026",
+        "S26": "Spring 2026",
+        "F25": "Fall 2025"
+      },
+      "included_terms": [
+        "F26"
+      ],
+      "term_offering_rows": 1669,
+      "distinct_schedule_class_ids": 1669
+    }
+  ],
+  "exact_exclusions_and_access_gaps": [
+    {
+      "source_url": "https://coursecatalog.web.cmu.edu/",
+      "scope": "Undergraduate catalog; already represented in the separate 4,051-row CMU baseline. Graduate-listed course identities that overlap it are only included here when a separate official graduate-level source provides graduate status, program context, or term-offering evidence; their existing course_keys are reused."
+    },
+    {
+      "source_url": "https://www.cmu.edu/physics/graduate-program/courses.html",
+      "scope": "Public graduate-course page contains historical dated course instances through prior academic years and directs readers to the Registrar for current offerings; no 2026-27 claims are imported from it."
+    },
+    {
+      "source_url": "https://enr-apps.andrew.cmu.edu/open/SOC/SOCServlet",
+      "scope": "The complete semester schedule HTML/PDF option requires a valid Andrew account. This import uses only the public Graduate-filtered search results and public course-detail pages."
+    },
+    {
+      "source_url": "https://enr-apps.andrew.cmu.edu/open/SOC/SOCServlet/search",
+      "scope": "As checked 2026-09-27, public choices included Fall 2026, Summer 2026, Spring 2026, and Fall 2025. Fall 2026 is imported; Spring 2027 was not yet published and is absent from the public term options."
+    },
+    {
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/courses/",
+      "scope": "The 2026-27 SCS page is part of the already imported undergraduate catalog source and includes graduate-numbered descriptions. Those pages are not re-imported as a separate graduate catalog; Fall 2026 graduate term offerings are represented from the public Registrar search."
+    },
+    {
+      "source_url": "https://www.cmu.edu/hub/calendar/",
+      "scope": "Heinz, Tepper, and other specialized program calendars are not course inventories. Their Fall 2026 courses appear only where returned by the public Registrar's Graduate filter; no program curriculum is inferred from a calendar."
+    }
+  ],
+  "level_and_year_policy": "A course is tagged Graduate only when a dedicated official graduate course section/list identifies it as graduate, or it is returned by the public Schedule of Classes with GRAD_UNDER=G. Pages without a year label remain year-not-stated graduate catalog lists; recurring Fall/Spring patterns are not converted to 2026-27 term offerings.",
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "cmu-graduate.json.xz",
+      "institution": "Carnegie Mellon University",
+      "records": 2152,
+      "primary_area_counts": {
+        "architecture-built-environment": 44,
+        "arts-design-media": 157,
+        "business-economics-management": 144,
+        "communication-journalism": 12,
+        "computing-data-information": 513,
+        "education-learning": 26,
+        "engineering-applied-technology": 331,
+        "environment-earth-climate": 6,
+        "health-medicine": 4,
+        "humanities-history-languages": 66,
+        "interdisciplinary-general": 82,
+        "law-policy-governance": 21,
+        "mathematics-statistics": 23,
+        "military-security": 3,
+        "natural-physical-sciences": 102,
+        "other-academic-subject": 607,
+        "philosophy-religion-ethics": 6,
+        "psychology-cognitive-science": 3,
+        "public-service-social-work": 1,
+        "social-sciences": 1
+      },
+      "expertise_tag_counts": {
+        "ai-data": 156,
+        "business-strategy": 75,
+        "design-hci": 21,
+        "electrical-embedded": 77,
+        "finance-accounting": 22,
+        "law-compliance": 22,
+        "marketing-product": 20,
+        "math-foundations": 74,
+        "mechanical-manufacturing": 34,
+        "operations-management": 7,
+        "robotics-controls": 27,
+        "security-privacy": 25,
+        "software-systems": 41
+      },
+      "classification_status_counts": {
+        "candidate": 1545,
+        "needs-review": 607
+      },
+      "review_needed": 607,
+      "unmapped_area_count": 607,
+      "compressed_bytes": 100420,
+      "compressed_sha256": "24fd325c18a3ad22b4a44572f722c4d6b65d927b2a2e745515f7249cdd426c58"
+    }
+  ]
+}

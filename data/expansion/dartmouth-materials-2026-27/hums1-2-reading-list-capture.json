@@ -1,0 +1,69 @@
+{
+  "institution": "Dartmouth College",
+  "checked_on": "2026-09-28",
+  "source_pages": [
+    {
+      "source_title": "Humanities 1 & 2",
+      "source_url": "https://www.dartmouth.edu/hums1-2/",
+      "source_location": "Web-reader line 9",
+      "evidence_excerpt": "The theme of HUM 1 (Fall 2026) is \"Intelligent Lives\" and of HUM 2 (Winter 2027) is \"The Arts of Care\"."
+    },
+    {
+      "source_title": "Reading Lists — Lists of Works",
+      "source_url": "https://www.dartmouth.edu/hums1-2/work-lists/",
+      "source_location": "Web-reader lines 9-40",
+      "evidence_excerpt": "See below for recent lists of works taught in the Global Humanities sequence. Fall 2026: Intelligent Lives. Winter 2027: The Arts of Care. Additional works TBD."
+    }
+  ],
+  "course_lists": [
+    {
+      "course_key": "dartmouth:hum 1",
+      "code": "HUM 1",
+      "title": "Global Humanities 1",
+      "term": "Fall 2026",
+      "theme": "Intelligent Lives",
+      "materials": [
+        {"type": "artwork", "title": "The Assyrian Reliefs at the Hood Museum", "author": "", "source_location": "Web-reader line 12", "evidence_excerpt": "The Assyrian Reliefs at the Hood Museum (9th c. BCE)"},
+        {"type": "ancient text", "title": "Ion", "author": "Plato", "source_location": "Web-reader line 13", "evidence_excerpt": "Plato, Ion (c. 380 BCE)"},
+        {"type": "book", "title": "The Book of the City of Ladies", "author": "Christine de Pizan", "bibliographic_note": "Selections; Ineke Hardy (Hackett, 2018)", "isbn_verbatim": "1624667295", "source_location": "Web-reader line 14", "evidence_excerpt": "Christine de Pizan, selections from The Book of the City of Ladies (c. 1405), Ineke Hardy (Hackett, 2018). ISBN 1624667295"},
+        {"type": "artwork", "title": "Four Horsemen of the Apocalypse", "author": "Albrecht Dürer", "source_location": "Web-reader line 15", "evidence_excerpt": "Albrecht Dürer, Four Horsemen of the Apocalypse (c. 1497) and Sudarium Held by Two Angels (1513)"},
+        {"type": "artwork", "title": "Sudarium Held by Two Angels", "author": "Albrecht Dürer", "source_location": "Web-reader line 15", "evidence_excerpt": "Albrecht Dürer, Four Horsemen of the Apocalypse (c. 1497) and Sudarium Held by Two Angels (1513)"},
+        {"type": "philosophical text", "title": "Meditations on First Philosophy", "author": "René Descartes", "bibliographic_note": "Selections (1641)", "source_location": "Web-reader line 16", "evidence_excerpt": "René Descartes, selections from Meditations on First Philosophy (1641)"},
+        {"type": "book", "title": "Letters from a Peruvian Woman", "author": "Françoise de Graffigny", "bibliographic_note": "1747; translated by Jonathan Mallinson; Oxford, 2009", "isbn_verbatim": "0199208174", "source_location": "Web-reader line 17", "evidence_excerpt": "Françoise de Graffigny, Letters from a Peruvian Woman (1747) trans. Jonathan Mallinson (Oxford, 2009). ISBN 0199208174"},
+        {"type": "philosophical text", "title": "The Critique of Judgment", "author": "Immanuel Kant", "bibliographic_note": "Selections (1790)", "source_location": "Web-reader line 18", "evidence_excerpt": "Immanuel Kant, selections from The Critique of Judgment (1790)"},
+        {"type": "essay", "title": "The Secret of Machines", "author": "Rudyard Kipling", "bibliographic_note": "1911", "source_location": "Web-reader line 19", "evidence_excerpt": "Rudyard Kipling, ‘The Secret of Machines’ (1911)"},
+        {"type": "essay", "title": "Tradition and the Individual Talent", "author": "T. S. Eliot", "bibliographic_note": "1919", "source_location": "Web-reader line 20", "evidence_excerpt": "T.S. Eliot, ‘Tradition and the Individual Talent’ (1919)"},
+        {"type": "book", "title": "Barren Lives", "author": "Graciliano Ramos", "bibliographic_note": "1938; translated by Ralph Edward Dimmick; University of Texas Press, 1965", "isbn_verbatim": "0292701330", "source_location": "Web-reader line 21", "evidence_excerpt": "Graciliano Ramos, Barren Lives (1938), trans. Ralph Edward Dimmick (University of Texas Press, 1965). ISBN 0292701330"},
+        {"type": "short story", "title": "Funes the Memorious", "author": "Jorge Luis Borges", "bibliographic_note": "1942", "source_location": "Web-reader line 22", "evidence_excerpt": "Jorge Luis Borges, ‘Funes the Memorious’ (1942)"},
+        {"type": "artwork", "title": "Sacrifice of Isaac", "author": "Marc Chagall", "bibliographic_note": "1956", "source_location": "Web-reader line 23", "evidence_excerpt": "Marc Chagall, Sacrifice of Isaac (1956) and Creation (1960)"},
+        {"type": "artwork", "title": "Creation", "author": "Marc Chagall", "bibliographic_note": "1960", "source_location": "Web-reader line 23", "evidence_excerpt": "Marc Chagall, Sacrifice of Isaac (1956) and Creation (1960)"},
+        {"type": "film", "title": "Y Tu Mamá También", "author": "Alfonso Cuarón", "bibliographic_note": "2001", "source_location": "Web-reader line 24", "evidence_excerpt": "Alfonso Cuarón, Y Tu Mamá También (2001)"},
+        {"type": "poetry collection", "title": "Nature Poem", "author": "Tommy Pico", "bibliographic_note": "Tin House, 2017", "isbn_verbatim": "1941040632", "source_location": "Web-reader line 25", "evidence_excerpt": "Tommy Pico, Nature Poem (Tin House, 2017). ISBN 1941040632"},
+        {"type": "short story", "title": "The Mother of Invention", "author": "Nnedi Okorafor", "bibliographic_note": "2018", "source_location": "Web-reader line 26", "evidence_excerpt": "Nnedi Okorafor, ‘The Mother of Invention’ (2018)"}
+      ]
+    },
+    {
+      "course_key": "dartmouth:hum 2",
+      "code": "HUM 2",
+      "title": "Global Humanities 2",
+      "term": "Winter 2027",
+      "theme": "The Arts of Care",
+      "materials": [
+        {"type": "play", "title": "Antigone", "author": "Sophocles", "bibliographic_note": "c. 441 BCE", "source_location": "Web-reader line 29", "evidence_excerpt": "Sophocles, Antigone (c. 441 BCE)"},
+        {"type": "poetry collection", "title": "Nineteen Ancient Poems", "author": "Anonymous", "bibliographic_note": "Han Dynasty, 2nd c. CE", "source_location": "Web-reader line 30", "evidence_excerpt": "Anonymous, ‘Nineteen Ancient Poems’ (Han Dynasty, 2nd c. CE)"},
+        {"type": "poem", "title": "Peach Blossom Spring", "author": "Tao Qian", "bibliographic_note": "421 CE", "source_location": "Web-reader line 31", "evidence_excerpt": "Tao Qian, ‘Peach Blossom Spring’ (421 CE)"},
+        {"type": "play", "title": "King Lear", "author": "William Shakespeare", "bibliographic_note": "1606", "source_location": "Web-reader line 32", "evidence_excerpt": "William Shakespeare, King Lear (1606)"},
+        {"type": "play", "title": "The Cherry Orchard", "author": "Anton Chekhov", "bibliographic_note": "1904", "source_location": "Web-reader line 33", "evidence_excerpt": "Anton Chekhov, The Cherry Orchard (1904)"},
+        {"type": "novel", "title": "The Plague", "author": "Albert Camus", "bibliographic_note": "1947", "source_location": "Web-reader line 34", "evidence_excerpt": "Albert Camus, The Plague (1947)"},
+        {"type": "book", "title": "The Cancer Journals", "author": "Audre Lorde", "bibliographic_note": "Selections (1980)", "source_location": "Web-reader line 35", "evidence_excerpt": "Selections from Audre Lorde’s The Cancer Journals (1980)"},
+        {"type": "essay collection", "title": "Technologies of the Self", "author": "Michel Foucault", "bibliographic_note": "Selections (1982)", "source_location": "Web-reader line 36", "evidence_excerpt": "Michel Foucault, selections from Technologies of the Self (1982)"},
+        {"type": "film", "title": "Oasis", "author": "Lee Chang-Dong", "bibliographic_note": "2002", "source_location": "Web-reader line 37", "evidence_excerpt": "Lee Chang-Dong, Oasis (2002)"},
+        {"type": "book", "title": "The Lynching Tree", "author": "Steve McQueen", "bibliographic_note": "2013; attribution preserved as printed by source", "source_location": "Web-reader line 38", "evidence_excerpt": "Steve McQueen, The Lynching Tree (2013)"},
+        {"type": "film", "title": "Inxeba", "author": "John Trengrove; Thando Mgqolozana; Malusi Bengu", "bibliographic_note": "2017", "source_location": "Web-reader line 39", "evidence_excerpt": "John Trengrove, Thando Mgqolozana, and Malusi Bengu, Inxeba (2017)"}
+      ],
+      "catalog_statements": [
+        {"type": "unnamed reading/resource statement", "source_location": "Web-reader lines 28 and 40", "evidence_excerpt": "Additional works TBD. Contemporary Ukrainian poetry, TBD.", "recurrence_eligible": false}
+      ]
+    }
+  ]
+}

@@ -8,3 +8,9 @@ __pycache__/
 /private_sources/
 /derived_private/
 /exports/
+/education.db
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm

@@ -1,0 +1,47 @@
+{
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-27",
+  "course_records": 17250,
+  "institutions": {
+    "University of Pennsylvania": {
+      "course_identities": 13200,
+      "explicit_catalog_description_evidence_rows": 39,
+      "parsed_descriptions_with_no_material_evidence": 13161,
+      "catalog_description_review_incomplete": 0,
+      "actual_syllabus_or_bookstore_source_limited": 13200,
+      "catalog_description_capture_needs_review": 0,
+      "catalog_sources_checked": [
+        "https://www.business-services.upenn.edu/faculty-course-materials",
+        "https://almanac.upenn.edu/articles/isbns-and-price-information-available-for-required-recommended-books",
+        "https://www.library.upenn.edu/instruction-and-course-support/course-reserves/course-reserves-and-copyright",
+        "https://infocanvas.upenn.edu/students/access-canvas-log-in-students/"
+      ]
+    },
+    "Yale University": {
+      "course_identities": 4050,
+      "explicit_catalog_description_evidence_rows": 4,
+      "parsed_descriptions_with_no_material_evidence": 3991,
+      "catalog_description_review_incomplete": 55,
+      "actual_syllabus_or_bookstore_source_limited": 4050,
+      "catalog_description_capture_needs_review": 55,
+      "catalog_sources_checked": [
+        "https://catalog.yale.edu/handbook-instructors-undergraduates-yale-college/courses/online-syllabi/",
+        "https://syllabus.yale.edu/support/finding-a-syllabus",
+        "https://registrar.yale.edu/curriculum/yale-course-search"
+      ]
+    }
+  },
+  "scope_note": "One row per Penn/Yale catalog course_key. Explicit material statements are recorded only as annual-catalog-description evidence. This is not a course-by-course syllabus or bookstore adoption audit.",
+  "status_rule": "found means an explicit material statement was found in the annual catalog description, not that the current term's complete list was verified. searched-no-book-evidence means the parsed catalog description was checked and no matching material statement was found; it is not a no-material finding. source-access-limited means description review was incomplete or the course-specific actual-material source was unavailable. searched-no-public-material was not assigned because no per-course public syllabus/adoption search was completed.",
+  "catalog_description_review_scope": "For rows with a parsed description, the importer checked explicit statements for no textbook, assigned readings, reading-assignment availability, required reading each class, explicit books students will read, and a narrowly recognized structured required-textbook block.",
+  "penn_access_scope": "Penn's faculty Bookstore Adoption and Insights Portal requires PennKey. Penn says students can see course materials through its bookstore; the official B&N storefront was inaccessible to this public retrieval (403/robots block). Penn Libraries says electronic reserves are delivered through password-protected Canvas; reserve lists vary by term. These are system-level policy pages, not per-course adoption searches.",
+  "yale_access_scope": "Yale Course Search is the official term offering search and exposes limited information to the public; instructors post syllabi to Canvas. Yale says Canvas requires Yale NetID and Syllabus @ Yale is not available to the broader Yale community (registrars only). These are system-level access-policy pages, not per-course syllabus searches.",
+  "files": [
+    {
+      "file": "materials-ledger.json.xz",
+      "records": 17250,
+      "compressed_bytes": 466400,
+      "compressed_sha256": "aac5826792a559981a968b799dcc2dbd90246d1e31247e89260adf5af86eed8c"
+    }
+  ]
+}

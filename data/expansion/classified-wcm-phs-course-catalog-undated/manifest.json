@@ -1,0 +1,71 @@
+{
+  "institution": "Weill Cornell Medicine",
+  "university": "Cornell University",
+  "school": "Weill Cornell Medicine - Population Health Sciences",
+  "catalog_year": "not stated",
+  "checked_on": "2026-09-28",
+  "source_kind": "public program course catalog supplement",
+  "source_url": "https://phs.weill.cornell.edu/education/course-catalog",
+  "source_scope": "Weill Cornell Medicine Population Health Sciences public course catalog. It exposes 3 program filters and Fall/Spring/Summer term filters, but does not state an academic year; it is not a full WCM catalog.",
+  "page_year_label": "not stated",
+  "source_filter_programs": [
+    "MS in Biostatistics and Data Science",
+    "MS in Health Informatics and Artificial Intelligence",
+    "MS in Health Policy and Economics"
+  ],
+  "source_filter_terms": [
+    "Fall Term",
+    "Spring Term",
+    "Summer Term"
+  ],
+  "capture_count": 4,
+  "source_course_occurrences": 105,
+  "unique_course_codes": 47,
+  "unique_course_keys": 48,
+  "source_program_course_memberships": {
+    "MS in Biostatistics and Data Science": 16,
+    "MS in Health Informatics and Artificial Intelligence": 18,
+    "MS in Health Policy and Economics": 21
+  },
+  "course_identity_title_variant_codes": [
+    "HPEC 5013"
+  ],
+  "status_counts": {
+    "ambiguous": 2,
+    "not-researched": 46
+  },
+  "not_a_term_schedule": true,
+  "not_a_complete_wcm_catalog": true,
+  "catalog_access_limit": "The unified WCM Course Catalog/LEARN course search requires a WCM login; this public PHS program page is a partial supplement.",
+  "knowledge_corpus_processed": false,
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "wcm-phs-courses.json.xz",
+      "institution": "Weill Cornell Medicine",
+      "records": 48,
+      "primary_area_counts": {
+        "health-medicine": 48
+      },
+      "expertise_tag_counts": {
+        "ai-data": 12,
+        "business-strategy": 4,
+        "design-hci": 2,
+        "law-compliance": 1,
+        "marketing-product": 1,
+        "math-foundations": 6,
+        "operations-management": 1,
+        "software-systems": 1
+      },
+      "classification_status_counts": {
+        "candidate": 46,
+        "needs-review": 2
+      },
+      "review_needed": 2,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 3436,
+      "compressed_sha256": "e1ddcb4d6439e4fcbb4b4d66b99e96e7c0fb1b836e27accf2849c4461ab273f0"
+    }
+  ]
+}

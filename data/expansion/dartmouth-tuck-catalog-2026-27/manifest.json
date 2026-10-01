@@ -1,0 +1,37 @@
+{
+  "institution": "Dartmouth College",
+  "school": "Tuck School of Business",
+  "program": "Tuck MBA",
+  "checked_on": "2026-09-27",
+  "source_urls": [
+    "https://tuck.dartmouth.edu/mba/academic-experience/required-curriculum/core-courses",
+    "https://tuck.dartmouth.edu/mba/academic-experience/elective-curriculum/elective-courses"
+  ],
+  "source_core_course_cards": 17,
+  "source_elective_course_cards": 105,
+  "deduplicated_course_records": 115,
+  "public_course_detail_pages_checked": 115,
+  "course_material_status_counts": {
+    "searched-no-public-material": 115
+  },
+  "catalog_scope": "Public Tuck core curriculum and representative elective-card list. The elective source calls its list representative; neither page is a complete term schedule.",
+  "materials_scope": "All 115 public Tuck course-detail pages were checked. They exposed course descriptions and metadata but no explicit book/reading list; Fall 2026 Courses@Dartmouth materials fields are captured separately where courses appear in that timetable.",
+  "files": [
+    {
+      "file": "dartmouth-tuck.json.xz",
+      "collection": "courses",
+      "institution": "Dartmouth College",
+      "records": 115,
+      "compressed_bytes": 50396,
+      "compressed_sha256": "91e2e841a54d8783b96427e599f3274522fefae166e63113f771bb61dfca5837"
+    },
+    {
+      "file": "materials-ledger.json.xz",
+      "collection": "materials",
+      "institution": "Dartmouth College",
+      "records": 115,
+      "compressed_bytes": 24192,
+      "compressed_sha256": "9f67bd98b87b5693a39bb1ffa70763c17366fbfe447af516a6be6a5a644e9501"
+    }
+  ]
+}

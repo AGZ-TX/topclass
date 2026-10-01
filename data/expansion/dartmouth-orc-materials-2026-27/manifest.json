@@ -1,0 +1,40 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Dartmouth College",
+  "source_catalog": "Dartmouth Organization, Regulations, and Courses (ORC), undergraduate and graduate course descriptions.",
+  "source_catalog_snapshot_date": "2026-09-27",
+  "input_course_identities": 4781,
+  "course_rows": 4781,
+  "unique_course_keys": 4781,
+  "status_counts": {
+    "found": 35,
+    "searched-no-book-evidence": 4626,
+    "source-access-limited": 120
+  },
+  "course_description_present": 4661,
+  "course_description_missing": 120,
+  "course_page_parse_review_or_unavailable": 4,
+  "catalog_description_parse_status_counts": {
+    "needs-review": 2,
+    "parsed": 4777,
+    "source-page-unavailable": 2
+  },
+  "material_records": 158,
+  "recurrence_eligible_named_resources": 130,
+  "generic_catalog_statements": 545,
+  "no_textbook_statements": 0,
+  "term_syllabus_or_bookstore_search_rows": 0,
+  "checked_on": "2026-09-27",
+  "scope_note": "Only imported Dartmouth undergraduate/graduate ORC course descriptions were scanned. The ORC catalog is not a term schedule. Dartmouth Tuck, Geisel, and Fall-schedule ledgers remain separate.",
+  "access_note": "Missing descriptions and pages marked needs-review/source-page-unavailable are labeled source-access-limited. No login-only or external term-material source was accessed.",
+  "status_rule": "found means at least one individually named reading/book/resource was present in the ORC description. searched-no-book-evidence means a captured description was scanned without finding an individually named resource; it does not mean the course uses no materials. source-access-limited means the description was missing or its page/parser was flagged for review.",
+  "materials_rule": "No-textbook, unnamed reading, syllabus/access, author-only, and generic course-topic statements are kept as catalog_statements, never as books or recurrence candidates. Possible/example and related works are non-recurrence materials.",
+  "files": [
+    {
+      "file": "materials-ledger.json.xz",
+      "records": 4781,
+      "compressed_bytes": 262516,
+      "compressed_sha256": "9a7a664c68f09b85376a71112d66bb25d86d8c6310c10c16d4c4a155c6add5ab"
+    }
+  ]
+}

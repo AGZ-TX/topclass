@@ -1,0 +1,25 @@
+{
+  "institution": "Weill Cornell Medicine",
+  "university": "Cornell University",
+  "catalog_year": "not stated",
+  "checked_on": "2026-09-28",
+  "scope": "One not-researched materials status row for each public PHS course catalog identity; no textbook or syllabus lookup performed.",
+  "course_rows": 48,
+  "status_counts": {
+    "ambiguous": 1,
+    "not-researched": 47
+  },
+  "actual_materials_search_status_counts": {
+    "not-researched": 48
+  },
+  "knowledge_corpus_processed": false,
+  "files": [
+    {
+      "file": "wcm-phs-materials.json.xz",
+      "compressed_bytes": 2412,
+      "compressed_sha256": "e066fc2851fee3ac90775d314a365157783ff65dfae1d8f4b9d93259a9a54db1",
+      "collection": "materials",
+      "records": 48
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "institution_group": [
+    "Stanford University",
+    "UC Berkeley"
+  ],
+  "scope": "Term-specific adoption and syllabus source checks, separate from the annual Berkeley/Stanford catalog checkpoint.",
+  "sources": [
+    {
+      "course_item_results": [],
+      "evidence_location": "Current public storefront page, lines 32-40",
+      "institution": "Stanford University",
+      "previous_checkpoint_reference": "data/expansion/berkeley-stanford-materials-2026-27/manifest.json#material_source_tests.stanford_bookstore",
+      "scope_note": "The public page exposes a form shell but the reader did not render term/course options. Prior checkpoint's registrar course-list route encountered a WAF 403; this pass did not query that endpoint again.",
+      "selectors_exposed": [
+        "two blank Select controls"
+      ],
+      "source_excerpt": "Get Your Textbooks; Make your selections below to find your textbooks; [Select] [Select].",
+      "source_id": "stanford-bookstore-form",
+      "source_status": "public-form-shell",
+      "source_title": "Stanford Textbooks | New, Used, Rental and Digital Textbooks",
+      "source_url": "https://www.bkstr.com/stanfordstore/shop/textbooks-and-course-materials",
+      "term_choices_exposed": []
+    },
+    {
+      "http_status": 200,
+      "institution": "Stanford University",
+      "scope_note": "The active public term list did not include Spring 2027. Search results are only partial because the source returned HTTP 503 for HUMBIO; the sweep stopped without retry.",
+      "source_excerpt": "The official page responds with an Angular app shell; the saved public frontend exposes academic-term and subject selectors and calls getAllActiveTerms, getAllSubjects, and searchCourses.",
+      "source_id": "stanford-syllabus-archive-shell",
+      "source_status": "public-client-rendered-archive",
+      "source_title": "Stanford Syllabus Archive",
+      "source_url": "https://syllabus.stanford.edu/syllabus/",
+      "spring_2027_option_exposed": false,
+      "subject_selector_count": 336,
+      "target_academic_year_term_options": [
+        {
+          "isCurrent": 1,
+          "startDate": "2026-09-22",
+          "term": "F26",
+          "title": "Fall 2026"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2026-06-22",
+          "term": "Su26",
+          "title": "Summer 2026"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2026-03-30",
+          "term": "Sp26",
+          "title": "Spring 2026"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2026-03-24",
+          "term": "W26",
+          "title": "Winter 2026"
+        }
+      ],
+      "term_course_search_scope": {
+        "course_rows": 1942,
+        "public_syllabus_rows": 1,
+        "stopped_at": {
+          "reason": "access-rate-transport-or-size-limit",
+          "status_code": 503,
+          "subject_id": "HUMBIO"
+        },
+        "subject_selector_count": 336,
+        "subjects_queried": 148,
+        "term": "F26",
+        "term_title": "Fall 2026"
+      },
+      "term_options_exposed": [
+        {
+          "isCurrent": 1,
+          "startDate": "2026-09-22",
+          "term": "F26",
+          "title": "Fall 2026"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2026-06-22",
+          "term": "Su26",
+          "title": "Summer 2026"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2026-03-30",
+          "term": "Sp26",
+          "title": "Spring 2026"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2026-03-24",
+          "term": "W26",
+          "title": "Winter 2026"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2025-12-16",
+          "term": "F25",
+          "title": "Fall 2025"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2025-08-26",
+          "term": "Su25",
+          "title": "Summer 2025"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2025-03-31",
+          "term": "Sp25",
+          "title": "Spring 2025"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2025-01-06",
+          "term": "W25",
+          "title": "Winter 2025"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2024-08-12",
+          "term": "F24",
+          "title": "Fall 2024"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2024-06-24",
+          "term": "Su24",
+          "title": "Summer 2024"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2024-04-01",
+          "term": "Sp24",
+          "title": "Spring 2024"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2024-01-08",
+          "term": "W24",
+          "title": "Winter 2024"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2023-09-26",
+          "term": "F23",
+          "title": "Fall 2023"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2023-08-29",
+          "term": "Su23",
+          "title": "Summer 2023"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2023-04-03",
+          "term": "Sp23",
+          "title": "Spring 2023"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2023-01-09",
+          "term": "W23",
+          "title": "Winter 2023"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2022-09-26",
+          "term": "F22",
+          "title": "Fall 2022"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2022-06-20",
+          "term": "Su22",
+          "title": "Summer 2022"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2022-03-28",
+          "term": "Sp22",
+          "title": "Spring 2022"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2022-01-03",
+          "term": "W22",
+          "title": "Winter 2022"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2021-09-20",
+          "term": "F21",
+          "title": "Fall 2021"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2021-06-21",
+          "term": "Su21",
+          "title": "Summer 2021"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2021-03-29",
+          "term": "Sp21",
+          "title": "Spring 2021"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2021-01-04",
+          "term": "W21",
+          "title": "Winter 2021"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2020-09-14",
+          "term": "F20",
+          "title": "Fall 2020"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2020-06-22",
+          "term": "Su20",
+          "title": "Summer 2020"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2020-03-30",
+          "term": "Sp20",
+          "title": "Spring 2020"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2020-01-06",
+          "term": "W20",
+          "title": "Winter 2020"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2019-08-26",
+          "term": "F19",
+          "title": "Fall 2019"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2019-06-24",
+          "term": "Su19",
+          "title": "Summer 2019"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2019-04-01",
+          "term": "Sp19",
+          "title": "Spring 2019"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2019-01-05",
+          "term": "W19",
+          "title": "Winter 2019"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2018-08-27",
+          "term": "F18",
+          "title": "Fall 2018"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2018-06-25",
+          "term": "Su18",
+          "title": "Summer 2018"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2018-04-02",
+          "term": "Sp18",
+          "title": "Spring 2018"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2018-01-08",
+          "term": "W18",
+          "title": "Winter 2018"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2017-08-29",
+          "term": "F17",
+          "title": "Fall 2017"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2017-06-26",
+          "term": "Su17",
+          "title": "Summer 2017"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2017-04-03",
+          "term": "Sp17",
+          "title": "Spring 2017"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2017-01-07",
+          "term": "W17",
+          "title": "Winter 2017"
+        },
+        {
+          "isCurrent": 1,
+          "startDate": "2016-08-29",
+          "term": "F16",
+          "title": "Fall 2016"
+        }
+      ]
+    },
+    {
+      "captured_course_rows": 1942,
+      "course_row_counts_by_visibility": {
+        "COURSE": 101,
+        "INSTITUTION": 1493,
+        "NOT_STATED": 347,
+        "PUBLIC": 1
+      },
+      "institution": "Stanford University",
+      "public_content_fetch_status": "not-attempted-after-503-stop",
+      "source_access_gap": "One Fall 2026 ECON 233 entry advertised a PUBLIC syllabus, but the search API returned HTTP 503 while querying HUMBIO before that item could be opened. No same-host follow-up request was made.",
+      "source_excerpt": "Only course rows with syllabusVisibility=PUBLIC are eligible for public syllabus-content retrieval. INSTITUTION and COURSE records were not opened.",
+      "source_id": "stanford-syllabus-course-search",
+      "source_status": "partial-public-search-results",
+      "source_title": "Stanford Syllabus Archive current-term subject search",
+      "source_url": "https://syllabus.stanford.edu/syllabus/searchCourses/{term}/{subject}/",
+      "unique_orig_course_ids": 1942
+    },
+    {
+      "direct_course_records": [],
+      "evidence_location": "Lines 42-71",
+      "institution": "UC Berkeley",
+      "scope_note": "Institution-level policy and term deadlines, not course-specific textbook adoption records.",
+      "source_excerpt": "Fall 2026, Spring 2027, and Summer 2027 adoption deadlines are listed; adoptions are submitted through the Adoption and Insights Portal after login.",
+      "source_id": "berkeley-textbook-policy",
+      "source_status": "public-policy-page",
+      "source_title": "Textbooks | Undergraduate Education",
+      "source_url": "https://ue.berkeley.edu/node/693",
+      "terms_listed": [
+        "Fall 2026",
+        "Spring 2027",
+        "Summer 2027"
+      ]
+    },
+    {
+      "direct_course_records": [],
+      "evidence_location": "Lines 34-59",
+      "institution": "UC Berkeley",
+      "scope_note": "Course-level reserve lists are distributed through course sites; the public page supplies term-level policy only.",
+      "source_excerpt": "Students find selected required books/videos via bCourses, syllabi, or another course system; UC BEARS materials require CalNet login and expire after the semester.",
+      "source_id": "berkeley-course-reserves",
+      "source_status": "public-policy-page",
+      "source_title": "Course reserves | UC Berkeley Library",
+      "source_url": "https://www.lib.berkeley.edu/find/course-reserves",
+      "term_policy_visible": [
+        "Fall 2026",
+        "Spring 2027"
+      ]
+    },
+    {
+      "current_web_reader_outcome": "HTTP-level fetch timed out; no results returned.",
+      "institution": "UC Berkeley",
+      "previous_checkpoint_reference": "data/expansion/berkeley-stanford-materials-2026-27/manifest.json#material_source_tests.berkeley_class_search.cal_student_store_lookup",
+      "scope_note": "No direct textbook items were recovered; no retry or alternate restricted endpoint was used.",
+      "source_id": "berkeley-cal-student-store-textbook-search",
+      "source_status": "source-access-limited",
+      "source_title": "Cal Student Store Textbook Lookup",
+      "source_url": "https://calstudentstore.berkeley.edu/textbooks"
+    },
+    {
+      "checked_sections": [
+        "COMPSCI 168 001, Fall 2026",
+        "STAT 135 001, Fall 2026"
+      ],
+      "institution": "UC Berkeley",
+      "previous_checkpoint_reference": "data/expansion/berkeley-stanford-materials-2026-27/manifest.json#material_source_tests.berkeley_class_search.tested_section_queries",
+      "result": "The B&N virtual bookstore returned 'Course ... was not located' for both exact registrar-passed section lookups; this is unresolved, not a no-textbook result.",
+      "scope_note": "Copied from the immutable existing checkpoint; this pass did not repeat those lookups or modify the checkpoint.",
+      "source_id": "berkeley-class-search-bnc-lookups",
+      "source_status": "per-section-lookup-not-located",
+      "source_title": "UCB Class Search term-specific course detail and B&N lookup",
+      "source_url": "https://classes.berkeley.edu/"
+    }
+  ]
+}

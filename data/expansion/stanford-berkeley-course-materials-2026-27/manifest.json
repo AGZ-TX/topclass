@@ -1,0 +1,856 @@
+{
+  "berkeley_course_specific_store_checks": 2,
+  "berkeley_textbook_items_found": 0,
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "existing_checkpoint_sha256": "1749612c991af2ab868ea69a592d05c41aab6aac3f8f657bb8f168de6b1179a4",
+  "files": [
+    {
+      "collection": "term-offerings",
+      "compressed_bytes": 101776,
+      "compressed_sha256": "02b893f80cc12ce7e6fff830209f7713e863698dac1d62edc152e2f50c0e79fd",
+      "file": "term-course-offerings.json.xz",
+      "records": 1944
+    },
+    {
+      "bytes": 13074,
+      "collection": "source-captures",
+      "file": "source-captures/official-source-captures.json",
+      "records": 7,
+      "sha256": "04e2f436c8b477b30fff37cec25c4a77387ddba267ae5502dcc70e293a8a1afc"
+    }
+  ],
+  "institution_group": [
+    "Stanford University",
+    "UC Berkeley"
+  ],
+  "limits": [
+    "Stanford's active term list exposed Fall 2026 but did not include Spring 2027 at capture time.",
+    "Stanford subject sweep stopped at HTTP 503 for HUMBIO after 148 of 336 subject selectors; no retry was made.",
+    "One cached Stanford row marked a Fall 2026 ECON 233 syllabus PUBLIC, but no same-host item-content request was made after the 503 stop.",
+    "Stanford institution/course-only syllabus rows were not opened; their visibility is preserved as access-limited.",
+    "Stanford bookstore selector options were not rendered by public text retrieval; prior checkpoint's course-list route was WAF-blocked and was not retried.",
+    "Berkeley's Cal Student Store lookup timed out in the prior checkpoint and current web retrieval; no retry was made.",
+    "Berkeley's two saved Fall 2026 B&N section lookups returned 'Course ... was not located'; these are unresolved rather than no-textbook results.",
+    "Berkeley Library course-reserve records are distributed through bCourses and UC BEARS requires CalNet; no authenticated access was attempted."
+  ],
+  "no_books_downloaded": true,
+  "scope_note": "Separate current-term course and public-material-source outcomes; not merged into annual catalog description evidence or the existing checkpoint.",
+  "source_cache_files": [
+    {
+      "bytes": 218,
+      "file": "source-captures/stanford-syllabus-F26-CS-http.json",
+      "sha256": "17deb2c8fe2d471a3cf55f32cdd57284b8e12ffd83788f66d046735ceb9f6f18"
+    },
+    {
+      "bytes": 46145,
+      "file": "source-captures/stanford-syllabus-F26-CS.json",
+      "sha256": "b2fbd7e7ce6ce1c506f5d1d0c1cc5bff795e452e029f8259d65cc0cb53cfeca4"
+    },
+    {
+      "bytes": 214,
+      "file": "source-captures/stanford-syllabus-active-terms-http.json",
+      "sha256": "134a2fb8c45231eb90c7d0dd492648c4de161e8b509d4004482fef7d2c65296c"
+    },
+    {
+      "bytes": 3115,
+      "file": "source-captures/stanford-syllabus-active-terms.json",
+      "sha256": "1c7d9b393cc33168f287d850273594558dd180488850ebc4705e0e3232444c7b"
+    },
+    {
+      "bytes": 332,
+      "file": "source-captures/stanford-syllabus-archive-app-http.json",
+      "sha256": "78325aedb1533efab809a6a8bb2008e9a7eba0b099704e32c1aba896ac92391c"
+    },
+    {
+      "bytes": 573898,
+      "file": "source-captures/stanford-syllabus-archive-app.js",
+      "sha256": "15403a90e37f60dac5a4d93874f62bd065eb14bd62b04fe6ee1e09898467ad7c"
+    },
+    {
+      "bytes": 266,
+      "file": "source-captures/stanford-syllabus-archive-http.json",
+      "sha256": "a7217f53b11524e08fe8e00d63a2e068215782c6d9fcf4ef28a9f398d355bffb"
+    },
+    {
+      "bytes": 1924,
+      "file": "source-captures/stanford-syllabus-archive-shell.html",
+      "sha256": "23647bc857ad764f7921c278ba7cc6bc8b2c5925dda1a546c3196394e5cc2680"
+    },
+    {
+      "bytes": 1344,
+      "file": "source-captures/stanford-syllabus-search-F26/AA.json.xz",
+      "sha256": "bf842fd3ea726f96b5cb26b010cf3bee65a28e2ae37338fbe6e50b06574a981b"
+    },
+    {
+      "bytes": 600,
+      "file": "source-captures/stanford-syllabus-search-F26/ACCT.json.xz",
+      "sha256": "9258f812dfcfbfc32430f098c3de1c6a8b20bb5340c25123096a11214727e09b"
+    },
+    {
+      "bytes": 2176,
+      "file": "source-captures/stanford-syllabus-search-F26/AFRICAAM.json.xz",
+      "sha256": "6424061dd09fcb4f4f7bb7b1a3de3648798ce3b56bcdb53f274ed37cfa099b17"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/AFRICAST.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/ALP.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/AMELANG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 384,
+      "file": "source-captures/stanford-syllabus-search-F26/AMHRLANG.json.xz",
+      "sha256": "0c9f61d8d6145a2802c35975d984abda6c435a8b785883151188a054109bf9de"
+    },
+    {
+      "bytes": 2332,
+      "file": "source-captures/stanford-syllabus-search-F26/AMSTUD.json.xz",
+      "sha256": "4533c9a403f53a024c5cc1d359575782d5573cc0980ff72e0bca9b3aacbbcd07"
+    },
+    {
+      "bytes": 1632,
+      "file": "source-captures/stanford-syllabus-search-F26/ANES.json.xz",
+      "sha256": "cbc3dcd79a041c7a609d9aa2ebf96093b97ec75022783e76b0ab2a97ee03c006"
+    },
+    {
+      "bytes": 1768,
+      "file": "source-captures/stanford-syllabus-search-F26/ANTHRO.json.xz",
+      "sha256": "dcedec3cfd894454d724d5a8f060e39e1dd7f01b94a3dba40b148c067122f13b"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/ANTHSCI.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/APPLLING.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 956,
+      "file": "source-captures/stanford-syllabus-search-F26/APPPHYS.json.xz",
+      "sha256": "bc93d9a8c2a08cfe39af48a77a72972f2b5435590bdcaab627c42cc7f9b130ab"
+    },
+    {
+      "bytes": 592,
+      "file": "source-captures/stanford-syllabus-search-F26/ARABLANG.json.xz",
+      "sha256": "4a9371fd6c65f38ab29a2dad2ab80dede8b2306bd235a5cc8dd0215046fb7011"
+    },
+    {
+      "bytes": 1068,
+      "file": "source-captures/stanford-syllabus-search-F26/ARCHLGY.json.xz",
+      "sha256": "56f0c338142aec1658aee3e39e09ebf6fe4822d43f4de4595f1787caa4130139"
+    },
+    {
+      "bytes": 432,
+      "file": "source-captures/stanford-syllabus-search-F26/ARMELANG.json.xz",
+      "sha256": "2d9b595bcb43aacf6c798f6d462936b2e87ec1c22f69e8faddfeedea61decfde"
+    },
+    {
+      "bytes": 1652,
+      "file": "source-captures/stanford-syllabus-search-F26/ARTHIST.json.xz",
+      "sha256": "3da73ff971d1f7c8bac71a5de7f36a963b868a34c3f48d783284c536a4608405"
+    },
+    {
+      "bytes": 540,
+      "file": "source-captures/stanford-syllabus-search-F26/ARTSINST.json.xz",
+      "sha256": "5b68ef1519ffb5162d425e8dc71668c830a60da50a7d3446473eaecb8d3c50db"
+    },
+    {
+      "bytes": 1724,
+      "file": "source-captures/stanford-syllabus-search-F26/ARTSTUDI.json.xz",
+      "sha256": "ff1420f0821f3e84734e0bb7855794ab4b39a2c4eb9ca28989235460dc8ce6be"
+    },
+    {
+      "bytes": 464,
+      "file": "source-captures/stanford-syllabus-search-F26/ASLLANG.json.xz",
+      "sha256": "1ba280ec30e27afc1106ada784674870185bec75b016ca78e0d9c757183645a5"
+    },
+    {
+      "bytes": 916,
+      "file": "source-captures/stanford-syllabus-search-F26/ASNAMST.json.xz",
+      "sha256": "b2c07afb8e2ee20afb7fc99f0588b960b219d8b377c91488c401e7c5d2e5dfdc"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/ASNLANG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1036,
+      "file": "source-captures/stanford-syllabus-search-F26/ATHLETIC.json.xz",
+      "sha256": "5e3247727d968d2556bcd8efa3c31fd3b6d0fc9f3e4897758977f3e9cc1e5f4a"
+    },
+    {
+      "bytes": 2932,
+      "file": "source-captures/stanford-syllabus-search-F26/BIO.json.xz",
+      "sha256": "ba6ed78b799b4a3f377537bdcdc549be0ac22d09b10a5aa2ee53db4a9b741860"
+    },
+    {
+      "bytes": 812,
+      "file": "source-captures/stanford-syllabus-search-F26/BIOC.json.xz",
+      "sha256": "4d245da15784f975f623f25bd52ee056fa3f01786081996537efce5a5fe2d712"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/BIODS.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 2024,
+      "file": "source-captures/stanford-syllabus-search-F26/BIOE.json.xz",
+      "sha256": "6e8b599f7270c6d9eecc8c74c8039c67649f5ddd9b243e4be470a9afeb98b531"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/BIOHOPK.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/BIOMEDIN.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 600,
+      "file": "source-captures/stanford-syllabus-search-F26/BIOPHYS.json.xz",
+      "sha256": "25f73b3413786e81d1d5e55fbaba5691d430fa627add778ea4edc2d6f21fcc05"
+    },
+    {
+      "bytes": 2476,
+      "file": "source-captures/stanford-syllabus-search-F26/BIOS.json.xz",
+      "sha256": "8fece2dd970ca29e2d6133a1490e3eb3bca26519a5788a24ddddc975f8b68f0e"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/BIOSCI.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1360,
+      "file": "source-captures/stanford-syllabus-search-F26/BMDS.json.xz",
+      "sha256": "522ea68eb613c2843c1df6ed29cd90ac7b3dfa0783535eda09c0a86b8a1286e0"
+    },
+    {
+      "bytes": 676,
+      "file": "source-captures/stanford-syllabus-search-F26/BMP.json.xz",
+      "sha256": "5f9858efbed5482c26af25380fb4012b0aff1a0056742b076ac2bc5ebd75d371"
+    },
+    {
+      "bytes": 452,
+      "file": "source-captures/stanford-syllabus-search-F26/BUSGEN.json.xz",
+      "sha256": "76dc2a818a880cd54862fd02769d7984bbdece5b19e47409d8dd662e6862c8a6"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/BUSINESS.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CASA.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CATLANG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 564,
+      "file": "source-captures/stanford-syllabus-search-F26/CBIO.json.xz",
+      "sha256": "d2f2e91bc2e4ab1c4a27671e9fb672956ac16adc942b4eb00831044bb87ff298"
+    },
+    {
+      "bytes": 3016,
+      "file": "source-captures/stanford-syllabus-search-F26/CEE.json.xz",
+      "sha256": "fa47aef8e914cc4ee47dfe034fa952bf1bbe5fda808361c39d785bb034a81531"
+    },
+    {
+      "bytes": 1408,
+      "file": "source-captures/stanford-syllabus-search-F26/CHEM.json.xz",
+      "sha256": "4cb8a35e5e5e4a749cf1740dea29c0f3a5d1f3c1aecffda4bd975a94fb2235a7"
+    },
+    {
+      "bytes": 1292,
+      "file": "source-captures/stanford-syllabus-search-F26/CHEMENG.json.xz",
+      "sha256": "77f951e8be2dfa00ed8f1f3d098a9e5c172c09dc6d3017c7ba97d02166f8f9c6"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CHICANST.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 492,
+      "file": "source-captures/stanford-syllabus-search-F26/CHILATST.json.xz",
+      "sha256": "5c4474cb0e7a11f571e50ad4a106385f4332c40a4ab8f2747cd71902fc2b12c9"
+    },
+    {
+      "bytes": 792,
+      "file": "source-captures/stanford-syllabus-search-F26/CHINA.json.xz",
+      "sha256": "0a5b79aaf430ac8398853407b2994d3e660332a7c5fc8625ae88e8d293890702"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CHINGEN.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1496,
+      "file": "source-captures/stanford-syllabus-search-F26/CHINLANG.json.xz",
+      "sha256": "1c65e3e4de91d42894d6febcac57d65aa80b62a34acd2046cae48b6a55f01c2d"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CHINLIT.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1032,
+      "file": "source-captures/stanford-syllabus-search-F26/CHPR.json.xz",
+      "sha256": "1fcbd46975e075c8293d49384efc5808987d3411556f2932599d0cbf3737a49b"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CHRKELNG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 524,
+      "file": "source-captures/stanford-syllabus-search-F26/CIM.json.xz",
+      "sha256": "f966e37791f835239768d694dfb12a2aee227b7a9ee489a69c954e4308ea3cb0"
+    },
+    {
+      "bytes": 976,
+      "file": "source-captures/stanford-syllabus-search-F26/CIVIC.json.xz",
+      "sha256": "b24b6d981627a2087ff4d24a85b7bcafa60fbca49ee583a9f838c49f16e25c92"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CLASSART.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CLASSGEN.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CLASSGRK.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CLASSHIS.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1988,
+      "file": "source-captures/stanford-syllabus-search-F26/CLASSICS.json.xz",
+      "sha256": "ea8149d2e56965568c8aec2713eb6a6377e3a3c7887c8976bdbfd6c74c636305"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CLASSLAT.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1472,
+      "file": "source-captures/stanford-syllabus-search-F26/CME.json.xz",
+      "sha256": "2bc47aa67a63b9f7e53754bc83359abc79b4f04d3dbecff1c515c63717ede9bb"
+    },
+    {
+      "bytes": 1908,
+      "file": "source-captures/stanford-syllabus-search-F26/COLLEGE.json.xz",
+      "sha256": "3db1cea989cb887a6cf073ba9df67fde36f311c87a20344c59e4a74397385783"
+    },
+    {
+      "bytes": 1468,
+      "file": "source-captures/stanford-syllabus-search-F26/COMM.json.xz",
+      "sha256": "3a8d8baba1ed58f69bdbadb8afa9fa197f4a5791da45ae2358fd427611ee64c0"
+    },
+    {
+      "bytes": 2304,
+      "file": "source-captures/stanford-syllabus-search-F26/COMPLIT.json.xz",
+      "sha256": "dc37fef42d2449f8e9ffa9fd247568e40153cd3564be3da347557da5deeb3527"
+    },
+    {
+      "bytes": 812,
+      "file": "source-captures/stanford-syllabus-search-F26/COMPMED.json.xz",
+      "sha256": "3f2be64622d01f989358c41c4723ee90b2b879268170805d5b1ad25514a39206"
+    },
+    {
+      "bytes": 676,
+      "file": "source-captures/stanford-syllabus-search-F26/CSB.json.xz",
+      "sha256": "bc82257f730cef02466e3ba380749cee06a344d565f25dadc858bee54bb6c57c"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/CSP.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 2576,
+      "file": "source-captures/stanford-syllabus-search-F26/CSRE.json.xz",
+      "sha256": "796810ad0fde74c5cb3cf584168ef636cd538e5f83d306d6d080d15134952ae3"
+    },
+    {
+      "bytes": 416,
+      "file": "source-captures/stanford-syllabus-search-F26/CTL.json.xz",
+      "sha256": "5d984cb9a90f4a311443dc1faa8f1e51a7a90c91a15294ed9cc9e5a1794d3daa"
+    },
+    {
+      "bytes": 772,
+      "file": "source-captures/stanford-syllabus-search-F26/CTS.json.xz",
+      "sha256": "c080d2f0f53a1a0f10515d8d4985b58b2c2dcc507ead1f49b796047a04694085"
+    },
+    {
+      "bytes": 420,
+      "file": "source-captures/stanford-syllabus-search-F26/CZECLANG.json.xz",
+      "sha256": "a24c004950dfdc02e0f07150d79f6bd255635dfbdbd356c72460fbe321e7e43c"
+    },
+    {
+      "bytes": 844,
+      "file": "source-captures/stanford-syllabus-search-F26/DANCE.json.xz",
+      "sha256": "699341e21c2de4f204b82b1394ba2e1756a44d67ecdd2aec91bbad43f9371e80"
+    },
+    {
+      "bytes": 400,
+      "file": "source-captures/stanford-syllabus-search-F26/DATASCI.json.xz",
+      "sha256": "82dea234cf13d97e71ed9bffde938ada9d1d6b36a3ecfd5fdb2792f83b4d307b"
+    },
+    {
+      "bytes": 652,
+      "file": "source-captures/stanford-syllabus-search-F26/DBIO.json.xz",
+      "sha256": "03188e8e91daada67d5a2f02801ca0f99ba586ebdb583e2453e82d106ca8ff5c"
+    },
+    {
+      "bytes": 428,
+      "file": "source-captures/stanford-syllabus-search-F26/DDRL.json.xz",
+      "sha256": "6ed92e2980e1aa8dd98519f1b2f395b227331902039de96f97314d2ee5c2cc1f"
+    },
+    {
+      "bytes": 800,
+      "file": "source-captures/stanford-syllabus-search-F26/DERM.json.xz",
+      "sha256": "8f4f8424bf643067b6f14e2e4eba381085ce330e77d7b3d127d9ed9bee8c3548"
+    },
+    {
+      "bytes": 1616,
+      "file": "source-captures/stanford-syllabus-search-F26/DESIGN.json.xz",
+      "sha256": "21cc76af7696724fdcac85d98ff2a7b7d6c71a35eb49258d10dcf29d236fbc18"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/DESINST.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1064,
+      "file": "source-captures/stanford-syllabus-search-F26/DLCL.json.xz",
+      "sha256": "5973e88300885b3fe82d8dbf7a3d77b2b8dfe0833a2d1169a29b473e52a10024"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/DRAMA.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/DUTCHLNG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 788,
+      "file": "source-captures/stanford-syllabus-search-F26/EALC.json.xz",
+      "sha256": "a2ff479b67597ec7ba886970b4e56c4143530c36986fe613288393724a70239d"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/EARTH.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/EARTHSCI.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1932,
+      "file": "source-captures/stanford-syllabus-search-F26/EARTHSYS.json.xz",
+      "sha256": "05232d9e8e6474291caa5397ad0f44c71f6a2e76801a85942dd3f686f0843103"
+    },
+    {
+      "bytes": 908,
+      "file": "source-captures/stanford-syllabus-search-F26/EASTASN.json.xz",
+      "sha256": "1f34e61b0b43c193dff43abec9fea2e160f3fd325f0001bba076722bee5a4bff"
+    },
+    {
+      "bytes": 808,
+      "file": "source-captures/stanford-syllabus-search-F26/EBS.json.xz",
+      "sha256": "4e8039ca1e16f6899a41dcec9c26a761b7cb7a780434bed2f3e246a1d8d0d9c0"
+    },
+    {
+      "bytes": 2812,
+      "file": "source-captures/stanford-syllabus-search-F26/ECON.json.xz",
+      "sha256": "528d1cc475ab14bfe650130db721b649ff2ecf1f4d72d55ab6533fdaa8e275a2"
+    },
+    {
+      "bytes": 5444,
+      "file": "source-captures/stanford-syllabus-search-F26/EDUC.json.xz",
+      "sha256": "4e8c98805c1faaf2d04437c7d90e96657065846bd8ec47bf36684c5874c171bb"
+    },
+    {
+      "bytes": 2476,
+      "file": "source-captures/stanford-syllabus-search-F26/EE.json.xz",
+      "sha256": "583ccac4d1abfda7016beb0b3c4f52783c58e3c056c4018ffc546502f8565299"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/EESS.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/EFSLANG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1328,
+      "file": "source-captures/stanford-syllabus-search-F26/EMED.json.xz",
+      "sha256": "ecacbc8d128e97d11d824fda3616c6a5cd9c544b4788db0047048b6cf121f983"
+    },
+    {
+      "bytes": 1412,
+      "file": "source-captures/stanford-syllabus-search-F26/ENERGY.json.xz",
+      "sha256": "29777d5e081fc943fa0c3b999580b4f21eed64907fa4505b4945c8438fafebae"
+    },
+    {
+      "bytes": 3276,
+      "file": "source-captures/stanford-syllabus-search-F26/ENGLISH.json.xz",
+      "sha256": "5234cb31bcd54ff613d0fd7976b47d7dcfacc7aa0a5060e1be9d7bea847fb30c"
+    },
+    {
+      "bytes": 1948,
+      "file": "source-captures/stanford-syllabus-search-F26/ENGR.json.xz",
+      "sha256": "a1747e1d019aad714ea6c57717ea9e228f29979bf25899e9b3e2903b9887695c"
+    },
+    {
+      "bytes": 724,
+      "file": "source-captures/stanford-syllabus-search-F26/ENVRES.json.xz",
+      "sha256": "14ed0643ff1c225ead559aecbf56aa254789d98e147738adedafb3d6be999637"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/ENVRINST.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 960,
+      "file": "source-captures/stanford-syllabus-search-F26/EPI.json.xz",
+      "sha256": "9c3b315d7c83e40c5b8068bea2979ad79b8090eaa716a8c85898f93a5aa38442"
+    },
+    {
+      "bytes": 1520,
+      "file": "source-captures/stanford-syllabus-search-F26/EPS.json.xz",
+      "sha256": "dcb0f18abad46d442fe8bd195b794715692c83bb72151688acd370c7cbf52406"
+    },
+    {
+      "bytes": 800,
+      "file": "source-captures/stanford-syllabus-search-F26/ESF.json.xz",
+      "sha256": "32c628d02ae90a2673a21b04062d14b9c2dc5b004865895830117a6a85dabd61"
+    },
+    {
+      "bytes": 684,
+      "file": "source-captures/stanford-syllabus-search-F26/ESOLLANG.json.xz",
+      "sha256": "71025c9525948e7db8007b02212fe159ae127e8213fd864c21009ead8aa114a7"
+    },
+    {
+      "bytes": 1456,
+      "file": "source-captures/stanford-syllabus-search-F26/ESS.json.xz",
+      "sha256": "927ea9c822ed853741e2340255a954db696f7b590253392c920a2e20e2d0d58b"
+    },
+    {
+      "bytes": 668,
+      "file": "source-captures/stanford-syllabus-search-F26/ETHICSOC.json.xz",
+      "sha256": "3ab8b7144975d2261fc90c2b0b7af39bd8758c0c9131502c273f35e8d67bd3d6"
+    },
+    {
+      "bytes": 976,
+      "file": "source-captures/stanford-syllabus-search-F26/FAMMED.json.xz",
+      "sha256": "dbb14d19f30ce90e8935cc87c6331f0c9aeb42fb80fcc84ff5039665d4c75cd0"
+    },
+    {
+      "bytes": 1508,
+      "file": "source-captures/stanford-syllabus-search-F26/FEMGEN.json.xz",
+      "sha256": "dc47bac3d17780e568f3c53833826abafc94b1660eb64bb512c8333a6b4c63a4"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/FEMST.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/FENG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 424,
+      "file": "source-captures/stanford-syllabus-search-F26/FILILANG.json.xz",
+      "sha256": "2fdc12d85999748676735b39769dc09a3499c0ec25c71a1a8e94da187d3567c9"
+    },
+    {
+      "bytes": 796,
+      "file": "source-captures/stanford-syllabus-search-F26/FILMEDIA.json.xz",
+      "sha256": "b5b8ee425af646f671871779ba3c98254875eae563473eda6d9d40c2b456f4ab"
+    },
+    {
+      "bytes": 628,
+      "file": "source-captures/stanford-syllabus-search-F26/FILMPROD.json.xz",
+      "sha256": "7b7048bebc31287ea6a3dbc07b332f683780d20cd5c03b70bd7652b9b2d5a5a8"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/FILMSTUD.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 836,
+      "file": "source-captures/stanford-syllabus-search-F26/FINANCE.json.xz",
+      "sha256": "8ee936399c0543b97d5e6d046b8d0b0c96d459333619187f1c2123ada9a8ebce"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/FINNLANG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/FOODRES.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 908,
+      "file": "source-captures/stanford-syllabus-search-F26/FRENCH.json.xz",
+      "sha256": "a7cc4324894ac631b79559099c180ba1875e7d337c27bdbb2826f1d253d6646e"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/FRENGEN.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 944,
+      "file": "source-captures/stanford-syllabus-search-F26/FRENLANG.json.xz",
+      "sha256": "fa7dd93116df2b1bca307381a2b9d5fff0687d5bf6250e15f2e5afd1413a98c1"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/FRENLIT.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/FRES.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1540,
+      "file": "source-captures/stanford-syllabus-search-F26/GENE.json.xz",
+      "sha256": "fe6b3e832c0d72ee26e3965c3fc0738dd5c5252b34c100a88bfedd394b491ce5"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/GEOLSCI.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1572,
+      "file": "source-captures/stanford-syllabus-search-F26/GEOPHYS.json.xz",
+      "sha256": "81a9fba449b2a3b4455c54ff30d914a902df0eabbb71f33bc6571f2e3f196885"
+    },
+    {
+      "bytes": 624,
+      "file": "source-captures/stanford-syllabus-search-F26/GEP.json.xz",
+      "sha256": "7e23039fa3fc863d86d76061301b08628172058f8ca519d4b68a163592391061"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/GERGEN.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 596,
+      "file": "source-captures/stanford-syllabus-search-F26/GERLANG.json.xz",
+      "sha256": "469d74b2a656efc6f146431fda89c130fab0f24e50a79f3d661c689681b26d2b"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/GERLIT.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1096,
+      "file": "source-captures/stanford-syllabus-search-F26/GERMAN.json.xz",
+      "sha256": "fec3bab37404b600f6988aff3032f762f5f055c2ac30eb45afe842962123e990"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/GES.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 660,
+      "file": "source-captures/stanford-syllabus-search-F26/GLOBAL.json.xz",
+      "sha256": "dc0466378272d2f0ff57afc7ffc00dfcac9eb47369b96d3a39090c4fe6b2cc6e"
+    },
+    {
+      "bytes": 384,
+      "file": "source-captures/stanford-syllabus-search-F26/GREELANG.json.xz",
+      "sha256": "0e6a7d674a40074904163bff8390c68f2b657f646f80dfc59e2f8c3c417ef29d"
+    },
+    {
+      "bytes": 316,
+      "file": "source-captures/stanford-syllabus-search-F26/GRXFER.json.xz",
+      "sha256": "f7f5cd2c6bd5ac47693184daa9bdd8e190632ec8350513133411179deaafb454"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/GS.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 1652,
+      "file": "source-captures/stanford-syllabus-search-F26/GSBGEN.json.xz",
+      "sha256": "ba736d95a9ffe3dcd8d9a8e3286b3585844ebc3dfa1061583ffdcd914ca297ff"
+    },
+    {
+      "bytes": 744,
+      "file": "source-captures/stanford-syllabus-search-F26/GSBGID.json.xz",
+      "sha256": "9017763445b666cb72638966dfee0455e50717db8dc267c1a979730259599b7e"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/GUJARLNG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 392,
+      "file": "source-captures/stanford-syllabus-search-F26/HAITLANG.json.xz",
+      "sha256": "49ab97f6ff6efdb555d40d5cdd845840decb43ea061612ae3eb6df023ff99c21"
+    },
+    {
+      "bytes": 384,
+      "file": "source-captures/stanford-syllabus-search-F26/HAWALANG.json.xz",
+      "sha256": "e1555f472a2d2b16fe6907648cad027b93dfe926bb67f9d3dca620fedcdb7b4b"
+    },
+    {
+      "bytes": 440,
+      "file": "source-captures/stanford-syllabus-search-F26/HEBRLANG.json.xz",
+      "sha256": "1d90e30ebc69c0d5903f59bdec61229023b2ebcc6185a762042c56ced94ee621"
+    },
+    {
+      "bytes": 436,
+      "file": "source-captures/stanford-syllabus-search-F26/HINDLANG.json.xz",
+      "sha256": "11ef275e00dc35848f0848f82c950b7dbf98311cab560375a8e97c6be5006570"
+    },
+    {
+      "bytes": 4048,
+      "file": "source-captures/stanford-syllabus-search-F26/HISTORY.json.xz",
+      "sha256": "2a60c8e0c3d270fa0a1a098d56be5e0c3cb49dc4b98e9fb0429349bbc1fcfad3"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/HITTLANG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/HMN GENE.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/HNGRLANG.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 460,
+      "file": "source-captures/stanford-syllabus-search-F26/HORSE.json.xz",
+      "sha256": "3d23f6ed192f39aeaaa923e0d56b4400dc28df226f24ba1409ea440bf5149ab0"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/HPS.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 60,
+      "file": "source-captures/stanford-syllabus-search-F26/HRMGT.json.xz",
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "bytes": 928,
+      "file": "source-captures/stanford-syllabus-search-F26/HRP.json.xz",
+      "sha256": "fb9eb8c14517f7126e300abfb9524b64f5c4b19c0ad57b48d3b6e3db2a3709a0"
+    },
+    {
+      "bytes": 216422,
+      "file": "source-captures/stanford-syllabus-search-F26/manifest.json",
+      "sha256": "1d7714d9c2f7be71bcf6d367f397122424cca0336abbefdb1ef609869383bc65"
+    },
+    {
+      "bytes": 212,
+      "file": "source-captures/stanford-syllabus-subjects-http.json",
+      "sha256": "0520918a62994ed8527e0785115595420ff41ad32bc30e5d0dad74031f1a1744"
+    },
+    {
+      "bytes": 15382,
+      "file": "source-captures/stanford-syllabus-subjects.json",
+      "sha256": "117de87a1ecbd715c1ae52ef48b1de4d3ef548017d515bf94ab0d197419c7ee6"
+    }
+  ],
+  "source_capture_file": "source-captures/official-source-captures.json",
+  "source_capture_sha256": "04e2f436c8b477b30fff37cec25c4a77387ddba267ae5502dcc70e293a8a1afc",
+  "stanford_archive_scope": {
+    "course_rows": 1942,
+    "public_syllabus_flags": 1,
+    "public_syllabus_pages_opened": 0,
+    "stopped_at": {
+      "reason": "access-rate-transport-or-size-limit",
+      "status_code": 503,
+      "subject_id": "HUMBIO"
+    },
+    "subjects_available": 336,
+    "subjects_queried": 148,
+    "term": "Fall 2026",
+    "visibility_counts": {
+      "COURSE": 101,
+      "INSTITUTION": 1493,
+      "NOT_STATED": 347,
+      "PUBLIC": 1
+    }
+  },
+  "stanford_named_resource_items_found": 0,
+  "status_counts": {
+    "source-access-limited": 1944
+  },
+  "term_row_counts_by_institution": {
+    "Stanford University": 1942,
+    "UC Berkeley": 2
+  },
+  "term_rows": 1944
+}

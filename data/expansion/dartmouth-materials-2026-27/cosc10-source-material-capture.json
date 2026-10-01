@@ -1,0 +1,54 @@
+{
+  "checked_on": "2026-09-28",
+  "course_key": "dartmouth:cosc 10",
+  "term": "Fall 2026",
+  "course_code": "COSC 10",
+  "course_title": "Data Structures and Reasoning",
+  "source_title": "CS 10: Data Structures and Reasoning — About this course",
+  "source_url": "https://www.cs.dartmouth.edu/~devin/courses/cs10/00_course/about/",
+  "source_location": "Source material for the course section; public web-reader lines 156–161",
+  "source_excerpt": "The CS 10 lecture notes developed by Drysdale, Bailey-Kellogg, and Pierson, for the earlier, Java-based version of CS 10. The notes on trees, recursion, graphs, and graph search draw on them. The CS 1 notes by Balkcom et al., which can be found at projectpython.net. The CS 1 notes in turn reflect material from Dartmouth’s CS 5, developed by Cormen, Kotz, et al. The notes on Python basics, objects, the analysis of algorithms, linked lists, and graphs draw on them. The Python 3 documentation is the reference for the language and its standard library, and the documentation of libraries such as Lark and NetworkX is cited where they are used.",
+  "materials": [
+    {
+      "resource_title": "CS 1 notes by Balkcom et al.",
+      "authors": "Balkcom et al.",
+      "resource_type": "course notes",
+      "material_url": "https://projectpython.net/",
+      "assignment_role": "not stated; the course page says the CS 10 notes draw on them",
+      "evidence_excerpt": "The CS 1 notes by Balkcom et al., which can be found at projectpython.net. The notes on Python basics, objects, the analysis of algorithms, linked lists, and graphs draw on them.",
+      "recurrence_eligible": true
+    },
+    {
+      "resource_title": "Python 3 documentation",
+      "resource_type": "language documentation",
+      "material_url": "https://docs.python.org/3/",
+      "assignment_role": "reference for the language and its standard library",
+      "evidence_excerpt": "The Python 3 documentation is the reference for the language and its standard library.",
+      "recurrence_eligible": true
+    },
+    {
+      "resource_title": "Lark documentation",
+      "resource_type": "software library documentation",
+      "material_url": "https://lark-parser.readthedocs.io/en/stable/",
+      "assignment_role": "library documentation cited where used",
+      "evidence_excerpt": "The documentation of libraries such as Lark and NetworkX is cited where they are used.",
+      "recurrence_eligible": true
+    },
+    {
+      "resource_title": "NetworkX documentation",
+      "resource_type": "software library documentation",
+      "material_url": "https://networkx.org/",
+      "assignment_role": "library documentation cited where used",
+      "evidence_excerpt": "The documentation of libraries such as Lark and NetworkX is cited where they are used.",
+      "recurrence_eligible": true
+    }
+  ],
+  "non_resource_mentions": [
+    {
+      "type": "earlier course-notes source mention",
+      "evidence_excerpt": "The CS 10 lecture notes developed by Drysdale, Bailey-Kellogg, and Pierson, for the earlier, Java-based version of CS 10. The notes on trees, recursion, graphs, and graph search draw on them.",
+      "recurrence_eligible": false,
+      "reason": "No exact title or course-notes URL is exposed by this public page."
+    }
+  ]
+}

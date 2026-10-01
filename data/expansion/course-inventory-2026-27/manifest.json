@@ -1,0 +1,56 @@
+{
+  "catalog_year": "2026-27",
+  "raw_source_records": 37927,
+  "exact_duplicate_rows_removed_within_views": 422,
+  "unique_course_records": 26708,
+  "identical_records_merged_across_catalog_views": 10797,
+  "source_views": [
+    {
+      "key": "berkeley-undergraduate",
+      "institution": "UC Berkeley",
+      "catalog_name": "UC Berkeley Undergraduate Catalog 2026-2027",
+      "source_records": 11008,
+      "unique_records_in_view": 10797,
+      "exact_duplicate_rows_removed": 211,
+      "source_url": "https://undergraduate.catalog.berkeley.edu/courses"
+    },
+    {
+      "key": "berkeley-graduate",
+      "institution": "UC Berkeley",
+      "catalog_name": "UC Berkeley Graduate Catalog 2026-2027",
+      "source_records": 11008,
+      "unique_records_in_view": 10797,
+      "exact_duplicate_rows_removed": 211,
+      "source_url": "https://graduate.catalog.berkeley.edu/courses"
+    },
+    {
+      "key": "stanford",
+      "institution": "Stanford University",
+      "catalog_name": "AY26-27 Stanford Bulletin",
+      "source_records": 15911,
+      "unique_records_in_view": 15911,
+      "exact_duplicate_rows_removed": 0,
+      "source_url": "https://bulletin.stanford.edu/courses"
+    }
+  ],
+  "institutions": [
+    "Stanford University",
+    "UC Berkeley"
+  ],
+  "files": [
+    {
+      "file": "stanford-university.json.xz",
+      "institution": "Stanford University",
+      "records": 15911,
+      "compressed_bytes": 3219272,
+      "compressed_sha256": "1807602b05b1e6c6b19363ab168ead0c3e28ba3f4b51d4c6b002ce368ebbcbac"
+    },
+    {
+      "file": "uc-berkeley.json.xz",
+      "institution": "UC Berkeley",
+      "records": 10797,
+      "compressed_bytes": 1347216,
+      "compressed_sha256": "dc7f628fecf749aa08022e1244dafd94cc3391c1a5a2cc1cfd6f93ae516477f6"
+    }
+  ]
+}

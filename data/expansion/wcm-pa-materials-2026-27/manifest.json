@@ -1,0 +1,22 @@
+{
+  "institution": "Weill Cornell Medicine",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "course_rows": 10,
+  "status_counts": {
+    "source-access-limited": 10
+  },
+  "actual_materials_search_status_counts": {
+    "not-researched": 10
+  },
+  "knowledge_corpus_processed": false,
+  "files": [
+    {
+      "file": "materials-ledger.json.xz",
+      "records": 10,
+      "compressed_bytes": 876,
+      "compressed_sha256": "e00eabf24e4c383100c781ed79f093a419c03d576174f110a40cd7b52a503f08",
+      "collection": "materials"
+    }
+  ]
+}

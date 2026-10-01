@@ -1,0 +1,43 @@
+{
+  "institution": "Carnegie Mellon University",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-27",
+  "source_catalog_file": "data/expansion/cmu-graduate-catalog-2026-27/cmu-graduate.json.xz",
+  "source_catalog_sha256": "4ba414178cd3e2fbfa034dad13da3f83a8e8d45b4a4c49dff0644aaea41a5007",
+  "source_undergraduate_catalog_file": "data/expansion/cmu-catalog-2026-27/cmu.json.xz",
+  "total_course_keys": 2152,
+  "unique_course_keys": 2152,
+  "exact_shared_undergraduate_identity_count": 533,
+  "new_or_unmatched_graduate_identity_count": 1619,
+  "code_title_conflict_identity_count": 83,
+  "status_counts": {
+    "found": 21,
+    "not-researched": 1951,
+    "searched-no-book-evidence": 180
+  },
+  "course_descriptions_with_text": 201,
+  "course_descriptions_not_captured": 1951,
+  "named_material_records": 9,
+  "recurrence_eligible_named_material_records": 2,
+  "unique_recurrence_eligible_material_identity_keys": 2,
+  "course_resource_url_records": 4,
+  "generic_material_statement_records": 27,
+  "term_offering_rows": 1669,
+  "identities_with_term_offerings": 1669,
+  "term_schedule_materials_checked": 0,
+  "syllabi_systematically_searched": 0,
+  "new_web_requests": 0,
+  "books_downloaded": false,
+  "identity_link_rule": "Only rows whose CMU graduate catalog manifest says exact-match-unique and whose sole undergraduate_catalog_course_keys element exactly equals course_key receive an undergraduate link. Code/title conflicts stay separate.",
+  "catalog_material_check_scope": "Only saved description fields in the finalized CMU graduate inventory were scanned. Named citations are direct-text candidates, not external bibliographic verification. Generic material mentions and course URLs do not establish a complete reading list.",
+  "gap_note": "The source inventory covers seven graduate-list source pages plus a Fall 2026 public Schedule of Classes snapshot, not one comprehensive CMU graduate catalog. Of 2,152 identities, only 201 have captured description text. Empty descriptions and term-only rows remain not-researched; no materials were inferred from titles or schedule rows.",
+  "files": [
+    {
+      "file": "cmu-graduate-materials.json.xz",
+      "collection": "materials",
+      "records": 2152,
+      "compressed_bytes": 135736,
+      "compressed_sha256": "f7586c40a3b66b26cfc7b3dcf16e040b1f2c51a35aa221ec072eff13e323183c"
+    }
+  ]
+}

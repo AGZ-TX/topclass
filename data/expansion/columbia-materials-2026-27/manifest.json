@@ -1,0 +1,30 @@
+{
+  "institution": "Columbia University",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-27",
+  "material_ledger_rows": 964,
+  "engineering_catalog_rows": 937,
+  "legacy_v04_columbia_rows": 27,
+  "status_counts": {
+    "ambiguous": 2,
+    "found": 44,
+    "not-researched": 3,
+    "searched-no-public-material": 912,
+    "source-access-limited": 3
+  },
+  "required_reading_list_items": 26,
+  "optional_reading_list_items": 72,
+  "no_books_downloaded": true,
+  "registrar_feeds_redistributed": false,
+  "registrar_feed_access_note": "The Columbia Registrar Course Information and Textbooks feeds are public, but their published terms prohibit modification or redistribution without permission. No feed payload was saved.",
+  "business_syllabus_access_note": "Current CBS pages expose some section-syllabus links. The B6601 link tested redirects to a short-lived S3 URL that the available fetch tool cannot retrieve; no signed URL or downloaded syllabus is retained.",
+  "ledger_scope_note": "Each Engineering course description was screened for explicit material cues; status only describes that official description page. Instructor websites, syllabi, and CourseWorks materials were not searched for all 937 courses. The 27 legacy Columbia course identities have separate course-level evidence. This is not an exhaustive university-wide materials audit.",
+  "files": [
+    {
+      "file": "columbia-materials.json.xz",
+      "records": 964,
+      "compressed_bytes": 43408,
+      "compressed_sha256": "ec7b3d2f8698d5e0993f0ba99766b38c8c402230dff523fdd94e193c05b03028"
+    }
+  ]
+}

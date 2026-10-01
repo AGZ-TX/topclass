@@ -1,0 +1,978 @@
+{
+  "institution": "Princeton University",
+  "catalog_year": "2026-27",
+  "catalog_scope": "2026-27 Graduate School permanent course listings",
+  "checked_on": "2026-09-28",
+  "source_index_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+  "source_scope_evidence": [
+    {
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/psychology",
+      "source_location": "Permanent Courses, Web-reader lines 422-424",
+      "excerpts": [
+        "Courses listed below are graduate-level courses that have been approved by the program’s faculty as well as the Curriculum Subcommittee of the Faculty Committee on the Graduate School as permanent course offerings.",
+        "Not listed below are undergraduate courses and one-time-only graduate courses, which may be found for a specific term through the Registrar’s website. Also not listed are graduate-level independent reading and research courses, which may be approved by the Graduate School for individual students."
+      ]
+    }
+  ],
+  "source_capture_file": "princeton-catalog-2026-27/grad-reader-pages.jsonl",
+  "source_capture_method": "Official Princeton web-reader line-numbered text; importer performs no network requests.",
+  "source_scope": "Graduate School Fields of Study permanent graduate course entries exposed across the linked 2026-27 field/program pages; permanent catalog entries do not assert term scheduling.",
+  "source_pages_in_index": 69,
+  "source_pages_captured": 69,
+  "source_page_status_counts": {
+    "course-records-exposed": 58,
+    "no-course-records-exposed": 11
+  },
+  "source_pages_without_exposed_course_records": [
+    {
+      "source_page_id": 247,
+      "source_title": "Bioengineering Certificate | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/bioengineering-certificate",
+      "page_lines_reported_by_reader": 332,
+      "reader_capture_chars": 17251,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    },
+    {
+      "source_page_id": 252,
+      "source_title": "Classical Philosophy | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/classical-philosophy",
+      "page_lines_reported_by_reader": 316,
+      "reader_capture_chars": 16761,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    },
+    {
+      "source_page_id": 268,
+      "source_title": "Health and Health Policy | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/health-and-health-policy",
+      "page_lines_reported_by_reader": 362,
+      "reader_capture_chars": 17767,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    },
+    {
+      "source_page_id": 273,
+      "source_title": "Italian Studies | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/italian-studies",
+      "page_lines_reported_by_reader": 341,
+      "reader_capture_chars": 17969,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    },
+    {
+      "source_page_id": 289,
+      "source_title": "Plasma Physics | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/plasma-physics",
+      "page_lines_reported_by_reader": 376,
+      "reader_capture_chars": 21742,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    },
+    {
+      "source_page_id": 290,
+      "source_title": "Political Economy | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/political-economy",
+      "page_lines_reported_by_reader": 349,
+      "reader_capture_chars": 19335,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    },
+    {
+      "source_page_id": 291,
+      "source_title": "Political Philosophy | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/political-philosophy",
+      "page_lines_reported_by_reader": 336,
+      "reader_capture_chars": 17739,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    },
+    {
+      "source_page_id": 299,
+      "source_title": "Renaissance and Early Modern Studies | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/renaissance-and-early-modern-studies",
+      "page_lines_reported_by_reader": 332,
+      "reader_capture_chars": 16451,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    },
+    {
+      "source_page_id": 300,
+      "source_title": "Science, Technology, and Environmental Policy (STEP) Certificate | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/science-technology-and-environmental-policy-step",
+      "page_lines_reported_by_reader": 414,
+      "reader_capture_chars": 23519,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    },
+    {
+      "source_page_id": 302,
+      "source_title": "Social Policy | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/social-policy",
+      "page_lines_reported_by_reader": 338,
+      "reader_capture_chars": 17670,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    },
+    {
+      "source_page_id": 306,
+      "source_title": "Urban Policy | Graduate School",
+      "source_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/urban-policy",
+      "page_lines_reported_by_reader": 304,
+      "reader_capture_chars": 15137,
+      "reader_line_conflicts": 0,
+      "course_heading_count": 0,
+      "status": "no-course-records-exposed"
+    }
+  ],
+  "source_pages_with_line_conflicts": [],
+  "course_heading_instances_before_deduplication": 1741,
+  "unique_course_identities": 1250,
+  "duplicate_exact_code_title_occurrences_collapsed": 491,
+  "same_code_different_title_course_rows_needing_review": 7,
+  "department_mapping_method": "Frequency-selected official field-page label per primary subject code; tied labels stay unmapped and flagged.",
+  "department_mapping_evidence": {
+    "AAS": {
+      "selected_department": "African American Studies",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "African American Studies": 3,
+        "Comparative Literature": 1,
+        "English": 1,
+        "Gender and Sexuality Studies": 1,
+        "Religion": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "ANT": {
+      "selected_department": "Anthropology",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Anthropology": 13,
+        "Gender and Sexuality Studies": 1,
+        "Latin American Studies": 1,
+        "Near Eastern Studies": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "AOS": {
+      "selected_department": "Atmospheric and Oceanic Sciences",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Atmospheric and Oceanic Sciences": 11,
+        "Geosciences": 4,
+        "Applied and Computational Math": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "APC": {
+      "selected_department": "Applied and Computational Math",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Applied and Computational Math": 4,
+        "Astrophysical Sciences": 3,
+        "Computational Science and Engineering": 2,
+        "Mechanical and Aerospace Engineering": 2,
+        "Geosciences": 1,
+        "Physics": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "ARC": {
+      "selected_department": "Architecture",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Architecture": 53,
+        "Media and Modernity": 6,
+        "Art and Archaeology": 5,
+        "Digital Humanities": 1,
+        "Gender and Sexuality Studies": 1,
+        "Interdisciplinary Doctoral Program in the Humanities (IHUM)": 1,
+        "Latin American Studies": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "ART": {
+      "selected_department": "Art and Archaeology",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Art and Archaeology": 39,
+        "Architecture": 5,
+        "Classics": 5,
+        "Hellenic Studies": 5,
+        "Media and Modernity": 4,
+        "East Asian Studies": 3,
+        "Interdisciplinary Doctoral Program in the Humanities (IHUM)": 2,
+        "African American Studies": 1,
+        "Ancient World": 1,
+        "English": 1,
+        "French and Italian": 1,
+        "Gender and Sexuality Studies": 1,
+        "German": 1,
+        "Latin American Studies": 1,
+        "Medieval Studies": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "AST": {
+      "selected_department": "Astrophysical Sciences",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Astrophysical Sciences": 19,
+        "Applied and Computational Math": 2,
+        "Mechanical and Aerospace Engineering": 2,
+        "Computational Science and Engineering": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "BNG": {
+      "selected_department": "Bioengineering",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Bioengineering": 7,
+        "Biophysics": 1,
+        "Chemical and Biological Engineering": 1,
+        "Electrical and Computer Engineering": 1,
+        "Mechanical and Aerospace Engineering": 1,
+        "Molecular Biology": 1,
+        "Neuroscience": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "BPY": {
+      "selected_department": "Biophysics",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Biophysics": 2,
+        "Physics": 1,
+        "Quantitative and Computational Biology": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "CBE": {
+      "selected_department": "Chemical and Biological Engineering",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Chemical and Biological Engineering": 37,
+        "Materials Science": 3,
+        "Materials Science and Engineering": 3,
+        "Applied and Computational Math": 2,
+        "Mechanical and Aerospace Engineering": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "CDH": {
+      "selected_department": "",
+      "selection_status": "tied-source-labels",
+      "source_field_heading_counts": {
+        "Digital Humanities": 1,
+        "Interdisciplinary Doctoral Program in the Humanities (IHUM)": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "CEE": {
+      "selected_department": "Civil and Environmental Engineering",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Civil and Environmental Engineering": 34,
+        "Architecture": 1,
+        "Art and Archaeology": 1,
+        "Atmospheric and Oceanic Sciences": 1,
+        "Chemical and Biological Engineering": 1,
+        "Computer Science": 1,
+        "Geosciences": 1,
+        "Materials Science": 1,
+        "Materials Science and Engineering": 1,
+        "Mechanical and Aerospace Engineering": 1,
+        "Statistics and Machine Learning": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "CHM": {
+      "selected_department": "Chemistry",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Chemistry": 26,
+        "Materials Science": 3,
+        "Materials Science and Engineering": 3,
+        "Chemical and Biological Engineering": 1,
+        "Molecular Biology": 1,
+        "Physics": 1,
+        "Quantitative and Computational Biology": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "CLA": {
+      "selected_department": "Classics",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Classics": 29,
+        "Hellenic Studies": 11,
+        "Ancient World": 4,
+        "Comparative Literature": 2,
+        "Medieval Studies": 2,
+        "Philosophy": 2,
+        "Art and Archaeology": 1,
+        "East Asian Studies": 1,
+        "History": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "COM": {
+      "selected_department": "Comparative Literature",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Comparative Literature": 18,
+        "English": 5,
+        "Gender and Sexuality Studies": 4,
+        "Latin American Studies": 3,
+        "Art and Archaeology": 1,
+        "East Asian Studies": 1,
+        "French and Italian": 1,
+        "German": 1,
+        "Media and Modernity": 1,
+        "Music Composition": 1,
+        "Musicology": 1,
+        "Near Eastern Studies": 1,
+        "Spanish and Portuguese": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "COS": {
+      "selected_department": "Computer Science",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Computer Science": 57,
+        "Electrical and Computer Engineering": 3,
+        "Quantitative and Computational Biology": 2,
+        "Mathematics": 1,
+        "Molecular Biology": 1,
+        "Neuroscience": 1,
+        "Statistics and Machine Learning": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "EAS": {
+      "selected_department": "East Asian Studies",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "East Asian Studies": 44,
+        "History": 5,
+        "Anthropology": 3,
+        "Comparative Literature": 2,
+        "Art and Archaeology": 1,
+        "Digital Humanities": 1,
+        "Media and Modernity": 1,
+        "Medieval Studies": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "ECE": {
+      "selected_department": "Electrical and Computer Engineering",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Electrical and Computer Engineering": 44,
+        "Materials Science": 6,
+        "Materials Science and Engineering": 6,
+        "Computer Science": 4,
+        "Physics": 3,
+        "Quantum Science and Engineering": 2,
+        "Mechanical and Aerospace Engineering": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "ECO": {
+      "selected_department": "Economics",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Economics": 57,
+        "Finance": 3,
+        "Politics": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "EEB": {
+      "selected_department": "Ecology and Evolutionary Biology",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Ecology and Evolutionary Biology": 8
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "EGR": {
+      "selected_department": "Electrical and Computer Engineering",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Electrical and Computer Engineering": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "ENE": {
+      "selected_department": "",
+      "selection_status": "tied-source-labels",
+      "source_field_heading_counts": {
+        "Chemical and Biological Engineering": 3,
+        "Mechanical and Aerospace Engineering": 3,
+        "Civil and Environmental Engineering": 2,
+        "Electrical and Computer Engineering": 1,
+        "Materials Science": 1,
+        "Materials Science and Engineering": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "ENG": {
+      "selected_department": "English",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "English": 23,
+        "Comparative Literature": 4,
+        "Media and Modernity": 3,
+        "Gender and Sexuality Studies": 2,
+        "Interdisciplinary Doctoral Program in the Humanities (IHUM)": 2,
+        "African American Studies": 1,
+        "Architecture": 1,
+        "Art and Archaeology": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "ENV": {
+      "selected_department": "",
+      "selection_status": "tied-source-labels",
+      "source_field_heading_counts": {
+        "English": 1,
+        "Media and Modernity": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "FIN": {
+      "selected_department": "Finance",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Finance": 20,
+        "Operations Research and Financial Engineering": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "FRE": {
+      "selected_department": "French and Italian",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "French and Italian": 20,
+        "Comparative Literature": 4,
+        "African American Studies": 1,
+        "Gender and Sexuality Studies": 1,
+        "Interdisciplinary Doctoral Program in the Humanities (IHUM)": 1,
+        "Latin American Studies": 1,
+        "Philosophy": 1,
+        "Politics": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "GEO": {
+      "selected_department": "Geosciences",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Geosciences": 15,
+        "Atmospheric and Oceanic Sciences": 3,
+        "Materials Science": 2,
+        "Materials Science and Engineering": 2
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "GER": {
+      "selected_department": "German",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "German": 14,
+        "Comparative Literature": 4,
+        "Media and Modernity": 3,
+        "English": 2,
+        "Medieval Studies": 2,
+        "Art and Archaeology": 1,
+        "Gender and Sexuality Studies": 1,
+        "Interdisciplinary Doctoral Program in the Humanities (IHUM)": 1,
+        "Music Composition": 1,
+        "Musicology": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "HIS": {
+      "selected_department": "History",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "History": 59,
+        "East Asian Studies": 5,
+        "Hellenic Studies": 3,
+        "Latin American Studies": 3,
+        "Near Eastern Studies": 3,
+        "History of Science": 2,
+        "Medieval Studies": 2,
+        "African American Studies": 1,
+        "Gender and Sexuality Studies": 1,
+        "Slavic Languages and Literatures": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "HOS": {
+      "selected_department": "History of Science",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "History of Science": 6,
+        "History": 5,
+        "Digital Humanities": 1,
+        "Media and Modernity": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "HUM": {
+      "selected_department": "Interdisciplinary Doctoral Program in the Humanities (IHUM)",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Interdisciplinary Doctoral Program in the Humanities (IHUM)": 4,
+        "English": 3,
+        "Classics": 2,
+        "Media and Modernity": 2,
+        "African American Studies": 1,
+        "Comparative Literature": 1,
+        "French and Italian": 1,
+        "Hellenic Studies": 1,
+        "History of Science": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "ITA": {
+      "selected_department": "French and Italian",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "French and Italian": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "MAE": {
+      "selected_department": "Mechanical and Aerospace Engineering",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Mechanical and Aerospace Engineering": 48,
+        "Chemical and Biological Engineering": 5,
+        "Applied and Computational Math": 3,
+        "Electrical and Computer Engineering": 3,
+        "Materials Science": 3,
+        "Materials Science and Engineering": 3,
+        "Astrophysical Sciences": 2,
+        "Architecture": 1,
+        "Atmospheric and Oceanic Sciences": 1,
+        "Bioengineering": 1,
+        "Computational Science and Engineering": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "MAT": {
+      "selected_department": "Mathematics",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Mathematics": 32,
+        "Applied and Computational Math": 3,
+        "Molecular Biology": 1,
+        "Physics": 1,
+        "Quantitative and Computational Biology": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "MOL": {
+      "selected_department": "Molecular Biology",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Molecular Biology": 10,
+        "Materials Science": 1,
+        "Materials Science and Engineering": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "MSE": {
+      "selected_department": "",
+      "selection_status": "tied-source-labels",
+      "source_field_heading_counts": {
+        "Materials Science": 11,
+        "Materials Science and Engineering": 11,
+        "Chemistry": 4,
+        "Mechanical and Aerospace Engineering": 3,
+        "Chemical and Biological Engineering": 2,
+        "Civil and Environmental Engineering": 2,
+        "Applied and Computational Math": 1,
+        "Computational Science and Engineering": 1,
+        "Physics": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "MUS": {
+      "selected_department": "",
+      "selection_status": "tied-source-labels",
+      "source_field_heading_counts": {
+        "Music Composition": 23,
+        "Musicology": 23,
+        "Comparative Literature": 1,
+        "Media and Modernity": 1,
+        "Medieval Studies": 1,
+        "Slavic Languages and Literatures": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "NES": {
+      "selected_department": "Near Eastern Studies",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Near Eastern Studies": 30,
+        "History": 3,
+        "Comparative Literature": 2,
+        "Medieval Studies": 2,
+        "Gender and Sexuality Studies": 1,
+        "Religion": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "NEU": {
+      "selected_department": "Neuroscience",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Neuroscience": 12,
+        "Molecular Biology": 5,
+        "Psychology": 4
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "ORF": {
+      "selected_department": "Operations Research and Financial Engineering",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Operations Research and Financial Engineering": 24,
+        "Finance": 7,
+        "Applied and Computational Math": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "PHI": {
+      "selected_department": "Philosophy",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Philosophy": 30,
+        "Classics": 3,
+        "Hellenic Studies": 2,
+        "Politics": 2,
+        "Comparative Literature": 1,
+        "History of Science": 1,
+        "Religion": 1,
+        "Statistics and Machine Learning": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "PHY": {
+      "selected_department": "Physics",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Physics": 24,
+        "Materials Science": 2,
+        "Materials Science and Engineering": 2,
+        "Mathematics": 1,
+        "Quantum Science and Engineering": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "POL": {
+      "selected_department": "Politics",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Politics": 52,
+        "Philosophy": 2,
+        "Sociology": 2,
+        "Classics": 1,
+        "Economics": 1,
+        "Gender and Sexuality Studies": 1,
+        "Hellenic Studies": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "POP": {
+      "selected_department": "Population Studies",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Population Studies": 3,
+        "Sociology": 2
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "POR": {
+      "selected_department": "Spanish and Portuguese",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Spanish and Portuguese": 3,
+        "Latin American Studies": 2,
+        "African American Studies": 1,
+        "Media and Modernity": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "PSY": {
+      "selected_department": "Psychology",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Psychology": 11,
+        "Neuroscience": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "QCB": {
+      "selected_department": "Quantitative and Computational Biology",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Quantitative and Computational Biology": 7,
+        "Molecular Biology": 2,
+        "Chemistry": 1,
+        "Ecology and Evolutionary Biology": 1,
+        "Physics": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "QSE": {
+      "selected_department": "Quantum Science and Engineering",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Quantum Science and Engineering": 2
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "REL": {
+      "selected_department": "Religion",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Religion": 29,
+        "Near Eastern Studies": 2,
+        "Classics": 1,
+        "East Asian Studies": 1,
+        "Gender and Sexuality Studies": 1,
+        "Hellenic Studies": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "RUS": {
+      "selected_department": "Slavic Languages and Literatures",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Slavic Languages and Literatures": 2
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "SLA": {
+      "selected_department": "Slavic Languages and Literatures",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Slavic Languages and Literatures": 14,
+        "Comparative Literature": 2,
+        "Anthropology": 1,
+        "Art and Archaeology": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "SML": {
+      "selected_department": "Statistics and Machine Learning",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Statistics and Machine Learning": 3,
+        "Astrophysical Sciences": 1,
+        "Sociology": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "SOC": {
+      "selected_department": "Sociology",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Sociology": 31,
+        "Gender and Sexuality Studies": 2,
+        "Computer Science": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "SPA": {
+      "selected_department": "Spanish and Portuguese",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Spanish and Portuguese": 13,
+        "Latin American Studies": 5,
+        "Comparative Literature": 2,
+        "African American Studies": 1,
+        "Architecture": 1,
+        "Art and Archaeology": 1,
+        "Media and Modernity": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "SPI": {
+      "selected_department": "Princeton School of Public and International Affairs",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Princeton School of Public and International Affairs": 157,
+        "Population Studies": 7,
+        "Politics": 5,
+        "Sociology": 4,
+        "Psychology": 2,
+        "Architecture": 1,
+        "Computer Science": 1,
+        "Ecology and Evolutionary Biology": 1,
+        "Latin American Studies": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    },
+    "TRA": {
+      "selected_department": "Comparative Literature",
+      "selection_status": "frequency-selected",
+      "source_field_heading_counts": {
+        "Comparative Literature": 1
+      },
+      "method": "Most frequent official field-page title among captured course entries beginning with this primary subject code."
+    }
+  },
+  "catalog_term_note": "Term labels from annual catalog headings are not evidence of Registrar class sections, schedules, or current-term enrollment.",
+  "registrar_term_source_gap": {
+    "source_url": "https://registrar.princeton.edu/course-offerings",
+    "official_reader_note": "The Registrar page requires JavaScript to search term offerings.",
+    "documented_api_source_url": "https://www.cs.princeton.edu/courses/archive/fall26/cos333/datasources.html",
+    "documented_api_endpoint": "https://api.princeton.edu/student-app/1.0.3/courses/courses?term={term}&subject={subject}&fmt=json",
+    "public_request_result_without_oauth": "HTTP 401 observed on 2026-09-27; do not treat the annual catalogs as term-section data.",
+    "legacy_feed_url": "https://etcweb.princeton.edu/webfeeds/courseofferings/?fmt=json&term=current&subject=all",
+    "legacy_feed_result": "DNS lookup failed in the capture environment on 2026-09-27.",
+    "existing_partial_term_inventory": "princeton-cs-fall-2026 remains a separate 51-course Computer Science Fall 2026 schedule inventory."
+  },
+  "scope_gaps": [
+    "11 of 69 linked field/program pages had no course-record headings in the captured official reader output; these pages are listed in the manifest and no courses were inferred.",
+    "The Graduate School states that this permanent-course list omits undergraduate courses, one-time-only graduate courses, and individual graduate reading/research courses; those categories are not inferred or represented.",
+    "The public Registrar term schedule and OAuth-protected StudentApp course feed are separate from this permanent annual catalog inventory."
+  ],
+  "course_entries": 1250,
+  "files": [
+    {
+      "file": "graduate-permanent-courses.json.xz",
+      "collection": "courses",
+      "records": 1250,
+      "compressed_bytes": 222168,
+      "compressed_sha256": "349dbec16e56d2c8fa136388dfcb1580a91c8b911d3cb9eb4e9ff5ce656b3f17"
+    }
+  ],
+  "cross_inventory_code_title_conflicts": [
+    {
+      "old_course_key": "princeton:cos 597b",
+      "new_course_key": "princeton:cos 597b:7b293961f9",
+      "code": "COS 597B",
+      "catalog_title": "Advanced Topics in Computer Science",
+      "term_titles": [
+        "Advanced Topics in Computer Science: Computational Models of Cognition"
+      ],
+      "catalog_source_urls": [
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
+      ],
+      "term_source_urls": [
+        "https://www.cs.princeton.edu/courses/archive/fall26/cos597b/"
+      ]
+    },
+    {
+      "old_course_key": "princeton:cos 597c",
+      "new_course_key": "princeton:cos 597c:7b293961f9",
+      "code": "COS 597C",
+      "catalog_title": "Advanced Topics in Computer Science",
+      "term_titles": [
+        "Advanced Topics in Computer Science: AI Agents"
+      ],
+      "catalog_source_urls": [
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
+      ],
+      "term_source_urls": [
+        "https://www.cs.princeton.edu/courses/archive/fall26/cos597c/"
+      ]
+    },
+    {
+      "old_course_key": "princeton:cos 597d",
+      "new_course_key": "princeton:cos 597d:7b293961f9",
+      "code": "COS 597D",
+      "catalog_title": "Advanced Topics in Computer Science",
+      "term_titles": [
+        "Advanced Topics in Computer Science: Advanced Computational Genomics"
+      ],
+      "catalog_source_urls": [
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
+      ],
+      "term_source_urls": [
+        "https://www.cs.princeton.edu/courses/archive/fall26/cos597d/"
+      ]
+    },
+    {
+      "old_course_key": "princeton:cos 597e",
+      "new_course_key": "princeton:cos 597e:7b293961f9",
+      "code": "COS 597E",
+      "catalog_title": "Advanced Topics in Computer Science",
+      "term_titles": [
+        "Advanced Topics in Computer Science: Generative AI Models of Cellular Dynamics"
+      ],
+      "catalog_source_urls": [
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
+      ],
+      "term_source_urls": [
+        "https://www.cs.princeton.edu/courses/archive/fall26/cos597e/"
+      ]
+    },
+    {
+      "old_course_key": "princeton:cos 597l",
+      "new_course_key": "princeton:cos 597l:7b293961f9",
+      "code": "COS 597L",
+      "catalog_title": "Advanced Topics in Computer Science",
+      "term_titles": [
+        "Advanced Topics in Computer Science: Foundational Papers in Networks and Operating Systems"
+      ],
+      "catalog_source_urls": [
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
+      ],
+      "term_source_urls": [
+        "https://www.cs.princeton.edu/courses/archive/fall26/cos597l/"
+      ]
+    },
+    {
+      "old_course_key": "princeton:cos 597y",
+      "new_course_key": "princeton:cos 597y:7b293961f9",
+      "code": "COS 597Y",
+      "catalog_title": "Advanced Topics in Computer Science",
+      "term_titles": [
+        "Advanced Topics in Computer Science: Machine Learning for the Natural Sciences"
+      ],
+      "catalog_source_urls": [
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
+      ],
+      "term_source_urls": [
+        "https://www.cs.princeton.edu/courses/archive/fall26/cos597y/"
+      ]
+    },
+    {
+      "old_course_key": "princeton:cos 597z",
+      "new_course_key": "princeton:cos 597z:7b293961f9",
+      "code": "COS 597Z",
+      "catalog_title": "Advanced Topics in Computer Science",
+      "term_titles": [
+        "Advanced Topics in Computer Science: Transformation of Computational Neuroscience by Connectomics"
+      ],
+      "catalog_source_urls": [
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science",
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/neuroscience"
+      ],
+      "term_source_urls": [
+        "https://www.cs.princeton.edu/courses/archive/fall26/cos597z/"
+      ]
+    }
+  ]
+}
