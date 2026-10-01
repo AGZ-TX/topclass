@@ -1,0 +1,46 @@
+{
+  "institution": "Weill Cornell Medicine",
+  "university": "Cornell University",
+  "school": "Master of Science in Health Sciences for Physician Assistants",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "source_kind": "program-specific clinical-year curriculum guide",
+  "source_url": "https://teach.weill.cornell.edu/sites/default/files/2026-01/2026.01.09%202027%20Clinical%20Year%20Guidelines%20-%20FINAL_0.pdf",
+  "source_scope": "Ten required four-week rotations in the WCM MS for Physician Assistants clinical-year guide; five elective slots are unnamed, and this is not a full university course catalog.",
+  "course_rows": 10,
+  "required_rotation_rows": 10,
+  "unnamed_elective_slots": 5,
+  "not_a_general_course_catalog": true,
+  "not_a_term_section_schedule": true,
+  "program_requirements_file": "pa-program-requirements.json.xz",
+  "source_capture": {
+    "source_title": "2026-2027 Clinical Year Guidelines - Physician Assistant Program",
+    "source_url": "https://teach.weill.cornell.edu/sites/default/files/2026-01/2026.01.09%202027%20Clinical%20Year%20Guidelines%20-%20FINAL_0.pdf",
+    "source_year_label": "Rotation specifics for 2026–2027; class of 2027",
+    "source_location": "Printed page 10, Rotation Specifics for 2026–2027; web reader lines 331–347 and 361–363",
+    "evidence_excerpt": "The rotation schedule for the 2026-2027 clinical year includes ten required supervised clinical practice experiences and five elective SCPEs; the table lists the ten required rotations as four weeks each.",
+    "no_student_level_rotation_schedule": true,
+    "materials_access_note": "Course-specific learning outcomes and syllabi are directed to Canvas; no course-specific materials list was retrieved."
+  },
+  "knowledge_corpus_processed": false,
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "wcm-pa-clinical-rotations.json.xz",
+      "institution": "Weill Cornell Medicine",
+      "records": 10,
+      "primary_area_counts": {
+        "health-medicine": 10
+      },
+      "expertise_tag_counts": {},
+      "classification_status_counts": {
+        "candidate": 10
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 876,
+      "compressed_sha256": "c5f8d42801055d4e59fef4f79a800fb73cd5e549c14adad5199fb4d2fd9a2f1a"
+    }
+  ]
+}

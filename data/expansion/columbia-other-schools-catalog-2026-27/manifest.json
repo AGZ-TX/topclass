@@ -1,0 +1,272 @@
+{
+  "institution": "Columbia University",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-27",
+  "catalog_sources": [
+    {
+      "source_key": "columbia-college-bulletin",
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/",
+      "scope": "2026-27 Columbia College Bulletin department/program course pages"
+    },
+    {
+      "source_key": "general-studies-bulletin",
+      "url": "https://bulletin.columbia.edu/general-studies/majors-concentrations/",
+      "scope": "2026-27 School of General Studies Bulletin major/program course pages"
+    }
+  ],
+  "indexed_course_pages": 155,
+  "special_course_pages": 2,
+  "fetched_course_pages": 157,
+  "course_page_status_counts": {
+    "fetched": 157
+  },
+  "raw_course_blocks": 8044,
+  "deduplicated_course_records": 2630,
+  "duplicate_course_blocks_merged": 5531,
+  "headers_not_parsed": 0,
+  "unparsed_header_evidence": [],
+  "records_needing_parse_review": 0,
+  "records_with_2026_27_term_rows": 826,
+  "complete_for_public_index_scope": true,
+  "complete_for_school_wide_scheduled_courses": false,
+  "completeness_note": "If complete_for_public_index_scope is true, every course page linked by the two captured official indexes and the selected special GS pages returned public HTML. This does not establish that the pages list every Columbia course, class section, or 2026-27 offering.",
+  "university_wide_schedule_used": false,
+  "restricted_registrar_feeds_used": false,
+  "term_absence_is_not_negative_offering_evidence": true,
+  "school_coverage": [
+    {
+      "school": "Columbia College / Faculty of Arts and Sciences",
+      "status": "imported",
+      "source_urls": [
+        "https://bulletin.columbia.edu/columbia-college/departments-instruction/"
+      ],
+      "scope": "All eligible course pages linked from the official departments/programs index; course listings include some non-CC division designators.",
+      "complete_for": "linked public index pages only; not term-section schedules or all university classes"
+    },
+    {
+      "school": "School of General Studies",
+      "status": "imported",
+      "source_urls": [
+        "https://bulletin.columbia.edu/general-studies/majors-concentrations/",
+        "https://bulletin.columbia.edu/general-studies/courses/history-philosophy-science/",
+        "https://bulletin.columbia.edu/general-studies/courses/colloquia-interdepartmental-seminars-professional-school-offerings/"
+      ],
+      "scope": "All eligible major/program pages linked from the public 2026-27 GS Bulletin index, plus two course-description pages.",
+      "complete_for": "linked public index pages only; not term-section schedules or all university classes"
+    },
+    {
+      "school": "Graduate School of Arts and Sciences",
+      "status": "partial",
+      "source_urls": [
+        "https://bulletin.columbia.edu/columbia-college/departments-instruction/",
+        "https://bulletin.columbia.edu/general-studies/majors-concentrations/"
+      ],
+      "scope": "Some graduate course designators appear in the shared College/GS subject pages. No distinct comprehensive 2026-27 GSAS course-description index is captured.",
+      "complete_for": null
+    },
+    {
+      "school": "School of the Arts",
+      "status": "partial",
+      "source_urls": [
+        "https://bulletin.columbia.edu/columbia-college/departments-instruction/",
+        "https://bulletin.columbia.edu/general-studies/majors-concentrations/",
+        "https://arts.columbia.edu/visual-arts-sound-art/graduate",
+        "https://arts.columbia.edu/film-and-media-studies/curriculum"
+      ],
+      "scope": "Undergraduate course pages linked from the CC/GS Bulletins are included; discovered graduate course-description pages are program-specific and not year-complete.",
+      "complete_for": null
+    },
+    {
+      "school": "School of International and Public Affairs",
+      "status": "source-access-limited",
+      "source_urls": [
+        "https://www.sipa.columbia.edu/sipa-education/bulletin",
+        "https://www.sipa.columbia.edu/sipa-education/bulletin/registration"
+      ],
+      "http_status": 403,
+      "scope": "Official 2026-27 SIPA Bulletin and course registration page; the capture client received 403 once and did not retry.",
+      "complete_for": null
+    },
+    {
+      "school": "Columbia Law School",
+      "status": "source-access-limited",
+      "source_urls": [
+        "https://www.law.columbia.edu/academics/courses"
+      ],
+      "http_status": 200,
+      "scope": "The public course-finder shell loaded and lists a 2026-27 year option; one query through its public search form timed out after 20 seconds. No course records were recovered; no retry was made.",
+      "complete_for": null
+    },
+    {
+      "school": "Columbia Business School",
+      "status": "source-access-limited",
+      "source_urls": [
+        "https://courses.business.columbia.edu/"
+      ],
+      "http_status": 403,
+      "scope": "Official public course catalog front end; one request returned 403 and was not retried.",
+      "complete_for": null
+    },
+    {
+      "school": "Mailman School of Public Health",
+      "status": "source-access-limited-authentication-required",
+      "source_urls": [
+        "https://www.publichealth.columbia.edu/academics/course-directory",
+        "https://vergil.columbia.edu/"
+      ],
+      "scope": "The official directory states that current active course search in Vergil requires a UNI login; the authenticated catalog was not accessed.",
+      "complete_for": null
+    },
+    {
+      "school": "Columbia Journalism School",
+      "status": "source-access-limited",
+      "source_urls": [
+        "https://journalism.columbia.edu/content/cross-registration"
+      ],
+      "http_status": 403,
+      "scope": "Official Fall 2026 cross-registration course page; one request returned 403 and was not retried. This source would be cross-registration-only even when accessible.",
+      "complete_for": null
+    },
+    {
+      "school": "Columbia School of Social Work",
+      "status": "source-access-limited",
+      "source_urls": [
+        "https://socialwork.columbia.edu/content/student-enrollment-and-registration"
+      ],
+      "http_status": 403,
+      "scope": "Official page links a current/past CSSW course list; one request returned 403 and was not retried.",
+      "complete_for": null
+    },
+    {
+      "school": "School of Professional Studies",
+      "status": "no-school-wide-public-2026-27-catalog-identified",
+      "source_urls": [
+        "https://sps.columbia.edu/academics/visiting-students/university-courses",
+        "https://sps.columbia.edu/students/student-advising-academic-success/course-registration/registration-instructions"
+      ],
+      "scope": "Official SPS pages direct students to the university Directory of Classes for course information. That separate Registrar catalog/feed was not used.",
+      "complete_for": null
+    },
+    {
+      "school": "Columbia School of Nursing",
+      "status": "not-catalog-year-scoped",
+      "source_urls": [
+        "https://www.nursing.columbia.edu/academics/courses",
+        "https://www.nursing.columbia.edu/students/academic-calendar/core-schedule"
+      ],
+      "scope": "Public course descriptions and a 2026-27 core schedule are discoverable; a school-wide annual course catalog was not established in this pass.",
+      "complete_for": null
+    },
+    {
+      "school": "Vagelos College of Physicians and Surgeons",
+      "status": "not-catalog-year-scoped",
+      "source_urls": [
+        "https://www.vagelos.columbia.edu/education/academic-programs/md-program/curriculum/md-curriculum/fundamentals/course-descriptions"
+      ],
+      "scope": "Public MD curriculum descriptions are available, but the page is not a comprehensive 2026-27 course catalog.",
+      "complete_for": null
+    },
+    {
+      "school": "College of Dental Medicine",
+      "status": "not-catalog-year-scoped",
+      "source_urls": [
+        "https://www.dental.columbia.edu/education/dds-program/curriculum/year-one",
+        "https://www.dental.columbia.edu/education/dds-program/curriculum/year-two",
+        "https://www.dental.columbia.edu/education/dds-program/academic-calendars/2026-2027"
+      ],
+      "scope": "Public year-by-year DDS curriculum descriptions and a 2026-27 academic calendar are available, but not a comprehensive annual course catalog in this source pass.",
+      "complete_for": null
+    },
+    {
+      "school": "Columbia Climate School",
+      "status": "partial-title-only-term-plan",
+      "source_urls": [
+        "https://undergrad.climate.columbia.edu/content/2026-glance",
+        "https://www.climate.columbia.edu/course-registration-enrollment"
+      ],
+      "scope": "Public 2026 undergraduate program schedules list course numbers/titles; full current descriptions are directed to the Directory of Courses/Vergil. No comprehensive 2026-27 school course catalog was imported.",
+      "complete_for": null
+    },
+    {
+      "school": "Graduate School of Architecture, Planning and Preservation",
+      "status": "partial-title-only-term-snapshot",
+      "source_urls": [
+        "https://www.arch.columbia.edu/courses",
+        "https://www.arch.columbia.edu/courses/10568-6253"
+      ],
+      "scope": "The public GSAPP course page lists Fall 2026 section titles, instructors, requirements, session/points, and call numbers. Its course-detail page exposes section metadata and a syllabus link but no catalog description text. The Fall 2026 all-program view is imported as term facts; it is not a 2026-27 annual catalog.",
+      "complete_for": "Public Fall 2026 all-program results returned by the GSAPP course page only"
+    }
+  ],
+  "no_books_downloaded": true,
+  "knowledge_processed": false,
+  "index_pages": [
+    {
+      "status": "fetched",
+      "http_status": 200,
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/",
+      "content_type": "text/html; charset=UTF-8",
+      "source_key": "columbia-college-bulletin",
+      "department": "Columbia College departments/programs index",
+      "checked_on": "2026-09-27"
+    },
+    {
+      "status": "fetched",
+      "http_status": 200,
+      "final_url": "https://bulletin.columbia.edu/general-studies/majors-concentrations/",
+      "content_type": "text/html; charset=UTF-8",
+      "source_key": "general-studies-bulletin",
+      "department": "General Studies majors/programs index",
+      "checked_on": "2026-09-27"
+    }
+  ],
+  "course_page_specs_discovered": 157,
+  "per_page_outcome_checkpointing": true,
+  "capture_checkpoint_resumable": false,
+  "parser_validation_retrievals": [
+    {
+      "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/music/",
+      "status": "fetched",
+      "http_status": 200,
+      "checked_on": "2026-09-27",
+      "reason": "Targeted parser validation: the original pass identified nested continuation prose styled as courseblocktitle; this follow-up preserves it inside the existing course description and extracts explicit term labels from its schedule cells."
+    },
+    {
+      "source_url": "https://bulletin.columbia.edu/general-studies/majors-concentrations/music/",
+      "status": "fetched",
+      "http_status": 200,
+      "checked_on": "2026-09-27",
+      "reason": "Targeted parser validation: the original pass identified nested continuation prose styled as courseblocktitle; this follow-up preserves it inside the existing course description and extracts explicit term labels from its schedule cells."
+    }
+  ],
+  "files": [
+    {
+      "file": "columbia-other-schools.json.xz",
+      "records": 2630,
+      "compressed_bytes": 583188,
+      "compressed_sha256": "4ce1f734a71908dc7ff3536713ced91617da241f70cbc8f5843036fe25a178c9",
+      "collection": "courses"
+    },
+    {
+      "file": "course-page-capture.json.xz",
+      "records": 161,
+      "compressed_bytes": 588728,
+      "compressed_sha256": "6ec10c9b1a37cae0bd93151bb7df8d264ef0a1843d186e3a33109c33758cdc55",
+      "collection": "source-pages",
+      "index_records": 2,
+      "course_pages": 157,
+      "additional_source_records": 2
+    }
+  ],
+  "source_page_capture_file": "course-page-capture.json.xz",
+  "fas_course_description_records": 2513,
+  "gsapp_course_identity_records": 117,
+  "gsapp_term_offering_rows": 148,
+  "gsapp_raw_program_listing_rows": 545,
+  "gsapp_duplicate_program_listing_rows_merged": 397,
+  "gsapp_unparsed_rows": 0,
+  "gsapp_offering_source_url": "https://www.arch.columbia.edu/courses",
+  "gsapp_offering_term": "Fall 2026",
+  "complete_for_gsapp_fall_2026_all_program_view": true,
+  "collection_scope_note": "The courses collection contains annual FAS course descriptions plus GSAPP Fall 2026 course identities; GSAPP term-specific section facts are stored in the separate term_offerings collection within the same payload. GSAPP rows without source-provided description text keep description empty."
+}

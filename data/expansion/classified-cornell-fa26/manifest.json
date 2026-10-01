@@ -1,0 +1,75 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Cornell University",
+  "source_kind": "term-specific class rosters; only roster-visible courses are returned",
+  "checked_on": "2026-09-27",
+  "rosters": [
+    {
+      "roster": "FA26",
+      "description": "Fall 2026",
+      "subject_count": 176,
+      "class_course_rows": 4454,
+      "roster_data_versions": [
+        "2026-09-26T19:07:29-0400"
+      ]
+    }
+  ],
+  "roster_course_rows": 4454,
+  "unique_course_records": 4454,
+  "rate_limit_seconds": 0.0,
+  "source_url": "https://classes.cornell.edu/",
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "cornell.json.xz",
+      "institution": "Cornell University",
+      "records": 4454,
+      "primary_area_counts": {
+        "agriculture-animal-veterinary": 402,
+        "architecture-built-environment": 181,
+        "arts-design-media": 290,
+        "business-economics-management": 533,
+        "communication-journalism": 46,
+        "computing-data-information": 226,
+        "education-learning": 166,
+        "engineering-applied-technology": 421,
+        "environment-earth-climate": 104,
+        "health-medicine": 25,
+        "humanities-history-languages": 884,
+        "interdisciplinary-general": 14,
+        "law-policy-governance": 341,
+        "mathematics-statistics": 120,
+        "military-security": 9,
+        "natural-physical-sciences": 248,
+        "philosophy-religion-ethics": 81,
+        "psychology-cognitive-science": 50,
+        "public-service-social-work": 58,
+        "social-sciences": 255
+      },
+      "expertise_tag_counts": {
+        "ai-data": 163,
+        "business-strategy": 380,
+        "design-hci": 23,
+        "electrical-embedded": 61,
+        "finance-accounting": 163,
+        "law-compliance": 361,
+        "marketing-product": 86,
+        "math-foundations": 170,
+        "mechanical-manufacturing": 104,
+        "mobile-development": 2,
+        "operations-management": 57,
+        "robotics-controls": 28,
+        "security-privacy": 16,
+        "software-systems": 32
+      },
+      "classification_status_counts": {
+        "candidate": 4454
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 120684,
+      "compressed_sha256": "ce574d4d303d7d1428339c5be508e7ca2fdfd35b2282dc94d758aacb0f7cb70b"
+    }
+  ]
+}

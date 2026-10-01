@@ -1,0 +1,36 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Dartmouth College",
+  "term": "Fall 2026",
+  "term_code": "202609",
+  "checked_on": "2026-09-27",
+  "source_url": "https://courses.dartmouth.edu/",
+  "api_endpoints": [
+    "https://courses.dartmouth.edu/api/?page=fose&route=search&srcdb=202609",
+    "https://courses.dartmouth.edu/api/?page=fose&route=details&srcdb=202609"
+  ],
+  "sections": 1566,
+  "unique_course_codes": 1321,
+  "courses_with_materials_recorded": 515,
+  "courses_with_empty_public_materials_field": 806,
+  "courses_with_ambiguous_catalog_course_identity": 1,
+  "materials_scope": "Public timetable Required Materials field; blank values are not a finding of no materials; private course LMS and other instructor sources were not audited.",
+  "section_records_are_term_specific": true,
+  "catalog_records_are_not_term_schedules": true,
+  "files": [
+    {
+      "file": "dartmouth.json.xz",
+      "records": 1321,
+      "compressed_bytes": 209756,
+      "compressed_sha256": "507a33312cb9d9030c10bc281505ffb657e52a328b189d5f8e1a99dc50fef9c8",
+      "collection": "courses"
+    },
+    {
+      "file": "materials-ledger.json.xz",
+      "records": 1321,
+      "compressed_bytes": 63160,
+      "compressed_sha256": "e378d76d625aac2c031b2c6695b9231f7f1426018b1d0b5662056eb5000da3ca",
+      "collection": "materials"
+    }
+  ]
+}

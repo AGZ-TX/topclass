@@ -1,0 +1,65 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Harvard University",
+  "catalog_name": "Public cross-school course search offerings",
+  "catalog_url": "https://my.harvard.edu/search/",
+  "checked_on": "2026-09-27",
+  "terms": [
+    {
+      "term": "2026 Summer",
+      "expected_result_count": 125,
+      "fetched_card_count": 125,
+      "pages": 9,
+      "page_size_counts": {
+        "5": 1,
+        "15": 8
+      }
+    },
+    {
+      "term": "2026 Fall",
+      "expected_result_count": 8211,
+      "fetched_card_count": 8211,
+      "pages": 548,
+      "page_size_counts": {
+        "6": 1,
+        "15": 547
+      }
+    },
+    {
+      "term": "2027 Spring",
+      "expected_result_count": 5534,
+      "fetched_card_count": 5534,
+      "pages": 369,
+      "page_size_counts": {
+        "14": 1,
+        "15": 368
+      }
+    },
+    {
+      "term": "2027 Summer",
+      "expected_result_count": 4,
+      "fetched_card_count": 4,
+      "pages": 1,
+      "page_size_counts": {
+        "4": 1
+      }
+    }
+  ],
+  "source_offering_cards": 13874,
+  "deduplicated_course_records": 8753,
+  "cross_term_or_section_records_merged": 5121,
+  "pagination_verified_against_official_total_hits": true,
+  "expected_search_result_count": 13874,
+  "course_page_parse_review_needed": 0,
+  "degree_requirement_roles_mapped": false,
+  "materials_note": "This source is a schedule/course-search feed; it does not establish textbook assignments or prove knowledge use.",
+  "files": [
+    {
+      "file": "harvard.json.xz",
+      "institution": "Harvard University",
+      "records": 8753,
+      "compressed_bytes": 1261480,
+      "compressed_sha256": "0ad3f75aff2b201b6ef409d0682470e0d19df365bcc72482140307bde4f1388b"
+    }
+  ]
+}

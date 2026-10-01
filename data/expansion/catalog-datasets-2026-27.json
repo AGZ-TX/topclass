@@ -1,0 +1,126 @@
+{
+  "catalog_year": "2026-27",
+  "snapshot_date": "2026-09-28",
+  "dataset_pairs": [
+    {
+      "inventory": "course-inventory-2026-27",
+      "classification_index": "classified-2026-27",
+      "scope": "Berkeley and Stanford active catalog entries"
+    },
+    {
+      "inventory": "mit-catalog-2026-27",
+      "classification_index": "classified-mit-2026-27",
+      "scope": "MIT Bulletin course catalog and term labels"
+    },
+    {
+      "inventory": "cmu-catalog-2026-27",
+      "classification_index": "classified-cmu-2026-27",
+      "scope": "Carnegie Mellon undergraduate catalog"
+    },
+    {
+      "inventory": "cmu-graduate-catalog-2026-27",
+      "classification_index": "classified-cmu-graduate-2026-27",
+      "scope": "CMU graduate school lists and Fall 2026 public Graduate schedule"
+    },
+    {
+      "inventory": "cornell-roster-2026-27",
+      "classification_index": "classified-cornell-fa26",
+      "scope": "Cornell Fall 2026 class roster"
+    },
+    {
+      "inventory": "cornell-catalog-2026-27",
+      "classification_index": "classified-cornell-catalog-2026-27",
+      "scope": "Cornell University 2026-27 all-department annual course descriptions; Weill Cornell Medicine has separate sources"
+    },
+    {
+      "inventory": "princeton-ua-catalog-2026-27",
+      "classification_index": "classified-princeton-ua-2026-27",
+      "scope": "Princeton 2026-27 Undergraduate Announcement field pages; annual catalog, not section schedule"
+    },
+    {
+      "inventory": "princeton-graduate-catalog-2026-27",
+      "classification_index": "classified-princeton-grad-2026-27",
+      "scope": "Princeton 2026-27 Graduate School fields of study; permanent annual catalog courses, not section schedule"
+    },
+    {
+      "inventory": "wcm-phs-course-catalog-undated",
+      "classification_index": "classified-wcm-phs-course-catalog-undated",
+      "scope": "Weill Cornell PHS public course catalog checked 2026-09-28; academic year not stated, terms are filters only"
+    },
+    {
+      "inventory": "wcm-pa-clinical-year-2026-27",
+      "classification_index": "classified-wcm-pa-clinical-year-2026-27",
+      "scope": "Weill Cornell PA 2026-27 clinical-year required rotations; program curriculum facts, not a full catalog or section schedule"
+    },
+    {
+      "inventory": "penn-catalog-2026-27",
+      "classification_index": "classified-penn-2026-27",
+      "scope": "Penn 2026-27 catalog course descriptions"
+    },
+    {
+      "inventory": "yale-catalog-2026-27",
+      "classification_index": "classified-yale-2026-27",
+      "scope": "Yale College, GSAS, and Nursing catalog listings"
+    },
+    {
+      "inventory": "yale-professional-catalogs-2026-27",
+      "classification_index": "classified-yale-professional-2026-27",
+      "scope": "Yale public 2026-27 professional-school catalogs and selected term listings"
+    },
+    {
+      "inventory": "harvard-offerings-2026-27",
+      "classification_index": "classified-harvard-2026-27",
+      "scope": "Harvard public cross-school scheduled courses"
+    },
+    {
+      "inventory": "columbia-engineering-2026-27",
+      "classification_index": "classified-columbia-2026-27",
+      "scope": "Columbia Engineering Bulletin descriptions only"
+    },
+    {
+      "inventory": "columbia-other-schools-catalog-2026-27",
+      "classification_index": "classified-columbia-other-schools-2026-27",
+      "scope": "Columbia College and General Studies public bulletin pages; GSAPP Fall 2026 course list"
+    },
+    {
+      "inventory": "columbia-public-school-course-catalog-2026-27",
+      "classification_index": "classified-columbia-public-schools-2026-27",
+      "scope": "Partial SIPA public course-page excerpts and Journalism Fall 2026 cross-registration page; not a school-wide catalog"
+    },
+    {
+      "inventory": "brown-cab-2026-27",
+      "classification_index": "classified-brown-2026-27",
+      "scope": "Brown Courses @ Brown Any Term 2026-27 section snapshot"
+    },
+    {
+      "inventory": "dartmouth-catalog-2026-27",
+      "classification_index": "classified-dartmouth-2026-27",
+      "scope": "Dartmouth ORC undergraduate and graduate course pages"
+    },
+    {
+      "inventory": "dartmouth-fall-2026",
+      "classification_index": "classified-dartmouth-fa26",
+      "scope": "Dartmouth Fall 2026 scheduled course offerings"
+    },
+    {
+      "inventory": "dartmouth-tuck-catalog-2026-27",
+      "classification_index": "classified-dartmouth-tuck-2026-27",
+      "scope": "Tuck MBA core courses and representative elective cards"
+    },
+    {
+      "inventory": "dartmouth-geisel-md-2026-27",
+      "classification_index": "classified-dartmouth-geisel-md-2026-27",
+      "scope": "Geisel 2026-27 MD curriculum matrix courses"
+    },
+    {
+      "inventory": "princeton-cs-fall-2026",
+      "classification_index": "classified-princeton-cs-fa26",
+      "scope": "Princeton Computer Science Fall 2026 schedule only"
+    },
+    {
+      "inventory": "princeton-fall-2026-ecampus-term-only",
+      "classification_index": "classified-princeton-ecampus-fall-2026-term-only",
+      "scope": "487 Fall 2026 eCampus bookstore-listed identities absent from the captured Princeton course map; Registrar offering unverified and classification deliberately unmapped"
+    }
+  ]
+}

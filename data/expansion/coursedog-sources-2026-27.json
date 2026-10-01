@@ -1,0 +1,52 @@
+{
+  "api_base": "https://app.coursedog.com/api/v1",
+  "sources": [
+    {
+      "key": "berkeley-undergraduate",
+      "institution": "UC Berkeley",
+      "catalog_scope": "Undergraduate catalog",
+      "root_url": "https://undergraduate.catalog.berkeley.edu",
+      "order_by": "subjectCode",
+      "filter_group_id": "QAg3zukO",
+      "filters": [
+        {"id":"status-course","condition":"field","name":"status","inputType":"select","group":"course","type":"is","value":"Active","customField":false},
+        {"id":"departments-course","condition":"field","name":"departments","inputType":"select","group":"course","type":"doesNotContain","value":["LAW"],"customField":false},
+        {"id":"departments-course","condition":"field","name":"departments","inputType":"select","group":"course","type":"doesNotContain","value":["NONUCB"],"customField":false},
+        {"id":"departments-course","condition":"field","name":"departments","inputType":"select","group":"course","type":"doesNotContain","value":["UCEAP"],"customField":false},
+        {"id":"catalogPrint-course","condition":"field","name":"catalogPrint","inputType":"boolean","group":"course","type":"is","value":true,"customField":false},
+        {"id":"courseApproved-course","condition":"field","name":"courseApproved","inputType":"select","group":"course","type":"is","value":"Approved","customField":false}
+      ],
+      "columns": "customFields.rawCourseId,customFields.crseOfferNbr,customFields.catalogAttributes,customFields.fd9yl,customFields.repeatRules,customFields.repeatRuleSpecialCircumstances,customFields.customOfferingPhrase,customFields.otherCustomOfferingPhrase,customFields.customFormat,displayName,department,description,name,courseNumber,subjectCode,code,alternativeCode,courseIdentifier,courseGroupId,career,college,longName,status,institution,institutionId,credits,departments,crossListedCourses"
+    },
+    {
+      "key": "berkeley-graduate",
+      "institution": "UC Berkeley",
+      "catalog_scope": "Graduate catalog",
+      "root_url": "https://graduate.catalog.berkeley.edu",
+      "order_by": "subjectCode",
+      "filter_group_id": "sm7SPdXu",
+      "filters": [
+        {"id":"status-course","condition":"field","name":"status","inputType":"select","group":"course","type":"is","value":"Active","customField":false},
+        {"id":"departments-course","condition":"field","name":"departments","inputType":"select","group":"course","type":"doesNotContain","value":["GGAGECH"],"customField":false},
+        {"id":"departments-course","condition":"field","name":"departments","inputType":"select","group":"course","type":"doesNotContain","value":["NONUCB"],"customField":false},
+        {"id":"catalogPrint-course","condition":"field","name":"catalogPrint","inputType":"boolean","group":"course","type":"is","value":true,"customField":false},
+        {"id":"courseApproved-course","condition":"field","name":"courseApproved","inputType":"select","group":"course","type":"is","value":"Approved","customField":false}
+      ],
+      "columns": "customFields.rawCourseId,customFields.crseOfferNbr,customFields.catalogAttributes,customFields.fd9yl,customFields.repeatRules,customFields.repeatRuleSpecialCircumstances,customFields.customOfferingPhrase,customFields.otherCustomOfferingPhrase,customFields.customFormat,displayName,department,description,name,courseNumber,subjectCode,code,alternativeCode,courseIdentifier,courseGroupId,career,college,longName,status,institution,institutionId,credits,departments,crossListedCourses"
+    },
+    {
+      "key": "stanford",
+      "institution": "Stanford University",
+      "catalog_scope": "University Bulletin catalog",
+      "root_url": "https://bulletin.stanford.edu",
+      "order_by": "code",
+      "filter_group_id": "ODO8chV9",
+      "filters": [
+        {"id":"courseOfferingStatus-course","condition":"field","name":"courseOfferingStatus","inputType":"select","group":"course","type":"isNot","value":"Inactive","customField":true},
+        {"id":"status-course","condition":"field","name":"status","inputType":"select","group":"course","type":"is","value":"Active","customField":false},
+        {"id":"catalogPrint-course","condition":"field","name":"catalogPrint","inputType":"boolean","group":"course","type":"is","value":true,"customField":false}
+      ],
+      "columns": "customFields.rawCourseId,customFields.crseOfferNbr,customFields.catalogAttributes,customFields.languageRequirement,customFields.WAYS,displayName,department,description,name,courseNumber,subjectCode,code,alternativeCode,courseIdentifier,courseGroupId,career,college,longName,status,institution,institutionId,departments,credits,gradeMode,components"
+    }
+  ]
+}

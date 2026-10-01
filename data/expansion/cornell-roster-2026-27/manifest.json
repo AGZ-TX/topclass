@@ -1,0 +1,30 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Cornell University",
+  "source_kind": "term-specific class rosters; only roster-visible courses are returned",
+  "checked_on": "2026-09-27",
+  "rosters": [
+    {
+      "roster": "FA26",
+      "description": "Fall 2026",
+      "subject_count": 176,
+      "class_course_rows": 4454,
+      "roster_data_versions": [
+        "2026-09-26T19:07:29-0400"
+      ]
+    }
+  ],
+  "roster_course_rows": 4454,
+  "unique_course_records": 4454,
+  "rate_limit_seconds": 0.0,
+  "source_url": "https://classes.cornell.edu/",
+  "files": [
+    {
+      "file": "cornell.json.xz",
+      "institution": "Cornell University",
+      "records": 4454,
+      "compressed_bytes": 622772,
+      "compressed_sha256": "4fbdb44e82fe34f2657949ca5ba3d3990b4471101d9c4ef45d7411a04431709f"
+    }
+  ]
+}

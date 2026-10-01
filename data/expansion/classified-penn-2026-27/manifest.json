@@ -1,0 +1,67 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "University of Pennsylvania",
+  "catalog_name": "University of Pennsylvania 2026-27 University Catalog",
+  "catalog_url": "https://catalog.upenn.edu/courses/",
+  "checked_on": "2026-09-27",
+  "source_subject_pages": 243,
+  "source_course_blocks": 13200,
+  "deduplicated_course_records": 13200,
+  "duplicate_page_records_merged": 0,
+  "course_page_parse_review_needed": 0,
+  "catalog_term_labels_are_not_section_schedules": true,
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "penn.json.xz",
+      "institution": "University of Pennsylvania",
+      "records": 13200,
+      "primary_area_counts": {
+        "agriculture-animal-veterinary": 202,
+        "architecture-built-environment": 500,
+        "arts-design-media": 1071,
+        "business-economics-management": 1187,
+        "communication-journalism": 174,
+        "computing-data-information": 319,
+        "education-learning": 779,
+        "engineering-applied-technology": 543,
+        "environment-earth-climate": 180,
+        "health-medicine": 1497,
+        "humanities-history-languages": 4337,
+        "interdisciplinary-general": 37,
+        "law-policy-governance": 357,
+        "mathematics-statistics": 129,
+        "military-security": 32,
+        "natural-physical-sciences": 483,
+        "philosophy-religion-ethics": 359,
+        "psychology-cognitive-science": 132,
+        "public-service-social-work": 118,
+        "social-sciences": 764
+      },
+      "expertise_tag_counts": {
+        "ai-data": 339,
+        "business-strategy": 975,
+        "design-hci": 32,
+        "electrical-embedded": 102,
+        "finance-accounting": 298,
+        "law-compliance": 714,
+        "marketing-product": 187,
+        "math-foundations": 427,
+        "mechanical-manufacturing": 164,
+        "mobile-development": 6,
+        "operations-management": 59,
+        "robotics-controls": 54,
+        "security-privacy": 21,
+        "software-systems": 50
+      },
+      "classification_status_counts": {
+        "candidate": 13200
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 383972,
+      "compressed_sha256": "737d20b74fbe78128007334eea168a1bb4bc90af757595d1bd6125a189966c45"
+    }
+  ]
+}

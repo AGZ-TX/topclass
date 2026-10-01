@@ -1,47 +1,40 @@
 # Progress and limitations
 
-## Saved baseline
+## Preserved v0.4 baseline
 
-Release 0.4 is the latest completed catalog available in this conversation. Source checks in that release are dated 26 September 2026. Repository preservation on 27 September 2026 is not a fresh re-verification of those sources.
+Release 0.4 remains the last completed historical dataset. It contains 366 course/offering records across 12 schools, 196 book/reference relationships, 36 teaching-material records, 169 source/lookup entries, 118 research actions, 33 instructor-guidance entries, 40 selected-reading mappings, and 14 proposed agent profiles. Source checks are dated 26 September 2026; this repository expansion is not a fresh re-verification of every historical entry.
 
-| Collection | Saved records |
-|---|---:|
-| Courses/offerings | 366 |
-| Schools | 12 |
-| Book/reference assignment relationships | 196 |
-| Work-index entries | 180 |
-| Teaching materials | 36 |
-| Source/lookup entries | 169 |
-| Research-log actions | 118 |
-| Instructor-guidance entries | 33 |
-| Selected reading mappings | 40 |
-| Proposed agent profiles | 14 |
+Only 64 of the 366 baseline course records have named references. The saved ledger still has 275 courses without a recorded book lookup, 14 restricted or retrieval-unresolved courses, 10 inspected without a named book, and 3 with an explicit no-textbook statement. A named optional book does not establish complete materials coverage. Work IDs are not exact edition identity, and bibliographic conflicts remain visible.
 
-Work-index entries do not establish exact edition identity. Some bibliographic conflicts and provisional identities remain flagged. Instructor-guidance applications are analyst proposals, not a completed book digest.
+The 27 September 2026 expansion did not rewrite the baseline or turn an earlier conversational claim of an all-366 audit into saved data. The historical leads on MIT Software Construction, Dartmouth Databases, Princeton numerical-computing/ML mathematics, MIT Computer Systems Security, and Berkeley Databases remain leads unless they are independently represented in saved evidence.
 
-## Saved course coverage
+## 2026-27 course map
 
-| Status | Courses |
-|---|---:|
-| Named references verified for cited offering | 64 |
-| No recorded book lookup in saved release | 275 |
-| Restricted or retrieval unresolved | 14 |
-| Inspected without establishing a named book | 10 |
-| Explicitly no textbook for cited offering | 3 |
-| Total | 366 |
+The current 12-university map has 100,714 source course rows in 24 dataset pairs and 25 course inventory files. Identical stable course keys shared across catalog and term snapshots merge to 94,657 map identities. Of the source rows, 100,179 come from year-labelled catalogs, offerings, or program curricula; 487 are Princeton Fall 2026 eCampus bookstore identities whose Registrar status is unverified; and a separate 48-row PHS catalog supplement is undated. The source records cover mixed scopes: active catalogs, selected school catalogs, bookstore selectors, and term-specific schedules. This is a broad discovery map, not a complete all-school catalog or a claim that every listed course is offered in a particular term.
 
-A course with named optional references can count in the named-reference category while retaining an explicit no-required-textbook policy. A named reference does not prove complete materials coverage.
+Coverage by university, source type, and access limit is documented in [catalog expansion](catalog-expansion.md). The Columbia additions remain partial; Princeton now includes annual undergraduate and permanent graduate catalogs, while term-level schedules remain limited to Computer Science. Cornell includes its 2026–27 Ithaca/Tech annual catalog and a separate Weill Cornell public supplement; the unified Weill Cornell catalog requires login. Yale professional-school coverage, CMU graduate coverage, Brown’s annual course index, and selected Harvard/Dartmouth school sources remain partial. Catalog scope is not silently expanded to an entire university.
 
-## Unmerged later research
+All source course rows pass key, hash, taxonomy-reference, and classification checks under taxonomy version 1.2. The current rule-assisted index has 2,674 rows marked for human review; this includes the deliberately unmapped Princeton bookstore-only identities, title-only references, parser-review rows, uncertain cross-catalog links, and unmatched labels. Academic areas and the 14 expertise tags are Topclass discovery candidates, not official school taxonomies or verified course outcomes.
 
-A previous conversation response claimed a research pass over all 366, but also reported that no merged, validated successor workbook or dataset was produced. No additional completed dataset is present in the supplied artifacts used for this repository work. Do not label that claim release 0.5 or count it as saved enrichment.
+## Course materials and overlap
 
-The conversational leads mentioned MIT Software Construction (Spring 2026), Dartmouth Databases (Spring 2026), Princeton numerical-computing/ML mathematics (Fall 2026), MIT Computer Systems Security (Spring 2023, historical iOS reading), and Berkeley Databases (Fall 2026). These are leads to recover and recheck, not new verified rows in this preservation release. Do not fabricate inaccessible evidence IDs or source URLs.
+The consolidated course-materials index creates one evidence/status row for every mapped course identity and each of the 366 v0.4 baseline courses. It preserves official source links, named books and other materials when found, search scope, and gaps. Statuses such as not researched, source access limited, ambiguous, or checked without a book citation are not claims that the course has no learning materials.
 
-## What is planned, not built
+Named records include books and other learning resources where official course descriptions, term fields, or public course sources exposed them. Bibliographic candidates are grouped without deleting each course's assignment relationship. Unparsed compound lists are preserved as evidence but excluded from recurrence. The per-course file and its manifest are under data/expansion/course-materials-2026-27; [resource overlap and recurrence](resource-recurrence.md) explains identity confidence and current findings.
 
-Automatic expert selection; source acquisition; parsing books, lectures, or papers; multimodal embeddings; multi-pass extraction/classification; knowledge graph construction; generated skills; actual hooks; agent integrations; performance evaluation. The documentation defines the intended behavior, not an implementation of these components.
+**No book, lecture, or paper corpus has been processed into knowledge records.** Repeated citations are mentions, not evidence that the underlying concepts were extracted, repeated across books, or used by an agent. The knowledge extraction service, classification pipeline for supplied source content, embedding/index infrastructure, skill generation, and agent hooks remain unimplemented.
 
-## Immediate next work
+## What is implemented
 
-Use the saved sample for a narrow expert profile and materials report. Once the user supplies representative sources, implement the first mapping/refinement pass with source anchors and a visible gap ledger. Review concrete outputs before adding more schools, heavy classifier dependencies, or agent integrations. Benchmarks remain parked.
+- Preservation and validation for the exact v0.4 data archive and all C001-C366 source identifiers.
+- Compressed source inventories and classification indexes for the 2026-27 snapshots described in the coverage document.
+- Stable course-key deduplication across catalog and term source records while retaining source-record variants.
+- Filters and JSON/CSV exports for university, academic area, expertise tag, term, and search text.
+- A consolidated materials ledger with per-course status, provenance, named resource records, gaps, and recurring-resource candidates.
+- Integrity checks for source hashes, course-key alignment, taxonomy version, record counts, and original course/reference relationships.
+
+## Current boundaries
+
+Program-specific core/elective requirement maps are still limited; only roles explicitly stated in a named program source are represented. No source books are downloaded, no paid processing service is used, and no assignments are required. Lectures remain optional. GLiNER, Jev, a specific embedding service, graph database, or agent framework is not mandatory.
+
+The three-pass prompts and processing documents describe a proposed source-first method. They are not evidence that any textbook has been digested. Agent integrations and performance benchmarks remain deferred.

@@ -1,0 +1,50 @@
+{
+  "capture_scope": "Official bookstore landing/form routes only. No term selector was submitted and no course-specific result card was retrieved.",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "course_material_rows": [],
+  "institution_group": [
+    "University of Pennsylvania",
+    "Yale University"
+  ],
+  "network_policy": "One direct GET per provided route; no retry, alternate endpoint, feed, or authenticated channel was used after HTTP 403.",
+  "sources": [
+    {
+      "access_status": "source-access-limited",
+      "checked_on": "2026-09-28",
+      "course_specific_results": [],
+      "current_term_queries_attempted": [],
+      "direct_http_outcome": {
+        "attempts": 1,
+        "result": "HTTP 403 Forbidden",
+        "status_code": 403
+      },
+      "gap": "The current bookstore route refused the single direct request. No term or course results were recoverable; existing Penn catalog-only rows remain separate.",
+      "institution": "University of Pennsylvania",
+      "source_title": "Find Course Materials | University of Pennsylvania Official Bookstore",
+      "source_url": "https://upenn.bncollege.com/course-material/course-finder",
+      "web_reader_excerpt": "Term · Department · Course # · Section · Retrieve Materials",
+      "web_reader_outcome": "A public reader returned the course-finder form shell, but marked its source crawl as 1.9 years old; this is stale form evidence, not a current term result.",
+      "web_reader_scope": "Static form labels only; no selected term/course/section and no material cards were visible in the captured response."
+    },
+    {
+      "access_status": "source-access-limited",
+      "checked_on": "2026-09-28",
+      "course_specific_results": [],
+      "current_term_queries_attempted": [],
+      "direct_http_outcome": {
+        "attempts": 1,
+        "result": "HTTP 403 Forbidden",
+        "status_code": 403
+      },
+      "gap": "The bookstore route refused the single direct request and the web reader could not open it. No term or course results were recoverable; existing Yale catalog-only rows remain separate.",
+      "institution": "Yale University",
+      "source_title": "Yale Official Bookstore textbook finder",
+      "source_url": "https://yale.bncollege.com/shop/yale/page/find-textbooks",
+      "web_reader_excerpt": "URL not accessible via this tool.",
+      "web_reader_outcome": "The public web reader reported that the provided URL was not accessible through that tool.",
+      "web_reader_scope": "No bookstore page content or course form was returned."
+    }
+  ],
+  "status_meaning": "source-access-limited means the official current bookstore page/results could not be retrieved. It does not mean a course has no books or materials."
+}

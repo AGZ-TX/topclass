@@ -1,0 +1,15 @@
+{
+  "institution": "Columbia University",
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "capture_scope": "Public web-reader Course Number search excerpts for official SIPA Bulletin pages; search snippets only, not full HTML captures.",
+  "files": [
+    {
+      "file": "web-reader-excerpts.json",
+      "collection": "source-captures",
+      "records": 9,
+      "bytes": 196924,
+      "sha256": "8acf211dd0dec8a60454e54455b79ccbbfc98ba7820057a85566337c4156cacb"
+    }
+  ]
+}

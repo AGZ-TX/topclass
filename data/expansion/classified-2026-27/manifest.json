@@ -1,0 +1,140 @@
+{
+  "catalog_year": "2026-27",
+  "raw_source_records": 37927,
+  "exact_duplicate_rows_removed_within_views": 422,
+  "unique_course_records": 26708,
+  "identical_records_merged_across_catalog_views": 10797,
+  "source_views": [
+    {
+      "key": "berkeley-undergraduate",
+      "institution": "UC Berkeley",
+      "catalog_name": "UC Berkeley Undergraduate Catalog 2026-2027",
+      "source_records": 11008,
+      "unique_records_in_view": 10797,
+      "exact_duplicate_rows_removed": 211,
+      "source_url": "https://undergraduate.catalog.berkeley.edu/courses"
+    },
+    {
+      "key": "berkeley-graduate",
+      "institution": "UC Berkeley",
+      "catalog_name": "UC Berkeley Graduate Catalog 2026-2027",
+      "source_records": 11008,
+      "unique_records_in_view": 10797,
+      "exact_duplicate_rows_removed": 211,
+      "source_url": "https://graduate.catalog.berkeley.edu/courses"
+    },
+    {
+      "key": "stanford",
+      "institution": "Stanford University",
+      "catalog_name": "AY26-27 Stanford Bulletin",
+      "source_records": 15911,
+      "unique_records_in_view": 15911,
+      "exact_duplicate_rows_removed": 0,
+      "source_url": "https://bulletin.stanford.edu/courses"
+    }
+  ],
+  "institutions": [
+    "Stanford University",
+    "UC Berkeley"
+  ],
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "stanford-university.json.xz",
+      "institution": "Stanford University",
+      "records": 15911,
+      "primary_area_counts": {
+        "architecture-built-environment": 81,
+        "arts-design-media": 1238,
+        "business-economics-management": 807,
+        "communication-journalism": 327,
+        "computing-data-information": 518,
+        "education-learning": 1349,
+        "engineering-applied-technology": 1313,
+        "environment-earth-climate": 759,
+        "health-medicine": 1231,
+        "humanities-history-languages": 4413,
+        "interdisciplinary-general": 1,
+        "law-policy-governance": 1291,
+        "mathematics-statistics": 295,
+        "natural-physical-sciences": 658,
+        "philosophy-religion-ethics": 606,
+        "psychology-cognitive-science": 263,
+        "social-sciences": 761
+      },
+      "expertise_tag_counts": {
+        "ai-data": 746,
+        "business-strategy": 994,
+        "design-hci": 48,
+        "electrical-embedded": 211,
+        "finance-accounting": 379,
+        "law-compliance": 1573,
+        "marketing-product": 123,
+        "math-foundations": 578,
+        "mechanical-manufacturing": 209,
+        "mobile-development": 5,
+        "operations-management": 79,
+        "robotics-controls": 100,
+        "security-privacy": 47,
+        "software-systems": 78
+      },
+      "classification_status_counts": {
+        "candidate": 15911
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 567144,
+      "compressed_sha256": "c32d629bed660fbb869449e4e0a0298adb0fbcac3222f74a175f29223d443d69"
+    },
+    {
+      "file": "uc-berkeley.json.xz",
+      "institution": "UC Berkeley",
+      "records": 10797,
+      "primary_area_counts": {
+        "agriculture-animal-veterinary": 116,
+        "architecture-built-environment": 398,
+        "arts-design-media": 698,
+        "business-economics-management": 1034,
+        "communication-journalism": 332,
+        "computing-data-information": 349,
+        "education-learning": 445,
+        "engineering-applied-technology": 922,
+        "environment-earth-climate": 147,
+        "health-medicine": 407,
+        "humanities-history-languages": 2817,
+        "interdisciplinary-general": 1,
+        "law-policy-governance": 509,
+        "mathematics-statistics": 248,
+        "military-security": 38,
+        "natural-physical-sciences": 1323,
+        "philosophy-religion-ethics": 108,
+        "psychology-cognitive-science": 176,
+        "public-service-social-work": 118,
+        "social-sciences": 611
+      },
+      "expertise_tag_counts": {
+        "ai-data": 314,
+        "business-strategy": 561,
+        "design-hci": 28,
+        "electrical-embedded": 121,
+        "finance-accounting": 221,
+        "law-compliance": 465,
+        "marketing-product": 122,
+        "math-foundations": 351,
+        "mechanical-manufacturing": 143,
+        "operations-management": 78,
+        "robotics-controls": 42,
+        "security-privacy": 28,
+        "software-systems": 57
+      },
+      "classification_status_counts": {
+        "candidate": 10797
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 356416,
+      "compressed_sha256": "f5cd429506ea12a2327d48a6c9c583974c7f3f1dd30158dc0cb437e6dbbf59f8"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "institution": "Massachusetts Institute of Technology",
+  "collection_scope": "Historical MIT OCW materials only; not current course adoption data.",
+  "catalog_year_context": "2026-27 course identity joined to separate historical source term",
+  "source_term": "Spring 2008",
+  "historical_only": true,
+  "applies_to_2026_27_current_adoption": false,
+  "checked_on": "2026-09-28",
+  "course_key": "mit:d3e471c54175",
+  "course_code": "21L.017",
+  "matching_rule": "Exact course code 21L.017 joins to MIT catalog course_key mit:d3e471c54175; no title-only join.",
+  "sources": [
+    {
+      "source_title": "MIT OCW Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-017-the-art-of-the-probable-literature-and-probability-spring-2008/pages/syllabus/",
+      "historical_term_evidence": "As Taught In: Spring 2008",
+      "scope": "Nine specific editions are under 'The following texts are to be purchased'; OCW says it strongly prefers those editions."
+    },
+    {
+      "source_title": "MIT OCW Readings",
+      "url": "https://ocw.mit.edu/courses/21l-017-the-art-of-the-probable-literature-and-probability-spring-2008/pages/readings/",
+      "historical_term_evidence": "As Taught In: Spring 2008",
+      "scope": "Weekly book, excerpt, article, correspondence, and course handout citations; reading details can vary by section."
+    },
+    {
+      "source_title": "MIT Online Subject Listing – 21L",
+      "url": "https://student.mit.edu/catalog/m21La.html",
+      "current_term": "Fall 2026",
+      "scope": "Same current code; says 'No textbook information available', retained as a current information gap only."
+    }
+  ],
+  "summary": {
+    "course_rows": 1,
+    "unique_historical_resource_rows": 44,
+    "occurrence_rows": 56,
+    "rows_with_isbn": 26,
+    "unique_isbn_values": 26,
+    "text_to_be_purchased_occurrences": 9,
+    "optional_reading_occurrences": 3
+  },
+  "files": [
+    {
+      "file": "historical-materials.json.xz",
+      "collection": "materials",
+      "records": 1,
+      "unique_resource_rows": 44,
+      "compressed_bytes": 7720,
+      "compressed_sha256": "9c52bd45c5fc9a77446300d1fdc901719afe17b3e07a977d6c9286d8de1160cf"
+    }
+  ],
+  "limitations": [
+    "This capture represents the public historical OCW pages; it is not a complete current 2026-27 syllabus or adoption list.",
+    "Some PDFs, external full texts, books, and third-party resources are linked by OCW, but their contents were not downloaded or inspected.",
+    "Section-specific readings can vary; the source page says instructors further specify exact weekly readings.",
+    "The current Fall 2026 Subject Listing states textbook information is unavailable; it does not say no books or readings are used."
+  ],
+  "books_downloaded": false
+}

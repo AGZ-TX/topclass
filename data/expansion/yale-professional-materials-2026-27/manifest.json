@@ -1,0 +1,125 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Yale University",
+  "dataset_name": "Yale professional-school catalog-description materials evidence ledger",
+  "checked_on": "2026-09-27",
+  "inventory_source": "data/expansion/yale-professional-catalogs-2026-27/yale-professional.json.xz",
+  "inventory_source_sha256": "0c1fc3c452824b0dd3030ffc31b578f76bb7287989f4a0412320b5a6b1e2ce33",
+  "course_identity_entries": 2034,
+  "status_counts": {
+    "found": 6,
+    "not-researched": 1000,
+    "searched-no-book-evidence": 1028
+  },
+  "entries_by_record_scope": {
+    "catalog-description": {
+      "found": 6,
+      "not-researched": 398,
+      "searched-no-book-evidence": 999
+    },
+    "term-offering-listing": {
+      "not-researched": 329,
+      "searched-no-book-evidence": 29
+    },
+    "title-only-course-reference": {
+      "not-researched": 273
+    }
+  },
+  "descriptions_scanned": 1034,
+  "records_without_captured_descriptions": 1000,
+  "courses_with_named_material_records": 6,
+  "named_material_record_count": 8,
+  "generic_or_negative_catalog_statement_count": 27,
+  "resource_identity_candidate_groups": [
+    {
+      "resource_title": "Book of Order",
+      "creators_as_stated": [],
+      "identity_status": "Named title and component sections are present; edition, publisher, and identifier are absent.",
+      "course_keys": [
+        "yale-professional:divinity:8f927c63985864"
+      ],
+      "source_urls": [
+        "https://catalog.yale.edu/div/areas-courses-study/area-ii-theological-studies/"
+      ],
+      "course_count": 1
+    },
+    {
+      "resource_title": "Directory for Worship",
+      "creators_as_stated": [],
+      "identity_status": "Named document and denomination are stated; revision/version and identifier are absent.",
+      "course_keys": [
+        "yale-professional:divinity:8f927c63985864"
+      ],
+      "source_urls": [
+        "https://catalog.yale.edu/div/areas-courses-study/area-ii-theological-studies/"
+      ],
+      "course_count": 1
+    },
+    {
+      "resource_title": "Open Standards for the Practice of Conservation",
+      "creators_as_stated": [],
+      "identity_status": "Source gives the exact title and a visible URL; a version/edition is not stated.",
+      "course_keys": [
+        "yale-professional:environment:b0111eae938386"
+      ],
+      "source_urls": [
+        "https://catalog.yale.edu/environment/subjects-instruction/"
+      ],
+      "course_count": 1
+    },
+    {
+      "resource_title": "Theological Bach Reader",
+      "creators_as_stated": [
+        "Markus Rathey"
+      ],
+      "identity_status": "Source names title and editor; edition, publisher, and identifier are absent.",
+      "course_keys": [
+        "yale-professional:divinity:2364c61ef7f89b",
+        "yale-professional:music:86e20bec6951d9"
+      ],
+      "source_urls": [
+        "https://bulletin.yale.edu/bulletins/music/courses-instruction/",
+        "https://catalog.yale.edu/div/areas-courses-study/area-iii-historical-studies/"
+      ],
+      "course_count": 2
+    }
+  ],
+  "recurrent_resource_candidate_groups": [
+    {
+      "resource_title": "Theological Bach Reader",
+      "creators_as_stated": [
+        "Markus Rathey"
+      ],
+      "identity_status": "Source names title and editor; edition, publisher, and identifier are absent.",
+      "course_keys": [
+        "yale-professional:divinity:2364c61ef7f89b",
+        "yale-professional:music:86e20bec6951d9"
+      ],
+      "source_urls": [
+        "https://bulletin.yale.edu/bulletins/music/courses-instruction/",
+        "https://catalog.yale.edu/div/areas-courses-study/area-iii-historical-studies/"
+      ],
+      "course_count": 2
+    }
+  ],
+  "scope_note": "One status row per Yale professional catalog course_key. The scan uses only captured course-description text; Law/SOM/listing-only rows and title-only references are marked not-researched. Annual catalog-description evidence and term-offering record_scope/catalog_term_labels remain separate.",
+  "status_rule": "found means the captured description explicitly names a resource; it does not prove the current term's complete assignment/adoption. searched-no-book-evidence means description text was scanned and yielded no individually named resource; generic statements may be retained with recurrence_eligible=false. not-researched means no description text was captured and no additional material source was searched. searched-no-public-material is not used because no per-course public materials search was run.",
+  "scan_method": "Offline scan of the saved compressed inventory only. Exact named references were captured from explicit course-description phrases; no source page, syllabus, bookstore, reserve, login-only source, or external URL was fetched.",
+  "material_capture_rules": [
+    "Only explicitly named/cited items are stored in materials.",
+    "Generic reading lists, assigned articles with no titles, course titles, and title-only program references are not resource records and cannot enter recurrence grouping.",
+    "Explicit negative or generic reading statements are stored under catalog_statements with recurrence_eligible=false.",
+    "Term-offering records retain their term scope; no annual-catalog inference is made from them.",
+    "Bibliographic edition/publisher/ISBN details are not inferred when absent from the captured description."
+  ],
+  "files": [
+    {
+      "file": "materials-ledger.json.xz",
+      "collection": "materials",
+      "institution": "Yale University",
+      "records": 2034,
+      "compressed_bytes": 101484,
+      "compressed_sha256": "6c12e8de44d3ec5012632e0acbbc49876bf7ae02147a26d4aadd3c239b76b863"
+    }
+  ]
+}

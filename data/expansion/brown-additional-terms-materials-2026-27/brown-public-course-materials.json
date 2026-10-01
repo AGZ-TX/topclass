@@ -1,0 +1,1750 @@
+{
+  "institution": "Brown University",
+  "academic_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "scope": "Supplemental public course-site materials evidence for selected Brown CS courses. The source set covers explicitly checked current-term pages, not every Brown course or every Canvas/private course resource.",
+  "materials": [
+    {
+      "course_key": "brown:CSCI 0111E:f948e461cd",
+      "course_code": "CSCI 0111E",
+      "course_title": "Data-Centric Intro to Computing and Coding Agents",
+      "term_code": "202610",
+      "term_name": "Fall 2026",
+      "section_crns": [
+        "16127",
+        "16128",
+        "16129"
+      ],
+      "status": "found",
+      "checked_on": "2026-09-28",
+      "checked_source": {
+        "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources/syllabus.html",
+        "source_scope": "Public current Fall 2026 syllabus, lecture schedule, and resources pages; named textbook, five reference guides, one linked reading, and software are directly listed.",
+        "checked_on": "2026-09-28"
+      },
+      "materials": [
+        {
+          "material_id": "brown-public:202610:csci-0111e:a-data-centric-introduction-to-computing",
+          "resource_type": "book",
+          "exact_source_title_or_citation": "A Data-Centric Introduction to Computing",
+          "authors": "Kathi Fisler; Shriram Krishnamurthi; Benjamin S. Lerner; Joe Gibbs Politz",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://dcic-world.org/",
+          "assignment_role": "Textbook (course syllabus); lecture reading links cite sections 3.1, 3.2, 3.3, 3.4, and 4.1.4",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources/syllabus.html",
+          "resource_url": "https://dcic-world.org/",
+          "evidence_excerpt": "Required materials: The textbook and supporting materials (including additional notes) will all be available free of charge through the Lectures page.",
+          "evidence_location": "Syllabus > High-level summary; Lectures page reading column",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": true,
+          "item_type": "book",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-0111e:guide-to-learning",
+          "resource_type": "reference guide",
+          "exact_source_title_or_citation": "Guide to Learning",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://cs.brown.edu/courses/csci0111e/fall26/resources/guide-to-learning.html",
+          "assignment_role": "Reference guide",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources.html",
+          "resource_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources/guide-to-learning.html",
+          "evidence_excerpt": "how to get the most out of lecture and habits that make learning to program go faster",
+          "evidence_location": "Resources > Reference guides",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": false,
+          "item_type": "reference guide",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-0111e:data-concepts-structure-and-design",
+          "resource_type": "reference guide",
+          "exact_source_title_or_citation": "Data Concepts: Structure and Design",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://cs.brown.edu/courses/csci0111e/fall26/resources/guide-to-data-concepts.html",
+          "assignment_role": "Reference guide",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources.html",
+          "resource_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources/guide-to-data-concepts.html",
+          "evidence_excerpt": "data concepts, their fields and operations, and how to design them",
+          "evidence_location": "Resources > Reference guides",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": false,
+          "item_type": "reference guide",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-0111e:guide-to-planning",
+          "resource_type": "reference guide",
+          "exact_source_title_or_citation": "Guide to Planning",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://cs.brown.edu/courses/csci0111e/fall26/resources/guide-to-planning.html",
+          "assignment_role": "Reference guide",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources.html",
+          "resource_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources/guide-to-planning.html",
+          "evidence_excerpt": "what a plan is, two styles for writing one, and what else to put in it",
+          "evidence_location": "Resources > Reference guides",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": false,
+          "item_type": "reference guide",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-0111e:guide-to-test-cases",
+          "resource_type": "reference guide",
+          "exact_source_title_or_citation": "Guide to Test Cases",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://cs.brown.edu/courses/csci0111e/fall26/resources/guide-to-test-cases.html",
+          "assignment_role": "Reference guide",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources.html",
+          "resource_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources/guide-to-test-cases.html",
+          "evidence_excerpt": "what an example or test looks like, how to come up with good ones, and how they are graded",
+          "evidence_location": "Resources > Reference guides",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": false,
+          "item_type": "reference guide",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-0111e:guide-to-testing-plans",
+          "resource_type": "reference guide",
+          "exact_source_title_or_citation": "Guide to Testing Plans",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://cs.brown.edu/courses/csci0111e/fall26/resources/guide-to-testing-plans.html",
+          "assignment_role": "Reference guide",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources.html",
+          "resource_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources/guide-to-testing-plans.html",
+          "evidence_excerpt": "deciding whether a set of tests is enough, and recording that decision",
+          "evidence_location": "Resources > Reference guides",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": false,
+          "item_type": "reference guide",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-0111e:offloading-no-outsourcing",
+          "resource_type": "course reading",
+          "exact_source_title_or_citation": "Offloading? No Outsourcing!",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://paulkirschner173727.substack.com/p/offloading-no-outsourcing",
+          "assignment_role": "Reading (lecture schedule; no required/suggested label)",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/lectures.html",
+          "resource_url": "https://paulkirschner173727.substack.com/p/offloading-no-outsourcing",
+          "evidence_excerpt": "Lecture 1 lists “Offloading? No Outsourcing!” in the Reading column.",
+          "evidence_location": "Lectures > Lecture 1 (Sep 9)",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": false,
+          "item_type": "course reading",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-0111e:pyret-code-pyret-org",
+          "resource_type": "software",
+          "exact_source_title_or_citation": "Pyret / code.pyret.org",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://code.pyret.org/",
+          "assignment_role": "Software (course resources page)",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources.html",
+          "resource_url": "https://code.pyret.org/",
+          "evidence_excerpt": "For the Pyret portion of the course, we will be working in code.pyret.org as the programming environment.",
+          "evidence_location": "Resources > Software > Pyret",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": false,
+          "item_type": "software",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-0111e:vscode-and-claude-code",
+          "resource_type": "software",
+          "exact_source_title_or_citation": "VSCode and Claude Code",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "title:vscode-and-claude-code",
+          "assignment_role": "Software (course resources page)",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources.html",
+          "resource_url": null,
+          "evidence_excerpt": "For the Python segment of the course, we will use VSCode and Claude Code.",
+          "evidence_location": "Resources > Software > Python",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": false,
+          "item_type": "software",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-0111e:gemini-gems",
+          "resource_type": "software",
+          "exact_source_title_or_citation": "Gemini Gems",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "title:gemini-gems",
+          "assignment_role": "Software (course resources page)",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/resources.html",
+          "resource_url": null,
+          "evidence_excerpt": "We are specifically using Gemini because we can all share a configuration file.",
+          "evidence_location": "Resources > Software > Pyret",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": false,
+          "item_type": "software",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-0111e:csci-0111e-fall-2026-lectures-page",
+          "resource_type": "course resource collection",
+          "exact_source_title_or_citation": "CSCI 0111E Fall 2026 Lectures page",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://cs.brown.edu/courses/csci0111e/fall26/lectures.html",
+          "assignment_role": "Lecture readings and materials index",
+          "source_url": "https://cs.brown.edu/courses/csci0111e/fall26/lectures.html",
+          "resource_url": "https://cs.brown.edu/courses/csci0111e/fall26/lectures.html",
+          "evidence_excerpt": "Lecture schedule, most recent first.",
+          "evidence_location": "Lectures schedule",
+          "course_key": "brown:CSCI 0111E:f948e461cd",
+          "term_code": "202610",
+          "section_crns": [
+            "16127",
+            "16128",
+            "16129"
+          ],
+          "is_book": false,
+          "item_type": "course resource collection",
+          "checked_on": "2026-09-28"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "course_key": "brown:CSCI 0190:d356d056c8",
+      "course_code": "CSCI 0190",
+      "course_title": "Accelerated Introduction to Computer Science",
+      "term_code": "202610",
+      "term_name": "Fall 2026",
+      "section_crns": [
+        "13668",
+        "15950",
+        "15951",
+        "15952"
+      ],
+      "status": "found",
+      "checked_on": "2026-09-28",
+      "checked_source": {
+        "source_url": "https://cs.brown.edu/courses/csci0190/2026/policy.html",
+        "source_scope": "Public Fall 2026 course syllabus explicitly identifies the primary textbook; Brown course home page links to the named title and author page.",
+        "checked_on": "2026-09-28"
+      },
+      "materials": [
+        {
+          "material_id": "brown-public:202610:csci-0190:a-data-centric-introduction-to-computing",
+          "resource_type": "book",
+          "exact_source_title_or_citation": "A Data-Centric Introduction to Computing",
+          "authors": "Kathi Fisler; Shriram Krishnamurthi; Benjamin S. Lerner; Joe Gibbs Politz",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://dcic-world.org/",
+          "assignment_role": "Primary course textbook",
+          "source_url": "https://cs.brown.edu/courses/csci0190/2026/policy.html",
+          "resource_url": "https://dcic-world.org/",
+          "evidence_excerpt": "The primary course textbook is DCIC.",
+          "evidence_location": "Syllabus and Course Policies > Books and Materials",
+          "course_key": "brown:CSCI 0190:d356d056c8",
+          "term_code": "202610",
+          "section_crns": [
+            "13668",
+            "15950",
+            "15951",
+            "15952"
+          ],
+          "is_book": true,
+          "item_type": "book",
+          "checked_on": "2026-09-28"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "course_key": "brown:CSCI 0500:772e70fc74",
+      "course_code": "CSCI 0500",
+      "course_title": "Data Structures, Algorithms, and Intractability: An Introduction",
+      "term_code": "202610",
+      "term_name": "Fall 2026",
+      "section_crns": [
+        "13674"
+      ],
+      "status": "found",
+      "checked_on": "2026-09-28",
+      "checked_source": {
+        "source_url": "https://cs.brown.edu/people/ycheng79/csci0500f26.html",
+        "source_scope": "Public course page title and schedule specify Fall 2026; course inventory includes the matching Fall offering.",
+        "checked_on": "2026-09-28"
+      },
+      "materials": [
+        {
+          "material_id": "brown-public:202610:csci-0500:algorithmic-foundations-data-structures-algorithms-and-intractability",
+          "resource_type": "book",
+          "exact_source_title_or_citation": "Algorithmic Foundations: Data Structures, Algorithms, and Intractability",
+          "authors": "Philip N. Klein",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "title:algorithmic-foundations-data-structures-algorithms-and-intractability",
+          "assignment_role": "Textbook",
+          "source_url": "https://cs.brown.edu/people/ycheng79/csci0500f26.html",
+          "resource_url": null,
+          "evidence_excerpt": "Textbook: Algorithmic Foundations: Data Structures, Algorithms, and Intractability. Philip N. Klein.",
+          "evidence_location": "Basic Information > Textbook",
+          "course_key": "brown:CSCI 0500:772e70fc74",
+          "term_code": "202610",
+          "section_crns": [
+            "13674"
+          ],
+          "is_book": true,
+          "item_type": "book",
+          "checked_on": "2026-09-28"
+        }
+      ],
+      "gaps": [
+        "This public syllabus is for Fall 2026; the same canonical course also has a Spring 2027 offering, which this citation does not cover."
+      ]
+    },
+    {
+      "course_key": "brown:CSCI 1360:96a9c45ffb",
+      "course_code": "CSCI 1360",
+      "course_title": "Human Factors in Cybersecurity",
+      "term_code": "202610",
+      "term_name": "Fall 2026",
+      "section_crns": [
+        "14248",
+        "15938"
+      ],
+      "status": "searched-no-book-evidence",
+      "checked_on": "2026-09-28",
+      "checked_source": {
+        "source_url": "https://cs.brown.edu/courses/csci1360/",
+        "source_scope": "Current Fall 2026 public overview and registration page checked; scope is course description and registration, not a complete syllabus.",
+        "checked_on": "2026-09-28"
+      },
+      "materials": [],
+      "gaps": [
+        "The public course-information page says enrolled students use Canvas but does not provide a public reading or material list; this is not a claim that no course materials are used."
+      ]
+    },
+    {
+      "course_key": "brown:CSCI 1550:d64612961d",
+      "course_code": "CSCI 1550",
+      "course_title": "Probabilistic Methods in Computer Science",
+      "term_code": "202610",
+      "term_name": "Fall 2026",
+      "section_crns": [
+        "14258"
+      ],
+      "status": "found",
+      "checked_on": "2026-09-28",
+      "checked_source": {
+        "source_url": "https://cs.brown.edu/courses/csci1550/info.html",
+        "source_scope": "Course information page links a Fall 2026 syllabus and explicitly names the textbook and authors; page last updated Sep 2026.",
+        "checked_on": "2026-09-28"
+      },
+      "materials": [
+        {
+          "material_id": "brown-public:202610:csci-1550:probability-and-computing-randomization-and-probabilistic-techniques-in-algorith",
+          "resource_type": "book",
+          "exact_source_title_or_citation": "Probability and Computing: Randomization and Probabilistic Techniques in Algorithms and Data Analysis, 2nd Edition",
+          "authors": "Michael Mitzenmacher; Eli Upfal",
+          "edition": "",
+          "isbn": "110715488X",
+          "recurrence_key": "url:https://www.amazon.com/Probability-Computing-Randomization-Probabilistic-Techniques/dp/110715488X",
+          "assignment_role": "The textbook for the course",
+          "source_url": "https://cs.brown.edu/courses/csci1550/info.html",
+          "resource_url": "https://www.amazon.com/Probability-Computing-Randomization-Probabilistic-Techniques/dp/110715488X",
+          "evidence_excerpt": "The textbook for the course is Probability and Computing: Randomization and Probabilistic Techniques in Algorithms and Data Analysis, 2nd Edition by Michael Mitzenmacher and Eli Upfal.",
+          "evidence_location": "Textbook section",
+          "course_key": "brown:CSCI 1550:d64612961d",
+          "term_code": "202610",
+          "section_crns": [
+            "14258"
+          ],
+          "is_book": true,
+          "item_type": "book",
+          "checked_on": "2026-09-28",
+          "isbn_validation": "ISBN-10 copied from the Brown course page book-link path; no ISBN conversion applied",
+          "isbn_source_url": "https://www.amazon.com/Probability-Computing-Randomization-Probabilistic-Techniques/dp/110715488X",
+          "isbn_evidence_excerpt": "The Brown course page links the textbook to a URL containing /dp/110715488X."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "course_key": "brown:CSCI 1730:ecb206abbb",
+      "course_code": "CSCI 1730",
+      "course_title": "Design and Implementation of Programming Languages",
+      "term_code": "202610",
+      "term_name": "Fall 2026",
+      "section_crns": [
+        "14268",
+        "16025"
+      ],
+      "status": "found",
+      "checked_on": "2026-09-28",
+      "checked_source": {
+        "source_url": "https://cs.brown.edu/courses/csci1730/2026/policy.html",
+        "source_scope": "Public current Fall 2026 syllabus states primary course textbook and software directly.",
+        "checked_on": "2026-09-28"
+      },
+      "materials": [
+        {
+          "material_id": "brown-public:202610:csci-1730:programming-languages-application-and-interpretation-plai-third-edition",
+          "resource_type": "book",
+          "exact_source_title_or_citation": "Programming Languages: Application and Interpretation (PLAI), third edition",
+          "authors": "Shriram Krishnamurthi",
+          "edition": "third edition",
+          "isbn": null,
+          "recurrence_key": "url:https://www.plai.org/",
+          "assignment_role": "Primary course textbook",
+          "source_url": "https://cs.brown.edu/courses/csci1730/2026/policy.html",
+          "resource_url": "https://www.plai.org/",
+          "evidence_excerpt": "The primary course textbook is the third edition of PLAI.",
+          "evidence_location": "Syllabus and Course Policies > Books and Materials",
+          "course_key": "brown:CSCI 1730:ecb206abbb",
+          "term_code": "202610",
+          "section_crns": [
+            "14268",
+            "16025"
+          ],
+          "is_book": true,
+          "item_type": "book",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-1730:drracket-8-18",
+          "resource_type": "software",
+          "exact_source_title_or_citation": "DrRacket 8.18",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://download.racket-lang.org/",
+          "assignment_role": "Primary course software",
+          "source_url": "https://cs.brown.edu/courses/csci1730/2026/policy.html",
+          "resource_url": "https://download.racket-lang.org/",
+          "evidence_excerpt": "The primary course software is DrRacket. Make sure you’ve installed version 8.18.",
+          "evidence_location": "Syllabus and Course Policies > Books and Materials",
+          "course_key": "brown:CSCI 1730:ecb206abbb",
+          "term_code": "202610",
+          "section_crns": [
+            "14268",
+            "16025"
+          ],
+          "is_book": false,
+          "item_type": "software",
+          "checked_on": "2026-09-28"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "course_key": "brown:CSCI 1800:bb6ffbea9a",
+      "course_code": "CSCI 1800",
+      "course_title": "Cybersecurity and International Relations",
+      "term_code": "202620",
+      "term_name": "Spring 2027",
+      "section_crns": [
+        "24811",
+        "25168"
+      ],
+      "status": "source-access-limited",
+      "checked_on": "2026-09-28",
+      "checked_source": {
+        "source_url": "https://cs.brown.edu/courses/csci1800/",
+        "source_scope": "The public course page is stale relative to the catalog-mapped Spring 2027 offering; the page says Spring 2026 registration and directs students to Canvas.",
+        "checked_on": "2026-09-28"
+      },
+      "materials": [],
+      "gaps": [
+        "The visible course page is labeled Spring 2026 rather than the catalog-mapped Spring 2027 offering and directs enrolled students to Canvas. No Spring 2027 syllabus or public material list was available from this page."
+      ]
+    },
+    {
+      "course_key": "brown:CSCI 1951R:09f0fa8aab",
+      "course_code": "CSCI 1951R",
+      "course_title": "Introduction to Robotics",
+      "term_code": "202610",
+      "term_name": "Fall 2026",
+      "section_crns": [
+        "14271"
+      ],
+      "status": "found",
+      "checked_on": "2026-09-28",
+      "checked_source": {
+        "source_url": "https://cs.brown.edu/courses/cs1951r/",
+        "source_scope": "Public Brown CS course site is titled CS1951R Fall 2026 and directly identifies the manual as textbook and drone hardware as course-provided.",
+        "checked_on": "2026-09-28"
+      },
+      "materials": [
+        {
+          "material_id": "brown-public:202610:csci-1951r:the-duckiedrone-operation-manual",
+          "resource_type": "book",
+          "exact_source_title_or_citation": "The Duckiedrone Operation Manual",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://docs.duckietown.com/ente/opmanual-dd24/intro.html",
+          "assignment_role": "Class textbook",
+          "source_url": "https://cs.brown.edu/courses/cs1951r/",
+          "resource_url": "https://docs.duckietown.com/ente/opmanual-dd24/intro.html",
+          "evidence_excerpt": "The class textbook can be found online at The Duckiedrone Operation Manual.",
+          "evidence_location": "Textbook section",
+          "course_key": "brown:CSCI 1951R:09f0fa8aab",
+          "term_code": "202610",
+          "section_crns": [
+            "14271"
+          ],
+          "is_book": true,
+          "item_type": "book",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-1951r:course-provided-quadcopter-drone-kit",
+          "resource_type": "equipment",
+          "exact_source_title_or_citation": "Course-provided quadcopter/drone kit",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://get.duckietown.com/",
+          "assignment_role": "Course-provided equipment",
+          "source_url": "https://cs.brown.edu/courses/cs1951r/",
+          "resource_url": "https://get.duckietown.com/",
+          "evidence_excerpt": "We will provide team with their own robot for the duration of the course.",
+          "evidence_location": "Course overview and Hardware section",
+          "course_key": "brown:CSCI 1951R:09f0fa8aab",
+          "term_code": "202610",
+          "section_crns": [
+            "14271"
+          ],
+          "is_book": false,
+          "item_type": "equipment",
+          "checked_on": "2026-09-28"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "course_key": "brown:CSCI 2952C:a0ae285436",
+      "course_code": "CSCI 2952C",
+      "course_title": "Learning with Limited Labeled Data",
+      "term_code": "202610",
+      "term_name": "Fall 2026",
+      "section_crns": [
+        "14284"
+      ],
+      "status": "found",
+      "checked_on": "2026-09-28",
+      "checked_source": {
+        "source_url": "https://cs.brown.edu/courses/csci2952c/",
+        "source_scope": "Public Fall 2026 course page lists a dated schedule of research-paper readings, marks supplemental readings, and states “Textbook: None”.",
+        "checked_on": "2026-09-28"
+      },
+      "materials": [
+        {
+          "material_id": "brown-public:202610:csci-2952c:scalable-diffusion-models-with-transformers-william-peebles-and-saining-xie-inte",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Scalable Diffusion Models with Transformers. William Peebles and Saining Xie. International Conference on Computer Vision (ICCV) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2212.09748",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2212.09748",
+          "evidence_excerpt": "Scalable Diffusion Models with Transformers. William Peebles and Saining Xie. International Conference on Computer Vision (ICCV) 2023.",
+          "evidence_location": "Course Schedule > Dec 1 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:high-resolution-image-synthesis-with-latent-diffusion-models",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "High-Resolution Image Synthesis with Latent Diffusion Models. Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Björn Ommer. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2022.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/abs/2112.10752",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/abs/2112.10752",
+          "evidence_excerpt": "High-Resolution Image Synthesis with Latent Diffusion Models. Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Björn Ommer. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2022.",
+          "evidence_location": "Course Schedule > Dec 1 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:videopoet-a-large-language-model-for-zero-shot-video-generation-dan-kondratyuk-l",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "VideoPoet: A Large Language Model for Zero-Shot Video Generation. Dan Kondratyuk, Lijun Yu, Xiuye Gu, José Lezama, Jonathan Huang, Grant Schindler, Rachel Hornung, Vighnesh Birodkar, Jimmy Yan, Ming-Chang Chiu, Krishna Somandepalli, Hassan Akbari, Yair Alon, Yong Cheng, Josh Dillon, Agrim Gupta, Meera Hahn, Anja Hauth, David Hendon, Alonso Martinez, David Minnen, Mikhail Sirotenko, Kihyuk Sohn, Xuan Yang, Hartwig Adam, Ming-Hsuan Yang, Irfan Essa, Huisheng Wang, David A. Ross, Bryan Seybold, and Lu Jiang. International Conference on Machine Learning (ICML) 2024.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2312.14125",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2312.14125",
+          "evidence_excerpt": "VideoPoet: A Large Language Model for Zero-Shot Video Generation. Dan Kondratyuk, Lijun Yu, Xiuye Gu, José Lezama, Jonathan Huang, Grant Schindler, Rachel Hornung, Vighnesh Birodkar, Jimmy Yan, Ming-Chang Chiu, Krishna Somandepalli, Hassan Akbari, Yair Alon, Yong Cheng, Josh Dillon, Agrim Gupta, Meera Hahn, Anja Hauth, David Hendon, Alonso Martinez, David Minnen, Mikhail Sirotenko, Kihyuk Sohn, Xuan Yang, Hartwig Adam, Ming-Hsuan Yang, Irfan Essa, Huisheng Wang, David A. Ross, Bryan Seybold, and Lu Jiang. International Conference on Machine Learning (ICML) 2024.",
+          "evidence_location": "Course Schedule > Dec 3 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:stable-video-diffusion-scaling-latent-video-diffusion-models-to-large-datasets",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Stable Video Diffusion: Scaling Latent Video Diffusion Models to Large Datasets. Andreas Blattmann, Tim Dockhorn, Sumith Kulal, Daniel Mendelevitch, Maciej Kilian, Dominik Lorenz, Yam Levi, Zion English, Vikram Voleti, Adam Letts, Varun Jampani, and Robin Rombach. ArXiv 2311.15127 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2311.15127",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2311.15127",
+          "evidence_excerpt": "Stable Video Diffusion: Scaling Latent Video Diffusion Models to Large Datasets. Andreas Blattmann, Tim Dockhorn, Sumith Kulal, Daniel Mendelevitch, Maciej Kilian, Dominik Lorenz, Yam Levi, Zion English, Vikram Voleti, Adam Letts, Varun Jampani, and Robin Rombach. ArXiv 2311.15127 2023.",
+          "evidence_location": "Course Schedule > Dec 3 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:does-math-reasoning-improve-general-llm-capabilities-understanding-transferabili",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Does Math Reasoning Improve General LLM Capabilities? Understanding Transferability of LLM Reasoning. Maggie Huan, Yuetai Li, Tuney Zheng, Xiaoyu Xu, Seungone Kim, Minxin Du, Radha Poovendran, Graham Neubig, and Xiang Yue. ArXiv 2507.00432 2025.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2507.00432",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2507.00432",
+          "evidence_excerpt": "Does Math Reasoning Improve General LLM Capabilities? Understanding Transferability of LLM Reasoning. Maggie Huan, Yuetai Li, Tuney Zheng, Xiaoyu Xu, Seungone Kim, Minxin Du, Radha Poovendran, Graham Neubig, and Xiang Yue. ArXiv 2507.00432 2025.",
+          "evidence_location": "Course Schedule > Nov 10 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:sft-memorizes-rl-generalizes-a-comparative-study-of-foundation-model-post-traini",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model Post-training. Tianzhe Chu, Yuexiang Zhai, Jihan Yang, Shengbang Tong, Saining Xie, Dale Schuurmans, Quoc V. Le, Sergey Levine, and Yi Ma. International Conference on Machine Learning (ICML) 2025.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2501.17161",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2501.17161",
+          "evidence_excerpt": "SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model Post-training. Tianzhe Chu, Yuexiang Zhai, Jihan Yang, Shengbang Tong, Saining Xie, Dale Schuurmans, Quoc V. Le, Sergey Levine, and Yi Ma. International Conference on Machine Learning (ICML) 2025.",
+          "evidence_location": "Course Schedule > Nov 10 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:does-reinforcement-learning-really-incentivize-reasoning-capacity-in-llms-beyond",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model? Yang Yue, Zhiqi Chen, Rui Lu, Andrew Zhao, Zhaokai Wang, Yang Yue, Shiji Song, and Gao Huang. ArXiv 2504.13837 2025.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2504.13837",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2504.13837",
+          "evidence_excerpt": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model? Yang Yue, Zhiqi Chen, Rui Lu, Andrew Zhao, Zhaokai Wang, Yang Yue, Shiji Song, and Gao Huang. ArXiv 2504.13837 2025.",
+          "evidence_location": "Course Schedule > Nov 12 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:echo-chamber-rl-post-training-amplifies-behaviors-learned-in-pretraining",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Echo Chamber: RL Post-training Amplifies Behaviors Learned in Pretraining. Rosie Zhao, Alexandru Meterez, Sham Kakade, Cengiz Pehlevan, Samy Jelassi, and Eran Malach. Conference on Language Modeling (COLM) 2025.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2504.07912",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2504.07912",
+          "evidence_excerpt": "Echo Chamber: RL Post-training Amplifies Behaviors Learned in Pretraining. Rosie Zhao, Alexandru Meterez, Sham Kakade, Cengiz Pehlevan, Samy Jelassi, and Eran Malach. Conference on Language Modeling (COLM) 2025.",
+          "evidence_location": "Course Schedule > Nov 12 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:sparse-feature-circuits-discovering-and-editing-interpretable-causal-graphs-in-l",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models. Samuel Marks, Can Rager, Eric J. Michaud, Yonatan Belinkov, David Bau, and Aaron Mueller. International Conference on Learning Representations (ICLR) 2024.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2403.19647",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2403.19647",
+          "evidence_excerpt": "Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models. Samuel Marks, Can Rager, Eric J. Michaud, Yonatan Belinkov, David Bau, and Aaron Mueller. International Conference on Learning Representations (ICLR) 2024.",
+          "evidence_location": "Course Schedule > Nov 17 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:interpretability-in-the-wild-a-circuit-for-indirect-object-identification-in-gpt",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small. Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, and Jacob Steinhardt. International Conference on Learning Representations (ICLR) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2211.00593",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2211.00593",
+          "evidence_excerpt": "Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small. Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, and Jacob Steinhardt. International Conference on Learning Representations (ICLR) 2023.",
+          "evidence_location": "Course Schedule > Nov 17 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:have-faith-in-faithfulness-going-beyond-circuit-overlap-when-finding-model-mecha",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms. Michael Hanna, Sandro Pezzelle, and Yonatan Belinkov. Conference on Language Modeling (COLM) 2024.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2403.17806",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2403.17806",
+          "evidence_excerpt": "Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms. Michael Hanna, Sandro Pezzelle, and Yonatan Belinkov. Conference on Language Modeling (COLM) 2024.",
+          "evidence_location": "Course Schedule > Nov 19 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:circuit-component-reuse-across-tasks-in-transformer-language-models",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Circuit Component Reuse Across Tasks in Transformer Language Models. Jack Merullo, Carsten Eickhoff, and Ellie Pavlick. International Conference on Learning Representations (ICLR) 2024.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2310.08744",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2310.08744",
+          "evidence_excerpt": "Circuit Component Reuse Across Tasks in Transformer Language Models. Jack Merullo, Carsten Eickhoff, and Ellie Pavlick. International Conference on Learning Representations (ICLR) 2024.",
+          "evidence_location": "Course Schedule > Nov 19 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:super-naturalinstructions-generalization-via-declarative-instructions-on-1600-nl",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks. Yizhong Wang, Swaroop Mishra, Pegah Alipoormolabashi, Yeganeh Kordi, Amirreza Mirzaei, Anjana Arunkumar, Arjun Ashok, Arut Selvan Dhanasekaran, Atharva Naik, David Stap, Eshaan Pathak, Giannis Karamanolakis, Haizhi Gary Lai, Ishan Purohit, Ishani Mondal, Jacob Anderson, Kirby Kuznia, Krima Doshi, Maitreya Patel, Kuntal Kumar Pal, Mehrad Moradshahi, Mihir Parmar, Mirali Purohit, Neeraj Varshney, Phani Rohitha Kaza, Pulkit Verma, Ravsehaj Singh Puri, Rushang Karia, Shailaja Keyur Sampat, Savan Doshi, Siddhartha Mishra, Sujan Reddy, Sumanta Patro, Tanay Dixit, Xudong Shen, Chitta Baral, Yejin Choi, Noah A. Smith, Hannaneh Hajishirzi, and Daniel Khashabi. Conference on Empirical Methods in Natural Language Processing (EMNLP) 2022.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2204.07705",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2204.07705",
+          "evidence_excerpt": "Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks. Yizhong Wang, Swaroop Mishra, Pegah Alipoormolabashi, Yeganeh Kordi, Amirreza Mirzaei, Anjana Arunkumar, Arjun Ashok, Arut Selvan Dhanasekaran, Atharva Naik, David Stap, Eshaan Pathak, Giannis Karamanolakis, Haizhi Gary Lai, Ishan Purohit, Ishani Mondal, Jacob Anderson, Kirby Kuznia, Krima Doshi, Maitreya Patel, Kuntal Kumar Pal, Mehrad Moradshahi, Mihir Parmar, Mirali Purohit, Neeraj Varshney, Phani Rohitha Kaza, Pulkit Verma, Ravsehaj Singh Puri, Rushang Karia, Shailaja Keyur Sampat, Savan Doshi, Siddhartha Mishra, Sujan Reddy, Sumanta Patro, Tanay Dixit, Xudong Shen, Chitta Baral, Yejin Choi, Noah A. Smith, Hannaneh Hajishirzi, and Daniel Khashabi. Conference on Empirical Methods in Natural Language Processing (EMNLP) 2022.",
+          "evidence_location": "Course Schedule > Nov 24 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:self-instruct-aligning-language-models-with-self-generated-instructions",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Self-Instruct: Aligning Language Models with Self-Generated Instructions. Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, and Hannaneh Hajishirzi. Meeting of the Association for Computational Linguistics (ACL) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2212.10560",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2212.10560",
+          "evidence_excerpt": "Self-Instruct: Aligning Language Models with Self-Generated Instructions. Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, and Hannaneh Hajishirzi. Meeting of the Association for Computational Linguistics (ACL) 2023.",
+          "evidence_location": "Course Schedule > Nov 24 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:lima-less-is-more-for-alignment-chunting-zhou-pengfei-liu-puxin-xu-srini-iyer-ji",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "LIMA: Less Is More for Alignment. Chunting Zhou, Pengfei Liu, Puxin Xu, Srini Iyer, Jiao Sun, Yuning Mao, Xuezhe Ma, Avia Efrat, Ping Yu, Lili Yu, Susan Zhang, Gargi Ghosh, Mike Lewis, Luke Zettlemoyer, and Omer Levy. Neural Information Processing Systems (NeurIPS) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2305.11206",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2305.11206",
+          "evidence_excerpt": "LIMA: Less Is More for Alignment. Chunting Zhou, Pengfei Liu, Puxin Xu, Srini Iyer, Jiao Sun, Yuning Mao, Xuezhe Ma, Avia Efrat, Ping Yu, Lili Yu, Susan Zhang, Gargi Ghosh, Mike Lewis, Luke Zettlemoyer, and Omer Levy. Neural Information Processing Systems (NeurIPS) 2023.",
+          "evidence_location": "Course Schedule > Nov 5 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:jailbroken-how-does-llm-safety-training-fail-alexander-wei-nika-haghtalab-and-ja",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Jailbroken: How Does LLM Safety Training Fail? Alexander Wei, Nika Haghtalab, and Jacob Steinhardt. Neural Information Processing Systems (NeurIPS) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2307.02483",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2307.02483",
+          "evidence_excerpt": "Jailbroken: How Does LLM Safety Training Fail? Alexander Wei, Nika Haghtalab, and Jacob Steinhardt. Neural Information Processing Systems (NeurIPS) 2023.",
+          "evidence_location": "Course Schedule > Nov 5 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:direct-preference-optimization-your-language-model-is-secretly-a-reward-model-ra",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model. Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, and Chelsea Finn. Neural Information Processing Systems (NeurIPS) 2022.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2305.18290",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2305.18290",
+          "evidence_excerpt": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model. Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, and Chelsea Finn. Neural Information Processing Systems (NeurIPS) 2022.",
+          "evidence_location": "Course Schedule > Oct 1 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:proximal-policy-optimization-algorithms",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Proximal Policy Optimization Algorithms. John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. ArXiv 1707.06347 2017.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/1707.06347",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/1707.06347",
+          "evidence_excerpt": "Proximal Policy Optimization Algorithms. John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. ArXiv 1707.06347 2017.",
+          "evidence_location": "Course Schedule > Oct 1 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:zero-shot-learning-through-cross-modal-transfer-richard-socher-milind-ganjoo-chr",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Zero-Shot Learning through Cross-Modal Transfer. Richard Socher, Milind Ganjoo, Christopher D. Manning, and Andrew Y. Ng. In Neural Information Processing Systems (NeurIPS) 2013.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://papers.neurips.cc/paper/2013/file/2d6cc4b2d139a53512fb8cbb3086ae2e-Paper.pdf",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://papers.neurips.cc/paper/2013/file/2d6cc4b2d139a53512fb8cbb3086ae2e-Paper.pdf",
+          "evidence_excerpt": "Zero-Shot Learning through Cross-Modal Transfer. Richard Socher, Milind Ganjoo, Christopher D. Manning, and Andrew Y. Ng. In Neural Information Processing Systems (NeurIPS) 2013.",
+          "evidence_location": "Course Schedule > Oct 13 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:learning-transferable-visual-models-from-natural-language-supervision",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Learning Transferable Visual Models From Natural Language Supervision. Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, and Ilya Sutskever. International Conference on Machine Learning (ICML) 2021.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:http://proceedings.mlr.press/v139/radford21a/radford21a.pdf",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "http://proceedings.mlr.press/v139/radford21a/radford21a.pdf",
+          "evidence_excerpt": "Learning Transferable Visual Models From Natural Language Supervision. Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, and Ilya Sutskever. International Conference on Machine Learning (ICML) 2021.",
+          "evidence_location": "Course Schedule > Oct 13 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:does-clip-bind-concepts-probing-compositionality-in-large-image-models-martha-le",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Does CLIP Bind Concepts? Probing Compositionality in Large Image Models. Martha Lewis, Nihal V. Nayak, Peilin Yu, Qinan Yu, Jack Merullo, Stephen H. Bach, and Ellie Pavlick. Meeting of the European Chapter of the ACL (EACL) Findings 2024.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2212.10537",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2212.10537",
+          "evidence_excerpt": "Does CLIP Bind Concepts? Probing Compositionality in Large Image Models. Martha Lewis, Nihal V. Nayak, Peilin Yu, Qinan Yu, Jack Merullo, Stephen H. Bach, and Ellie Pavlick. Meeting of the European Chapter of the ACL (EACL) Findings 2024.",
+          "evidence_location": "Course Schedule > Oct 15 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:learning-to-compose-soft-prompts-for-compositional-zero-shot-learning",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Learning to Compose Soft Prompts for Compositional Zero-Shot Learning. Nihal V. Nayak, Peilin Yu, and Stephen H. Bach. International Conference on Learning Representations (ICLR) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2204.03574",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2204.03574",
+          "evidence_excerpt": "Learning to Compose Soft Prompts for Compositional Zero-Shot Learning. Nihal V. Nayak, Peilin Yu, and Stephen H. Bach. International Conference on Learning Representations (ICLR) 2023.",
+          "evidence_location": "Course Schedule > Oct 15 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:flamingo-a-visual-language-model-for-few-shot-learning-jean-baptiste-alayrac-jef",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Flamingo: a Visual Language Model for Few-Shot Learning. Jean-Baptiste Alayrac, Jeff Donahue, Pauline Luc, Antoine Miech, Iain Barr, Yana Hasson, Karel Lenc, Arthur Mensch, Katie Millican, Malcolm Reynolds, Roman Ring, Eliza Rutherford, Serkan Cabi, Tengda Han, Zhitao Gong, Sina Samangooei, Marianne Monteiro, Jacob Menick, Sebastian Borgeaud, Andrew Brock, Aida Nematzadeh, Sahand Sharifzadeh, Mikolaj Binkowski, Ricardo Barreira, Oriol Vinyals, Andrew Zisserman, and Karen Simonyan. Neural Information Processing Systems (NeurIPS) 2022.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2204.14198",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2204.14198",
+          "evidence_excerpt": "Flamingo: a Visual Language Model for Few-Shot Learning. Jean-Baptiste Alayrac, Jeff Donahue, Pauline Luc, Antoine Miech, Iain Barr, Yana Hasson, Karel Lenc, Arthur Mensch, Katie Millican, Malcolm Reynolds, Roman Ring, Eliza Rutherford, Serkan Cabi, Tengda Han, Zhitao Gong, Sina Samangooei, Marianne Monteiro, Jacob Menick, Sebastian Borgeaud, Andrew Brock, Aida Nematzadeh, Sahand Sharifzadeh, Mikolaj Binkowski, Ricardo Barreira, Oriol Vinyals, Andrew Zisserman, and Karen Simonyan. Neural Information Processing Systems (NeurIPS) 2022.",
+          "evidence_location": "Course Schedule > Oct 20 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:blip-bootstrapping-language-image-pre-training-for-unified-vision-language-under",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation. Junnan Li, Dongxu Li, Caiming Xiong, and Steven Hoi. International Conference on Machine Learning (ICML) 2022.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2201.12086",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2201.12086",
+          "evidence_excerpt": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation. Junnan Li, Dongxu Li, Caiming Xiong, and Steven Hoi. International Conference on Machine Learning (ICML) 2022.",
+          "evidence_location": "Course Schedule > Oct 20 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:minigpt-4-enhancing-vision-language-understanding-with-advanced-large-language-m",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models. Deyao Zhu, Jun Chen, Xiaoqian Shen, Xiang Li, and Mohamed Elhoseiny. International Conference on Learning Representations (ICLR) 2024.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2304.10592",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2304.10592",
+          "evidence_excerpt": "MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models. Deyao Zhu, Jun Chen, Xiaoqian Shen, Xiang Li, and Mohamed Elhoseiny. International Conference on Learning Representations (ICLR) 2024.",
+          "evidence_location": "Course Schedule > Oct 22 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:visual-instruction-tuning",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Visual Instruction Tuning. Haotian Liu, Chunyuan Li, Qingyang Wu, and Yong Jae Lee. Neural Information Processing Systems (NeurIPS) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2304.08485",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2304.08485",
+          "evidence_excerpt": "Visual Instruction Tuning. Haotian Liu, Chunyuan Li, Qingyang Wu, and Yong Jae Lee. Neural Information Processing Systems (NeurIPS) 2023.",
+          "evidence_location": "Course Schedule > Oct 22 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:mmbench-is-your-multi-modal-model-an-all-around-player-yuan-liu-haodong-duan-yua",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "MMBench: Is Your Multi-modal Model an All-around Player? Yuan Liu, Haodong Duan, Yuanhan Zhang, Bo Li, Songyang Zhang, Wangbo Zhao, Yike Yuan, Jiaqi Wang, Conghui He, Ziwei Liu, Kai Chen, and Dahua Lin. European Conference on Computer Vision (ECCV) 2024.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2307.06281",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2307.06281",
+          "evidence_excerpt": "MMBench: Is Your Multi-modal Model an All-around Player? Yuan Liu, Haodong Duan, Yuanhan Zhang, Bo Li, Songyang Zhang, Wangbo Zhao, Yike Yuan, Jiaqi Wang, Conghui He, Ziwei Liu, Kai Chen, and Dahua Lin. European Conference on Computer Vision (ECCV) 2024.",
+          "evidence_location": "Course Schedule > Oct 27 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:instructblip-towards-general-purpose-vision-language-models-with-instruction-tun",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning. Wenliang Dai, Junnan Li, Dongxu Li, Anthony Meng Huat Tiong, Junqi Zhao, Weisheng Wang, Boyang Li, Pascale Fung, and Steven Hoi. Neural Information Processing Systems (NeurIPS) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2305.06500",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2305.06500",
+          "evidence_excerpt": "InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning. Wenliang Dai, Junnan Li, Dongxu Li, Anthony Meng Huat Tiong, Junqi Zhao, Weisheng Wang, Boyang Li, Pascale Fung, and Steven Hoi. Neural Information Processing Systems (NeurIPS) 2023.",
+          "evidence_location": "Course Schedule > Oct 27 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:adding-conditional-control-to-text-to-image-diffusion-models-lvmin-zhang-anyi-ra",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Adding Conditional Control to Text-to-Image Diffusion Models. Lvmin Zhang, Anyi Rao, and Maneesh Agrawala. International Conference on Computer Vision (ICCV) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2302.05543",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2302.05543",
+          "evidence_excerpt": "Adding Conditional Control to Text-to-Image Diffusion Models. Lvmin Zhang, Anyi Rao, and Maneesh Agrawala. International Conference on Computer Vision (ICCV) 2023.",
+          "evidence_location": "Course Schedule > Oct 29 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:instructpix2pix-learning-to-follow-image-editing-instructions",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "InstructPix2Pix: Learning To Follow Image Editing Instructions. Tim Brooks, Aleksander Holynski, and Alexei A. Efros. Conference on Computer Vision and Pattern Recognition (CVPR) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2211.09800",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2211.09800",
+          "evidence_excerpt": "InstructPix2Pix: Learning To Follow Image Editing Instructions. Tim Brooks, Aleksander Holynski, and Alexei A. Efros. Conference on Computer Vision and Pattern Recognition (CVPR) 2023.",
+          "evidence_location": "Course Schedule > Oct 29 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:self-consistency-improves-chain-of-thought-reasoning-in-language-models-xuezhi-w",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Self-Consistency Improves Chain of Thought Reasoning in Language Models. Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou. International Conference on Learning Representations (ICLR) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2203.11171",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2203.11171",
+          "evidence_excerpt": "Self-Consistency Improves Chain of Thought Reasoning in Language Models. Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou. International Conference on Learning Representations (ICLR) 2023.",
+          "evidence_location": "Course Schedule > Oct 6 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:chain-of-thought-prompting-elicits-reasoning-in-large-language-models",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, and Denny Zhou. Neural Information Processing Systems (NeurIPS) 2022.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2201.11903",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2201.11903",
+          "evidence_excerpt": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, and Denny Zhou. Neural Information Processing Systems (NeurIPS) 2022.",
+          "evidence_location": "Course Schedule > Oct 6 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:deepseekmath-pushing-the-limits-of-mathematical-reasoning-in-open-language-model",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models. Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang, Mingchuan Zhang, Y.K. Li, Y. Wu, and Daya Guo. ArXiv 2402.03300 2024.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2402.03300",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2402.03300",
+          "evidence_excerpt": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models. Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang, Mingchuan Zhang, Y.K. Li, Y. Wu, and Daya Guo. ArXiv 2402.03300 2024.",
+          "evidence_location": "Course Schedule > Oct 8 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:deepseek-r1-incentivizing-reasoning-capability-in-llms-via-reinforcement-learnin",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning. DeepSeek-AI. ArXiv 2501.12948 2025.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2501.12948",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2501.12948",
+          "evidence_excerpt": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning. DeepSeek-AI. ArXiv 2501.12948 2025.",
+          "evidence_location": "Course Schedule > Oct 8 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:how-to-read-a-cs-research-paper-philip-w-l-wong",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "How to Read a CS Research Paper? Philip W. L. Wong.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:http://www2.cs.uregina.ca/~pwlfong/CS499/reading-paper.pdf",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "http://www2.cs.uregina.ca/~pwlfong/CS499/reading-paper.pdf",
+          "evidence_excerpt": "How to Read a CS Research Paper? Philip W. L. Wong.",
+          "evidence_location": "Course Schedule > Sep 10 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:how-to-read-a-paper-s-keshav",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "How to Read a Paper. S. Keshav.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:http://ccr.sigcomm.org/online/files/p83-keshavA.pdf",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "http://ccr.sigcomm.org/online/files/p83-keshavA.pdf",
+          "evidence_excerpt": "How to Read a Paper. S. Keshav.",
+          "evidence_location": "Course Schedule > Sep 10 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:how-to-read-a-technical-paper-jason-eisner",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "How to Read a Technical Paper. Jason Eisner.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html",
+          "evidence_excerpt": "How to Read a Technical Paper. Jason Eisner.",
+          "evidence_location": "Course Schedule > Sep 10 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:on-the-opportunities-and-risks-of-foundation-models-rishi-bommasani-drew-a-hudso",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "On the Opportunities and Risks of Foundation Models. Rishi Bommasani, Drew A. Hudson, Ehsan Adeli, Russ Altman, Simran Arora, Sydney von Arx, Michael S. Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, Erik Brynjolfsson, Shyamal Buch, Dallas Card, Rodrigo Castellon, Niladri Chatterji, Annie Chen, Kathleen Creel, Jared Quincy Davis, Dora Demszky, Chris Donahue, Moussa Doumbouya, Esin Durmus, Stefano Ermon, John Etchemendy, Kawin Ethayarajh, Li Fei-Fei, Chelsea Finn, Trevor Gale, Lauren Gillespie, Karan Goel, Noah Goodman, Shelby Grossman, Neel Guha, Tatsunori Hashimoto, Peter Henderson, John Hewitt, Daniel E. Ho, Jenny Hong, Kyle Hsu, Jing Huang, Thomas Icard, Saahil Jain, Dan Jurafsky, Pratyusha Kalluri, Siddharth Karamcheti, Geoff Keeling, Fereshte Khani, Omar Khattab, Pang Wei Koh, Mark Krass, Ranjay Krishna, Rohith Kuditipudi, Ananya Kumar, Faisal Ladhak, Mina Lee, Tony Lee, Jure Leskovec, Isabelle Levent, Xiang Lisa Li, Xuechen Li, Tengyu Ma, Ali Malik, Christopher D. Manning, Suvir Mirchandani, Eric Mitchell, Zanele Munyikwa, Suraj Nair, Avanika Narayan, Deepak Narayanan, Ben Newman, Allen Nie, Juan Carlos Niebles, Hamed Nilforoshan, Julian Nyarko, Giray Ogut, Laurel Orr, Isabel Papadimitriou, Joon Sung Park, Chris Piech, Eva Portelance, Christopher Potts, Aditi Raghunathan, Rob Reich, Hongyu Ren, Frieda Rong, Yusuf Roohani, Camilo Ruiz, Jack Ryan, Christopher Ré, Dorsa Sadigh, Shiori Sagawa, Keshav Santhanam, Andy Shih, Krishnan Srinivasan, Alex Tamkin, Rohan Taori, Armin W. Thomas, Florian Tramèr, Rose E. Wang, William Wang , Bohan Wu, Jiajun Wu, Yuhuai Wu, Sang Michael Xie, Michihiro Yasunaga, Jiaxuan You, Matei Zaharia, Michael Zhang, Tianyi Zhang, Xikun Zhang, Yuhui Zhang, Lucia Zheng, Kaitlyn Zhou, and Percy Liang.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2108.07258",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2108.07258",
+          "evidence_excerpt": "On the Opportunities and Risks of Foundation Models. Rishi Bommasani, Drew A. Hudson, Ehsan Adeli, Russ Altman, Simran Arora, Sydney von Arx, Michael S. Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, Erik Brynjolfsson, Shyamal Buch, Dallas Card, Rodrigo Castellon, Niladri Chatterji, Annie Chen, Kathleen Creel, Jared Quincy Davis, Dora Demszky, Chris Donahue, Moussa Doumbouya, Esin Durmus, Stefano Ermon, John Etchemendy, Kawin Ethayarajh, Li Fei-Fei, Chelsea Finn, Trevor Gale, Lauren Gillespie, Karan Goel, Noah Goodman, Shelby Grossman, Neel Guha, Tatsunori Hashimoto, Peter Henderson, John Hewitt, Daniel E. Ho, Jenny Hong, Kyle Hsu, Jing Huang, Thomas Icard, Saahil Jain, Dan Jurafsky, Pratyusha Kalluri, Siddharth Karamcheti, Geoff Keeling, Fereshte Khani, Omar Khattab, Pang Wei Koh, Mark Krass, Ranjay Krishna, Rohith Kuditipudi, Ananya Kumar, Faisal Ladhak, Mina Lee, Tony Lee, Jure Leskovec, Isabelle Levent, Xiang Lisa Li, Xuechen Li, Tengyu Ma, Ali Malik, Christopher D. Manning, Suvir Mirchandani, Eric Mitchell, Zanele Munyikwa, Suraj Nair, Avanika Narayan, Deepak Narayanan, Ben Newman, Allen Nie, Juan Carlos Niebles, Hamed Nilforoshan, Julian Nyarko, Giray Ogut, Laurel Orr, Isabel Papadimitriou, Joon Sung Park, Chris Piech, Eva Portelance, Christopher Potts, Aditi Raghunathan, Rob Reich, Hongyu Ren, Frieda Rong, Yusuf Roohani, Camilo Ruiz, Jack Ryan, Christopher Ré, Dorsa Sadigh, Shiori Sagawa, Keshav Santhanam, Andy Shih, Krishnan Srinivasan, Alex Tamkin, Rohan Taori, Armin W. Thomas, Florian Tramèr, Rose E. Wang, William Wang , Bohan Wu, Jiajun Wu, Yuhuai Wu, Sang Michael Xie, Michihiro Yasunaga, Jiaxuan You, Matei Zaharia, Michael Zhang, Tianyi Zhang, Xikun Zhang, Yuhui Zhang, Lucia Zheng, Kaitlyn Zhou, and Percy Liang.",
+          "evidence_location": "Course Schedule > Sep 10 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:exploring-the-limits-of-transfer-learning-with-a-unified-text-to-text-transforme",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer. Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J. Liu. Journal of Machine Learning Research (JMLR) 21(140):1-67, 2020.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://jmlr.org/papers/volume21/20-074/20-074.pdf",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://jmlr.org/papers/volume21/20-074/20-074.pdf",
+          "evidence_excerpt": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer. Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J. Liu. Journal of Machine Learning Research (JMLR) 21(140):1-67, 2020.",
+          "evidence_location": "Course Schedule > Sep 15 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:language-models-are-few-shot-learners",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Language Models are Few-Shot Learners. Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel Ziegler, Jeffrey Wu, Clemens Winter, Chris Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, and Dario Amodei. Neural Information Processing Systems (NeurIPS) 2020.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2005.14165",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2005.14165",
+          "evidence_excerpt": "Language Models are Few-Shot Learners. Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel Ziegler, Jeffrey Wu, Clemens Winter, Chris Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, and Dario Amodei. Neural Information Processing Systems (NeurIPS) 2020.",
+          "evidence_location": "Course Schedule > Sep 15 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:benchmarking-generalization-via-in-context-instructions-on-1-600-language-tasks-",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Benchmarking Generalization via In-Context Instructions on 1,600+ Language Tasks. Yizhong Wang, Swaroop Mishra, Pegah Alipoormolabashi, Yeganeh Kordi, Amirreza Mirzaei, Anjana Arunkumar, Arjun Ashok, Arut Selvan Dhanasekaran, Atharva Naik, David Stap, Eshaan Pathak, Giannis Karamanolakis, Haizhi Gary Lai, Ishan Purohit, Ishani Mondal, Jacob Anderson, Kirby Kuznia, Krima Doshi, Maitreya Patel, Kuntal Kumar Pal, Mehrad Moradshahi, Mihir Parmar, Mirali Purohit, Neeraj Varshney, Phani Rohitha Kaza, Pulkit Verma, Ravsehaj Singh Puri, Rushang Karia, Shailaja Keyur Sampat, Savan Doshi, Siddhartha Mishra, Sujan Reddy, Sumanta Patro, Tanay Dixit, Xudong Shen, Chitta Baral, Yejin Choi, Noah A. Smith, Hannaneh Hajishirzi, and Daniel Khashabi. ArXiv 2204.07705 2022.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2204.07705",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2204.07705",
+          "evidence_excerpt": "Benchmarking Generalization via In-Context Instructions on 1,600+ Language Tasks. Yizhong Wang, Swaroop Mishra, Pegah Alipoormolabashi, Yeganeh Kordi, Amirreza Mirzaei, Anjana Arunkumar, Arjun Ashok, Arut Selvan Dhanasekaran, Atharva Naik, David Stap, Eshaan Pathak, Giannis Karamanolakis, Haizhi Gary Lai, Ishan Purohit, Ishani Mondal, Jacob Anderson, Kirby Kuznia, Krima Doshi, Maitreya Patel, Kuntal Kumar Pal, Mehrad Moradshahi, Mihir Parmar, Mirali Purohit, Neeraj Varshney, Phani Rohitha Kaza, Pulkit Verma, Ravsehaj Singh Puri, Rushang Karia, Shailaja Keyur Sampat, Savan Doshi, Siddhartha Mishra, Sujan Reddy, Sumanta Patro, Tanay Dixit, Xudong Shen, Chitta Baral, Yejin Choi, Noah A. Smith, Hannaneh Hajishirzi, and Daniel Khashabi. ArXiv 2204.07705 2022.",
+          "evidence_location": "Course Schedule > Sep 17 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:multitask-prompted-training-enables-zero-shot-task-generalization",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Multitask Prompted Training Enables Zero-Shot Task Generalization. Victor Sanh, Albert Webson, Colin Raffel, Stephen H. Bach, Lintang Sutawika, Zaid Alyafeai, Antoine Chaffin, Arnaud Stiegler, Teven Le Scao, Arun Raja, Manan Dey, M Saiful Bari, Canwen Xu, Urmish Thakker, Shanya Sharma Sharma, Eliza Szczechla, Taewoon Kim, Gunjan Chhablani, Nihal Nayak, Debajyoti Datta, Jonathan Chang, Mike Tian-Jian Jiang, Han Wang, Matteo Manica, Sheng Shen, Zheng Xin Yong, Harshit Pandey, Rachel Bawden, Thomas Wang, Trishala Neeraj, Jos Rozen, Abheesht Sharma, Andrea Santilli, Thibault Fevry, Jason Alan Fries, Ryan Teehan, Stella Biderman, Leo Gao, Tali Bers, Thomas Wolf, and Alexander M. Rush. International Conference on Learning Representations (ICLR) 2022.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2110.08207",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2110.08207",
+          "evidence_excerpt": "Multitask Prompted Training Enables Zero-Shot Task Generalization. Victor Sanh, Albert Webson, Colin Raffel, Stephen H. Bach, Lintang Sutawika, Zaid Alyafeai, Antoine Chaffin, Arnaud Stiegler, Teven Le Scao, Arun Raja, Manan Dey, M Saiful Bari, Canwen Xu, Urmish Thakker, Shanya Sharma Sharma, Eliza Szczechla, Taewoon Kim, Gunjan Chhablani, Nihal Nayak, Debajyoti Datta, Jonathan Chang, Mike Tian-Jian Jiang, Han Wang, Matteo Manica, Sheng Shen, Zheng Xin Yong, Harshit Pandey, Rachel Bawden, Thomas Wang, Trishala Neeraj, Jos Rozen, Abheesht Sharma, Andrea Santilli, Thibault Fevry, Jason Alan Fries, Ryan Teehan, Stella Biderman, Leo Gao, Tali Bers, Thomas Wolf, and Alexander M. Rush. International Conference on Learning Representations (ICLR) 2022.",
+          "evidence_location": "Course Schedule > Sep 17 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:the-power-of-scale-for-parameter-efficient-prompt-tuning-brian-lester-rami-al-rf",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "The Power of Scale for Parameter-Efficient Prompt Tuning. Brian Lester, Rami Al-Rfou, and Noah Constant. Conference on Empirical Methods in Natural Language Processing (EMNLP) 2021.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://aclanthology.org/2021.emnlp-main.243.pdf",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://aclanthology.org/2021.emnlp-main.243.pdf",
+          "evidence_excerpt": "The Power of Scale for Parameter-Efficient Prompt Tuning. Brian Lester, Rami Al-Rfou, and Noah Constant. Conference on Empirical Methods in Natural Language Processing (EMNLP) 2021.",
+          "evidence_location": "Course Schedule > Sep 22 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:learning-how-to-ask-querying-lms-with-mixtures-of-soft-prompts",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Learning How to Ask: Querying LMs with Mixtures of Soft Prompts. Guanghui Qin and Jason Eisner. Conference of the North American Chapter of the Association for Computational Linguistics (NAACL) 2021.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://aclanthology.org/2021.naacl-main.410.pdf",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://aclanthology.org/2021.naacl-main.410.pdf",
+          "evidence_excerpt": "Learning How to Ask: Querying LMs with Mixtures of Soft Prompts. Guanghui Qin and Jason Eisner. Conference of the North American Chapter of the Association for Computational Linguistics (NAACL) 2021.",
+          "evidence_location": "Course Schedule > Sep 22 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:qlora-efficient-finetuning-of-quantized-llms-tim-dettmers-artidoro-pagnoni-ari-h",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "QLoRA: Efficient Finetuning of Quantized LLMs. Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. Neural Information Processing Systems (NeurIPS) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2305.14314",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2305.14314",
+          "evidence_excerpt": "QLoRA: Efficient Finetuning of Quantized LLMs. Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer. Neural Information Processing Systems (NeurIPS) 2023.",
+          "evidence_location": "Course Schedule > Sep 24 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:lora-low-rank-adaptation-of-large-language-models",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "LoRA: Low-Rank Adaptation of Large Language Models. Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen. International Conference on Learning Representations (ICLR) 2022.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2106.09685",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2106.09685",
+          "evidence_excerpt": "LoRA: Low-Rank Adaptation of Large Language Models. Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen. International Conference on Learning Representations (ICLR) 2022.",
+          "evidence_location": "Course Schedule > Sep 24 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:low-resource-languages-jailbreak-gpt-4-zheng-xin-yong-cristina-menghini-and-step",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Low-Resource Languages Jailbreak GPT-4. Zheng-Xin Yong, Cristina Menghini, and Stephen H. Bach. NeurIPS Workshop on Socially Responsible Language Modelling Research (SoLaR) 2023.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2310.02446",
+          "assignment_role": "Suplemental reading",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2310.02446",
+          "evidence_excerpt": "Low-Resource Languages Jailbreak GPT-4. Zheng-Xin Yong, Cristina Menghini, and Stephen H. Bach. NeurIPS Workshop on Socially Responsible Language Modelling Research (SoLaR) 2023.",
+          "evidence_location": "Course Schedule > Sep 29 > Supplemental reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28",
+          "assignment_role_normalized": "Supplemental reading"
+        },
+        {
+          "material_id": "brown-public:202610:csci-2952c:training-language-models-to-follow-instructions-with-human-feedback",
+          "resource_type": "research paper",
+          "exact_source_title_or_citation": "Training language models to follow instructions with human feedback. Long Ouyang, Jeff Wu, Xu Jiang, Diogo Almeida, Carroll L. Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, John Schulman, Jacob Hilton, Fraser Kelton, Luke Miller, Maddie Simens, Amanda Askell, Peter Welinder, Paul Christiano, Jan Leike, and Ryan Lowe. Neural Information Processing Systems (NeurIPS) 2022.",
+          "authors": "",
+          "edition": "",
+          "isbn": null,
+          "recurrence_key": "url:https://arxiv.org/pdf/2203.02155",
+          "assignment_role": "Scheduled reading (no Required label on the source)",
+          "source_url": "https://cs.brown.edu/courses/csci2952c/",
+          "resource_url": "https://arxiv.org/pdf/2203.02155",
+          "evidence_excerpt": "Training language models to follow instructions with human feedback. Long Ouyang, Jeff Wu, Xu Jiang, Diogo Almeida, Carroll L. Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, John Schulman, Jacob Hilton, Fraser Kelton, Luke Miller, Maddie Simens, Amanda Askell, Peter Welinder, Paul Christiano, Jan Leike, and Ryan Lowe. Neural Information Processing Systems (NeurIPS) 2022.",
+          "evidence_location": "Course Schedule > Sep 29 > scheduled reading",
+          "course_key": "brown:CSCI 2952C:a0ae285436",
+          "term_code": "202610",
+          "section_crns": [
+            "14284"
+          ],
+          "is_book": false,
+          "item_type": "research paper",
+          "checked_on": "2026-09-28"
+        }
+      ],
+      "gaps": [
+        "The public Fall 2026 course page states “Textbook: None” and lists readings; course discussions and additional class resources are on Canvas."
+      ],
+      "textbook_status": "searched-no-book-evidence",
+      "textbook_statement": "Textbook: None"
+    },
+    {
+      "course_key": "brown:CSCI 2999A:8e56b14e3b",
+      "course_code": "CSCI 2999A",
+      "course_title": "Cybersecurity Management Within Business, Government, and Non-Profit Organizations",
+      "term_code": "202610",
+      "term_name": "Fall 2026",
+      "section_crns": [
+        "14288",
+        "15940"
+      ],
+      "status": "searched-no-book-evidence",
+      "checked_on": "2026-09-28",
+      "checked_source": {
+        "source_url": "https://cs.brown.edu/courses/csci2999-a/",
+        "source_scope": "Current Fall 2026 public overview and registration page checked; scope is course description and registration, not a complete syllabus.",
+        "checked_on": "2026-09-28"
+      },
+      "materials": [],
+      "gaps": [
+        "The public course-information page says enrolled students use Canvas but does not provide a public reading or material list; this is not a claim that no course materials are used."
+      ]
+    }
+  ],
+  "summary": {
+    "course_rows": 10,
+    "status_counts": {
+      "found": 7,
+      "searched-no-book-evidence": 2,
+      "source-access-limited": 1
+    },
+    "courses_with_named_book_links": 6,
+    "named_book_course_links": 6,
+    "unique_named_books_by_recurrence_key": 5,
+    "public_material_records": 66,
+    "course_keys_with_any_materials": 7,
+    "scheduled_reading_records": 22,
+    "supplemental_reading_records": 26,
+    "checked_on": "2026-09-28"
+  }
+}

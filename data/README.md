@@ -2,6 +2,8 @@
 
 This directory stores the **complete, byte-exact canonical JSON** from the completed release 0.4 dataset, compressed as XZ and split into numbered binary parts for transfer through the available GitHub connection. It is not a summary or a selection of rows.
 
+The separate `expansion/` folder stores 2026-27 course catalogs, selected term snapshots, classification indexes, and course-keyed materials evidence. See [the source-by-source scope and gaps](../docs/catalog-expansion.md). The expanded map can be filtered or exported with `python3 scripts/course_map.py`; the consolidated books/materials and recurrence evidence are written by `python3 scripts/materials_ledger.py`.
+
 ## Read or export it
 
 From the repository root, with Python 3.10 or newer:

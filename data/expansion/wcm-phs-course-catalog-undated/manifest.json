@@ -1,0 +1,57 @@
+{
+  "institution": "Weill Cornell Medicine",
+  "university": "Cornell University",
+  "school": "Weill Cornell Medicine - Population Health Sciences",
+  "catalog_year": "not stated",
+  "checked_on": "2026-09-28",
+  "source_kind": "public program course catalog supplement",
+  "source_url": "https://phs.weill.cornell.edu/education/course-catalog",
+  "source_scope": "Weill Cornell Medicine Population Health Sciences public course catalog. It exposes 3 program filters and Fall/Spring/Summer term filters, but does not state an academic year; it is not a full WCM catalog.",
+  "page_year_label": "not stated",
+  "source_filter_programs": [
+    "MS in Biostatistics and Data Science",
+    "MS in Health Informatics and Artificial Intelligence",
+    "MS in Health Policy and Economics"
+  ],
+  "source_filter_terms": [
+    "Fall Term",
+    "Spring Term",
+    "Summer Term"
+  ],
+  "capture_count": 4,
+  "source_course_occurrences": 105,
+  "unique_course_codes": 47,
+  "unique_course_keys": 48,
+  "source_program_course_memberships": {
+    "MS in Biostatistics and Data Science": 16,
+    "MS in Health Informatics and Artificial Intelligence": 18,
+    "MS in Health Policy and Economics": 21
+  },
+  "course_identity_title_variant_codes": [
+    "HPEC 5013"
+  ],
+  "status_counts": {
+    "ambiguous": 2,
+    "not-researched": 46
+  },
+  "not_a_term_schedule": true,
+  "not_a_complete_wcm_catalog": true,
+  "catalog_access_limit": "The unified WCM Course Catalog/LEARN course search requires a WCM login; this public PHS program page is a partial supplement.",
+  "knowledge_corpus_processed": false,
+  "files": [
+    {
+      "file": "wcm-phs-courses.json.xz",
+      "compressed_bytes": 15820,
+      "compressed_sha256": "27f3461a4b2760471591156dcc45667576a72b4dfd8ee1b56f56292694b988ad",
+      "collection": "courses",
+      "records": 48
+    },
+    {
+      "file": "course-catalog-source-captures.json.xz",
+      "compressed_bytes": 23536,
+      "compressed_sha256": "63c7af261366c0f70de84152f155090e29cd6dc65b4ba4a2b7500099bbc3cc05",
+      "collection": "source-captures",
+      "records": 4
+    }
+  ]
+}

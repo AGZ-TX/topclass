@@ -1,0 +1,71 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Dartmouth College",
+  "catalog_name": "Dartmouth Organization, Regulations, and Courses (ORC) 2026-27",
+  "catalog_url": "https://dartmouth.smartcatalogiq.com/en/current/orc/",
+  "checked_on": "2026-09-27",
+  "catalog_scope": "Course pages linked from the ORC undergraduate and graduate departments/programs; catalog listings are not term schedules",
+  "source_course_pages": 4843,
+  "deduplicated_course_records": 4781,
+  "course_page_parse_review_needed": 4,
+  "course_pages_listed_in_tree_but_unavailable": 2,
+  "source_directory_pages_fetched": 1,
+  "source_indexes": [
+    "https://dartmouth.smartcatalogiq.com/en/current/orc/departments-programs-undergraduate",
+    "https://dartmouth.smartcatalogiq.com/en/current/orc/departments-programs-graduate",
+    "https://dartmouth.smartcatalogiq.com/Institutions/Dartmouth/json/current/orc.json"
+  ],
+  "catalog_role_mapping": "Course requirement roles are not assigned globally; program-specific elective/core roles remain unmapped.",
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "dartmouth.json.xz",
+      "institution": "Dartmouth College",
+      "records": 4781,
+      "primary_area_counts": {
+        "arts-design-media": 803,
+        "business-economics-management": 57,
+        "communication-journalism": 19,
+        "computing-data-information": 179,
+        "education-learning": 149,
+        "engineering-applied-technology": 210,
+        "environment-earth-climate": 171,
+        "health-medicine": 64,
+        "humanities-history-languages": 1621,
+        "interdisciplinary-general": 26,
+        "law-policy-governance": 233,
+        "mathematics-statistics": 108,
+        "military-security": 1,
+        "natural-physical-sciences": 389,
+        "philosophy-religion-ethics": 350,
+        "psychology-cognitive-science": 127,
+        "social-sciences": 274
+      },
+      "expertise_tag_counts": {
+        "ai-data": 124,
+        "business-strategy": 151,
+        "design-hci": 15,
+        "electrical-embedded": 45,
+        "finance-accounting": 39,
+        "law-compliance": 212,
+        "marketing-product": 17,
+        "math-foundations": 136,
+        "mechanical-manufacturing": 37,
+        "mobile-development": 2,
+        "operations-management": 12,
+        "robotics-controls": 29,
+        "security-privacy": 14,
+        "software-systems": 25
+      },
+      "classification_status_counts": {
+        "candidate": 4777,
+        "needs-review": 4
+      },
+      "review_needed": 4,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 183612,
+      "compressed_sha256": "9a1c4b8170d03d889b7e2f02c644c3c8f4d14833f4853984e4b592bf6c59820f"
+    }
+  ]
+}

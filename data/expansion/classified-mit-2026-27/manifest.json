@@ -1,0 +1,294 @@
+{
+  "catalog_year": "2026-27",
+  "institution": "Massachusetts Institute of Technology",
+  "catalog_name": "MIT Bulletin Subjects",
+  "catalog_url": "https://catalog.mit.edu/subjects/",
+  "checked_on": "2026-09-27",
+  "source_subject_pages": 46,
+  "source_course_blocks": 6020,
+  "deduplicated_course_records": 6004,
+  "duplicate_page_records_merged": 16,
+  "not_a_term_schedule": true,
+  "subject_pages": [
+    {
+      "department": "Civil and Environmental Engineering (Course 1)",
+      "url": "https://catalog.mit.edu/subjects/1/",
+      "course_blocks": 208
+    },
+    {
+      "department": "Chemical Engineering (Course 10)",
+      "url": "https://catalog.mit.edu/subjects/10/",
+      "course_blocks": 192
+    },
+    {
+      "department": "Urban Studies and Planning (Course 11)",
+      "url": "https://catalog.mit.edu/subjects/11/",
+      "course_blocks": 295
+    },
+    {
+      "department": "Earth, Atmospheric, and Planetary Sciences (Course 12)",
+      "url": "https://catalog.mit.edu/subjects/12/",
+      "course_blocks": 227
+    },
+    {
+      "department": "Economics (Course 14)",
+      "url": "https://catalog.mit.edu/subjects/14/",
+      "course_blocks": 142
+    },
+    {
+      "department": "Management (Course 15)",
+      "url": "https://catalog.mit.edu/subjects/15/",
+      "course_blocks": 477
+    },
+    {
+      "department": "Aeronautics and Astronautics (Course 16)",
+      "url": "https://catalog.mit.edu/subjects/16/",
+      "course_blocks": 192
+    },
+    {
+      "department": "Political Science (Course 17)",
+      "url": "https://catalog.mit.edu/subjects/17/",
+      "course_blocks": 154
+    },
+    {
+      "department": "Mathematics (Course 18)",
+      "url": "https://catalog.mit.edu/subjects/18/",
+      "course_blocks": 199
+    },
+    {
+      "department": "Mechanical Engineering (Course 2)",
+      "url": "https://catalog.mit.edu/subjects/2/",
+      "course_blocks": 297
+    },
+    {
+      "department": "Biological Engineering (Course 20)",
+      "url": "https://catalog.mit.edu/subjects/20/",
+      "course_blocks": 104
+    },
+    {
+      "department": "Humanities (Course 21)",
+      "url": "https://catalog.mit.edu/subjects/21/",
+      "course_blocks": 5
+    },
+    {
+      "department": "Anthropology (Course 21A)",
+      "url": "https://catalog.mit.edu/subjects/21a/",
+      "course_blocks": 81
+    },
+    {
+      "department": "Global Languages (Course 21G)",
+      "url": "https://catalog.mit.edu/subjects/21g/",
+      "course_blocks": 279
+    },
+    {
+      "department": "History (Course 21H)",
+      "url": "https://catalog.mit.edu/subjects/21h/",
+      "course_blocks": 145
+    },
+    {
+      "department": "Literature (Course 21L)",
+      "url": "https://catalog.mit.edu/subjects/21l/",
+      "course_blocks": 145
+    },
+    {
+      "department": "Music (Course 21M)",
+      "url": "https://catalog.mit.edu/subjects/21m/",
+      "course_blocks": 142
+    },
+    {
+      "department": "Theater Arts (21T)",
+      "url": "https://catalog.mit.edu/subjects/21t/",
+      "course_blocks": 89
+    },
+    {
+      "department": "Comparative Media Studies /​ Writing (Course 21W)",
+      "url": "https://catalog.mit.edu/subjects/21w/",
+      "course_blocks": 102
+    },
+    {
+      "department": "Nuclear Science and Engineering (Course 22)",
+      "url": "https://catalog.mit.edu/subjects/22/",
+      "course_blocks": 105
+    },
+    {
+      "department": "Linguistics and Philosophy (Course 24)",
+      "url": "https://catalog.mit.edu/subjects/24/",
+      "course_blocks": 150
+    },
+    {
+      "department": "Materials Science and Engineering (Course 3)",
+      "url": "https://catalog.mit.edu/subjects/3/",
+      "course_blocks": 165
+    },
+    {
+      "department": "Architecture (Course 4)",
+      "url": "https://catalog.mit.edu/subjects/4/",
+      "course_blocks": 292
+    },
+    {
+      "department": "Chemistry (Course 5)",
+      "url": "https://catalog.mit.edu/subjects/5/",
+      "course_blocks": 96
+    },
+    {
+      "department": "Electrical Engineering and Computer Science (Course 6)",
+      "url": "https://catalog.mit.edu/subjects/6/",
+      "course_blocks": 451
+    },
+    {
+      "department": "Biology (Course 7)",
+      "url": "https://catalog.mit.edu/subjects/7/",
+      "course_blocks": 135
+    },
+    {
+      "department": "Physics (Course 8)",
+      "url": "https://catalog.mit.edu/subjects/8/",
+      "course_blocks": 132
+    },
+    {
+      "department": "Brain and Cognitive Sciences (Course 9)",
+      "url": "https://catalog.mit.edu/subjects/9/",
+      "course_blocks": 105
+    },
+    {
+      "department": "Aerospace Studies (AS)",
+      "url": "https://catalog.mit.edu/subjects/as/",
+      "course_blocks": 20
+    },
+    {
+      "department": "Concourse (CC)",
+      "url": "https://catalog.mit.edu/subjects/cc/",
+      "course_blocks": 31
+    },
+    {
+      "department": "Comparative Media Studies /​ Writing (CMS)",
+      "url": "https://catalog.mit.edu/subjects/cms/",
+      "course_blocks": 139
+    },
+    {
+      "department": "Computational and Systems Biology (CSB)",
+      "url": "https://catalog.mit.edu/subjects/csb/",
+      "course_blocks": 7
+    },
+    {
+      "department": "Computational Science and Engineering (CSE)",
+      "url": "https://catalog.mit.edu/subjects/cse/",
+      "course_blocks": 6
+    },
+    {
+      "department": "Edgerton Center (EC)",
+      "url": "https://catalog.mit.edu/subjects/ec/",
+      "course_blocks": 66
+    },
+    {
+      "department": "Engineering and Management (EM)",
+      "url": "https://catalog.mit.edu/subjects/em/",
+      "course_blocks": 20
+    },
+    {
+      "department": "Experimental Study Group (ES)",
+      "url": "https://catalog.mit.edu/subjects/es/",
+      "course_blocks": 49
+    },
+    {
+      "department": "Health Sciences and Technology (HST)",
+      "url": "https://catalog.mit.edu/subjects/hst/",
+      "course_blocks": 129
+    },
+    {
+      "department": "Data, Systems, and Society (IDS)",
+      "url": "https://catalog.mit.edu/subjects/ids/",
+      "course_blocks": 88
+    },
+    {
+      "department": "Making and Design (MAD)",
+      "url": "https://catalog.mit.edu/subjects/mad/",
+      "course_blocks": 30
+    },
+    {
+      "department": "Media Arts and Sciences (MAS)",
+      "url": "https://catalog.mit.edu/subjects/mas/",
+      "course_blocks": 63
+    },
+    {
+      "department": "Military Science (MS)",
+      "url": "https://catalog.mit.edu/subjects/ms/",
+      "course_blocks": 9
+    },
+    {
+      "department": "Naval Science (NS)",
+      "url": "https://catalog.mit.edu/subjects/ns/",
+      "course_blocks": 14
+    },
+    {
+      "department": "Supply Chain Management (SCM)",
+      "url": "https://catalog.mit.edu/subjects/scm/",
+      "course_blocks": 42
+    },
+    {
+      "department": "Special Programs",
+      "url": "https://catalog.mit.edu/subjects/sp/",
+      "course_blocks": 14
+    },
+    {
+      "department": "Science, Technology, and Society (STS)",
+      "url": "https://catalog.mit.edu/subjects/sts/",
+      "course_blocks": 107
+    },
+    {
+      "department": "Women's and Gender Studies (WGS)",
+      "url": "https://catalog.mit.edu/subjects/wgs/",
+      "course_blocks": 80
+    }
+  ],
+  "classification_version": "1.2",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "mit.json.xz",
+      "institution": "Massachusetts Institute of Technology",
+      "records": 6004,
+      "primary_area_counts": {
+        "architecture-built-environment": 587,
+        "arts-design-media": 558,
+        "business-economics-management": 683,
+        "computing-data-information": 457,
+        "education-learning": 78,
+        "engineering-applied-technology": 1347,
+        "environment-earth-climate": 227,
+        "health-medicine": 130,
+        "humanities-history-languages": 800,
+        "interdisciplinary-general": 10,
+        "law-policy-governance": 154,
+        "mathematics-statistics": 199,
+        "military-security": 23,
+        "natural-physical-sciences": 477,
+        "psychology-cognitive-science": 105,
+        "social-sciences": 169
+      },
+      "expertise_tag_counts": {
+        "ai-data": 268,
+        "business-strategy": 396,
+        "design-hci": 23,
+        "electrical-embedded": 259,
+        "finance-accounting": 156,
+        "law-compliance": 231,
+        "marketing-product": 82,
+        "math-foundations": 339,
+        "mechanical-manufacturing": 255,
+        "mobile-development": 1,
+        "operations-management": 113,
+        "robotics-controls": 69,
+        "security-privacy": 29,
+        "software-systems": 41
+      },
+      "classification_status_counts": {
+        "candidate": 6004
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 179232,
+      "compressed_sha256": "bd213bed3e3e4e98a9a074cdc8495cab60e9879e53a2ac73458d0aba343419a2"
+    }
+  ]
+}

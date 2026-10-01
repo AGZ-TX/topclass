@@ -15,6 +15,8 @@ The university background is an important part of the product: a documented educ
 - [Three-pass knowledge processing](docs/knowledge-pipeline.md): map sources, refine the knowledge, then draft useful agent resources.
 - [Knowledge record contract](docs/knowledge-records.md): preserve source evidence, conditions, relationships, and uncertainty.
 - [Progress and limitations](docs/status.md): saved research versus planned capabilities.
+- [University catalog expansion](docs/catalog-expansion.md): source scope, current coverage, and the difference between a catalog entry and a scheduled offering.
+- [Resource overlap and recurrence](docs/resource-recurrence.md): repeated books and topics, with edition and assignment evidence preserved.
 - [Materials report template](templates/expert-materials-report.md).
 
 ## Saved research baseline
@@ -25,8 +27,24 @@ This is a useful starting sample, not an exhaustive university catalog. The 196 
 
 The canonical data retain historical course versions, assignment roles, unresolved bibliography details, and source URLs. Existing proposed agent methods remain proposals; they are not knowledge extracted from unread books.
 
+## 2026-27 catalog expansion
+
+The v0.4 dataset remains unchanged. The expansion has 100,714 source course rows across the same 12 universities, 24 dataset pairs, and 25 course inventory files; stable-key merging produces 94,657 map identities. This includes 100,179 year-labelled catalog, offering, and program-curriculum rows, 487 Fall 2026 Princeton bookstore-only identities with Registrar status unverified, and 48 Weill Cornell Population Health Sciences records whose catalog page does not state an academic year. Catalogs, school catalogs, bookstore selectors, and term snapshots have different scopes, so this is not a count of courses confirmed to run in one term or a complete catalog across all schools. See [the coverage and limitations](docs/catalog-expansion.md) and the inventory under [data/expansion](data/expansion/).
+
+Course records carry a primary academic-area candidate and cross-cutting expertise tags. Term schedules and catalog entries remain separate facts, program-specific elective requirements remain mostly unmapped, and 2,674 source rows need classification review, including the 487 Princeton bookstore-only identities deliberately left unmapped. The per-course material ledger preserves citations and access gaps; a missing listing is not treated as proof that a class has no books. The course-map CLI can filter by university, area, expertise, term, materials status, or resource title/author/ISBN.
+
 ## Current boundaries
 
-No book downloading, paid processing, agent integrations, or benchmark runs are part of this preservation work. Assignments are not needed. Lectures are optional when useful and available. GLiNER, Jev, a particular embedding service, and a graph database are not requirements.
+No book downloading, paid processing, agent integrations, or benchmark runs are part of this work. Assignments are not required. Lectures are optional when useful and available. GLiNER, Jev, a particular embedding service, and a graph database are not requirements.
 
-The processing documents and prompts are a proposed design. They have not digested a book and do not establish that an agent has professional expertise. The next implementation should start with a small user-supplied source set, not more institution-wide expansion.
+The processing documents and prompts are a proposed design. No book corpus has been digested, and no knowledge recurrence or agent expertise is claimed.
+
+## Local checks
+
+```sh
+python3 scripts/catalog.py verify
+python3 scripts/catalog.py recurrence
+python3 scripts/verify_expansion.py
+python3 scripts/course_map.py --institution Massachusetts --expertise ai-data --format csv --out /tmp/mit-ai.csv
+python3 -m unittest discover -s tests -v
+```

@@ -1,0 +1,62 @@
+{
+  "catalog_year": "2026-27",
+  "checked_on": "2026-09-28",
+  "course_count": 91,
+  "course_key_count": 91,
+  "course_resource_link_count": 237,
+  "data_file": "columbia-supplemental-materials.json.xz",
+  "data_sha256": "e2d84e5d9a6d723ce5451cff36ef3f195d8509311462072b49e52b65a4356a23",
+  "files": [
+    {
+      "collection": "materials",
+      "compressed_bytes": 57248,
+      "compressed_sha256": "e2d84e5d9a6d723ce5451cff36ef3f195d8509311462072b49e52b65a4356a23",
+      "file": "columbia-supplemental-materials.json.xz",
+      "records": 91
+    }
+  ],
+  "generic_material_mention_count": 1,
+  "input_files": [
+    {
+      "file": "data/expansion/columbia-other-schools-materials-2026-27/columbia-other-schools-materials.json.xz",
+      "sha256": "532194b50c63a46a848a73592ae5412e1c880bdd086098f10fd4010cd3cf359d"
+    },
+    {
+      "file": "data/expansion/columbia-other-schools-catalog-2026-27/columbia-other-schools.json.xz",
+      "sha256": "4ce1f734a71908dc7ff3536713ced91617da241f70cbc8f5843036fe25a178c9"
+    },
+    {
+      "file": "data/expansion/columbia-public-school-course-catalog-2026-27/columbia-public-school-courses.json.xz",
+      "sha256": "03730d3e0ee72adfbf33f95150aa2ed2058a34301e178eaf293663e1f3a43b66"
+    },
+    {
+      "file": "data/expansion/columbia-course-materials-source-captures-2026-27/public-material-source-captures.json",
+      "sha256": "ed7b43ba85f83ee6b5ba31a053650eafe0641b41893a48aa639b3df837eb6061"
+    },
+    {
+      "file": "data/expansion/columbia-public-school-course-captures-2026-27/web-reader-excerpts.json",
+      "sha256": "8acf211dd0dec8a60454e54455b79ccbbfc98ba7820057a85566337c4156cacb"
+    }
+  ],
+  "institution": "Columbia University",
+  "named_material_record_count": 237,
+  "scope_notes": [
+    "All source titles, roles, and evidence excerpts are traceable to saved official-source captures.",
+    "The ledger adds resources for only named, captured items. It does not claim all readings or all current adoptions are public.",
+    "No Columbia Registrar textbook feed payload was accessed or redistributed.",
+    "SIPA individual syllabi/current per-course textbook pages were not retrieved; current course cards are partial descriptions or title-only excerpts.",
+    "Journalism rows reflect only the public Fall 2026 cross-registration page, not the full school catalog or full course syllabi.",
+    "GSAPP PLAN6923 and PLAN6928 syllabus reader errors were not retried."
+  ],
+  "source_capture_file": "source-captures.json",
+  "source_capture_sha256": "5272ae275bad246c19a827dcfc9815a9de9b71142528c8bc88f51a30814d49f4",
+  "status_counts": {
+    "found": 5,
+    "not-researched": 5,
+    "searched-no-book-evidence": 73,
+    "searched-no-public-material": 5,
+    "source-access-limited": 3
+  },
+  "unique_material_candidate_count": 237,
+  "unique_recurrence_eligible_candidate_count": 103
+}
