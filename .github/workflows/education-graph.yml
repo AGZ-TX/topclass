@@ -33,7 +33,7 @@ jobs:
       - name: Export source-linked course book titles and ISBNs
         run: python3 scripts/book_matches.py --format json --out /tmp/course-books.json
       - name: Report named reading evidence and unresolved sources
-        run: python3 scripts/reading_coverage.py --format json --out /tmp/reading-coverage.json
+        run: python3 scripts/reading_coverage.py --by-code-prefix --format json --out /tmp/reading-coverage.json
       - run: python3 scripts/verify_expansion.py
       - name: Report saved scope and coverage gaps
         run: python3 scripts/catalog_coverage.py --as-of 2026-10-01 --out /tmp/catalog-coverage.json

@@ -1,0 +1,76 @@
+{
+  "format": "topclass-public-reading-source-access-audit-v1",
+  "checked_on": "2026-10-01",
+  "scope": "Public course-specific bibliographic metadata; no book contents, login bypass or term schedule import.",
+  "sources": [
+    {
+      "institution": "University of California, Berkeley",
+      "source_url": "https://www.lib.berkeley.edu/find/course-reserves",
+      "status": "public-service-page; reading lists delegated to authenticated bCourses",
+      "http_status": 200,
+      "course_book_links_imported": 0,
+      "gap": "Public instructions are not a public bulk reading-list endpoint. bCourses and UCBEARS authentication were not bypassed."
+    },
+    {
+      "institution": "University of California, Berkeley",
+      "source_url": "https://tbp.studentorg.berkeley.edu/courses/",
+      "discovered_metadata_url": "https://tbp.studentorg.berkeley.edu/courses/list",
+      "status": "public student-submitted archive; discovery leads only",
+      "http_status": 200,
+      "course_identity_leads": 714,
+      "course_book_links_imported": 0,
+      "gap": "The archive describes its records as incomplete, potentially obsolete and not instructor-maintained. Course index rows are not book evidence. Individual syllabus bibliographies and course headers were not exhaustively inspected."
+    },
+    {
+      "institution": "University of California, Berkeley",
+      "source_url": "https://philosophy.berkeley.edu/courses/archive",
+      "status": "public official departmental archive; discovery leads only",
+      "http_status": 200,
+      "archive_selector_options": 109,
+      "course_book_links_imported": 0,
+      "gap": "Historical course descriptions contain prose book lists. Selector options are not courses or book links. No safe general bibliographic parser or exhaustive historical page collection is claimed."
+    },
+    {
+      "institution": "Stanford University",
+      "source_url": "https://library.stanford.edu/services/course-reserves",
+      "discovered_metadata_url": "https://searchworks.stanford.edu/reserves",
+      "status": "official public service page delegates to publicly named reserve search; retrieval rejected",
+      "http_status": 200,
+      "response_marker": "Request Rejected",
+      "course_book_links_imported": 0,
+      "gap": "The reserve endpoint returned a rejection body despite HTTP 200. It was not treated as an empty list, and no alternative headers or access bypass were attempted."
+    },
+    {
+      "institution": "Columbia University",
+      "source_url": "https://resolver.library.columbia.edu/lweb0182",
+      "status": "official library reserve resolver leads to CourseWorks-based service",
+      "course_book_links_imported": 0,
+      "gap": "The current public service instructions do not expose all course bibliographies. CourseWorks login was not bypassed."
+    },
+    {
+      "institution": "Columbia University",
+      "source_url": "https://www.columbia.edu/cu/english/courses_syllarchive.htm",
+      "status": "official archived syllabus index visible through web search; direct bulk retrieval denied",
+      "http_status": 403,
+      "course_book_links_imported": 0,
+      "gap": "Direct normal retrieval was forbidden. Archived syllabus links were not exhaustively collected; archive descriptions also warn of incompleteness and course-number reuse."
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "source_url": "https://www.library.cmu.edu/search?q=physics",
+      "authorization_source_url": "https://www.library.cmu.edu/services/course-reserves",
+      "authorization_link": "https://cmu.primo.exlibrisgroup.com/discovery/search?tab=CourseReserves&sortby=rank&vid=01CMU_INST:01CMU&lang=en",
+      "status": "public official client search completed for all 46 registered catalog prefixes",
+      "public_metadata_endpoint": "https://api-na.hosted.exlibrisgroup.com/primo/v1/search",
+      "scope": "CourseReserves",
+      "http_status": 200,
+      "library_record_ids": 123,
+      "course_reserve_candidates": 145,
+      "linked_book_mentions": 73,
+      "linked_course_keys": 40,
+      "unlinked_candidates": 72,
+      "rejected_record_occurrences": 27,
+      "gap": "This is the public reserve subset reached by all registered course-prefix searches, not a census of assigned reading. Book publication dates do not establish course years. Reserve association does not establish required or current adoption."
+    }
+  ]
+}

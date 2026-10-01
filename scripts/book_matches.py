@@ -23,7 +23,7 @@ PUBLISHER_DOMAINS = PUBLISHERS | {"ams.org", "oreilly.com", "hackettpublishing.c
 RESOLUTION_FILES = ("isbn-evidence-a.json", "isbn-evidence-b.json")
 FIELDS = ("university", "course_key", "course_code", "course_title", "book_title", "authors",
           "assigned_edition", "assigned_isbn", "assigned_isbn_raw", "matched_isbn", "candidate_isbn",
-          "isbn_status", "format_name", "assignment_role", "course_source_url", "bibliographic_source_url",
+          "isbn_status", "isbn_origin", "library_edition", "format_name", "assignment_role", "course_source_url", "bibliographic_source_url",
           "source_year", "evidence_id", "material_index", "resolution_material_index", "course_citation",
           "publisher_title", "publisher_authors", "publisher_edition", "match_rationale", "title_match_rationale", "author_match_rationale",
           "bibliography_verified", "current_adoption_verified", "knowledge_processed")
@@ -221,6 +221,15 @@ def build_matches(source_rows, resolutions=None, *, university=None, course=None
                 "source_year": material.get("source_year") or source.get("source_year") or "",
                 "evidence_id": eid, "material_index": index, "course_citation": citation,
                 "bibliography_verified": False, "current_adoption_verified": False, "knowledge_processed": False}
+            origin = material.get("metadata_origin", {})
+            if material.get("association_status") == "library-course-reserve-candidate" or origin.get("isbn") == "library-bibliography":
+                library_isbn = book_isbn(str(material.get("isbn") or ""))
+                row |= {"assigned_isbn": "", "assigned_isbn_raw": "", "matched_isbn": "", "candidate_isbn": library_isbn,
+                        "assigned_edition": "", "library_edition": material.get("edition") or "",
+                        "isbn_origin": "library-bibliography", "isbn_status": "library-reserve-candidate" if library_isbn else "missing",
+                        "bibliographic_source_url": row["course_source_url"]}
+            else:
+                row["isbn_origin"] = "course-citation" if raw else "not-stated"
             if resolution:
                 if raw and not isbn or isbn and isbn != resolution["isbn"]:
                     raise ValueError("Resolution conflicts with course-source ISBN")
@@ -243,6 +252,7 @@ def summarize(rows):
     return {"mappings": len(rows), "course_keys": len({row["course_key"] for row in rows}),
             "course_source_isbn_rows": sum(bool(row["assigned_isbn"]) for row in rows),
             "publisher_edition_matched_rows": statuses["publisher-edition-matched"],
+            "library_reserve_candidate_rows": statuses["library-reserve-candidate"],
             "candidate_isbn_rows": sum(bool(row["candidate_isbn"]) for row in rows),
             "missing_isbn_rows": statuses["missing"], "invalid_course_source_isbn_rows": statuses["invalid-course-source-isbn"]}
 

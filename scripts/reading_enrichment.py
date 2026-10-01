@@ -13,9 +13,14 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from catalog_identity import resolve_institution
-from course_map import read_payload
-from materials_ledger import canonical_isbn, normalize_text
+try:
+    from .catalog_identity import resolve_institution
+    from .course_map import read_payload
+    from .materials_ledger import canonical_isbn, normalize_text
+except ImportError:
+    from catalog_identity import resolve_institution
+    from course_map import read_payload
+    from materials_ledger import canonical_isbn, normalize_text
 
 
 FORMAT = "topclass-reading-evidence-v1"
@@ -63,14 +68,14 @@ def positive_role_evidence(role, evidence, sources):
             for occurrence in re.finditer(phrase, normalized):
                 for keyword in re.finditer(wording, occurrence[0]):
                     prefix = normalized[:occurrence.start() + keyword.start()]
-                    if not re.search(r"\b(?:not|never|no|none)\b", prefix):
+                    if not re.search(r"\b(?:not|never|no|none|(?:isn|aren|wasn|weren|don|doesn|didn|won|wouldn|shouldn|couldn|mustn|needn)\s+t)\b", prefix):
                         return True
     return False
 
 
 def code_supported(value, excerpt):
     pattern = r"[\s-]*".join(re.escape(char) for char in code(value))
-    return bool(re.search(r"(?<![\w.])" + pattern + r"(?![\w.])", excerpt, re.I))
+    return bool(re.search(r"(?<![\w.])" + pattern + r"(?:(?![\w.])|(?=\.\s))", excerpt, re.I))
 
 
 def source_identity_basis(record):
@@ -90,6 +95,27 @@ def checked_url(value, domains):
             host == domain or host.endswith("." + domain) for domain in domains):
         raise ValueError("Source URL must be HTTPS on an approved primary-source domain")
     return value
+
+
+def checked_course_source(record, institution):
+    university_id = institution["institution_id"]
+    url = record.get("source_url")
+    parsed = urlsplit(text(url, "source_url"))
+    if parsed.hostname == "cmu.primo.exlibrisgroup.com":
+        if university_id != "carnegie-mellon" or record.get("source_kind") != "official-library-course-reserve-metadata":
+            raise ValueError("CMU library vendor metadata must be course reserves for Carnegie Mellon")
+        checked_url(url, {"cmu.primo.exlibrisgroup.com"})
+        if parsed.path not in {"/discovery/search", "/discovery/fulldisplay"}:
+            raise ValueError("Only public CMU course-reserve discovery metadata routes are approved")
+        authorization = record.get("official_source_authorization")
+        if not isinstance(authorization, dict):
+            raise ValueError("Vendor metadata requires official_source_authorization")
+        checked_url(authorization.get("source_url"), {"cmu.edu"})
+        excerpt = text(authorization.get("evidence_excerpt"), "official source authorization excerpt")
+        if not re.search(r"https://cmu\.primo\.exlibrisgroup\.com(?=/|[\s\"'<]|$)", excerpt):
+            raise ValueError("Official library authorization must identify the exact vendor host")
+        return url
+    return checked_url(url, {DOMAINS[university_id]})
 
 
 def child(root, name):
@@ -209,9 +235,10 @@ def checked_material(material, record, match):
         if not positive_role_evidence(role, role_evidence, [record["evidence_excerpt"], citation]):
             raise ValueError("Assignment role requires exact supporting role_evidence")
     temporal = "undated" if record["source_year"] == "undated" else "source-year " + record["source_year"]
+    reserve = record["source_kind"] == "official-library-course-reserve-metadata"
     result = {"resource_type": material.get("resource_type", "book"), "exact_source_title_or_citation": title,
               "authors": material.get("authors"), "edition": material.get("edition"), "isbn": isbn,
-              "metadata_origin": {field: "course-citation" if material.get(field) is not None else "not-stated"
+              "metadata_origin": {field: ("library-bibliography" if reserve else "course-citation") if material.get(field) is not None else "not-stated"
                                   for field in ("authors", "edition", "isbn")},
               "isbn_validation": "checksum valid; bibliography remains a candidate" if isbn else "not stated",
               "assignment_role": role, "role_evidence": role_evidence, "citation": citation,
@@ -224,10 +251,25 @@ def checked_material(material, record, match):
               "identity_rationale": match.get("identity_rationale", ""), "bibliographic_sources": bibliography,
               "evidence_excerpt": record["evidence_excerpt"], "evidence_location": record["evidence_location"],
               "checked_on": record["checked_on"], "evidence_id": record["evidence_id"],
-              "association_status": "course-source-reading-candidate", "current_adoption_verified": False,
+              "association_status": "library-course-reserve-candidate" if reserve else "course-source-reading-candidate", "current_adoption_verified": False,
               "identity_sources": match.get("identity_sources", []),
+              **({"official_source_authorization": record["official_source_authorization"]}
+                 if "official_source_authorization" in record else {}),
               "bibliography_verified": False, "knowledge_processed": False,
               "evidence_scope": temporal + " official course reading evidence; current adoption is not verified"}
+    if "reading_extent" in material:
+        result["reading_extent"] = text(material["reading_extent"], "reading extent")
+    if "additional_citations" in material:
+        citations = material["additional_citations"]
+        if not isinstance(citations, list) or any(not isinstance(value, str) or not supported(title, value) for value in citations):
+            raise ValueError("Additional citations must identify the same source book title")
+        result["additional_citations"] = list(citations)
+    if reserve and "bibliographic_metadata" in record:
+        bibliography = record["bibliographic_metadata"]
+        if not isinstance(bibliography, dict) or any(not isinstance(key, str) or not isinstance(values, list)
+                or any(not isinstance(value, str) for value in values) for key, values in bibliography.items()):
+            raise ValueError("Library bibliography must preserve string-list metadata")
+        result["library_bibliography"] = bibliography
     return result
 
 
@@ -235,7 +277,7 @@ def checked_record(record, *, quarantined=False):
     institution = resolve_institution(record.get("institution"))
     if not institution["in_scope"]:
         raise ValueError("Evidence institution is outside the 12-university scope")
-    checked_url(record.get("source_url"), {DOMAINS[institution["institution_id"]]})
+    checked_course_source(record, institution)
     year = record.get("source_year")
     if not isinstance(year, str) or not (year == "undated" or re.fullmatch(r"\d{4}", year)):
         raise ValueError("source_year must be four digits or undated")
@@ -341,6 +383,8 @@ def compile_evidence(root, folder):
                          "evidence_location": record["evidence_location"], "checked_on": checked_on,
                          "evidence_id": record["evidence_id"], "inventory": match["inventory"],
                          "identity_sources": match.get("identity_sources", []),
+                         **({"official_source_authorization": record["official_source_authorization"]}
+                            if "official_source_authorization" in record else {}),
                          "reading_source_inspected": True,
                          "reading_source_scope": "official-named-reading-evidence", "reading_list_complete": False,
                          "current_adoption_verified": False, "gaps": gaps + ["Current adoption and exact course-version equivalence remain unverified."],

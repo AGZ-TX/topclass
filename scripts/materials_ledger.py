@@ -358,6 +358,8 @@ def baseline_material_entries(root: Path = ROOT) -> list[dict[str, Any]]:
 
 def isbn_from_material(material: dict[str, Any]) -> str:
     value = str(material.get("isbn") or "")
+    if not value and material.get("association_status") == "library-course-reserve-candidate":
+        return ""
     recurrence_key = str(material.get("recurrence_key") or "")
     if not value and recurrence_key.casefold().startswith("isbn:"):
         value = recurrence_key.split(":", 1)[1]
@@ -497,8 +499,14 @@ def is_resource_record(material: dict[str, Any]) -> bool:
     if kind in NONRESOURCE_EVIDENCE_TYPES:
         return False
     title = material_title(material)
-    if (not title or is_nonresource_statement(title) or status_for_material_text(title) or
-            is_unparsed_material_block(title)):
+    if not title or is_nonresource_statement(title):
+        return False
+    bibliography = material.get("library_bibliography")
+    if material.get("association_status") == "library-course-reserve-candidate" and kind == "book" and isinstance(bibliography, dict):
+        titles = bibliography.get("title")
+        if isinstance(titles, list) and any(isinstance(value, str) and value.strip() == title.strip() for value in titles):
+            return True
+    if status_for_material_text(title) or is_unparsed_material_block(title):
         return False
     if re.match(r"^catalog description explicitly (?:states|says)\b", title, re.I):
         return False

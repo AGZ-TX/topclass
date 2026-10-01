@@ -2,6 +2,7 @@ import copy
 import hashlib
 import json
 import lzma
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -9,7 +10,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reading_enrichment import build, verify, read_evidence
+from reading_enrichment import build, verify, read_evidence, code_supported
 from materials_ledger import material_entry, read_source_rows
 from catalog_identity import resolve_institution
 
@@ -18,6 +19,17 @@ SAVED_FOLDER = SAVED_ROOT / "reading-enrichment-2026-10-01"
 
 
 class ReadingEnrichmentTests(unittest.TestCase):
+    def test_course_label_period_requires_whitespace_without_matching_decimal_or_suffix(self):
+        self.assertTrue(code_supported("HIST 164", "HIST 164. Course Title"))
+        self.assertTrue(code_supported("6.001", "6.001. Computer Science"))
+        for header in ("HIST 164.1 Course Title", "HIST 164A Course Title", "HIST 1640 Course Title", "HIST 164.Course Title"):
+            self.assertFalse(code_supported("HIST 164", header))
+        self.assertFalse(code_supported("6.00", "6.001 Computer Science"))
+
+    def test_role_validator_can_be_imported_as_package_without_path_injection(self):
+        subprocess.run([sys.executable, "-c", "from scripts.reading_enrichment import positive_role_evidence; assert not positive_role_evidence('required', 'required textbook', ['This is not a required textbook'])"],
+                       cwd=Path(__file__).resolve().parents[2], check=True, capture_output=True, text=True)
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)
@@ -131,6 +143,20 @@ class ReadingEnrichmentTests(unittest.TestCase):
         self.assertEqual(material["catalog_title"], "Computer Science")
         self.assertIn("undated", material["evidence_scope"])
 
+    def test_additional_chapter_citations_keep_extent_and_source_lineage(self):
+        material = self.evidence["evidence"][0]["materials"][0]
+        material.update(additional_citations=["Example Author. Algorithms. Chapter 4."],
+                        reading_extent="Assigned chapter reference; whole-book assignment is not established")
+        self.write_evidence()
+        build(self.root, self.folder)
+        saved = read_source_rows(self.root)["mit:1"][0]["materials"][0]
+        self.assertEqual(saved["additional_citations"], material["additional_citations"])
+        self.assertEqual(saved["reading_extent"], material["reading_extent"])
+        material["additional_citations"] = ["Another book, chapter 4"]
+        self.write_evidence()
+        with self.assertRaises(ValueError):
+            build(self.root, self.folder, replace=True)
+
     def test_unsupported_bibliography_or_assignment_role_is_rejected(self):
         for field, value in [("authors", "Invented Author"), ("edition", "5th"), ("isbn", "9780000000000"),
                              ("role_evidence", "Recommended reading"), ("assignment_role", "guaranteed")]:
@@ -160,6 +186,9 @@ class ReadingEnrichmentTests(unittest.TestCase):
                  ("required", "required", "This book is not at all required."),
                  ("required", "required", "No required textbooks are used."),
                  ("required", "required", "None of the following books are required."),
+                 ("required", "required", "This book isn't required."),
+                 ("required", "required", "These books aren’t required."),
+                 ("recommended", "recommended", "This book wasn't recommended."),
                  ("optional", "optional", "This book is not optional."),
                  ("recommended", "recommended", "This book is not recommended."),
                  ("recommended", "recommendations", "There are no recommendations."),
@@ -207,6 +236,25 @@ class ReadingEnrichmentTests(unittest.TestCase):
         self.write_evidence()
         with self.assertRaises(ValueError):
             build(self.root, self.folder, replace=True)
+
+    def test_vendor_course_reserves_require_bound_official_library_authorization(self):
+        from reading_enrichment import checked_record
+        record = copy.deepcopy(self.evidence["evidence"][0])
+        record.update(institution="Carnegie Mellon University", source_url="https://cmu.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma1",
+                      source_kind="official-library-course-reserve-metadata")
+        with self.assertRaises(ValueError):
+            checked_record(record)
+        authorization = {"source_url": "https://www.library.cmu.edu/services/course-reserves",
+                         "evidence_excerpt": "https://cmu.primo.exlibrisgroup.com/discovery/search?tab=CourseReserves"}
+        record["official_source_authorization"] = authorization
+        self.assertEqual(checked_record(record)["institution_id"], "carnegie-mellon")
+        for fields in ({"institution": "MIT"}, {"source_kind": "syllabus"},
+                       {"source_url": "https://cmu.primo.exlibrisgroup.com.evil.example/discovery/search"},
+                       {"source_url": "https://cmu.primo.exlibrisgroup.com/unknown"},
+                       {"official_source_authorization": dict(authorization, source_url="https://evil.example/proof")},
+                       {"official_source_authorization": dict(authorization, evidence_excerpt="a vendor somewhere")}):
+            with self.subTest(fields=fields), self.assertRaises(ValueError):
+                checked_record(record | fields)
 
     def test_yale_term_suffix_requires_exact_catalog_identity_and_official_convention(self):
         inventory = self.root / "mit-catalog"

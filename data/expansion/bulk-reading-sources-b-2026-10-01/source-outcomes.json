@@ -1,0 +1,88 @@
+{
+  "checked_on": "2026-10-01",
+  "scope": "Public course-to-reading metadata routes, not book files or term plans.",
+  "routes": [
+    {
+      "institution": "Harvard University",
+      "source_url": "https://library.harvard.edu/services-tools/syllabus-explorer",
+      "status": "affiliation-restricted",
+      "evidence_excerpt": "currently available to Harvard faculty, staff, and students associated with Faculty of Arts and Sciences",
+      "observation": "Official access policy is restricted. Linked launch returned a JavaScript shell; no authentication attempted.",
+      "course_book_records_acquired": 0
+    },
+    {
+      "institution": "Harvard University",
+      "source_url": "https://library.harvard.edu/services-tools/course-reserves",
+      "status": "canvas-route-only",
+      "evidence_excerpt": "Details about reserves for your classes can be found on your course Canvas site.",
+      "observation": "This policy page is not a public course-book list. It does not imply HOLLIS metadata is restricted.",
+      "course_book_records_acquired": 0
+    },
+    {
+      "institution": "Harvard University",
+      "source_url": "https://hollis.harvard.edu/discovery/search?vid=01HVD_INST:HVD2",
+      "status": "public-reserves-metadata-collected",
+      "authorization_url": "https://harvardwiki.atlassian.net/wiki/spaces/LibraryStaffDoc/pages/43287181/HOLLIS%2BAdvanced%2BHelp%2BFAQ",
+      "evidence_excerpt": "Alma records associated with courses will have a Course Information line in the Details page",
+      "observation": "Public UI configuration and normal metadata API are accessible without authentication. The completed collection searched all 292 registered Harvard subject prefixes; reserve metadata retains its actual course version, not a claim that all versions are current.",
+      "collection_manifest": "harvard-manifest.json",
+      "acquisition_receipt": "harvard-acquisition.json",
+      "configuration_url": "https://hollis.harvard.edu/primaws/rest/pub/configuration/vid/01HVD_INST:HVD2?institution=01HVD_INST",
+      "distinct_bibliographic_records_acquired": 4795
+    },
+    {
+      "institution": "Dartmouth College",
+      "source_url": "https://www.library.dartmouth.edu/find/course-reserves/find",
+      "status": "public-javascript-search",
+      "evidence_excerpt": "Results in Library Search are limited to books and e-books.",
+      "linked_url": "https://search.library.dartmouth.edu/nde/search?vid=01DCL_INST:NDE01&offset=0&search_scope=CourseReserves&tab=CourseReserves",
+      "observation": "Official library link redirects to public Primo NDE UI. Direct 200 application shell received; no reserve results acquired.",
+      "course_book_records_acquired": 0
+    },
+    {
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/",
+      "status": "public-metadata-available",
+      "observation": "Fresh published Fall 2026 timetable search returns 1567 sections. AAAS 019 detail returns the matching code/title and No required textbooks. Bulk evidence parses preserved official acquisition dated 2026-09-27, not a fresh retrieval of all fields.",
+      "saved_course_fields_reviewed": 1321,
+      "fresh_detail_pages_checked": 1,
+      "new_term_plans_collected": false
+    },
+    {
+      "institution": "University of Pennsylvania",
+      "source_url": "https://www.library.upenn.edu/instruction-and-course-support/course-reserves/reserves-instructions-students",
+      "status": "canvas-course-reading-route",
+      "evidence_excerpt": "From your course Canvas page, select \"Course Materials @ Penn Libraries\" in the navigation list on the left.",
+      "observation": "Official instructions place course reserve lists in course Canvas pages. No authentication attempted; public departmental course websites remain a separate route.",
+      "course_book_records_acquired": 0
+    },
+    {
+      "institution": "University of Pennsylvania",
+      "source_url": "https://advising.cis.upenn.edu/course-dir/",
+      "status": "public-department-course-directory",
+      "evidence_excerpt": "This page contains a list of course websites for UPenn that are taught by CIS faculty",
+      "observation": "Direct 200 directory with explicit course codes, titles, and public site links. Directory warns that some course sites are out of date. Systematic linked-site acquisition not completed in this pass.",
+      "course_book_records_acquired": 0
+    },
+    {
+      "institution": "Yale University",
+      "source_url": "https://library.yale.edu/find-request-and-use/use/using-library-collections/check-out-book",
+      "status": "canvas-course-reading-route",
+      "evidence_excerpt": "Course reserves will be listed in your class site.",
+      "observation": "Official student instructions link to Canvas login. No authentication attempted. This does not establish whether another public metadata route exists.",
+      "course_book_records_acquired": 0
+    },
+    {
+      "institution": "Yale University",
+      "source_url": "https://registrar.yale.edu/curriculum/course-number-equivalencies",
+      "status": "official-mapping-interface-unresolved",
+      "observation": "Official course-equivalency page is public but the mapping table was not extracted. Historical Open Yale reading lists cannot be linked to current codes solely by similar titles.",
+      "course_code_mapping_pairs_acquired": 0
+    }
+  ],
+  "boundaries": [
+    "No claim that a blank or inaccessible source means that a course has no books.",
+    "No login, denial bypass, full-book acquisition, or paid model call.",
+    "Library-reserve metadata includes only participating courses and may omit readings outside library-held items."
+  ]
+}

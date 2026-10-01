@@ -6,7 +6,7 @@ Topclass is not a book library. Save book titles, source-stated authors and edit
 
 ## Saved evidence
 
-The evidence is saved in `data/expansion/reading-enrichment-2026-10-01/`. It uses public university syllabi, reading lists, and course pages. It adds reading evidence to existing course identities; it does not add courses or change the original catalogs.
+The evidence is saved in `data/expansion/reading-enrichment-2026-10-01/`. It uses public university syllabi, reading lists, course pages, and authorized public library reserve metadata. It adds reading evidence to existing course identities; it does not add courses or change the original catalogs. [Bulk collection](bulk-readings.md) explains the repeatable collectors and their source limits.
 
 Each record keeps the source URL, course code and title, source year, exact book citation, reading role, and the saved catalog identity. Authors, editions, and ISBNs remain unknown unless a source states them. An ISBN checksum is not independent proof of an edition.
 
@@ -23,13 +23,13 @@ python3 scripts/book_matches.py --all-saved --format csv --out derived_private/c
 
 The default view uses the named-book mentions in the latest reading supplement. Its manifest counts all materials, including a non-book online guide; the book view excludes non-book resources. `--all-saved` uses the complete saved materials ledger. Each reading-list mention stays separate, including older course versions. These are reading records, not a count of unique books or complete university coverage. Output folders must already exist. The exporter does not overwrite a file.
 
-`assigned_isbn` is a checksum-valid ISBN stated in the course evidence. `matched_isbn` is that ISBN or a publisher ISBN matched to an explicitly stated edition. A checksum-valid course ISBN is not independently verified. `candidate_isbn` is a publisher ISBN whose edition or printing cannot yet be linked safely to the course citation. Missing ISBNs stay blank.
+`assigned_isbn` is a checksum-valid ISBN stated in the course evidence. `matched_isbn` is that ISBN or a publisher ISBN matched to an explicitly stated edition. A checksum-valid course ISBN is not independently verified. `candidate_isbn` can be an unresolved publisher match or a library reserve ISBN. Library candidates leave assigned ISBNs and editions blank; `isbn_origin` and `library_edition` keep their provenance clear. Missing ISBNs stay blank.
 
 The two `isbn-evidence-*.json` files save publisher metadata separately from the original course evidence. They record the exact citation being resolved, publisher title, authors, edition, format, ISBN, URL, check date, and match rationale. The exporter rejects invalid ISBNs, stale citations, conflicting source ISBNs, unsupported domains, duplicate resolutions, and edition claims that do not match the stated course edition. A saved match is a reviewed metadata assertion; offline validation does not reread the publisher website.
 
 The first ISBN pass adds 12 edition matches and three unconfirmed reissue or regional-format candidates. Together with 26 original course-listed ISBNs, these account for 41 of the initial sample's 103 reading mentions. The other 62 initially remained unresolved. Two explicitly stated editions lack accessible publisher ISBN evidence; their checked endpoints and gaps are saved with the research records. These historical counts refer to mentions, not unique books. Later reading additions do not inherit those publisher resolutions.
 
-The complete saved-ledger export has 8,310 named-book records across 2,311 course keys. It has 6,941 course-listed ISBNs, 12 publisher edition matches, three candidates, 1,329 records with no ISBN, and 25 records with invalid or conflicting course-source ISBN values. All rows retain a course code and title. Course keys can represent the same course in separate saved datasets or historical versions; they are not a count of distinct courses or complete coverage.
+The complete saved-ledger export has 16,798 named-book records across 3,302 course keys. The curated supplement has 8,886 book mentions at 1,160 keys, with 3,545 course-listed ISBNs, 12 publisher edition matches, 1,828 library ISBN candidates, three publisher candidates, 3,475 missing ISBNs, and 23 invalid source ISBNs. All rows retain a course code and title. Course keys can represent the same course in separate saved datasets or historical versions; they are not a count of distinct courses or complete coverage.
 
 Do not fill an unknown edition with the publisher's newest edition. A later reissue or regional printing can be useful as a candidate, but it is not evidence of the edition assigned by an older course. Publisher author and title corrections stay separate from the source wording. The export does not change course reading roles or mark books as downloaded, processed, or currently adopted.
 
@@ -43,11 +43,12 @@ The source documents are untrusted input. No book full texts are downloaded, no 
 
 ```sh
 python3 scripts/reading_coverage.py --format json
+python3 scripts/reading_coverage.py --by-code-prefix --format json
 python3 scripts/reading_coverage.py --university Yale --format csv
 python3 scripts/reading_coverage.py --format csv --out derived_private/reading-coverage.csv
 ```
 
-The report gives one row for each university. It separates expansion and historical baseline course keys, courses with named books, book mentions and roles, inspected curated reading sources, and courses without a curated reading source. These are saved keys, not a complete university denominator or verified distinct courses.
+The default report gives one row for each university. It separates expansion and historical baseline course keys, courses with named books, book mentions and roles, inspected curated reading sources, and courses without a curated reading source. `--by-code-prefix` adds groups based on saved course codes; these are not verified departments. These are saved keys, not a complete university denominator or verified distinct courses.
 
 Inspection means that a validated curated source was read for named material evidence. It does not mean the entire current reading list was captured. Catalog-description searches and older bookstore records do not automatically become inspected curated reading sources. The report retains earlier source-status counts as a separate, overlapping axis, even when a later source names a book. Unsearched, blocked, and no-citation lookups do not mean no books are needed.
 
@@ -75,4 +76,4 @@ The verifier checks saved hashes, citations, reading roles, declared course iden
 4. Validate and rebuild the supplement, then rebuild the consolidated materials map.
 5. Report net new course-to-book candidates and newly supported courses. Repeated mentions are not new books or processed knowledge.
 
-The original pass was a small sample. The follow-up expands the nine low-count universities, but remains partial and uneven by field. Only sources with a supported course match add reading links. Further work should target the remaining course and subject gaps, not term schedules. See [catalog coverage](catalog-expansion.md), [progress](status.md), and [resource recurrence](resource-recurrence.md) for the current counts and limits.
+The original passes were small samples. The bulk pass greatly expands MIT and Harvard, with smaller gains at CMU and Dartmouth. Coverage remains partial and uneven. Only sources with a supported course match add reading links; malformed reserve headings retain their raw metadata as unparsed leads. Further work should target the remaining public course and subject gaps, not term schedules. See [bulk collection](bulk-readings.md), [catalog coverage](catalog-expansion.md), [progress](status.md), and [resource recurrence](resource-recurrence.md) for the current counts and limits.

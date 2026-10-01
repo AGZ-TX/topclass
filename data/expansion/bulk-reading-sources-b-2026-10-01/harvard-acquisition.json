@@ -1,0 +1,13 @@
+{
+  "checked_on": "2026-10-01",
+  "method": "unauthenticated-official-public-ui-api",
+  "source_url": "https://hollis.harvard.edu/discovery/search?vid=01HVD_INST:HVD2",
+  "public_api_route": "https://hollis.harvard.edu/primaws/rest/pub/pnxs",
+  "observation_basis": "Measured summary returned by the first completed checkpointed live collection, before offline parser replay.",
+  "subject_queries": 292,
+  "network_requests": 377,
+  "cached_requests": 0,
+  "distinct_bibliographic_records": 4795,
+  "global_public_access_stop": false,
+  "earlier_prototype": "An earlier uncheckpointed prototype was stopped before output when the global-denial and checkpoint safeguards were added. Its transient metadata is not used in this snapshot; its request totals are unavailable."
+}

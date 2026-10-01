@@ -8,10 +8,27 @@ from unittest.mock import patch
 
 from scripts.materials_ledger import (book_metrics, is_book_material, is_nonresource_statement,
                                       material_entry, read_source_rows, is_resource_record,
-                                      recurrence, status_for_material_text)
+                                      recurrence, status_for_material_text, isbn_from_material)
 
 
 class MaterialsLedgerTests(unittest.TestCase):
+    def test_explicit_library_book_bibliography_is_not_a_placeholder_or_compound_list(self):
+        for title in ("Na nŭn Pongch'ŏn-dong e sanda", "An explicitly named library book " * 20):
+            material = {"resource_type": "book", "exact_source_title_or_citation": title.strip(),
+                        "association_status": "library-course-reserve-candidate",
+                        "library_bibliography": {"title": [title], "creator": ["Source Author"]}}
+            with self.subTest(title=title):
+                self.assertTrue(is_resource_record(material))
+                self.assertTrue(is_book_material(material))
+                self.assertFalse(is_resource_record(material | {"association_status": "course-source-reading-candidate"}))
+                self.assertFalse(is_resource_record(material | {"library_bibliography": {"title": ["Different Title"]}}))
+
+    def test_library_edition_ambiguity_is_not_resolved_from_a_citation_token(self):
+        material = {"isbn": None, "citation": "Example Book ISBN 9780262033848",
+                    "association_status": "library-course-reserve-candidate",
+                    "library_bibliography": {"isbn": ["9780262033848", "9780262046305"]}}
+        self.assertEqual(isbn_from_material(material), "")
+
     def test_material_rebuild_does_not_load_previous_consolidated_materials(self):
         from scripts.materials_ledger import build_material_index
         with patch("scripts.materials_ledger.load_course_map", return_value=[]) as load_map, \

@@ -17,9 +17,11 @@ The current priority is university → catalog-listed course → documented read
 
 The [reading-enrichment guide](docs/reading-enrichment.md) explains how to add official course-linked book evidence and preserve older reading-list versions.
 
-To see a direct course → book title → ISBN list, use `python3 scripts/book_matches.py --format csv`. The default list covers the latest reading-enrichment sample. Add `--all-saved` to include all saved named-book evidence. Missing ISBNs stay blank. Publisher matches do not change the original course citations.
+To see a direct course → book title → ISBN list, use `python3 scripts/book_matches.py --format csv`. The default list covers the validated public-reading supplement. Add `--all-saved` to include all saved named-book evidence. Missing ISBNs stay blank. Publisher matches do not change the original course citations. Library-reserve ISBNs remain candidates; they do not establish an instructor-selected edition.
 
 Use `python3 scripts/reading_coverage.py --format json` to check reading evidence by university. The report separates named books, inspected reading sources, and unresolved source coverage. It does not claim complete reading lists.
+
+Add `--by-code-prefix` to expose gaps within each university. These groups use saved course codes, not verified department boundaries. The [bulk-reading guide](docs/bulk-readings.md) describes public collectors, saved source outcomes, and access limits.
 
 ## Quick start
 

@@ -1,0 +1,2997 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "evidence": [
+    {
+      "evidence_id": "bulk-dartmouth-7f98b32e22b7b4e7",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=AAAS67.06",
+      "source_title": "Courses@Dartmouth Required Materials — AAAS 67.06",
+      "source_course_code": "AAAS 67.06",
+      "source_course_title": "African Diaspora Women Writers",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "AAAS 67.06 African Diaspora Women Writers",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:aaas 67.06",
+          "code": "AAAS 67.06",
+          "title": "African Diaspora Women Writers",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Salvage the Bones",
+          "authors": null,
+          "edition": null,
+          "isbn": "1608196267",
+          "assignment_role": "not-stated",
+          "citation": "Jesmyn Ward, Salvage the Bones. ISBN: 1608196267. List price: $11",
+          "role_evidence": null
+        },
+        {
+          "title": "Sula",
+          "authors": null,
+          "edition": null,
+          "isbn": "1400033438",
+          "assignment_role": "not-stated",
+          "citation": "Toni Morrison, Sula. ISBN: 1400033438. List price: $12.00",
+          "role_evidence": null
+        },
+        {
+          "title": "Teaching my Mother How to Give Birth",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Warsan Shire, Teaching my Mother How to Give Birth. ISBN: 1905233299. List price: $7. Myriam Warner-Vieyra, Juletane. ISBN: 1905233299. List price: $15",
+          "role_evidence": null
+        },
+        {
+          "title": "Juletane",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Warsan Shire, Teaching my Mother How to Give Birth. ISBN: 1905233299. List price: $7. Myriam Warner-Vieyra, Juletane. ISBN: 1905233299. List price: $15",
+          "role_evidence": null
+        },
+        {
+          "title": "No Telephone to Heaven",
+          "authors": null,
+          "edition": null,
+          "isbn": "0452275695",
+          "assignment_role": "not-stated",
+          "citation": "Michelle Cliff, No Telephone to Heaven. ISBN: 0452275695. List price: $17",
+          "role_evidence": null
+        },
+        {
+          "title": "Pomegranate",
+          "authors": null,
+          "edition": null,
+          "isbn": "1982171898",
+          "assignment_role": "not-stated",
+          "citation": "Helen Elaine Lee, Pomegranate. ISBN: 1982171898. List price: $25",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-0dbe881eea6a1faf",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ANTH009",
+      "source_title": "Courses@Dartmouth Required Materials — ANTH 009",
+      "source_course_code": "ANTH 009",
+      "source_course_title": "Language and Culture",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ANTH 009 Language and Culture",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:anth 9",
+          "code": "ANTH 009",
+          "title": "Language and Culture",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Living Language: An Introduction to Linguistic Anthropology",
+          "authors": "Ahearn, L",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Ahearn, L. 2021. Living Language: An Introduction to Linguistic Anthropology. 3rd edition. Malden, MA: Wiley Blackwell.",
+          "role_evidence": null
+        },
+        {
+          "title": "Kisisi: The Story of Colin and Sadiki",
+          "authors": "Gilmore, P",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Gilmore, P. 2015. Kisisi: The Story of Colin and Sadiki Malden, MA: Wiley Blackwell.",
+          "role_evidence": null
+        },
+        {
+          "title": "Looking like a language, sounding like a race: Raciolinguistic ideologies and the learning of Latinidad",
+          "authors": "Rosa, J",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Rosa, J. (2019). Looking like a language, sounding like a race: Raciolinguistic ideologies and the learning of Latinidad. New York: Oxford University Press.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-ff8c1780de8e31ad",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ANTH031",
+      "source_title": "Courses@Dartmouth Required Materials — ANTH 031",
+      "source_course_code": "ANTH 031",
+      "source_course_title": "Gender in Cross-Cultural Perspective",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ANTH 031 Gender in Cross-Cultural Perspective",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:anth 31",
+          "code": "ANTH 031",
+          "title": "Gender in Cross-Cultural Perspective",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Hairdresser of Harare",
+          "authors": "Huchu, Tendai",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Huchu, Tendai. 2010. The Hairdresser of Harare. African Books Collective.",
+          "role_evidence": null
+        },
+        {
+          "title": "Travesti: Sex, Gender and Culture among Brazilian Transgender Prostitutes",
+          "authors": "Kulick, Don",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Kulick, Don. 1998. Travesti: Sex, Gender and Culture among Brazilian Transgender Prostitutes. U. Chicago.",
+          "role_evidence": null
+        },
+        {
+          "title": "Nisa: The Life and Words of a !Kung Woman",
+          "authors": "Shostak, Marjorie",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Shostak, Marjorie. 2000. Nisa: The Life and Words of a !Kung Woman. Harvard Fourth edition.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-99de5bb976ef96f5",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ANTH040",
+      "source_title": "Courses@Dartmouth Required Materials — ANTH 040",
+      "source_course_code": "ANTH 040",
+      "source_course_title": "Human Functional Anatomy",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ANTH 040 Human Functional Anatomy",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:anth 40",
+          "code": "ANTH 040",
+          "title": "Human Functional Anatomy",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Atlas of Human Anatomy",
+          "authors": "Netter, F .H",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Netter, F .H. (2010) Atlas of Human Anatomy, 5th Edition. Philadelphia: Saunders/Elsevier. Aiello, L. and Dean C. (1990) An Introduction to Human Evolutionary Anatomy. London: Academic Press. Gebo, D.L., editor (1993) Postcranial Adaptation in Nonhuman Primates. Dekalb: Northern Illinois University Press.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-4c58edbfdef73544",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ANTH077",
+      "source_title": "Courses@Dartmouth Required Materials — ANTH 077",
+      "source_course_code": "ANTH 077",
+      "source_course_title": "Origins of Inequality",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ANTH 077 Origins of Inequality",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:anth 77",
+          "code": "ANTH 077",
+          "title": "Origins of Inequality",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Dawn of Everything",
+          "authors": "David Graeber and David Wengrow",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "David Graeber and David Wengrow (2021) The Dawn of Everything. Farrar, Straus and Giroux",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-4749bad0850b840b",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ANTH50.56",
+      "source_title": "Courses@Dartmouth Required Materials — ANTH 50.56",
+      "source_course_code": "ANTH 50.56",
+      "source_course_title": "Anthropology of Food",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ANTH 50.56 Anthropology of Food",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:anth 50.56",
+          "code": "ANTH 50.56",
+          "title": "Anthropology of Food",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Diners, Dudes, and Diets: How Gender and Power Collide in Food Media and Culture",
+          "authors": "Contois, Emily",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Contois, Emily. 2020. Diners, Dudes, and Diets: How Gender and Power Collide in Food Media and Culture. Chapel Hill: UNC Press.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-07b486862a9062f9",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ARTH001",
+      "source_title": "Courses@Dartmouth Required Materials — ARTH 001",
+      "source_course_code": "ARTH 001",
+      "source_course_title": "Bodies and Buildings: Introduction to the History of Art in the Ancient World and the Middle Ages",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ARTH 001 Bodies and Buildings: Introduction to the History of Art in the Ancient World and the Middle Ages",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:arth 1",
+          "code": "ARTH 001",
+          "title": "Bodies and Buildings: Introduction to the History of Art in the Ancient World and the Middle Ages",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Gardner’s Art Through The Ages",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-0-357-37038-4",
+          "assignment_role": "not-stated",
+          "citation": "ISBN: 978-0-357-37038-4: Fred Kleiner, “Gardner’s Art Through The Ages” 16th ed. Volume 1",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-ca3cb6539b19db74",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ASCL10.02",
+      "source_title": "Courses@Dartmouth Required Materials — ASCL 10.02",
+      "source_course_code": "ASCL 10.02",
+      "source_course_title": "Introduction to Korean Culture",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ASCL 10.02 Introduction to Korean Culture",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:ascl 10.02",
+          "code": "ASCL 10.02",
+          "title": "Introduction to Korean Culture",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A History of Korea",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-1352012583",
+          "assignment_role": "not-stated",
+          "citation": "Kyung Moon Hwang, A History of Korea, (Bloomsbury Academic, 3RD edition, 2022), ISBN: 978-1352012583.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-c3a80ac38bac8366",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ASTR074",
+      "source_title": "Courses@Dartmouth Required Materials — ASTR 074",
+      "source_course_code": "ASTR 074",
+      "source_course_title": "Astrophysics",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ASTR 074 Astrophysics",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:astr 74",
+          "code": "ASTR 074",
+          "title": "Astrophysics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Radiative Processes in Astrophysics",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-0471827597",
+          "assignment_role": "not-stated",
+          "citation": "Title: Radiative Processes in Astrophysics Author: George Rybicki & Alan Lightman ISBN: 978-0471827597",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-1a83b34c36af8265",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ASTR174",
+      "source_title": "Courses@Dartmouth Required Materials — ASTR 174",
+      "source_course_code": "ASTR 174",
+      "source_course_title": "Astrophysics",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ASTR 174 Astrophysics",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:astr 174",
+          "code": "ASTR 174",
+          "title": "Astrophysics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Radiative Processes in Astrophysics",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-0471827597",
+          "assignment_role": "not-stated",
+          "citation": "Title: Radiative Processes in Astrophysics Author: George Rybicki & Alan Lightman ISBN: 978-0471827597",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-50eb6384127426e8",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=BIOL049",
+      "source_title": "Courses@Dartmouth Required Materials — BIOL 049",
+      "source_course_code": "BIOL 049",
+      "source_course_title": "Foundations of Epidemiology I",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "BIOL 049 Foundations of Epidemiology I",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:biol 49",
+          "code": "BIOL 049",
+          "title": "Foundations of Epidemiology I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Epidemiologic Methods",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Epidemiologic Methods, 2nd edition, by N.S. Weiss and T.D. Loepsell. 2011. Oxford University Press, Oxford. An online version is available through the library: https://search.library.dartmouth.edu/permalink/01DCL_INST/16rgcn8/alma991033550574805706.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-fb62916100964e09",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=CHIN001",
+      "source_title": "Courses@Dartmouth Required Materials — CHIN 001",
+      "source_course_code": "CHIN 001",
+      "source_course_title": "First-Year Courses in Chinese",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "CHIN 001 First-Year Courses in Chinese",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:chin 1",
+          "code": "CHIN 001",
+          "title": "First-Year Courses in Chinese",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Integrated Chinese 1",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Integrated Chinese 1 4th edition, published by Cheng & Tsui. Please get the digital version: SKU: 9781622917440-FLSH Integrated Chinese 1 with Supplemental Readings, Simplified, 4th Ed FluencyLink Course – Student (eTextbook, eWorkbook with auto-feedback, and Character Workbook pdf), 6 month subscription",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-b5b794022cdfaa1e",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=COSC010",
+      "source_title": "Courses@Dartmouth Required Materials — COSC 010",
+      "source_course_code": "COSC 010",
+      "source_course_title": "Data Structures and Reasoning",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "COSC 010 Data Structures and Reasoning",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:cosc 10",
+          "code": "COSC 010",
+          "title": "Data Structures and Reasoning",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Data Structures and Algorithms in Java",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Data Structures and Algorithms in Java, 6th edition, by Michael T. Goodrich, Roberto Tamassia, and Michael H. Goldwasser",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-dc5122f977f126a0",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=COSC031",
+      "source_title": "Courses@Dartmouth Required Materials — COSC 031",
+      "source_course_code": "COSC 031",
+      "source_course_title": "Algorithms",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "COSC 031 Algorithms",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:cosc 31",
+          "code": "COSC 031",
+          "title": "Algorithms",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Algorithms",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Cormen, Leiserson, Rivest, Stein. \"Introduction to Algorithms\", Third Edition. (required textbook)",
+          "role_evidence": "required textbook"
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-680a569a69296249",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=COSC039",
+      "source_title": "Courses@Dartmouth Required Materials — COSC 039",
+      "source_course_code": "COSC 039",
+      "source_course_title": "Theory of Computation",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "COSC 039 Theory of Computation",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:cosc 39",
+          "code": "COSC 039",
+          "title": "Theory of Computation",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to the Theory of Computation",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Sipser. \"Introduction to the Theory of Computation, 3rd ed.\"",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-e6230256e64709e5",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=COSC073",
+      "source_title": "Courses@Dartmouth Required Materials — COSC 073",
+      "source_course_code": "COSC 073",
+      "source_course_title": "Computational Aspects of Digital Photography",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "COSC 073 Computational Aspects of Digital Photography",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:cosc 73",
+          "code": "COSC 073",
+          "title": "Computational Aspects of Digital Photography",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Computational Imaging",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Computational Imaging by Ayush Bandari, Achuta Kadambi and Ramesh Raskar (freely downloadable at https://imagingtext.github.io/)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-d21106fca9ffd6cc",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=CRWT41.02",
+      "source_title": "Courses@Dartmouth Required Materials — CRWT 41.02",
+      "source_course_code": "CRWT 41.02",
+      "source_course_title": "Playwriting I",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "CRWT 41.02 Playwriting I",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:crwt 41.02",
+          "code": "CRWT 41.02",
+          "title": "Playwriting I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Art of Dramatic Writing",
+          "authors": null,
+          "edition": null,
+          "isbn": "9780671213329",
+          "assignment_role": "not-stated",
+          "citation": "The Art of Dramatic Writing by Lajos Egri ISBN 9780671213329",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-a3bcb85ad13f2daf",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ECON021",
+      "source_title": "Courses@Dartmouth Required Materials — ECON 021",
+      "source_course_code": "ECON 021",
+      "source_course_title": "Microeconomics",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ECON 021 Microeconomics",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:econ 21",
+          "code": "ECON 021",
+          "title": "Microeconomics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Microeconomics Theory: Basic Principles & Extensions",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Snyder and Nicholson \"Microeconomics Theory: Basic Principles & Extensions\" 12th edition",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-2f6940edea1fd00e",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ENGL001",
+      "source_title": "Courses@Dartmouth Required Materials — ENGL 001",
+      "source_course_code": "ENGL 001",
+      "source_course_title": "Literary History I: Literature up to the mid-Seventeenth Century",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ENGL 001 Literary History I: Literature up to the mid-Seventeenth Century",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:engl 1",
+          "code": "ENGL 001",
+          "title": "Literary History I: Literature up to the mid-Seventeenth Century",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Norton Anthology of English Literature",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-1-324-07280-5",
+          "assignment_role": "not-stated",
+          "citation": "Norton Anthology of English Literature, ISBN: 978-1-324-07280-5, $99.10",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-b5b68eef9272522b",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ENGL51.06",
+      "source_title": "Courses@Dartmouth Required Materials — ENGL 51.06",
+      "source_course_code": "ENGL 51.06",
+      "source_course_title": "Shakespeare for Page and Stage",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ENGL 51.06 Shakespeare for Page and Stage",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:engl 51.06",
+          "code": "ENGL 51.06",
+          "title": "Shakespeare for Page and Stage",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Thinking Shakespeare",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Thinking Shakespeare, by Barry Edelstein",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-ec9d7e2721342c7e",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ENGL53.47",
+      "source_title": "Courses@Dartmouth Required Materials — ENGL 53.47",
+      "source_course_code": "ENGL 53.47",
+      "source_course_title": "African Diaspora Women Writers",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ENGL 53.47 African Diaspora Women Writers",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:engl 53.47",
+          "code": "ENGL 53.47",
+          "title": "African Diaspora Women Writers",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Salvage the Bones",
+          "authors": null,
+          "edition": null,
+          "isbn": "1608196267",
+          "assignment_role": "not-stated",
+          "citation": "Jesmyn Ward, Salvage the Bones. ISBN: 1608196267. List price: $11",
+          "role_evidence": null
+        },
+        {
+          "title": "Sula",
+          "authors": null,
+          "edition": null,
+          "isbn": "1400033438",
+          "assignment_role": "not-stated",
+          "citation": "Toni Morrison, Sula. ISBN: 1400033438. List price: $12.00",
+          "role_evidence": null
+        },
+        {
+          "title": "Teaching my Mother How to Give Birth",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Warsan Shire, Teaching my Mother How to Give Birth. ISBN: 1905233299. List price: $7. Myriam Warner-Vieyra, Juletane. ISBN: 1905233299. List price: $15",
+          "role_evidence": null
+        },
+        {
+          "title": "Juletane",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Warsan Shire, Teaching my Mother How to Give Birth. ISBN: 1905233299. List price: $7. Myriam Warner-Vieyra, Juletane. ISBN: 1905233299. List price: $15",
+          "role_evidence": null
+        },
+        {
+          "title": "No Telephone to Heaven",
+          "authors": null,
+          "edition": null,
+          "isbn": "0452275695",
+          "assignment_role": "not-stated",
+          "citation": "Michelle Cliff, No Telephone to Heaven. ISBN: 0452275695. List price: $17",
+          "role_evidence": null
+        },
+        {
+          "title": "Pomegranate",
+          "authors": null,
+          "edition": null,
+          "isbn": "1982171898",
+          "assignment_role": "not-stated",
+          "citation": "Helen Elaine Lee, Pomegranate. ISBN: 1982171898. List price: $25",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-f9f6be1c2eb1d0a5",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ENGL72.13",
+      "source_title": "Courses@Dartmouth Required Materials — ENGL 72.13",
+      "source_course_code": "ENGL 72.13",
+      "source_course_title": "The Brontes",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ENGL 72.13 The Brontes",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:engl 72.13",
+          "code": "ENGL 72.13",
+          "title": "The Brontes",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Jane Eyre",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-0199535590",
+          "assignment_role": "not-stated",
+          "citation": "Bronte, Charlotte,Jane Eyre (Oxford, ISBN: 978-0199535590) $8.39",
+          "role_evidence": null
+        },
+        {
+          "title": "Agnes Grey",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-0199296989",
+          "assignment_role": "not-stated",
+          "citation": "Bronte, Anne, Agnes Grey,. ISBN: 978-0199296989. List Price: $8.85",
+          "role_evidence": null
+        },
+        {
+          "title": "Villette",
+          "authors": null,
+          "edition": null,
+          "isbn": "9780199536658",
+          "assignment_role": "not-stated",
+          "citation": "Bronte, Charlotte, Villette, ISBN: 9780199536658. List Price: $15",
+          "role_evidence": null
+        },
+        {
+          "title": "Wuthering Heights",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-0199541898",
+          "assignment_role": "not-stated",
+          "citation": "Bronte, Emily, Wuthering Heights,. ISBN: 978-0199541898. List Price: $8.11",
+          "role_evidence": null
+        },
+        {
+          "title": "Shirley",
+          "authors": null,
+          "edition": null,
+          "isbn": "9780199540808",
+          "assignment_role": "not-stated",
+          "citation": "Bronte, Charlotte, Shirley, ISBN: 9780199540808. List Price: $7.41",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-0352363a02580fe6",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ENGS15.13",
+      "source_title": "Courses@Dartmouth Required Materials — ENGS 15.13",
+      "source_course_code": "ENGS 15.13",
+      "source_course_title": "Vaccines, Drugs, and Entrepreneurship",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ENGS 15.13 Vaccines, Drugs, and Entrepreneurship",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:engs 15.13",
+          "code": "ENGS 15.13",
+          "title": "Vaccines, Drugs, and Entrepreneurship",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Biotechnology Entrepreneurship: Leading, Managing, and Commercializing Innovative Technologies",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-0-12-815585-1",
+          "assignment_role": "not-stated",
+          "citation": "Biotechnology Entrepreneurship: Leading, Managing, and Commercializing Innovative Technologies by Craig Shimasaki (2nd Edition), Academic Press, ISBN 978-0-12-815585-1. Amazon: $74.10",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-fd2ef938f3f708a4",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ENGS85.16",
+      "source_title": "Courses@Dartmouth Required Materials — ENGS 85.16",
+      "source_course_code": "ENGS 85.16",
+      "source_course_title": "Energy and Climate Systems Analysis and Decision Making",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ENGS 85.16 Energy and Climate Systems Analysis and Decision Making",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:engs 85.16",
+          "code": "ENGS 85.16",
+          "title": "Energy and Climate Systems Analysis and Decision Making",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Making Hard Decisions (Third Edition)",
+          "authors": null,
+          "edition": null,
+          "isbn": "9781285950983",
+          "assignment_role": "not-stated",
+          "citation": "Making Hard Decisions (Third Edition) by Robert Clemen and Terence Reilly, ISBN: 9781285950983; Uncertainty by Granger Morgan and Max Henrion, ISBN: 9780511840609",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-7521eed4b26bc8b2",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=ENVS002",
+      "source_title": "Courses@Dartmouth Required Materials — ENVS 002",
+      "source_course_code": "ENVS 002",
+      "source_course_title": "Introduction to Environmental Science",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "ENVS 002 Introduction to Environmental Science",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:envs 2",
+          "code": "ENVS 002",
+          "title": "Introduction to Environmental Science",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Environment: The Science Behind the Stories",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Environment: The Science Behind the Stories, 7th edition By Jay H Withgott and Matthew Laposata Editor: Pearson Available for rent or purchase from $10.83/mo at the website below. https://www.pearson.com/store/p/environment-the-science-behind-the-stories/P100002944067/9780135848661",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-4881ea8b8735c282",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=GEOG02.01",
+      "source_title": "Courses@Dartmouth Required Materials — GEOG 02.01",
+      "source_course_code": "GEOG 02.01",
+      "source_course_title": "Introduction to Human Geography",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "GEOG 02.01 Introduction to Human Geography",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:geog 2.01",
+          "code": "GEOG 02.01",
+          "title": "Introduction to Human Geography",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "On Loop: Black Sonic Politics in Oakland",
+          "authors": "Werth, A",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Werth, A. (2025). On Loop: Black Sonic Politics in Oakland. University of California Press",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-b900611ad3a840f1",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=HIST05.04",
+      "source_title": "Courses@Dartmouth Required Materials — HIST 05.04",
+      "source_course_code": "HIST 05.04",
+      "source_course_title": "Introduction to Korean Culture",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "HIST 05.04 Introduction to Korean Culture",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:hist 5.04",
+          "code": "HIST 05.04",
+          "title": "Introduction to Korean Culture",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A History of Korea",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-1352012583",
+          "assignment_role": "not-stated",
+          "citation": "Kyung Moon Hwang, A History of Korea, (Bloomsbury Academic, 3RD edition, 2022), ISBN: 978-1352012583.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-139a5d0b717d45f9",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=KOR021",
+      "source_title": "Courses@Dartmouth Required Materials — KOR 021",
+      "source_course_code": "KOR 021",
+      "source_course_title": "Second-Year Course in Korean 1",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "KOR 021 Second-Year Course in Korean 1",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:kor 21",
+          "code": "KOR 021",
+          "title": "Second-Year Course in Korean 1",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Sogang Korean 2A Sogang Korean 2A Writing Book Workbook",
+          "authors": null,
+          "edition": null,
+          "isbn": "9791167482037",
+          "assignment_role": "not-stated",
+          "citation": "Workbook: Sogang Korean 2A Sogang Korean 2A Writing Book Workbook (3rd Edition), (2025), Author: Sogangklec, Publisher: Sogangklec, ISBN-13: 9791167482037",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-df0b8d5b094e8b72",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=LACS30.21",
+      "source_title": "Courses@Dartmouth Required Materials — LACS 30.21",
+      "source_course_code": "LACS 30.21",
+      "source_course_title": "History of Cuba",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "LACS 30.21 History of Cuba",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:lacs 30.21",
+          "code": "LACS 30.21",
+          "title": "History of Cuba",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Cuba: An American History",
+          "authors": "Ferrer, A",
+          "edition": null,
+          "isbn": "978-1501154553",
+          "assignment_role": "not-stated",
+          "citation": "Ferrer, A. (2021). Cuba: An American History. Simon and Schuster. ISBN: 978-1501154553",
+          "role_evidence": null
+        },
+        {
+          "title": "The Cubans: ordinary lives in extraordinary times",
+          "authors": "DePalma, A",
+          "edition": null,
+          "isbn": "978-0525522447",
+          "assignment_role": "not-stated",
+          "citation": "DePalma, A. (2021). The Cubans: ordinary lives in extraordinary times. Penguin. ISBN: 978-0525522447",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-cd5f5beacf0e3e00",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=LING001",
+      "source_title": "Courses@Dartmouth Required Materials — LING 001",
+      "source_course_code": "LING 001",
+      "source_course_title": "Introductory Linguistics",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "LING 001 Introductory Linguistics",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:ling 1",
+          "code": "LING 001",
+          "title": "Introductory Linguistics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Contemporary Linguistics: An Introduction",
+          "authors": null,
+          "edition": null,
+          "isbn": "9780312555283",
+          "assignment_role": "not-stated",
+          "citation": "O’Grady, William et al. 2010. Contemporary Linguistics: An Introduction, 6th ed. Bedford/St. Martin. ISBN: 9780312555283",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-c9af64bc2b7e2238",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=LING11.27",
+      "source_title": "Courses@Dartmouth Required Materials — LING 11.27",
+      "source_course_code": "LING 11.27",
+      "source_course_title": "History and Structure of Sanskrit",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "LING 11.27 History and Structure of Sanskrit",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:ling 11.27",
+          "code": "LING 11.27",
+          "title": "History and Structure of Sanskrit",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Sanskrit Primer",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "A Sanskrit Primer, by E.D. Perry. This book is out of copyright and is available in numerous editions, including print and e-versions. Some are free, some you have to pay for. Get any version you like, but make sure that it's legible; some of the free editions are poor quality photocopies.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-2bdbcd1b2dd5156e",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=MALS206",
+      "source_title": "Courses@Dartmouth Required Materials — MALS 206",
+      "source_course_code": "MALS 206",
+      "source_course_title": "Environmental Issues in Media",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "MALS 206 Environmental Issues in Media",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:mals 206",
+          "code": "MALS 206",
+          "title": "Environmental Issues in Media",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Elements of Style",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The Elements of Style, by William Strunk, Jr. Updated revised 2011 edition. ISBN 0-205-30902.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-f90db98545b325aa",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=MATH009",
+      "source_title": "Courses@Dartmouth Required Materials — MATH 009",
+      "source_course_code": "MATH 009",
+      "source_course_title": "Multivariable Differential Calculus with Linear Algebra",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "MATH 009 Multivariable Differential Calculus with Linear Algebra",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:math 9",
+          "code": "MATH 009",
+          "title": "Multivariable Differential Calculus with Linear Algebra",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Multivariable Calculus",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Multivariable Calculus, 8th Edition by James Stewart.",
+          "role_evidence": null
+        },
+        {
+          "title": "Linear Algebra Supplement for Math 9",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Linear Algebra Supplement for Math 9 by Carolyn Gordon. Available free online.",
+          "role_evidence": null,
+          "resource_type": "course notes"
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-68b2151e8454d232",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=MATH022",
+      "source_title": "Courses@Dartmouth Required Materials — MATH 022",
+      "source_course_code": "MATH 022",
+      "source_course_title": "Linear Algebra with Applications",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "MATH 022 Linear Algebra with Applications",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:math 22",
+          "code": "MATH 022",
+          "title": "Linear Algebra with Applications",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Linear Algebra and its Applications",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Linear Algebra and its Applications, 5th edition by D. Lay, S. Lay, and J. McDonald.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-83d9a7239c5acfcf",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=MATH023",
+      "source_title": "Courses@Dartmouth Required Materials — MATH 023",
+      "source_course_code": "MATH 023",
+      "source_course_title": "Differential Equations",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "MATH 023 Differential Equations",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:math 23",
+          "code": "MATH 023",
+          "title": "Differential Equations",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elementary Differential Equations and Boundary Value Problems",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Elementary Differential Equations and Boundary Value Problems 11th Edition by William E. Boyce, Richard C. DiPrima, and Douglas B. Meade",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-0754fd25066b3c7c",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=MATH031",
+      "source_title": "Courses@Dartmouth Required Materials — MATH 031",
+      "source_course_code": "MATH 031",
+      "source_course_title": "Topics in Algebra",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "MATH 031 Topics in Algebra",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:math 31",
+          "code": "MATH 031",
+          "title": "Topics in Algebra",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Abstract Algebra: Theory and Applications",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Abstract Algebra: Theory and Applications by Thomas W. Judson.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-62d02e7b502e9fbd",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=MATH054",
+      "source_title": "Courses@Dartmouth Required Materials — MATH 054",
+      "source_course_code": "MATH 054",
+      "source_course_title": "Topology I",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "MATH 054 Topology I",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:math 54",
+          "code": "MATH 054",
+          "title": "Topology I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Topology",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "\"Topology\" Second Edition by James R. Munkres",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-78cfc2dcd5c4f104",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=MATH136",
+      "source_title": "Courses@Dartmouth Required Materials — MATH 136",
+      "source_course_code": "MATH 136",
+      "source_course_title": "Intro to Applied Mathematics",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "MATH 136 Intro to Applied Mathematics",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:math 136",
+          "code": "MATH 136",
+          "title": "Intro to Applied Mathematics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Applied Mathematics",
+          "authors": null,
+          "edition": null,
+          "isbn": "978-0471746621",
+          "assignment_role": "not-stated",
+          "citation": "\"Applied Mathematics\" by David J. Logan, 3rd Edition, ISBN: 978-0471746621, Required. $130.65",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-3f1301b892b2db40",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PBPL045",
+      "source_title": "Courses@Dartmouth Required Materials — PBPL 045",
+      "source_course_code": "PBPL 045",
+      "source_course_title": "Introduction to Public Policy Research",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PBPL 045 Introduction to Public Policy Research",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:pbpl 45",
+          "code": "PBPL 045",
+          "title": "Introduction to Public Policy Research",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Practical Guide to Policy Analysis: An Eightfold Path to More Effective Problem Solving",
+          "authors": "Bardasch, Eugene and Eric Patashnik",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Bardasch, Eugene and Eric Patashnik. 2020. A Practical Guide to Policy Analysis: An Eightfold Path to More Effective Problem Solving. 6th edition. Washington, DC, Sage/CQ Press. Dixon, Jeffrey, Royce Singleton, and Bruce Straits. 2016. The Process of Social Research. Oxford University Press, New York. Yin, Robert. 2018. Case Study Research: Design and Methods, 6th edition. Thousand Oaks, CA: Sage Publications, Inc.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-53c1a95899b73ea6",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PHYS003",
+      "source_title": "Courses@Dartmouth Required Materials — PHYS 003",
+      "source_course_code": "PHYS 003",
+      "source_course_title": "General Physics I",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PHYS 003 General Physics I",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:phys 3",
+          "code": "PHYS 003",
+          "title": "General Physics I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Physics for Scientists & Engineers, Vol.1",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Title: Physics for Scientists & Engineers, Vol.1 5th edition Author: Douglas Giancoli Electronic version will be available in Canvas.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-fdd82a66b16f4b5e",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PHYS015",
+      "source_title": "Courses@Dartmouth Required Materials — PHYS 015",
+      "source_course_code": "PHYS 015",
+      "source_course_title": "Introductory Physics I, Honors Section",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PHYS 015 Introductory Physics I, Honors Section",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:phys 15",
+          "code": "PHYS 015",
+          "title": "Introductory Physics I, Honors Section",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "An Introduction to Mechanics",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "An Introduction to Mechanics, 2nd edition, by Kleppner and Kolenkow,",
+          "role_evidence": null
+        },
+        {
+          "title": "A Student Guide to Waves",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "A Student Guide to Waves, by Fleisch and Kinnaman",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-58f1b50341b2aae8",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PHYS043",
+      "source_title": "Courses@Dartmouth Required Materials — PHYS 043",
+      "source_course_code": "PHYS 043",
+      "source_course_title": "Statistical Physics",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PHYS 043 Statistical Physics",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:phys 43",
+          "code": "PHYS 043",
+          "title": "Statistical Physics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Statistical Physics",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Statistical Physics, 2nd Edition, by F. Mandl. Wiley (publisher).",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-ffc35bb067edafdd",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PHYS044",
+      "source_title": "Courses@Dartmouth Required Materials — PHYS 044",
+      "source_course_code": "PHYS 044",
+      "source_course_title": "Mechanics",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PHYS 044 Mechanics",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:phys 44",
+          "code": "PHYS 044",
+          "title": "Mechanics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Classical Mechanics",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Title: Classical Mechanics",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-a2aaa990be22c42d",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PHYS068",
+      "source_title": "Courses@Dartmouth Required Materials — PHYS 068",
+      "source_course_code": "PHYS 068",
+      "source_course_title": "Introductory Plasma Physics",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PHYS 068 Introductory Plasma Physics",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:phys 68",
+          "code": "PHYS 068",
+          "title": "Introductory Plasma Physics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Plasma Physics and Controlled Fusion",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Title: Introduction to Plasma Physics and Controlled Fusion, 3rd edition",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-1d9f5a074643ac31",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PHYS073",
+      "source_title": "Courses@Dartmouth Required Materials — PHYS 073",
+      "source_course_code": "PHYS 073",
+      "source_course_title": "Introductory Condensed Matter Physics",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PHYS 073 Introductory Condensed Matter Physics",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:phys 73",
+          "code": "PHYS 073",
+          "title": "Introductory Condensed Matter Physics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Solid State Physics",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Introduction to Solid State Physics by Charles Kittel (Wiley, 8th edition)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-49783ddba30fbb4a",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PHYS100",
+      "source_title": "Courses@Dartmouth Required Materials — PHYS 100",
+      "source_course_code": "PHYS 100",
+      "source_course_title": "Math Methods for Physicists",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PHYS 100 Math Methods for Physicists",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:phys 100",
+          "code": "PHYS 100",
+          "title": "Math Methods for Physicists",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Mathematics of Classical and Quantum Physics",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Mathematics of Classical and Quantum Physics}, by F. W. Byron and R. W. Fuller (Dover Reprint, 1992); plus, additional recommended references",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-2496a95ed5f626fc",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PHYS101",
+      "source_title": "Courses@Dartmouth Required Materials — PHYS 101",
+      "source_course_code": "PHYS 101",
+      "source_course_title": "Classical Mechanics",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PHYS 101 Classical Mechanics",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:phys 101",
+          "code": "PHYS 101",
+          "title": "Classical Mechanics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Classical Mechanics",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Title: Classical Mechanics",
+          "role_evidence": null
+        },
+        {
+          "title": "Theoretical Mechanics of Particles and Continua",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Title: Theoretical Mechanics of Particles and Continua",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-148df7665ce388d6",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PSYC010",
+      "source_title": "Courses@Dartmouth Required Materials — PSYC 010",
+      "source_course_code": "PSYC 010",
+      "source_course_title": "Experimental Design, Methodology, and Data Analysis Procedures",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PSYC 010 Experimental Design, Methodology, and Data Analysis Procedures",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:psyc 10",
+          "code": "PSYC 010",
+          "title": "Experimental Design, Methodology, and Data Analysis Procedures",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Statistics for Psychology",
+          "authors": null,
+          "edition": null,
+          "isbn": "9798873872473",
+          "assignment_role": "not-stated",
+          "citation": "Textbook title: Statistics for Psychology: Author(s): James D. Evans Publisher: ebookslimited.com ISBN 9798873872473 (hardcover) | ISBN 9798873794218 (pbk.) | ASIN B0CRD31X97 (ebook) Ordering Info here: https://ebookslimited.com/how-to-get-the-books Approximate Cost via Amazon: $34.99 (hardcover); $29.99 (paperback)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-63f5807e466816df",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PSYC024",
+      "source_title": "Courses@Dartmouth Required Materials — PSYC 024",
+      "source_course_code": "PSYC 024",
+      "source_course_title": "Psychopathology",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PSYC 024 Psychopathology",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:psyc 24",
+          "code": "PSYC 024",
+          "title": "Psychopathology",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Psychopathology: A Modern Approach",
+          "authors": "Burke et al",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Burke et al. (2023) Psychopathology: A Modern Approach, 3rd Edition, Academic Media Solutions. VBID: 9781955543576 Approximate Cost: $39.05 (eBook basic); $52.95 (eBook Plus); B&W Loose-Leaf $62.95; B&W Paperback $67.95, and $79.95 color paperback Can order directly from here: https://www.textbookmedia.com/psychopathology-a-modern-approach-3e-ebook-basic/",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-6ba0faa641d1a444",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PSYC50.01",
+      "source_title": "Courses@Dartmouth Required Materials — PSYC 50.01",
+      "source_course_code": "PSYC 50.01",
+      "source_course_title": "Neuroscience of Mental Illness",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PSYC 50.01 Neuroscience of Mental Illness",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:psyc 50.01",
+          "code": "PSYC 50.01",
+          "title": "Neuroscience of Mental Illness",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Madness: A Bipolar Life",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Madness: A Bipolar Life by Marya Hornbacher",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-7071653720f7e894",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=PSYC50.09",
+      "source_title": "Courses@Dartmouth Required Materials — PSYC 50.09",
+      "source_course_code": "PSYC 50.09",
+      "source_course_title": "Neuroscience of Drugs and Addiction",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "PSYC 50.09 Neuroscience of Drugs and Addiction",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:psyc 50.09",
+          "code": "PSYC 50.09",
+          "title": "Neuroscience of Drugs and Addiction",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Drugs, Addiction, and the Brain",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Title: Drugs, Addiction, and the Brain",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-37dbf0910c74c9d7",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=QBS120",
+      "source_title": "Courses@Dartmouth Required Materials — QBS 120",
+      "source_course_code": "QBS 120",
+      "source_course_title": "Foundation of Biostatistics I",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "QBS 120 Foundation of Biostatistics I",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:qbs 120",
+          "code": "QBS 120",
+          "title": "Foundation of Biostatistics I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Mathematical Statistics and Data Analysis (3rd edition)",
+          "authors": "Rice, John A",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Rice, John A. (2007) Mathematical Statistics and Data Analysis (3rd edition). Duxbury Advanced Series.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-e0996c074698b5c2",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=QSS015",
+      "source_title": "Courses@Dartmouth Required Materials — QSS 015",
+      "source_course_code": "QSS 015",
+      "source_course_title": "Introduction to Data Analysis",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "QSS 015 Introduction to Data Analysis",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:qss 15",
+          "code": "QSS 015",
+          "title": "Introduction to Data Analysis",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Data Analysis for Social Science: A Friendly and Practical Introduction",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Data Analysis for Social Science: A Friendly and Practical Introduction. By Elena Llaudet and Kosuke Imai. 2022. Princeton University Press.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-06f8ac7cb6dfb0f2",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=SOCY002",
+      "source_title": "Courses@Dartmouth Required Materials — SOCY 002",
+      "source_course_code": "SOCY 002",
+      "source_course_title": "Social Problems",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "SOCY 002 Social Problems",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:socy 2",
+          "code": "SOCY 002",
+          "title": "Social Problems",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Social Problems",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Social Problems by Joel Best, 4th Edition (Norton) ISBN 13 - 978-0393533040, $60",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-01014a065edf41b9",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=SOCY010",
+      "source_title": "Courses@Dartmouth Required Materials — SOCY 010",
+      "source_course_code": "SOCY 010",
+      "source_course_title": "Quantitative Analysis of Social Data",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "SOCY 010 Quantitative Analysis of Social Data",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:socy 10",
+          "code": "SOCY 010",
+          "title": "Quantitative Analysis of Social Data",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Statistics: A Tool for Social Research",
+          "authors": "Recommended - Healey, Joseph",
+          "edition": null,
+          "isbn": "978-1-285-45885-4",
+          "assignment_role": "not-stated",
+          "citation": "Recommended - Healey, Joseph. 2014. Statistics: A Tool for Social Research, 10th edition. Stamford, CT: Cengage. ISBN 978-1-285-45885-4 $72.99 etextbook *newer or older editions are fine",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-a29c1e2b95b8a86e",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=SOCY011",
+      "source_title": "Courses@Dartmouth Required Materials — SOCY 011",
+      "source_course_code": "SOCY 011",
+      "source_course_title": "Research Methods",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "SOCY 011 Research Methods",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:socy 11",
+          "code": "SOCY 011",
+          "title": "Research Methods",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Process of Social Research",
+          "authors": "Dixon, Jeffrey C., Royce A. Singleton, Jr., and Bruce C. Straits",
+          "edition": null,
+          "isbn": "978-0197613733",
+          "assignment_role": "not-stated",
+          "citation": "Dixon, Jeffrey C., Royce A. Singleton, Jr., and Bruce C. Straits. 2022. The Process of Social Research. 3rd edition. New York, NY: Oxford University Press. ISBN: 978-0197613733; Smith-Lovin, Lynn and Cary Moskovitz. 2017. Writing in Sociology: A Brief Guide. New York, NY: Oxford University Press. ISBN: 978-0190203924; American Sociological Association. 2022. American Sociological Association Style Guide. 7th edition. Washington, DC: American Sociological Association. ISBN: 978-0912764580. Textbooks will be on course reserve at Baker-Berry Library.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-6f41f9c4253cec22",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=SOCY49.29",
+      "source_title": "Courses@Dartmouth Required Materials — SOCY 49.29",
+      "source_course_code": "SOCY 49.29",
+      "source_course_title": "Introduction to Public Policy Research",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "SOCY 49.29 Introduction to Public Policy Research",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:socy 49.29",
+          "code": "SOCY 49.29",
+          "title": "Introduction to Public Policy Research",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Practical Guide to Policy Analysis: An Eightfold Path to More Effective Problem Solving",
+          "authors": "Bardasch, Eugene and Eric Patashnik",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Bardasch, Eugene and Eric Patashnik. 2020. A Practical Guide to Policy Analysis: An Eightfold Path to More Effective Problem Solving. 6th edition. Washington, DC, Sage/CQ Press. Dixon, Jeffrey, Royce Singleton, and Bruce Straits. 2016. The Process of Social Research. Oxford University Press, New York. Yin, Robert. 2018. Case Study Research: Design and Methods, 6th edition. Thousand Oaks, CA: Sage Publications, Inc.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-ec1682720fbc27ed",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=SPAN003",
+      "source_title": "Courses@Dartmouth Required Materials — SPAN 003",
+      "source_course_code": "SPAN 003",
+      "source_course_title": "Spanish III",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "SPAN 003 Spanish III",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:span 3",
+          "code": "SPAN 003",
+          "title": "Spanish III",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Vista",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbook(s) Required for SPAN 003: Textbook: Title: Vista https://vistahigherlearning.com/school/dartmouth Publisher: Vista Higher Learning Price: Wait for instructions from your course instructor to make sure you buy the textbook at the discounted price",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-a9959a52af4951dd",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=SPAN020",
+      "source_title": "Courses@Dartmouth Required Materials — SPAN 020",
+      "source_course_code": "SPAN 020",
+      "source_course_title": "Writing and Reading: A Critical and Cultural Approach",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "SPAN 020 Writing and Reading: A Critical and Cultural Approach",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:span 20",
+          "code": "SPAN 020",
+          "title": "Writing and Reading: A Critical and Cultural Approach",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Tornasol Guía para la interpretación de textos literarios y cine",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Title: Tornasol Guía para la interpretación de textos literarios y cine. 3rd Edition.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-54989c38aa9be432",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=THEA050",
+      "source_title": "Courses@Dartmouth Required Materials — THEA 050",
+      "source_course_code": "THEA 050",
+      "source_course_title": "Playwriting I",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "THEA 050 Playwriting I",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:thea 50",
+          "code": "THEA 050",
+          "title": "Playwriting I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Art of Dramatic Writing",
+          "authors": null,
+          "edition": null,
+          "isbn": "9780671213329",
+          "assignment_role": "not-stated",
+          "citation": "The Art of Dramatic Writing by Lajos Egri ISBN 9780671213329",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-724c1977b38005f8",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=WGSS36.01",
+      "source_title": "Courses@Dartmouth Required Materials — WGSS 36.01",
+      "source_course_code": "WGSS 36.01",
+      "source_course_title": "Gender in Cross-Cultural Perspective",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "WGSS 36.01 Gender in Cross-Cultural Perspective",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:wgss 36.01",
+          "code": "WGSS 36.01",
+          "title": "Gender in Cross-Cultural Perspective",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Hairdresser of Harare",
+          "authors": "Huchu, Tendai",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Huchu, Tendai. 2010. The Hairdresser of Harare. African Books Collective.",
+          "role_evidence": null
+        },
+        {
+          "title": "Travesti: Sex, Gender and Culture among Brazilian Transgender Prostitutes",
+          "authors": "Kulick, Don",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Kulick, Don. 1998. Travesti: Sex, Gender and Culture among Brazilian Transgender Prostitutes. U. Chicago.",
+          "role_evidence": null
+        },
+        {
+          "title": "Nisa: The Life and Words of a !Kung Woman",
+          "authors": "Shostak, Marjorie",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Shostak, Marjorie. 2000. Nisa: The Life and Words of a !Kung Woman. Harvard Fourth edition.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    },
+    {
+      "evidence_id": "bulk-dartmouth-5c1e8039de4ab54d",
+      "institution": "Dartmouth College",
+      "source_url": "https://courses.dartmouth.edu/search/?p=WGSS66.07",
+      "source_title": "Courses@Dartmouth Required Materials — WGSS 66.07",
+      "source_course_code": "WGSS 66.07",
+      "source_course_title": "African Diaspora Women Writers",
+      "source_year": "2026",
+      "source_course_year": "Fall 2026",
+      "source_course_identity_excerpt": "WGSS 66.07 African Diaspora Women Writers",
+      "source_kind": "public-timetable-required-materials",
+      "evidence_excerpt": "Required Materials",
+      "evidence_location": "Public course details > Required Materials",
+      "matches": [
+        {
+          "inventory": "dartmouth-fall-2026",
+          "course_key": "dartmouth:wgss 66.07",
+          "code": "WGSS 66.07",
+          "title": "African Diaspora Women Writers",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Salvage the Bones",
+          "authors": null,
+          "edition": null,
+          "isbn": "1608196267",
+          "assignment_role": "not-stated",
+          "citation": "Jesmyn Ward, Salvage the Bones. ISBN: 1608196267. List price: $11",
+          "role_evidence": null
+        },
+        {
+          "title": "Sula",
+          "authors": null,
+          "edition": null,
+          "isbn": "1400033438",
+          "assignment_role": "not-stated",
+          "citation": "Toni Morrison, Sula. ISBN: 1400033438. List price: $12.00",
+          "role_evidence": null
+        },
+        {
+          "title": "Teaching my Mother How to Give Birth",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Warsan Shire, Teaching my Mother How to Give Birth. ISBN: 1905233299. List price: $7. Myriam Warner-Vieyra, Juletane. ISBN: 1905233299. List price: $15",
+          "role_evidence": null
+        },
+        {
+          "title": "Juletane",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Warsan Shire, Teaching my Mother How to Give Birth. ISBN: 1905233299. List price: $7. Myriam Warner-Vieyra, Juletane. ISBN: 1905233299. List price: $15",
+          "role_evidence": null
+        },
+        {
+          "title": "No Telephone to Heaven",
+          "authors": null,
+          "edition": null,
+          "isbn": "0452275695",
+          "assignment_role": "not-stated",
+          "citation": "Michelle Cliff, No Telephone to Heaven. ISBN: 0452275695. List price: $17",
+          "role_evidence": null
+        },
+        {
+          "title": "Pomegranate",
+          "authors": null,
+          "edition": null,
+          "isbn": "1982171898",
+          "assignment_role": "not-stated",
+          "citation": "Helen Elaine Lee, Pomegranate. ISBN: 1982171898. List price: $25",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "The field heading does not establish each item’s required or recommended role.",
+        "Saved source acquisition is dated 2026-09-27; this offline extraction is not a fresh live adoption verification."
+      ],
+      "acquisition_provenance": {
+        "method": "preserved-official-public-api-response",
+        "checked_on": "2026-09-27",
+        "live_content_verified": false,
+        "source_record": "data/expansion/dartmouth-fall-2026/materials-ledger.json.xz"
+      }
+    }
+  ],
+  "quarantined_evidence": []
+}

@@ -61,6 +61,8 @@ Enrich course-linked books through official public catalogs, syllabi, reading li
 
 The user clarified that the map must explicitly connect course codes and titles to book titles and ISBNs. Normalize valid ISBN-10 values to ISBN-13. Keep a course-listed ISBN separate from a publisher-resolved ISBN. A publisher match needs evidence for the same book and the stated edition; an unknown edition, later reissue, or unresolved printing stays a candidate. Do not overwrite the source citation or claim that a historical reading list proves current adoption.
 
+The user selected public sources only. Public library reserves can support a course-to-book candidate when course identity is explicit. Their holdings do not establish required readings or instructor-selected editions. Keep library ISBNs and editions separate from assigned metadata. Stop collection on access denials or rate limits; do not bypass sign-in or source restrictions.
+
 ## PageIndex selection, 1 October 2026
 
 The user selected VectifyAI/PageIndex for document navigation. Add it as an optional local PDF-tree tool. Keep SQL as the catalog and evidence store. Bind trees to registered source hashes and physical pages. Keep generated summaries unreviewed and return to the original pages before deriving knowledge.

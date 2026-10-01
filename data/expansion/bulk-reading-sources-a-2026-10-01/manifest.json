@@ -1,0 +1,38 @@
+{
+  "checked_on": "2026-10-01",
+  "complete_query_count": 46,
+  "course_reserve_candidates": 145,
+  "current_adoption_verified": false,
+  "files": [
+    {
+      "file": "evidence.json",
+      "sha256": "027e700b033cfcd50b9eb5eec7c9432d2306ff5fb3a110f6292145775c152155",
+      "bytes": 541626
+    },
+    {
+      "file": "candidates.json",
+      "sha256": "a90b4e2f6155cc423dc340965edda2ae8bf8885ed49c3f221c7ee1dbf2dda09f",
+      "bytes": 511434
+    },
+    {
+      "file": "source-access-audit.json",
+      "sha256": "ceddd3d891ebeb179b41aacbf32f67011cf026d56dcf016bfec106b3eb17282c",
+      "bytes": 4425
+    }
+  ],
+  "format": "topclass-bulk-reading-source-manifest-v1",
+  "library_record_ids": 123,
+  "linked_book_mentions": 73,
+  "linked_course_keys": 40,
+  "official_source_authorization": {
+    "source_url": "https://www.library.cmu.edu/services/course-reserves",
+    "evidence_excerpt": "https://cmu.primo.exlibrisgroup.com/discovery/search?tab=CourseReserves&sortby=rank&vid=01CMU_INST:01CMU&lang=en"
+  },
+  "pages": 46,
+  "query_count": 46,
+  "query_scope": "Every two-digit course prefix in the hash-checked registered CMU catalog; prefix queries may return overlapping library records.",
+  "reading_list_complete": false,
+  "source_url": "https://www.library.cmu.edu/search?q=physics",
+  "unlinked_candidates": 72,
+  "rejected_record_occurrences": 27
+}

@@ -81,6 +81,32 @@ class BookMatchTests(unittest.TestCase):
         self.assertEqual(row["assigned_isbn"], "")
         self.assertEqual(row["isbn_status"], "invalid-course-source-isbn")
 
+    def test_library_reserve_isbn_does_not_become_an_instructor_assigned_edition(self):
+        material = self.rows[0]["materials"][0]
+        material.update(isbn="9780262033848", association_status="library-course-reserve-candidate",
+                        metadata_origin={"isbn": "library-bibliography"})
+        row = build_matches(self.rows)[0]
+        self.assertEqual(row["assigned_isbn"], "")
+        self.assertEqual(row["matched_isbn"], "")
+        self.assertEqual(row["candidate_isbn"], "9780262033848")
+        self.assertEqual(row["isbn_status"], "library-reserve-candidate")
+        self.assertEqual(row["isbn_origin"], "library-bibliography")
+        self.assertEqual(row["bibliographic_source_url"], row["course_source_url"])
+        self.assertFalse(row["publisher_title"])
+        self.assertEqual(row["assigned_edition"], "")
+        self.assertEqual(row["library_edition"], "3rd")
+        self.assertFalse(row["current_adoption_verified"])
+
+    def test_library_isbn_ambiguity_cannot_be_overridden_by_citation_fallback(self):
+        material = self.rows[0]["materials"][0]
+        material.update(isbn=None, association_status="library-course-reserve-candidate",
+                        citation=material["citation"] + " ISBN 9780262033848",
+                        library_bibliography={"isbn": ["9780262033848", "9780262046305"]})
+        row = build_matches(self.rows)[0]
+        self.assertEqual(row["candidate_isbn"], "")
+        self.assertEqual(row["assigned_isbn"], "")
+        self.assertEqual(row["isbn_status"], "missing")
+
     def test_publisher_edition_confirmation_does_not_rewrite_assigned_fields(self):
         self.write_resolution()
         resolved = load_resolutions(self.folder, self.rows)
@@ -254,7 +280,8 @@ class BookMatchTests(unittest.TestCase):
         self.assertEqual(sum(len(source["materials"]) for source in source_rows), manifest["material_records"])
         self.assertEqual(len(rows), sum(is_book_material(material) for source in source_rows for material in source["materials"]))
         for row in rows:
-            if row["bibliographic_source_url"]:
+            if row["isbn_status"] in {"publisher-edition-matched", "publisher-edition-unconfirmed"}:
+                self.assertTrue(row["bibliographic_source_url"])
                 self.assertTrue(row["match_rationale"])
                 self.assertTrue(row["publisher_title"])
                 self.assertTrue(row["publisher_authors"])

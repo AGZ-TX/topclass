@@ -22,25 +22,28 @@ The consolidated course-materials index creates one evidence/status row for ever
 
 Named records include books and other learning resources where official course descriptions, term fields, or public course sources exposed them. Bibliographic candidates are grouped without deleting each course's assignment relationship. Unparsed compound lists are preserved as evidence but excluded from recurrence. The per-course file and its manifest are under data/expansion/course-materials-2026-27; [resource overlap and recurrence](resource-recurrence.md) explains identity confidence and current findings.
 
-The initial [1 October reading-enrichment pass](reading-enrichment.md) added 103 book mentions to 31 course keys at 11 universities. The follow-up adds 123 course keys at the nine low-count universities, 295 book mentions, and one online guide. The complete curated supplement now has 154 course keys and 398 book mentions. Fifteen additional sources remain unlinked because course titles or code mappings are unsupported. All earlier course keys and material dictionaries remain preserved. Historical, undated, and indexed-only sources do not prove current adoption or live access.
+The earlier [1 October reading-enrichment passes](reading-enrichment.md) built a small supplement of 154 course keys and 398 book mentions. The [bulk public-source pass](bulk-readings.md) now brings the supplement to 8,886 named-book mentions at 1,160 course keys, with 5,518 source records. It inspects MIT OCW HTML, CMU public reserves, all saved Dartmouth materials fields, and Harvard public reserves. The 561 valid unlinked sources and 224 additional unparsed Harvard bindings remain separate from course coverage. Historical, undated, and indexed-only sources do not prove current adoption or live access.
 
-The direct course-to-book view in `scripts/book_matches.py` exports titles, authors, stated editions, ISBNs, roles, and source URLs. The curated view has 166 checksum-valid course-listed ISBNs, 12 publisher edition matches, three unconfirmed candidates, 216 missing ISBNs, and one invalid source ISBN. Publisher evidence still binds only the original citations it resolved. No original citation is changed. The optional `--all-saved` view includes all 8,310 saved book mentions. Course-listed ISBNs are checksum-checked, not independently verified bibliographies.
+The direct course-to-book view in `scripts/book_matches.py` exports titles, authors, stated editions, ISBNs, roles, and source URLs. The curated view has 3,545 checksum-valid course-listed ISBNs, 12 publisher edition matches, 1,828 library ISBN candidates, three unresolved publisher candidates, 3,475 missing ISBNs, and 23 invalid source ISBNs. Library ISBNs and editions remain separate from assigned metadata. Publisher evidence still binds only the original citations it resolved. No original citation is changed. The optional `--all-saved` view includes all 16,798 saved book mentions. Course-listed ISBNs are checksum-checked, not independently verified bibliographies.
 
-Reading coverage now separates named-book evidence from inspected curated reading sources and unresolved lookups. The combined ledger has 95,023 course keys; 2,311 have named-book evidence and 154 have a curated source-inspection record. These are saved keys, not verified distinct courses or a complete university catalog. Earlier access-limited and no-citation source statuses remain visible even when a later source names a book. Run `python3 scripts/reading_coverage.py --format json` for the full report.
+Reading coverage separates named-book evidence from inspected curated reading sources and unresolved lookups. The combined ledger has 95,023 course keys; 3,302 have named-book evidence and 1,160 have a curated source-inspection record. All 18,073 earlier material dictionaries and all course keys remain preserved. Earlier access-limited and no-citation source statuses remain visible even when a later source names a book. Run `python3 scripts/reading_coverage.py --by-code-prefix --format json` for university and saved course-prefix coverage. These prefixes are not verified department boundaries.
 
 | University | Course keys with named books, before → now | Book mentions, before → now |
 |---|---:|---:|
-| Berkeley | 8 → 21 | 12 → 47 |
-| Carnegie Mellon | 16 → 26 | 27 → 43 |
-| Columbia | 14 → 24 | 21 → 33 |
-| Dartmouth | 39 → 47 | 90 → 102 |
-| Harvard | 9 → 18 | 11 → 39 |
-| MIT | 36 → 85 | 141 → 265 |
-| Penn | 7 → 15 | 15 → 46 |
-| Stanford | 7 → 14 | 29 → 51 |
-| Yale | 8 → 17 | 25 → 40 |
+| Berkeley | 21 → 21 | 47 → 47 |
+| Brown | 374 → 374 | 1,253 → 1,253 |
+| Carnegie Mellon | 26 → 66 | 43 → 116 |
+| Columbia | 24 → 24 | 33 → 33 |
+| Cornell | 1,238 → 1,238 | 5,088 → 5,088 |
+| Dartmouth | 47 → 93 | 102 → 192 |
+| Harvard | 18 → 552 | 39 → 4,662 |
+| MIT | 85 → 456 | 265 → 3,967 |
+| Penn | 15 → 15 | 46 → 46 |
+| Princeton | 432 → 432 | 1,303 → 1,303 |
+| Stanford | 14 → 14 | 51 → 51 |
+| Yale | 17 → 17 | 40 → 40 |
 
-This is a larger evidence sample, not a complete map of required books. MIT additions span many subjects. Other schools remain uneven: Stanford and Columbia concentrate on mathematics/computing; Harvard, Penn, and Dartmouth lean toward mathematics; Yale now includes computing, mathematics, history, and literature. Restricted or unpublished reading lists remain major gaps. Topclass stores metadata and evidence, not a shared book library. Users supply their own books.
+The table compares the saved map immediately before and after the bulk pass. It counts source mentions, not unique books or complete required-reading lists. MIT spans 25 course-code prefixes. Harvard reserves include several participating schools, but one public query reached its pagination limit. CMU and Dartmouth improved but remain much smaller. Berkeley, Columbia, Penn, Stanford, and Yale still need broader public source discovery and verified course identities. Restricted or unpublished reading lists remain gaps; those routes were not bypassed. Topclass stores metadata and evidence, not a shared book library. Users supply their own books.
 
 Degree and graduate-program requirements remain useful context for required and elective courses. The current enrichment does not collect term schedules, class times, or full graduation plans. Existing source dates and versions remain preserved.
 

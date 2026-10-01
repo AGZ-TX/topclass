@@ -1,0 +1,2415 @@
+{
+  "checked_on": "2026-10-01",
+  "source_url": "https://hollis.harvard.edu/discovery/search?vid=01HVD_INST:HVD2",
+  "public_api_route": "https://hollis.harvard.edu/primaws/rest/pub/pnxs",
+  "search_field": "course_name",
+  "query_scope": "Every registered Harvard subject prefix; non-Harvard cross-registration listings excluded.",
+  "subject_queries": 292,
+  "distinct_bibliographic_records": 4795,
+  "network_requests": 0,
+  "cached_requests": 377,
+  "global_public_access_stop": false,
+  "offline_reproduction": true,
+  "resource_types": {
+    "['journals']": 31,
+    "['book']": 4327,
+    "['conference_proceedings']": 52,
+    "['videos']": 321,
+    "['dissertations']": 41,
+    "['images']": 1,
+    "['map']": 1,
+    "['archival_materials']": 9,
+    "['newspapers']": 1,
+    "['other']": 1,
+    "['datasets']": 1,
+    "['audio']": 7,
+    "['database']": 1,
+    "['score']": 1
+  },
+  "linked_reading_associations": 4623,
+  "quarantined_reading_associations": 50,
+  "unparsed_reading_associations": 224,
+  "linked_course_keys": 540,
+  "book_mentions": 4623,
+  "query_outcome_totals": {
+    "complete": 291,
+    "public-pagination-cap": 1
+  },
+  "empty_query_count": 178,
+  "source_outcomes": [
+    {
+      "subject": "AC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ADV",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 86,
+      "metadata_records_received": 86,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "AE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "AFRAMER",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 76,
+      "metadata_records_received": 76,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "AFRIKAAN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "AFVS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 14,
+      "metadata_records_received": 14,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "AISC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "AKKAD",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ALBANIAN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 5,
+      "metadata_records_received": 5,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "AMHARIC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "AMSTDIES",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ANCSTD",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ANE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ANTHRO",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 90,
+      "metadata_records_received": 90,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "APCOMP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 1,
+      "metadata_records_received": 1,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "API",
+      "status": "complete",
+      "requests": 3,
+      "reported_total": 106,
+      "metadata_records_received": 106,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "APMTH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 11,
+      "metadata_records_received": 11,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "APPHY",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 35,
+      "metadata_records_received": 35,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ARABIC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 16,
+      "metadata_records_received": 16,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ARAMAIC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ARMEN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 2,
+      "metadata_records_received": 2,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ARMENST",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ASTRON",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 35,
+      "metadata_records_received": 35,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BBS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BCMP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BETH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 17,
+      "metadata_records_received": 17,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BGP",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 54,
+      "metadata_records_received": 54,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BIOPHYS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BIOSTAT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BMI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BMIF",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BPH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BSDM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "BST",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 5,
+      "metadata_records_received": 5,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CBQG",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CELLBIO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CELTIC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 2,
+      "metadata_records_received": 2,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CHAGATAY",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CHEM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 26,
+      "metadata_records_received": 26,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CHEMBIO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CHNSE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 29,
+      "metadata_records_received": 29,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CHNSHIS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 15,
+      "metadata_records_received": 15,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CHNSLIT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 9,
+      "metadata_records_received": 9,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CLAS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 4,
+      "metadata_records_received": 4,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CLASARCH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CLASPHIL",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 25,
+      "metadata_records_received": 25,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CLASSIC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 13,
+      "metadata_records_received": 13,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CLS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 6,
+      "metadata_records_received": 6,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "COMPLIT",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 60,
+      "metadata_records_received": 60,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "COMPSCI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 27,
+      "metadata_records_received": 27,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CPB",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CRES",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CSO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "CZCH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DBS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 24,
+      "metadata_records_received": 24,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DEN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 1,
+      "metadata_records_received": 1,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DES",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 65,
+      "metadata_records_received": 65,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DESIGN",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 57,
+      "metadata_records_received": 57,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DEV",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 41,
+      "metadata_records_received": 41,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DHE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DPH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 1,
+      "metadata_records_received": 1,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DPI",
+      "status": "complete",
+      "requests": 5,
+      "reported_total": 228,
+      "metadata_records_received": 228,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DRB",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "DRPH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "E",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 8,
+      "metadata_records_received": 8,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EABS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 29,
+      "metadata_records_received": 29,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EAFM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EASTD",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 37,
+      "metadata_records_received": 37,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ECE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 7,
+      "metadata_records_received": 7,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ECON",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 6,
+      "metadata_records_received": 6,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EDST",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EDU",
+      "status": "complete",
+      "requests": 9,
+      "reported_total": 415,
+      "metadata_records_received": 415,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EGYPTARB",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EGYPTIAN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ELO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ELOE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 12,
+      "metadata_records_received": 12,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EMR",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 19,
+      "metadata_records_received": 19,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ENCE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "END",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 12,
+      "metadata_records_received": 12,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ENG",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 15,
+      "metadata_records_received": 15,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ENGLISH",
+      "status": "complete",
+      "requests": 5,
+      "reported_total": 248,
+      "metadata_records_received": 248,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EPA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 4,
+      "metadata_records_received": 4,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EPI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ESE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 4,
+      "metadata_records_received": 4,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ESPP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EXPOS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "EXPSTDY",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "FOLKMYTH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 30,
+      "metadata_records_received": 30,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "FRENCH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 40,
+      "metadata_records_received": 40,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "FT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "FYSEMR",
+      "status": "complete",
+      "requests": 6,
+      "reported_total": 270,
+      "metadata_records_received": 270,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GEEZ",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GENED",
+      "status": "complete",
+      "requests": 4,
+      "reported_total": 163,
+      "metadata_records_received": 163,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GENETIC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GERMAN",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 54,
+      "metadata_records_received": 54,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GERMPHIL",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GHHP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GHP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GOV",
+      "status": "complete",
+      "requests": 3,
+      "reported_total": 103,
+      "metadata_records_received": 103,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GR",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GREEK",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 58,
+      "metadata_records_received": 58,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GRGN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "GULLAH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HAA",
+      "status": "complete",
+      "requests": 7,
+      "reported_total": 306,
+      "metadata_records_received": 306,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HAITIAN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HAUSA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HBSDOC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HBSMBA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HBTM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HCM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HDE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HDS",
+      "status": "complete",
+      "requests": 9,
+      "reported_total": 436,
+      "metadata_records_received": 436,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HDSC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HEB",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 4,
+      "metadata_records_received": 4,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HEBREW",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 13,
+      "metadata_records_received": 13,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HIND",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HIS",
+      "status": "complete",
+      "requests": 4,
+      "reported_total": 157,
+      "metadata_records_received": 157,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HIST",
+      "status": "complete",
+      "requests": 3,
+      "reported_total": 124,
+      "metadata_records_received": 124,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HISTSCI",
+      "status": "complete",
+      "requests": 4,
+      "reported_total": 169,
+      "metadata_records_received": 169,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HLTHPOL",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HPM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 5,
+      "metadata_records_received": 5,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HQS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HSEMR",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "HUMAN",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 55,
+      "metadata_records_received": 55,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IAAS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ID",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 2,
+      "metadata_records_received": 2,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IDP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IGA",
+      "status": "complete",
+      "requests": 4,
+      "reported_total": 186,
+      "metadata_records_received": 186,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IGBO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IID",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IMM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IMMUN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 3,
+      "metadata_records_received": 3,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IMP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IN",
+      "status": "public-pagination-cap",
+      "requests": 10,
+      "reported_total": 1106,
+      "metadata_records_received": 500,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IND",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "INDP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "INDSTUDY",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "INT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "IRISH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ISLAMCIV",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ITAL",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "JAMAICAN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "JAPAN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 25,
+      "metadata_records_received": 25,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "JAPNHIST",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "JAPNLIT",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 58,
+      "metadata_records_received": 58,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "JEWISHST",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 9,
+      "metadata_records_received": 9,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "KIMERU",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "KINYARWA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "KOREAN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 29,
+      "metadata_records_received": 29,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "KORHIST",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 3,
+      "metadata_records_received": 3,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "KORLIT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 23,
+      "metadata_records_received": 23,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "KURDISH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "LATIN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 33,
+      "metadata_records_received": 33,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "LAW",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 63,
+      "metadata_records_received": 63,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "LIFESCI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 2,
+      "metadata_records_received": 2,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "LING",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 2,
+      "metadata_records_received": 2,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "LINGALA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "LN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "LPS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MANCHU",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MATH",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 78,
+      "metadata_records_received": 78,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MBB",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MCB",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 31,
+      "metadata_records_received": 31,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ME",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MED",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MEDED",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MEDLATIN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MEDVLSTD",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MET",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MICROBI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MLD",
+      "status": "complete",
+      "requests": 3,
+      "reported_total": 148,
+      "metadata_records_received": 148,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MMH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MOD",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MODGRK",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MODGRKST",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 36,
+      "metadata_records_received": 36,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MODMDEST",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 5,
+      "metadata_records_received": 5,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MPH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "MUSIC",
+      "status": "complete",
+      "requests": 3,
+      "reported_total": 129,
+      "metadata_records_received": 129,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "NCE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "NEC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "NEURO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 14,
+      "metadata_records_received": 14,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "NEUROBIO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "NN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "NUT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "OB",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "OEB",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 26,
+      "metadata_records_received": 26,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "OLDPERS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "OP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 4,
+      "metadata_records_received": 4,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ORB",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ORM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "OROMO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ORP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ORT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "OS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "OT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PCE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PD",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PDW",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PEGV",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PER",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PERSIAN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PHIL",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 6,
+      "metadata_records_received": 6,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PHM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PHS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 16,
+      "metadata_records_received": 16,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PHYSCI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 6,
+      "metadata_records_received": 6,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PHYSICS",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 78,
+      "metadata_records_received": 78,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PLSH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PMR",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "POM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PORTUG",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 15,
+      "metadata_records_received": 15,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PPOL",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PRO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 24,
+      "metadata_records_received": 24,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PRS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PSY",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 15,
+      "metadata_records_received": 15,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "PWY",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 8,
+      "metadata_records_received": 8,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "QSE",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 2,
+      "metadata_records_received": 2,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "RA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "RD",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "RDS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "RELIGION",
+      "status": "complete",
+      "requests": 3,
+      "reported_total": 107,
+      "metadata_records_received": 107,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ROM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "RSEA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "RSRA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "RUSS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 2,
+      "metadata_records_received": 2,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SANSKRIT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SAS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SBS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SCAND",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SCI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 49,
+      "metadata_records_received": 49,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SCRB",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 3,
+      "metadata_records_received": 3,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SCTGALIC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 6,
+      "metadata_records_received": 6,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SDM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SEMPHIL",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 4,
+      "metadata_records_received": 4,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SES",
+      "status": "complete",
+      "requests": 2,
+      "reported_total": 67,
+      "metadata_records_received": 67,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SHBT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SIM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SLAVIC",
+      "status": "complete",
+      "requests": 3,
+      "reported_total": 137,
+      "metadata_records_received": 137,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SMR",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SOC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 24,
+      "metadata_records_received": 24,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SOCIOL",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 28,
+      "metadata_records_received": 28,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SOMALI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SPANSH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 14,
+      "metadata_records_received": 14,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SPC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SPOL",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "STAT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 12,
+      "metadata_records_received": 12,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "STU",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 42,
+      "metadata_records_received": 42,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SU",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SUMERIAN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SUP",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 12,
+      "metadata_records_received": 12,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SWAHILI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SWEDISH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SYRIAC",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 19,
+      "metadata_records_received": 19,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "SYSBIO",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 1,
+      "metadata_records_received": 1,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "TAM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "TDM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 47,
+      "metadata_records_received": 47,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "THI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "TIBET",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "TIGRINYA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "TIME",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 22,
+      "metadata_records_received": 22,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "TS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "TSCI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "TURKISH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "TWI",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "UKRA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "UKRAN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "UYGHUR",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "VIETNAM",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 14,
+      "metadata_records_received": 14,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "VIROLOGY",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "VIS",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 27,
+      "metadata_records_received": 27,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "WELSH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "WGH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "WOLOF",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "WOLOFAL",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "WOMGEN",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "XFLT",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "XREG",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "YIDDISH",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "YORUBA",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    },
+    {
+      "subject": "ZULU",
+      "status": "complete",
+      "requests": 1,
+      "reported_total": 0,
+      "metadata_records_received": 0,
+      "search_field": "course_name"
+    }
+  ],
+  "limits": [
+    "Public anonymous per-query pagination bounded at 500. Truncated searches are not marked complete.",
+    "Only library-linked reserves for participating courses; not a complete institution reading universe.",
+    "No full books, login, private API, paid model call, or term plans."
+  ],
+  "acquisition_provenance": {
+    "checked_on": "2026-10-01",
+    "method": "unauthenticated-official-public-ui-api",
+    "source_url": "https://hollis.harvard.edu/discovery/search?vid=01HVD_INST:HVD2",
+    "public_api_route": "https://hollis.harvard.edu/primaws/rest/pub/pnxs",
+    "observation_basis": "Measured summary returned by the first completed checkpointed live collection, before offline parser replay.",
+    "subject_queries": 292,
+    "network_requests": 377,
+    "cached_requests": 0,
+    "distinct_bibliographic_records": 4795,
+    "global_public_access_stop": false,
+    "earlier_prototype": "An earlier uncheckpointed prototype was stopped before output when the global-denial and checkpoint safeguards were added. Its transient metadata is not used in this snapshot; its request totals are unavailable."
+  },
+  "reproduction_provenance": {
+    "offline": true,
+    "network_requests": 0,
+    "cached_requests": 377
+  },
+  "files": [
+    {
+      "file": "evidence-harvard.json",
+      "sha256": "851cba4dd0806ccf153eea3f6e5a91338a9606582ac25343c8029db3ef682aad",
+      "bytes": 15042074,
+      "linked_evidence_records": 4623,
+      "quarantined_evidence_records": 50
+    },
+    {
+      "file": "harvard-unparsed-bindings.json",
+      "sha256": "1ac65c9eb36e5ae7f0bcd580188144e461f318b0a660c476adfbb9c21c4fdae2",
+      "bytes": 255379,
+      "records": 224
+    }
+  ]
+}

@@ -64,7 +64,7 @@ Dartmouth's combined materials ledger covers its 5,208 mapped identities. The Fa
 
 MIT's Fall 2026 Online Subject Listing was checked across all 48 official department pages and exact-code joined 3,168 entries to the catalog; the MIT textbook popup for 15.269 listed seven items (three required and four unspecified), while 1,110 other entries stated only “No textbook information available.” That wording remains an information gap, not a no-books result. A separate MIT OCW ledger records 44 historical resources and 56 mentions for 21L.017, As Taught In Spring 2008; these are not current adoptions. CMU's bookstore route returned HTTP 403, and prior public course-site checks retain their rate-limit stop and unvisited pages. See `data/expansion/mit-cmu-materials-2026-27/`.
 
-### Public reading enrichment, 1 October 2026
+### Initial public reading sample, 1 October 2026
 
 The bounded supplement at `data/expansion/reading-enrichment-2026-10-01/` adds 103 book mentions to 31 existing course keys. It researches the same 12 universities and several fields without collecting term schedules or adding courses. Degree requirements remain useful course-selection context, not a dependency on a complete graduation plan.
 
@@ -89,6 +89,12 @@ Each course link is checked against a registered raw course identity. Exact cita
 The five unlinked sources preserve 20 book mentions but do not change course coverage. Yale's historical Open Yale Courses codes lack a verified match to the saved current codes: the official renumbering PDF returned HTTP 404. The two other unlinked sources identify course codes but omit actual course titles. No uncertain match is forced to meet a school quota.
 
 The combined materials index gains 101 course-to-book candidate links, 99 bibliographic identity candidates, and 26 course identities with their first named-book evidence. The expansion-only count gains 27 such course identities; one already had baseline book evidence. All earlier course keys and material records remain preserved. The [enrichment guide](reading-enrichment.md) gives the offline reproduction steps and limits.
+
+### Bulk public reading collection, 1 October 2026
+
+The later [bulk pass](bulk-readings.md) inspects all selected MIT OCW HTML candidates, every registered CMU reserve prefix, all saved Dartmouth materials fields, and all registered Harvard subject-prefix reserve queries. It adds no catalog courses or term schedules. The current saved map has 16,798 book mentions at 3,302 course keys, compared with 8,310 mentions at 2,311 keys before the bulk pass. All 95,023 course keys and 18,073 earlier material dictionaries remain preserved.
+
+MIT now has 3,967 saved book mentions at 456 keys; Harvard has 4,662 at 552 keys. CMU has 116 at 66 keys, and Dartmouth has 192 at 93 keys. These totals include earlier evidence and historical sources; they are not unique books or complete current reading lists. Library ISBNs remain holding candidates, not assigned editions. Berkeley, Columbia, Penn, Stanford, and Yale still have major public-source gaps. The [progress table](status.md#course-materials-and-overlap) shows all 12 universities; `reading_coverage.py --by-code-prefix` exposes saved prefix coverage without inventing department denominators.
 
 Repeated book or resource candidates are grouped by validated ISBN or normalized title/author/edition evidence. Candidate groups preserve the separate course links, assignment roles, editions, source URLs, and excerpts. Course identities use university plus the primary course code, so repeated mentions from two saved catalog versions of the same course are reported separately from cross-course recurrence. ISBN checks validate number format only; they do not prove title, author, or edition identity. Compound or unparsed reading-list text stays in the course record and is excluded from resource recurrence until it can be separated reliably.
 

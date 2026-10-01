@@ -113,6 +113,40 @@ class ReadingCoverageTests(unittest.TestCase):
         self.assertEqual(row["book_evidence_mentions"], 6)
         self.assertEqual(row["named_book_assignment_role_counts"], {"required": 1, "recommended": 2, "optional": 1, "unstated": 2})
 
+    def test_code_prefix_report_has_independent_denominators_and_keeps_unknowns(self):
+        entries = [dict(self.entries[0], code="18.01"), dict(self.entries[1], code="18.02"),
+                   dict(self.entries[2], code="MIT 8.01"), dict(self.entries[3], code="MATH 1200")]
+        report = build_report(entries, self.supplement, by_code_prefix=True)
+        groups = {(row["university_id"], row["course_code_prefix"]): row for row in report["course_code_prefixes"]}
+        self.assertEqual(groups[("mit", "18")]["course_keys_in_map"], 2)
+        self.assertEqual(groups[("mit", "18")]["courses_with_named_book_evidence"], 1)
+        self.assertEqual(groups[("mit", "18")]["courses_with_inspected_reading_sources"], 1)
+        self.assertEqual(groups[("mit", "8")]["baseline_course_keys"], 1)
+        self.assertEqual(groups[("yale", "MATH")]["course_keys_in_map"], 1)
+        self.assertEqual(sum(row["course_keys_in_map"] for row in groups.values()), 4)
+        unknown = build_report(self.entries, self.supplement, by_code_prefix=True)
+        self.assertTrue(all(row["course_code_prefix"] == "unknown" for row in unknown["course_code_prefixes"]))
+        self.assertIn("not verified departments", report["scope"]["code_prefixes"])
+
+    def test_prefix_csv_and_university_filter(self):
+        entries = [dict(self.entries[0], code="21L.001"), dict(self.entries[1], code="8.02"),
+                   dict(self.entries[2], code="N/A"), dict(self.entries[3], code="MATH 1200")]
+        report = build_report(entries, self.supplement, university="MIT", by_code_prefix=True)
+        self.assertEqual({row["course_code_prefix"] for row in report["course_code_prefixes"]}, {"21L", "8", "unknown"})
+        rows = list(csv.DictReader(io.StringIO(render(report, "csv"))))
+        self.assertEqual(len(rows), 3)
+        self.assertEqual({row["university_id"] for row in rows}, {"mit"})
+        self.assertIn("course_code_prefix", rows[0])
+
+    def test_cmu_prefixes_and_no_arbitrary_numeric_guess(self):
+        entries = [dict(self.entries[0], institution="Carnegie Mellon", code="CMU 15-213"),
+                   dict(self.entries[1], institution="Carnegie Mellon", code="15-112")]
+        report = build_report(entries, [], by_code_prefix=True)
+        self.assertEqual(len(report["course_code_prefixes"]), 1)
+        self.assertEqual(report["course_code_prefixes"][0]["course_code_prefix"], "15")
+        report = build_report([dict(self.entries[0], code="12345")], [], by_code_prefix=True)
+        self.assertEqual(report["course_code_prefixes"][0]["course_code_prefix"], "unknown")
+
 
 if __name__ == "__main__":
     unittest.main()

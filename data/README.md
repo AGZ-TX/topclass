@@ -10,6 +10,10 @@ These are reading metadata and source links, not a book library. Users supply th
 
 Separate `isbn-evidence-*.json` files resolve book metadata against primary publisher records without changing the course citations. Run `python3 scripts/book_matches.py --format csv` for the latest course-to-book-to-ISBN sample, or add `--all-saved` for all saved named-book evidence. Missing and unconfirmed ISBNs remain visible.
 
+The bulk collections keep discovery inputs and source outcomes separate from the validated reading supplement. `mit-ocw-readings-2026-10-01/` records the public MIT collection. `bulk-reading-sources-a-2026-10-01/` records Carnegie Mellon library reserves and access checks at other schools. `bulk-reading-sources-b-2026-10-01/` records Dartmouth field extraction and Harvard public reserve searches. See [bulk reading collection](../docs/bulk-readings.md) for scope and reproduction. Only supported course matches enter the consolidated map.
+
+Library-reserve metadata does not prove a required reading or an instructor-selected edition. Its ISBNs and edition labels remain library bibliography candidates. All raw identifiers remain available when an exact edition cannot be selected.
+
 ## Read or export it
 
 From the repository root, with Python 3.10 or newer:
