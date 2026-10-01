@@ -18,11 +18,12 @@ class EducationSelectionTest(unittest.TestCase):
         self.graph.close()
         self.temp.cleanup()
 
-    def course(self, key, title, description="", **fields):
+    def course(self, key, title, description="", books=True, **fields):
         record = {"course_key": key, "title": title, "description": description,
                   "institution": "MIT", "classification_status": "candidate",
                   "source_urls": ["https://example.edu/course"]} | fields
-        import_curriculum(self.graph, [record], [], "selection-test-" + key)
+        materials = [{"course_key": key, "status": "found", "materials": [{"title": title + " Readings", "resource_type": "book", "authors": "Test Author", "edition": "1", "assignment_role": "not_stated"}]}] if books else []
+        import_curriculum(self.graph, [record], materials, "selection-test-" + key)
         return "course:" + key
 
     def test_specialties_and_deliverables_have_separate_coverage(self):
@@ -99,7 +100,7 @@ class EducationSelectionTest(unittest.TestCase):
         self.assertEqual(plan["catalog_coverage"], "unknown; no complete-university coverage claim")
 
     def test_optional_materials_do_not_become_required(self):
-        cid = self.course("robot", "Robot Control")
+        cid = self.course("robot", "Robot Control", books=False)
         import_curriculum(self.graph, [], [{"course_key": "robot", "status": "found", "materials": [
             {"title": "Robot Dynamics", "authors": "Example Author", "resource_type": "book",
              "assignment_role": "optional"}]}], "selection-material")
@@ -109,16 +110,17 @@ class EducationSelectionTest(unittest.TestCase):
         self.assertTrue(education_plan(self.graph, {"specialties": ["robotics"],
                                                   "require_material_evidence": True})["courses"])
 
-    def test_no_material_requirement_by_default(self):
-        self.course("robot", "Robot Control")
-        self.assertTrue(education_plan(self.graph, {"specialties": ["robotics"]})["courses"])
+    def test_bookless_courses_are_never_usable_even_with_old_flag(self):
+        self.course("robot", "Robot Control", books=False)
+        self.assertFalse(education_plan(self.graph, {"specialties": ["robotics"]})["courses"])
+        self.assertFalse(education_plan(self.graph, {"specialties": ["robotics"], "require_material_evidence": False})["courses"])
         self.assertFalse(education_plan(self.graph, {"specialties": ["robotics"],
                                                    "require_material_evidence": True})["courses"])
 
     def test_weak_matches_do_not_claim_full_coverage(self):
         self.course("robot", "Robot Control")
         plan = education_plan(self.graph, {"specialties": ["robotics sensor calibration"]})
-        self.assertEqual(plan["requirement_coverage"][0]["status"], "partial-candidate-match")
+        self.assertEqual(plan["requirement_coverage"][0]["status"], "uncovered")
         self.assertTrue(any(gap.get("requirement") == "robotics sensor calibration" for gap in plan["gaps"]))
 
     def test_invalid_briefs_and_limits_are_rejected(self):
@@ -169,10 +171,8 @@ class EducationSelectionTest(unittest.TestCase):
     def test_machine_labels_cannot_complete_partial_source_fit(self):
         self.course("partial", "Robot Motion", expertise_tags=[{"id": "robotics-controls", "label": "Robotics control"}])
         plan = education_plan(self.graph, {"specialties": ["robotics control"]})
-        self.assertEqual(plan["requirement_coverage"][0]["status"], "partial-candidate-match")
-        match = plan["courses"][0]["matches"][0]
-        self.assertEqual(match["missing_terms"], ["control"])
-        self.assertEqual(match["candidate_label_terms"], ["control", "robot"])
+        self.assertEqual(plan["requirement_coverage"][0]["status"], "uncovered")
+        self.assertFalse(plan["courses"])
 
     def test_flat_documented_program_role_and_unverified_program_mentions(self):
         self.course("clinical", "Clinical Medicine", program="Physician Assistant MSc",

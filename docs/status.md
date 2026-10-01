@@ -1,10 +1,18 @@
 # Progress and limitations
 
-## Expert workflow review, 1 October 2026
+## Expert education implementation, 1 October 2026
+
+The [beginning-flow command](expert-education.md) accepts a description or reviewed expert brief and produces must-have/supplemental courses and a book handoff. Only courses with documented named books can be selected or receive coverage credit. Bookless leads remain unusable enrichment-backlog records. Explicit optional interests, exclusions, institutions and existing knowledge remain in the editable brief; unchecked behavior constraints stay visible.
+
+Google and optional Jev reviews use bounded original course evidence. Model mode requires an accepted source-anchored decision for each selected course/capability pair. The [provider runtime](provider-runtime.md) adds shared project guards, private caching, controlled retries, usage and durable jobs. [Source-memory foundations](source-memory.md) add a configurable Gemini reader, complete embedding units and original-region retrieval; further digesting work and real-book trials remain deferred.
+
+The final isolated release suite passed all 779 tests after matching and provider review fixes. It excludes another agent's concurrent database and bubble-map edits. Fresh repo-only course-flow validation passed 74 saved-data checks and is recorded in [the product review](reports/2026-10-01-course-product-validation.md); [implementation notes](notes/2026-10-01-coder-expert-education.md) explain test isolation and remaining limits. Live Jev validation passed; three requests recorded 1,312 input tokens with a configured usage-based cost estimate of $0.000055104. Cached replay confirmed correct must-have ranking without another request. Both supplied Google credentials were rejected as `API_KEY_INVALID`, including on independent model-list checks. Live Google success and real model matching quality remain unverified.
+
+## Expert workflow review before implementation, 1 October 2026
 
 The approved mission and target workflow are in [the workflow decisions](notes/2026-10-01-expert-education-workflow.md). A [fresh repo-only agent review](reports/2026-10-01-beginning-flow-review.md) exercised robotics, public-health, and history selection through the materials handoff. All three default full-map plans produced course candidates but no acquisition candidates; misleading word matches and missing must-have/supplemental priorities remain. The report includes a manually reviewed robotics course/material shortlist and exact evidence gaps.
 
-The [provider review](reports/2026-10-01-provider-review.md) distinguishes the existing Google Embedding 2 adapter from missing Jev, Gemini reading, and quota-aware automated processing. All 67 education tests and the fresh graph integrity checks passed. No live provider calls or supplied-book processing were tested. The [technical proposal](plans/2026-10-01-tech-proposal-001-expert-education-flow.md) describes staged repairs; those changes are proposed, not implemented.
+The earlier [provider review](reports/2026-10-01-provider-review.md) distinguished the original Google Embedding 2 adapter from then-missing Jev, Gemini reading, and quota-aware processing. At that point, all 67 education tests and the fresh graph integrity checks passed, without live provider or supplied-book trials. The [implementation plan](plans/2026-10-01-tech-proposal-001-expert-education-flow.md) now records delivered repairs and remaining trials.
 
 ## Main universe view
 

@@ -1,10 +1,23 @@
 # Topclass
 
-Topclass maps university courses to documented books and other reading materials. It helps you select material for an AI agent. It is not a book library. You supply your own materials. Topclass helps your existing agent read them, organize their knowledge, and prepare useful references.
+Topclass helps agents guide users with the best practices, methods, and workflows taught in university courses. Agents draw directly from the original learning materials to help users make better decisions, build skills, and improve their work.
+
+Topclass can turn an expert description into a book-backed education plan and materials report. You supply your own materials. Source reading and retrieval tools are implemented; real-book quality remains untested.
+
+The [education guide](docs/expert-education.md) explains the implemented beginning flow. The earlier [beginning-flow review](docs/reports/2026-10-01-beginning-flow-review.md) and [provider review](docs/reports/2026-10-01-provider-review.md) record the problems that prompted this work. The [implementation plan](docs/plans/2026-10-01-tech-proposal-001-expert-education-flow.md) tracks delivered work and remaining validation.
+
+## Target experience
+
+Describe the domain expert your agent needs to be and the work it must do. The agent should propose must-have courses and their documented books, plus useful supplemental courses and electives. Topclass should then process supplied materials automatically, with review at key steps and methods that adapt to the content.
+
+The agent's memory must lead back to original passages, pages, figures, equations, and context. Book summaries are not the intended output or the authoritative retrieval corpus. Search, semantic graph links, and PageIndex should help agents find the original teachings, apply them to the current task, and check proposed work against the relevant source advice and conditions.
+
+The selected embedding model is Google's multimodal `gemini-embedding-2`, using the user's own key with support for free and paid account limits. A user-selected Gemini reading model uses the same Google key for reading and visual inspection. TypeSafe Jev is an optional decision tool using the user's own TypeSafe key. The [workflow decisions](docs/notes/2026-10-01-expert-education-workflow.md) and [provider research](docs/provider-research.md) describe confirmed requirements, documented provider behavior, and implementation gaps.
 
 ## What you can use
 
 - Search the course map by university, subject, specialty, term, or material.
+- Describe an expert and produce must-have and supplemental course choices with documented books, reasons, and gaps. Bookless courses stay on a later enrichment backlog.
 - Check and export the preserved course data.
 - Build a local evidence graph and prepare a candidate education plan.
 - Refresh the catalog without removing private knowledge. Check coverage gaps and review source-bound labels.
@@ -43,6 +56,18 @@ python3 scripts/course_map.py --help
 
 These commands need no extra packages, API keys, network access, or model calls. Export to a new or empty folder. The baseline export includes the original JSON, metadata, and 11 CSV tables.
 
+To describe an expert and prepare a materials report without building the full graph:
+
+```sh
+python3 scripts/expert_education.py \
+  --description 'Feedback control essential. Mechanical design optional.' \
+  --out derived_private/robotics/education.md \
+  --plan-out derived_private/robotics/education.json \
+  --brief-out derived_private/robotics/brief.json
+```
+
+Offline choices are candidates. Use a host agent's source-anchored reviews or an explicitly selected Gemini model to review task fit. Only courses with documented named books can be selected or receive coverage credit. `--research-gaps` adds unusable bookless leads to a separate enrichment backlog. See [education matching](docs/expert-education.md), [provider configuration](docs/provider-runtime.md), and [source memory](docs/source-memory.md).
+
 To try an education plan with the small baseline:
 
 ```sh
@@ -59,10 +84,10 @@ PDF processing needs the packages in `requirements-education.txt`. The [educatio
 
 [PageIndex](docs/pageindex.md) is the selected optional tool for navigating supplied PDFs by their document tree. SQL still stores the course map and source evidence. PageIndex setup does not start book processing. Local indexing needs an explicit model-call opt-in; generated summaries are not reviewed knowledge.
 
-## Workflow
+## Education workflow
 
 1. Describe the work your agent must do, its tools, and its limits.
-2. Select relevant courses and electives. Review the plan and prepare a [materials report](docs/materials-report.md) with source links and gaps.
+2. Run the education command, or submit a reviewed brief. Review its must-have and supplemental courses and [materials report](docs/materials-report.md) with source links and gaps.
 3. Obtain the selected materials and supply them for processing.
 4. Have your agent read and map the supplied content. Return to the sources to refine the knowledge and check missing details.
 5. Review the results and export a private reference package.

@@ -68,3 +68,29 @@ The user selected public sources only. Public library reserves can support a cou
 The user selected VectifyAI/PageIndex for document navigation. Add it as an optional local PDF-tree tool. Keep SQL as the catalog and evidence store. Bind trees to registered source hashes and physical pages. Keep generated summaries unreviewed and return to the original pages before deriving knowledge.
 
 This selection does not authorize paid calls, cloud uploads, supplied-material trials, or agent hooks. Indexing is an explicit opt-in command. The catalog map, classification review, and coverage work remain the immediate priority.
+
+## Expert education, source memory, and provider selection, 1 October 2026
+
+The user's latest clarification establishes the target experience and mission:
+
+Topclass helps agents guide users with the best practices, methods, and workflows taught in university courses. Agents draw directly from the original learning materials to help users make better decisions, build skills, and improve their work.
+
+The user describes the expert agent and its intended work. The selecting agent should recommend must-have courses and their documented books, plus useful supplemental courses and electives. Keep Topclass selection priority separate from university-stated reading and program roles.
+
+After the user supplies materials, Topclass should run automated processing with review at key steps. Processing methods and knowledge vocabularies must adapt to actual content across domains and within mixed-content books.
+
+Book summaries are not the target output or the agent's source of truth. Preserve direct retrieval of original passages, pages, figures, tables, equations, and relevant context. Embeddings, classification, semantic graph links, and PageIndex are access paths into the sources. The intended agent workflow includes applying retrieved teachings and checking proposed work against applicable advice, conditions, exceptions, and disagreements. Academic provenance alone does not establish task fit or correctness.
+
+Select Google's multimodal `gemini-embedding-2` for embeddings. Users bring their own Google keys. Support free and paid tiers with resumable work, configured provider limits, local budgets, and explicit accounting. TypeSafe Jev is an optional processing and retrieval decision adapter; users bring their own TypeSafe keys. Jev remains optional and the core workflow must remain usable without it. These choices supersede the earlier provider-neutral embedding direction.
+
+Use a user-selected Gemini reading model for open-ended reading, visual inspection, and discovery of new concepts and relationships, with the same user-supplied Google key. Keep model choice configurable and check its capabilities, availability, limits, and pricing separately from Embedding 2. A user-provided key does not establish the tier or remaining quota.
+
+Read official provider documentation when implementing these adapters. Current findings are in [provider research](provider-research.md). Review policy and the agent interface still need design decisions. No new provider calls, uploads, book processing, or installed integrations are claimed by this clarification.
+
+## Implemented education flow and usable-course rule, 1 October 2026
+
+The user explicitly requested implementation of the expert education plan and provider adapters. Only courses with documented named reading books may enter must-have or supplemental choices or receive coverage credit. Relevant courses without books remain unusable enrichment-backlog leads, preserving their research and access states. A no-textbook statement is not a named reading resource.
+
+Prioritize description-to-course reliability before further digesting improvements. Preserve explicit optional interests, exclusions, institutions, existing knowledge and unchecked behavior constraints. Provider-reviewed selection requires an accepted course/capability decision with a locally validated original quotation. Unreviewed, conflicting and uncertain pairs receive no coverage credit. Course priority and university reading roles remain separate.
+
+The user supplied Google and TypeSafe credentials for small live tests and authorized use of part of the $5 Jev credit. Keys stay outside the repository. A live Jev request passed; both Google credentials were rejected with `API_KEY_INVALID`, independently confirmed by model-list requests. This authorizes bounded validation, not book acquisition or an unbounded processing run. See [education matching](expert-education.md) and [provider controls](provider-runtime.md).
