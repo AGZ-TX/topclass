@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Evidence graph and explainable education plans. No provider calls on import."""
 from __future__ import annotations
 
 import argparse
@@ -69,7 +68,8 @@ class Graph:
         self.db.execute("INSERT INTO nodes VALUES (?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET "
                         "kind=excluded.kind,label=excluded.label,payload=excluded.payload,"
                         "fingerprint=excluded.fingerprint", (node_id, kind, label, packed, fingerprint))
-        self.db.execute("DELETE FROM search WHERE id=?", (node_id,))
+        if old:
+            self.db.execute("DELETE FROM search WHERE id=?", (node_id,))
         self.db.execute("INSERT INTO search VALUES (?,?)", (node_id, label + " " + packed))
         return node_id
 
@@ -131,7 +131,6 @@ class Graph:
         if not norm:
             raise ValueError("Zero query embedding")
         query = [x/norm for x in vector]
-        # Bounded memory exact scan for v1. Replace with ANN behind this contract later.
         import heapq
         best = []
         placeholders = ",".join("?" for _ in kinds)
@@ -152,12 +151,10 @@ class Graph:
 
 
 def import_curriculum(graph, courses, materials, scope):
-    """Lossless source payloads; candidate bibliography groups never merge evidence rows."""
     with graph.db:
         for course in courses:
             key = course["course_key"]
             cid = "course:" + key
-            # The lossless ledger is stored separately; avoid indexing a second copy per course.
             payload={k:v for k,v in course.items() if k!="course_materials"}
             graph.node(cid, "course", str(course.get("title") or course.get("course_title") or key), payload)
             institution = str(course.get("institution") or course.get("university") or "unresolved")
@@ -176,7 +173,6 @@ def import_curriculum(graph, courses, materials, scope):
         for entry in materials:
             cid = "course:" + entry["course_key"]
             if not graph.db.execute("SELECT 1 FROM nodes WHERE id=?",(cid,)).fetchone():
-                # Baseline references and imported ledgers can include independently keyed identities.
                 graph.node(cid,"course",entry.get("title") or entry.get("code") or entry["course_key"],{
                     "course_key":entry["course_key"],"institution":entry.get("institution"),
                     "code":entry.get("code"),"title":entry.get("title"),"identity_only":True})
@@ -194,7 +190,6 @@ def import_curriculum(graph, courses, materials, scope):
                 candidate = resource_identity(material)
                 if candidate:
                     rid = identity("resource-candidate",candidate["key"])
-                    # Do not choose one conflicting title/edition as the authoritative shared resource.
                     graph.node(rid,"resource-candidate",candidate["key"],{
                         "candidate_key":candidate["key"],"identity_basis":candidate["identity_basis"],
                         "certainty":candidate["certainty"],"bibliography_verified":False})
@@ -204,7 +199,6 @@ def import_curriculum(graph, courses, materials, scope):
 
 
 def build(graph, root=ROOT, baseline_only=False):
-    # Build once into a fresh store: avoids stale removed source rows after a snapshot change.
     if graph.db.execute("SELECT 1 FROM nodes LIMIT 1").fetchone():
         raise ValueError("Build curriculum in a fresh database; do not overlay changed snapshots")
     data,_,manifest = load_catalog()
@@ -272,7 +266,6 @@ def education_plan(graph, brief, per_specialty=3, semantic_candidates=None):
                 continue
             statuses = [graph.get(e["dst"])["payload"] for e in graph.neighbors(n["id"])
                         if e["src"]==n["id"] and e["relation"]=="materials-evidence"]
-            # Relevance first; availability is a tie breaker, never a university-quality claim.
             score = (len(matched)/max(1,len(words(specialty))), n.get("semantic_score",0),
                      any(s.get("materials") for s in statuses))
             ranked.append((score,n,statuses,matched))
@@ -312,7 +305,7 @@ def education_plan(graph, brief, per_specialty=3, semantic_candidates=None):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Evidence graph and explainable education plans. No provider calls on import.')
     parser.add_argument("--db",type=Path,required=True)
     sub = parser.add_subparsers(dest="command",required=True)
     p = sub.add_parser("build"); p.add_argument("--baseline-only",action="store_true")

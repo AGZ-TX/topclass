@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Record catalog-description material evidence for Cornell annual-only courses.
-
-Fall 2026 roster course keys keep their separate Store lookup status. This
-supplement covers annual 2026-27 catalog identities absent from that roster and
-does not infer that catalog inclusion is a term offering or that a catalog
-description states all assigned materials.
-"""
 from __future__ import annotations
 
 import argparse
@@ -171,7 +164,7 @@ def write_ledger(out_dir: Path, payload: dict[str, Any], manifest: dict[str, Any
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Record catalog-description material evidence for Cornell annual-only courses.\n\nFall 2026 roster course keys keep their separate Store lookup status. This\nsupplement covers annual 2026-27 catalog identities absent from that roster and\ndoes not infer that catalog inclusion is a term offering or that a catalog\ndescription states all assigned materials.\n')
     parser.add_argument("--catalog", type=Path, default=CATALOG_DIR)
     parser.add_argument("--roster", type=Path, default=FALL_ROSTER_DIR)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)

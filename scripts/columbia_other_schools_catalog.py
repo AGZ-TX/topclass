@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Capture public 2026-27 Columbia College/GS bulletin course descriptions."""
 from __future__ import annotations
 
 import argparse
@@ -46,7 +45,6 @@ def current_terms(text: str) -> list[str]:
 
 
 class BulletinParser(HTMLParser):
-    """Read Acalog course paragraphs and index links without third-party parsers."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -179,8 +177,6 @@ def parse_course_events(events: list[dict[str, str]]) -> tuple[list[dict[str, An
                 current = {"title_line": text, "description_parts": [], "term_context": [],
                            "heading_terms": list(active_heading_terms)}
             elif current is not None:
-                # Acalog sometimes marks a continuation sentence inside one
-                # courseblock as a courseblocktitle; keep it with that course.
                 current["description_parts"].append(text)
             else:
                 unparsed_headers.append(text)
@@ -288,8 +284,6 @@ def import_pages(pages: list[dict[str, Any]], checked_on: str | None = None) -> 
             unparsed_headers.extend({"source_url": page["url"], "text": text}
                                     for text in raw_unparsed)
         elif raw_unparsed:
-            # Legacy checkpoint stores counts only. Preserve the unresolved
-            # count rather than treating it as zero evidence.
             unparsed_headers.extend({"source_url": page["url"], "text": None}
                                     for _ in range(int(raw_unparsed)))
         for block in page.get("course_blocks", []):
@@ -363,7 +357,6 @@ def import_pages(pages: list[dict[str, Any]], checked_on: str | None = None) -> 
 
 
 def other_school_coverage() -> list[dict[str, Any]]:
-    """Document official school catalog sources and exact scope/access limits."""
     return [
         {"school": "Columbia College / Faculty of Arts and Sciences",
          "status": "imported",
@@ -464,7 +457,6 @@ def other_school_coverage() -> list[dict[str, Any]]:
 
 
 class GSAPPCourseRows(HTMLParser):
-    """Extract public GSAPP Fall course rows and their per-section metadata."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -599,7 +591,6 @@ def parse_gsapp_offerings(html: str, checked_on: str) -> tuple[list[dict[str, An
 
 def integrate_additional_sources(payload: dict[str, Any], manifest: dict[str, Any],
                                  additional: list[dict[str, Any]]) -> None:
-    """Add separately scoped term-list sources without blending them into catalog text."""
     gsapp_record_count = 0
     gsapp_offerings: list[dict[str, Any]] = []
     gsapp_status: dict[str, Any] | None = None
@@ -727,8 +718,6 @@ def capture_snapshot(checkpoint_path: Path, checked_on: str,
         if not any(item.get("url") == url for item in page_specs):
             page_specs.append({"url": url, "department": department,
                                "source_key": "general-studies-bulletin", "source_indexes": []})
-    # A path may be linked from both official indexes; retain one fetch request
-    # and annotate all bulletin index provenance on the fetched page.
     unique: dict[str, dict[str, Any]] = {}
     for spec in page_specs:
         old = unique.get(spec["url"])
@@ -856,7 +845,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Capture public 2026-27 Columbia College/GS bulletin course descriptions.')
     parser.add_argument("--out", type=Path, default=OUT)
     parser.add_argument("--timeout", type=int, default=20)
     parser.add_argument("--delay", type=float, default=0.5)

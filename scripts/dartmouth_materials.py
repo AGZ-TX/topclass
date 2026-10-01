@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Combine Dartmouth's existing public material checks with item-level Fall 2026 records.
-
-The Banner-derived public Courses@Dartmouth Required Materials field is parsed
-without treating a blank or a no-textbook statement as a book. Annual ORC
-descriptions, term timetable fields, Tuck detail checks, Geisel access gaps, and
-the HUM 1/2 public works lists retain their distinct scope.
-"""
 from __future__ import annotations
 
 import argparse
@@ -120,7 +113,6 @@ def canonical_isbn_matches(text: str) -> list[tuple[re.Match[str], str]]:
 
 
 def extract_citation(segment: str) -> tuple[str, str]:
-    """Extract a title/author only from a recognizable, source-written citation form."""
     value = clean_text(segment)
     bullet = re.search(r"\u2022\s*(?P<title>[^,;.\u2022]{3,140})", value)
     if bullet:
@@ -191,7 +183,6 @@ def _resource_record(*, course: dict[str, Any], source: dict[str, Any],
 
 def parse_banner_field(course: dict[str, Any], raw: str, *, source_url: str,
                        checked_on: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]], str, str]:
-    """Parse explicit books/resources from the public Fall 2026 Required Materials field."""
     if not raw or not raw.strip():
         return [], [], "searched-no-public-material", "The public Fall 2026 Required Materials field was empty; this is not a no-material finding."
     text, links, emphasized = parse_html_field(raw)
@@ -224,9 +215,6 @@ def parse_banner_field(course: dict[str, Any], raw: str, *, source_url: str,
     isbn_matches = canonical_isbn_matches(text)
     emphasized_titles = [clean_text(item["title"]) for item in emphasized]
     emphasized_by_isbn: list[str] = [""] * len(isbn_matches)
-    # A title is paired with an ISBN only when the two explicit source sequences
-    # are one-to-one. Otherwise retain the ISBN and full field excerpt without
-    # guessing which title belongs to which identifier.
     if len(emphasized_titles) == len(isbn_matches):
         emphasized_by_isbn = emphasized_titles
     parsed_item_fields: list[tuple[str, str, str]] = []
@@ -238,8 +226,6 @@ def parse_banner_field(course: dict[str, Any], raw: str, *, source_url: str,
         author = ""
         title_span = emphasized[index] if title and len(emphasized_titles) == len(isbn_matches) else None
         if title_span:
-            # The name directly before an emphasized title is retained only
-            # when the whole local prefix has the conventional "Author," form.
             prefix = text[start:title_span["start"]]
             local_prefix = re.split(r"\n+|;\s*(?=[A-Z])|\.\s+(?=[A-Z])", prefix)[-1].strip(" ,;:")
             author_match = re.fullmatch(r"(.{2,100})", local_prefix)
@@ -307,7 +293,6 @@ def parse_banner_field(course: dict[str, Any], raw: str, *, source_url: str,
         materials = deduplicated
         return materials, statements, "found", "Named ISBN-bearing material records were parsed from the public Fall 2026 field; exact field text is preserved."
 
-    # A few public field entries contain explicit named citations without ISBNs.
     italic_titles = emphasized_titles
     if italic_titles:
         for title in dict.fromkeys(italic_titles):
@@ -320,8 +305,6 @@ def parse_banner_field(course: dict[str, Any], raw: str, *, source_url: str,
                 resource_type="named course material", recurrence_eligible=True, checked_on=checked_on,
                 material_url=next((link["url"] for link in links if link.get("url")), "")))
 
-    # Explicit title labels and emphasized works are safe to capture without
-    # ISBNs; unstructured prose remains a non-resource evidence statement.
     candidates: list[tuple[str, str, str, str]] = []
     title_label = re.search(r"\bTitle\s*:\s*(.+?)(?=\s+(?:Author|Publisher|ISBN|Price)\s*:|\s+https?://|$)", flat, re.I)
     if title_label:
@@ -346,8 +329,6 @@ def parse_banner_field(course: dict[str, Any], raw: str, *, source_url: str,
             role=role, resource_type="named course material", recurrence_eligible=True,
             checked_on=checked_on, material_url=next((link["url"] for link in links if link.get("url")), "")))
 
-    # Equipment/software items can be important procurement facts but do not
-    # enter book/resource recurrence unless the source names a learning resource.
     if not materials and EQUIPMENT_RE.search(flat) and re.search(r"\b(?:recommended model|calculator|controller|software)\b", flat, re.I):
         statement("named equipment or software statement", raw)
         return materials, statements, "found", "The public Required Materials field identifies a specific course equipment/tool item; it is not a book citation."
@@ -521,7 +502,6 @@ def build_ledger(root: Path, *, checked_on: str) -> tuple[dict[str, Any], dict[s
                                       "status_note": source_row.get("status_note", ""),
                                       "materials_previously_saved": len(source_row.get("materials", [])),
                                       "catalog_statements": source_row.get("catalog_statements", [])})
-                # Existing ORC resources already have their own dedicated ledger.
             elif label == "Fall 2026 public Required Materials field":
                 has_timetable = True
                 public_term_keys.add(course_key)
@@ -598,8 +578,6 @@ def build_ledger(root: Path, *, checked_on: str) -> tuple[dict[str, Any], dict[s
             })
             statuses.append("found")
 
-        # Status describes the best course-specific material evidence; the per-source
-        # statuses and limitations remain separately recorded above.
         if materials or (course_key in orc_named_keys):
             status = "found"
         elif "ambiguous" in statuses:
@@ -718,7 +696,7 @@ def build_ledger(root: Path, *, checked_on: str) -> tuple[dict[str, Any], dict[s
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Combine Dartmouth's existing public material checks with item-level Fall 2026 records.\n\nThe Banner-derived public Courses@Dartmouth Required Materials field is parsed\nwithout treating a blank or a no-textbook statement as a book. Annual ORC\ndescriptions, term timetable fields, Tuck detail checks, Geisel access gaps, and\nthe HUM 1/2 public works lists retain their distinct scope.\n")
     parser.add_argument("--root", type=Path, default=ROOT / "data" / "expansion")
     parser.add_argument("--checked-on", default=date.today().isoformat())
     args = parser.parse_args()

@@ -1,6 +1,6 @@
 # Curriculum and source knowledge graphs
 
-This branch implements an initial executable education workflow. It does not claim a textbook corpus has been read or that agents have improved. The full university snapshot remains the separate catalog-expansion work.
+Topclass implements an initial executable education workflow using the saved catalog expansion. It does not claim a textbook corpus has been read or that agents have improved.
 
 ## Two graphs, one evidence store
 
@@ -24,7 +24,7 @@ SQLite stores explicit nodes and typed evidence-bearing edges; FTS5 provides loc
 
 ## Selecting an education
 
-Use `templates/agent-education-brief.json` to describe a role, specialties, deliverables, institution preferences, exclusions, and constraints. Version 1 selects by specialty relevance, institution filters, and excluded terms, with materials availability as a tie breaker. Deliverables and free-form constraints are retained for review rather than silently treated as satisfied.
+Use `docs/agent-education-brief.json` to describe a role, specialties, deliverables, institution preferences, exclusions, and constraints. Version 1 selects by specialty relevance, institution filters, and excluded terms, with materials availability as a tie breaker. Deliverables and free-form constraints are retained for review rather than silently treated as satisfied.
 
 The result contains candidate courses, selection reasons, original course/program metadata, assignment evidence, grouped acquisition candidates, unidentified material statements, and missing coverage. It distinguishes university assignment role from Topclass selection role and marks every unsupplied resource as unprocessed. These are task-fit candidates, not a universal ranking of the best colleges or courses. Prerequisites and core/elective roles remain unresolved where official program evidence is absent.
 
@@ -32,7 +32,7 @@ The result contains candidate courses, selection reasons, original course/progra
 # Run from a complete checkout of this branch.
 python3 scripts/education_graph.py --db derived_private/education.db build
 python3 scripts/education_graph.py --db derived_private/education.db plan \
-  --brief templates/agent-education-brief.json --out derived_private/plan.json
+  --brief docs/agent-education-brief.json --out derived_private/plan.json
 python3 scripts/education_graph.py --db derived_private/education.db search 'embedded systems'
 python3 scripts/education_graph.py --db derived_private/education.db stats
 ```
@@ -86,7 +86,7 @@ python3 scripts/gemini_education.py --db derived_private/education.db \
 python3 scripts/gemini_education.py --db derived_private/education.db \
   --max-requests 10 --daily-cap 100 index --kinds region knowledge
 python3 scripts/gemini_education.py --db derived_private/education.db \
-  plan --brief templates/agent-education-brief.json --out derived_private/semantic-plan.json
+  plan --brief docs/agent-education-brief.json --out derived_private/semantic-plan.json
 python3 scripts/gemini_education.py --db derived_private/education.db search 'calibration assumptions'
 python3 scripts/gemini_education.py --db derived_private/education.db usage
 ```

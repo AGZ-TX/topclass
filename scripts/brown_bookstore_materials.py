@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Retrieve public Brown Bookstore course-material adoptions for Fall 2026."""
 from __future__ import annotations
 
 import argparse
@@ -390,7 +389,6 @@ def build_scan(inventory: dict[str, Any], checkpoint: dict[str, Any], client: Br
                batch_size: int, checkpoint_path: Path) -> dict[str, Any]:
     if not checkpoint.get("school_id") or not checkpoint.get("term_id"):
         school_options = client.options(school="", term="")
-        # The bookstore API's first selector is school; its ``school`` query is optional.
         if not school_options:
             response = client.fetch({"searchAdoptionParameters": "true", "isAllowed": "true"})
             payload = response.get("adoptionSearchParam", {}) if isinstance(response, dict) else {}
@@ -572,7 +570,7 @@ def run(*, checkpoint_path: Path, delay: float = 0.15, batch_size: int = 5,
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Retrieve public Brown Bookstore course-material adoptions for Fall 2026.')
     parser.add_argument("--checkpoint", type=Path,
                         default=Path("/tmp/topclass-brown-bookstore-2026-fall-progress.json"))
     parser.add_argument("--delay", type=float, default=0.15,

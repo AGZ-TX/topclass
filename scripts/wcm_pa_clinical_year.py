@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Capture the public 2026-27 Weill Cornell PA clinical-year course list."""
 from __future__ import annotations
 
 import argparse
@@ -196,7 +195,7 @@ def build_to(root: Path = ROOT, checked_on: str | None = None) -> dict[str, Any]
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Capture the public 2026-27 Weill Cornell PA clinical-year course list.')
     parser.add_argument("--checked-on", default=None)
     parser.add_argument("--root", type=Path, default=ROOT)
     args = parser.parse_args()

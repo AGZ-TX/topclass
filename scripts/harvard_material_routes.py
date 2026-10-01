@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-"""Record bounded Harvard public course-page and materials-route checks.
-
-The source checks are saved observations, not an automated request runner. This
-script joins those observations to official course IDs in the imported Harvard
-inventory and updates only the Harvard materials manifest.
-"""
 from __future__ import annotations
 
 import argparse
@@ -23,8 +17,6 @@ AUDIT_PATH = MATERIALS_DIR / "source-route-audit.json"
 MANIFEST_PATH = MATERIALS_DIR / "manifest.json"
 CHECKED_ON = "2026-09-28"
 
-# One sample public detail page for each Harvard school represented by a
-# Harvard school_code. NONH is the imported MIT cross-registration example.
 SAMPLE_COURSE_IDS = (
     "122910", "200041", "210871", "220747", "129102", "180028",
     "170000", "228551", "214635", "233364", "190012", "209780",
@@ -222,7 +214,7 @@ def write_report(root: Path = ROOT, checked_on: str = CHECKED_ON) -> dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Record bounded Harvard public course-page and materials-route checks.\n\nThe source checks are saved observations, not an automated request runner. This\nscript joins those observations to official course IDs in the imported Harvard\ninventory and updates only the Harvard materials manifest.\n')
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--checked-on", default=CHECKED_ON)
     args = parser.parse_args()

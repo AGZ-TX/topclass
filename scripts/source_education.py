@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Register sources, export grounded reading jobs, refine, and package reviewed knowledge."""
 from __future__ import annotations
 
 import argparse
@@ -40,7 +39,6 @@ def register(graph, path, private_dir, title, edition, origin="", resource_id=No
                 labels = document.get_page_labels()
                 for page in document:
                     text = page.get_text("text",sort=True)
-                    # Keep every full-page image so figures, tables, and scanned pages remain inspectable.
                     image = folder/f"page-{page.number+1:05d}.png"
                     page.get_pixmap(matrix=fitz.Matrix(1.25,1.25)).save(image)
                     blocks = page.get_text("blocks",sort=True)
@@ -50,7 +48,6 @@ def register(graph, path, private_dir, title, edition, origin="", resource_id=No
                         "visual_review_required":True,"extraction_status":"native-text" if text.strip() else "needs-OCR"})
         else:
             text = raw.decode("utf-8")
-            # Character offsets retain exact source locations; context overlaps are job-only.
             for start in range(0,len(text),6000):
                 regions.append({"offset_start":start,"offset_end":min(start+6000,len(text)),
                     "text":text[start:start+6000],"context_before":text[max(0,start-600):start],
@@ -173,7 +170,6 @@ def apply_result(graph, result):
             "extraction_version":EXTRACTOR,"job_id":job_id,"source_version":p["source_version"]}
         validated.append(payload)
     with graph.db:
-        # Refined records supersede pass-1 candidates without erasing their provenance.
         if phase=="refine":
             for old in records(graph,p["source_id"]):
                 if old["payload"].get("region_id")==region["id"]:
@@ -268,7 +264,7 @@ def package(graph, source_ids, out):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Register sources, export grounded reading jobs, refine, and package reviewed knowledge.')
     parser.add_argument("--db",type=Path,required=True)
     sub = parser.add_subparsers(dest="command",required=True)
     p=sub.add_parser("register"); p.add_argument("file",type=Path); p.add_argument("--title",required=True)

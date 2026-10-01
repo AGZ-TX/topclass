@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Screen MIT and CMU catalog descriptions and build a course-keyed evidence ledger."""
 from __future__ import annotations
 
 import argparse
@@ -18,8 +17,6 @@ CMU_FILE = ROOT / "data/expansion/cmu-catalog-2026-27/cmu.json.xz"
 OUT = ROOT / "data/expansion/mit-cmu-materials-2026-27"
 URL_RE = re.compile(r"""https?://[^\s<>()\]\["']+""", re.I)
 
-# Each record is backed by an explicit title and excerpt in the imported
-# institution catalog. No title is inferred from a course name.
 NAMED: dict[tuple[str, str], list[dict[str, Any]]] = {
     ("MIT", "15.718"): [
         ("book", "Disciplined Entrepreneurship: 24 Steps to a Successful Startup", None,
@@ -383,7 +380,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Screen MIT and CMU catalog descriptions and build a course-keyed evidence ledger.')
     parser.add_argument("--mit", type=Path, default=MIT_FILE)
     parser.add_argument("--cmu", type=Path, default=CMU_FILE)
     parser.add_argument("--out", type=Path, default=OUT)

@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Opt-in Gemini Embedding 2 adapter with resumable indexing and local request caps."""
 from __future__ import annotations
 
 import argparse
@@ -55,7 +54,6 @@ class GeminiEmbeddings:
             with urllib.request.urlopen(request,timeout=60) as response:
                 return json.load(response)
         except urllib.error.HTTPError as exc:
-            # Never print provider body, request headers, document text, or credentials.
             retry = exc.headers.get("Retry-After","")
             safe_retry = retry if re.fullmatch(r"[0-9]{1,8}",retry) else "not provided"
             raise ValueError(f"Gemini HTTP {exc.code}; Retry-After seconds: {safe_retry}; resume later") from None
@@ -95,7 +93,6 @@ def bounded_text(text, size=4000):
 
 
 def representation(node):
-    """Exact content is retained in graph; vectors use a versioned bounded representation."""
     p=node["payload"]
     if node["kind"]=="region":
         image=p.get("image_path")
@@ -103,7 +100,6 @@ def representation(node):
             raw=Path(image).read_bytes()
             if len(raw)>8_000_000:
                 raise ValueError("Rendered page exceeds inline image budget")
-            # One page/image per vector preserves anchors and stays below the six-image limit.
             return [{"text":bounded_text(p.get("text",""))},
                     {"inlineData":{"mimeType":"image/png","data":base64.b64encode(raw).decode()}}]
         text=p.get("text","")
@@ -142,7 +138,7 @@ def index(graph, provider, kinds=("course","assignment","region","knowledge")):
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__)
+    parser=argparse.ArgumentParser(description='Opt-in Gemini Embedding 2 adapter with resumable indexing and local request caps.')
     parser.add_argument("--db",type=Path,required=True)
     parser.add_argument("--dimensions",type=int,default=768)
     parser.add_argument("--max-requests",type=int,default=10)

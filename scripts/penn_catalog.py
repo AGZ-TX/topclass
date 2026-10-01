@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Normalize browser-captured course blocks from Penn's public 2026-27 catalog."""
 from __future__ import annotations
 
 import argparse
@@ -189,7 +188,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Normalize browser-captured course blocks from Penn's public 2026-27 catalog.")
     parser.add_argument("--input", type=Path, default=Path("/tmp/topclass-penn-catalog-raw.json"))
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "penn-catalog-2026-27")
     args = parser.parse_args()

@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Build a historical, source-scoped MIT OCW material ledger for 21L.017."""
 from __future__ import annotations
 
 import hashlib
@@ -20,8 +19,6 @@ READINGS_URL = "https://ocw.mit.edu/courses/21l-017-the-art-of-the-probable-lite
 CURRENT_LISTING_URL = "https://student.mit.edu/catalog/m21La.html"
 CHECKED_ON = "2026-09-28"
 
-# Work keys intentionally collapse repeated citations to the same work within
-# this historical source while `occurrences` preserves each page and role.
 PURCHASED = [
     ("sophocles-oedipus-rex", "Oedipus Rex (in The Three Theben Plays)", "Sophocles",
      "Introduction by Bernard Knox; translated by Robert Fagles. Penguin Classics, 2000.", "9780140444254"),
@@ -43,8 +40,6 @@ PURCHASED = [
      "Grove Press, 1994.", "9780802132758"),
 ]
 
-# Each record is an individually listed reading item, not a claim that the
-# resource was downloaded. `kind` describes the unit actually listed.
 READINGS: list[dict[str, Any]] = [
     {"week":"Week 1", "key":"sophocles-oedipus-rex", "title":"Oedipus Rex (in The Three Theben Plays)", "author":"Sophocles", "kind":"book", "isbn":"9780140444254", "citation":"Sophocles, Oedipus Rex, in The Three Theben Plays; Penguin Classics, 2000.", "role":"scheduled reading; section-specific details may vary"},
     {"week":"Week 1", "key":"aristotle-physics", "title":"Aristotle’s Physics, Book II, chapters 1–9", "author":"Aristotle", "kind":"chapter/excerpt", "citation":"Extracts from Book II, chapters 1–9; translated by R. P. Hardie and R. K. Gaye; adapted, revised, and edited by Prof. A. C. Kibel; PDF linked by OCW.", "role":"scheduled reading; section-specific details may vary"},
@@ -140,8 +135,6 @@ def build_ledger() -> dict[str, Any]:
             "evidence_excerpt": item["citation"][:320],
         })
 
-    # The OCW syllabus explicitly labels nine specified editions as texts to be
-    # purchased. Keep those facts as separate occurrences on the same works.
     for index, (key, title, author, citation, isbn) in enumerate(PURCHASED, 1):
         row = grouped.setdefault(key, {
             "material_id": "mit-ocw-21l017-" + hashlib.sha256(key.encode()).hexdigest()[:14],

@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Build Princeton annual-catalog course inventories from official web-reader captures.
-
-The Undergraduate Announcement and Graduate School Fields of Study are annual
-catalog sources. Their course labels are not Registrar term-section schedules.
-The capture files contain line-numbered excerpts returned by the official web
-reader; this importer never makes network requests.
-"""
 from __future__ import annotations
 
 import argparse
@@ -50,7 +43,6 @@ def normalized_title(value: str) -> str:
 
 
 def parse_heading(subject: str, number: str, heading_tail: str) -> dict[str, Any]:
-    """Parse only facts explicit in a course heading; keep its original text too."""
     tail = clean_text(heading_tail)
     aliases: list[str] = []
     for group in ALIAS.findall(tail):
@@ -354,7 +346,6 @@ def build_inventory(*, pages: list[dict[str, Any]], institution: str, catalog_sc
 
 def isolate_term_title_conflicts(catalog_dir: Path, *, catalog_file: str,
                                  term_inventory: Path) -> dict[str, Any]:
-    """Keep catalog titles separate from topic-specific Registrar offerings."""
     term_file = term_inventory / "princeton-cs-fall-2026.json.xz"
     if not term_file.exists():
         return {"status": "no-existing-term-inventory", "conflicts": []}
@@ -464,7 +455,7 @@ def build_all(capture_dir: Path, root: Path, *, checked_on: str) -> tuple[dict[s
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Build Princeton annual-catalog course inventories from official web-reader captures.\n\nThe Undergraduate Announcement and Graduate School Fields of Study are annual\ncatalog sources. Their course labels are not Registrar term-section schedules.\nThe capture files contain line-numbered excerpts returned by the official web\nreader; this importer never makes network requests.\n')
     parser.add_argument("--capture-dir", type=Path, default=DEFAULT_CAPTURE_DIR)
     parser.add_argument("--out-root", type=Path, default=ROOT / "data" / "expansion")
     parser.add_argument("--checked-on", default=date.today().isoformat())

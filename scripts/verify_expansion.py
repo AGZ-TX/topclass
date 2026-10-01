@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Verify expanded catalog archives, course keys, and classification references."""
 from __future__ import annotations
 
 import argparse
@@ -188,7 +187,7 @@ def verify_pair(root: Path, inventory_name: str, classified_name: str,
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Verify expanded catalog archives, course keys, and classification references.')
     parser.add_argument("--root", type=Path, default=ROOT / "data" / "expansion")
     args = parser.parse_args()
     try:

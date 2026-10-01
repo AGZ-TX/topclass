@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Capture named materials stated in imported Dartmouth ORC course descriptions."""
 from __future__ import annotations
 
 import argparse
@@ -64,7 +63,6 @@ def context_excerpt(text: str, start: int, end: int, radius: int = 170) -> tuple
 
 
 def local_sentence_prefix(text: str, start: int) -> str:
-    """Return nearby context since the last likely sentence break, ignoring initials."""
     prefix = text[max(0, start - 300):start]
     breaks = []
     for match in re.finditer(r"\.\s+(?=[A-Z])", prefix):
@@ -76,7 +74,6 @@ def local_sentence_prefix(text: str, start: int) -> str:
 
 
 def list_stop(text: str, start: int) -> int:
-    """Find a nearby administrative/sentence boundary without cutting titles on commas."""
     end = len(text)
     for pattern in (
         r"\bOpen to (?:all|students)", r"\bNot open to\b", r"\bPrerequisite\s*:",
@@ -146,8 +143,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
     for match in NO_TEXTBOOK_RE.finditer(text):
         add_statement("no-textbook statement", *match.span())
 
-    # Explicit Textbook(s): fields are treated as assigned only when the field
-    # itself says required; a generic Texts: list can instead be authors/topics.
     for index, match in enumerate(TEXT_FIELD_RE.finditer(text)):
         field_role = (match.group(1) or "").casefold()
         if field_role in {"required", "assigned", "recommended", "suggested"}:
@@ -163,11 +158,8 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                 add_material(citation, match.start(), end, material_type="textbook" if "textbook" in match.group(0).casefold() else "named reading",
                              wording=wording, suffix=f"field-{index}-{item_index}")
             continue
-        # A plain "Texts:" field is often a list of authors or genres, not titles.
         add_statement("generic text-list field", match.start(), match.end())
 
-    # Author-title references are captured only when the same sentence explicitly
-    # frames them as course readings or texts.
     for index, match in enumerate(AUTHOR_POSSESSIVE_RE.finditer(text)):
         author = match.group("author").strip()
         if re.match(r"^(?:The|A|An)\s", author):
@@ -186,11 +178,9 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
             continue
         title_start = match.end()
         title_end = list_stop(text, title_start)
-        # Stop before the next possessive author in a comma/and-separated bibliography.
         next_author = re.search(rf"(?:,\s*|;\s*|\s+and\s+){AUTHOR}(?:[’']s|(?<=s)[’'])\s+", text[title_start:], re.UNICODE)
         if next_author:
             title_end = min(title_end, title_start + next_author.start())
-        # Avoid absorbing explanatory prose after a lone citation.
         prose_tail = re.search(
             r"\s+(?:and\s+)?(?:proceeds|continues|moves|turns|begins|explores|focuses|examines|discusses|uses|centers|asks|considers|charts?|will\s+be|is\s+designed)\b",
             text[title_start:title_end], re.I,
@@ -204,12 +194,10 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
             compound_title_author = re.search(rf",\s*{AUTHOR_MULTI}\s*,", text[title_start:title_end], re.UNICODE)
             if compound_title_author:
                 title_end = min(title_end, title_start + compound_title_author.start())
-        # A few ORC blurbs follow a single named work with explanatory clauses.
         for marker in (", the readings", ", and the readings", ", as well as"):
             pos = text.find(marker, title_start, title_end)
             if pos >= 0:
                 title_end = min(title_end, pos)
-        # Cut a title when the catalog clearly starts a new sentence immediately after it.
         tail = text[title_start:title_end]
         sentence_tail = re.search(r"\.\s+(?=(?:An|The|This|We|It|Students|Course|Works of anthropology|Central|Open to|Not open)\b)", tail, re.I)
         if sentence_tail:
@@ -251,9 +239,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                      author=author, recurrence_eligible=not example,
                      suffix=f"author-title-{index}")
 
-    # Bibliographic lists sometimes use "Author, Title; Author, Title" instead
-    # of possessives. Require a direct title-list cue so ordinary name mentions
-    # are never promoted into book records.
     for index, match in enumerate(AUTHOR_COMMA_TITLE_RE.finditer(text)):
         author = match.group("author").strip().rstrip(",")
         if re.match(r"^(?:The|A|An)\s", author):
@@ -279,8 +264,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                      wording="Named as a course text with an author in the ORC description; edition and term-level assignment were not independently verified.",
                      author=author, suffix=f"author-comma-title-{index}")
 
-    # Explicit source lists without author-possessive syntax (e.g. required texts
-    # or titles with authors in parentheses).
     for index, match in enumerate(RESOURCE_LIST_RE.finditer(text)):
         list_start = match.end()
         list_end = list_stop(text, list_start)
@@ -319,8 +302,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                              wording="Named as a course text with its author in the ORC description; edition and term-level assignment were not independently verified.",
                              author=author, suffix=f"parenthetical-source-{index}-{item_index}")
             continue
-        # A sentence may continue after a list; stop at its first sentence end
-        # unless the punctuation is part of a title followed by another item.
         sentence_end = None
         for punctuation in re.finditer(r"[.!?](?:\s|$)", candidate):
             preceding = candidate[max(0, punctuation.start() - 8):punctuation.start() + 1]
@@ -365,11 +346,8 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                              wording="Named as a source collection/corpus in the ORC description; specific works, edition, and term-level assignment are not identified.",
                              recurrence_eligible=False, suffix=f"source-collection-{index}-{item_index}")
                 continue
-            # The possessive parser preserves the author and exact citation; do
-            # not emit a competing comma-split fragment for that same item.
             if re.search(rf"{AUTHOR}(?:[’']s|(?<=s)[’'])\s+", item, re.UNICODE):
                 continue
-            # Discard broad categories, assignments, authors, and title-less reading modes.
             if re.match(r"^(?:works?|plays?|texts?|books?|fiction|nonfiction|non-fiction|poetry|film narratives?|novels?)\b", item, re.I):
                 continue
             if re.match(
@@ -401,8 +379,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                          recurrence_eligible=not example,
                          suffix=f"resource-list-{index}-{item_index}")
 
-    # Titled works in quotation marks are added only when nearby wording explicitly
-    # marks them as readings, named texts, books, plays, stories, or source works.
     for index, match in enumerate(QUOTED_RE.finditer(text)):
         local = local_sentence_prefix(text, match.start())
         if re.search(r"\bpublished as\s*$", local, re.I):
@@ -423,8 +399,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                      wording="Quoted as a possible/example work in the ORC description." if example else "Quoted as a course reading/text in the ORC description; term-level assignment was not independently verified.",
                      recurrence_eligible=not example, suffix=f"quoted-title-{index}")
 
-    # Dartmouth's ASCL 60.26 description puts named manga titles in a sequence
-    # of topic parentheses and separately states that students read assigned works.
     if re.search(r"students will carefully read the assigned work", text, re.I):
         for index, match in enumerate(re.finditer(r"\((?P<items>[^()]{8,200})\)", text)):
             context = local_sentence_prefix(text, match.start())
@@ -438,8 +412,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                              wording="Named manga work in a course-description topic list; the description says assigned works are read, but term-specific selection was not checked.",
                              suffix=f"ascl-topic-manga-{index}-{item_index}")
 
-    # Explicit titles embedded in literary/film example wording that is too
-    # descriptive for a generic comma-list parser.
     for title in ("Journey to the West", "Strange Tales from a Chinese Studio"):
         match = re.search(re.escape(title), text)
         if match and re.search(r"supernatural tales from", local_sentence_prefix(text, match.start()), re.I):
@@ -453,8 +425,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                          wording="Named as an example film in the ORC description; the term-specific viewing assignment was not checked.",
                          recurrence_eligible=False, suffix=f"named-film-example-{title}")
 
-    # Explicit course film lists with director/year credits are captured as
-    # visual learning materials and retain the catalog's assigned-vs-example wording.
     for index, header in enumerate(re.finditer(r"\b(?:engagement with|engage with)\s+(?:\w+\s+)?films?\s*:\s*", text, re.I)):
         tail = text[header.end():]
         for item_index, credit in enumerate(re.finditer(
@@ -467,8 +437,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                          wording="Named in the course description's stated engagement with course films; viewing requirements were not checked against a term syllabus.",
                          author=cite_author, suffix=f"credited-film-{index}-{item_index}")
 
-    # Generic reading, no-textbook, and syllabus statements are evidence about
-    # what the catalog says, but are deliberately kept out of material matching.
     for match in GENERIC_READING_RE.finditer(text):
         around, _ = context_excerpt(text, match.start(), match.end(), radius=80)
         if re.search(r"\b(?:required|assigned|include|included|from|selected|drawn|syllabus|list|available|provided|course materials?)\b", around, re.I):
@@ -570,7 +538,7 @@ def write_snapshot(out_dir: Path, ledger: dict[str, Any], manifest: dict[str, An
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Capture named materials stated in imported Dartmouth ORC course descriptions.')
     parser.add_argument("--input", type=Path, default=INPUT)
     parser.add_argument("--out", type=Path, default=OUTPUT)
     parser.add_argument("--checked-on", default="2026-09-27")

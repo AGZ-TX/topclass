@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Offline evidence screen of saved CMU graduate course descriptions."""
 from __future__ import annotations
 
 import argparse
@@ -21,8 +20,6 @@ OUT = ROOT / "data/expansion/cmu-graduate-materials-2026-27"
 URL_RE = re.compile(r"https?://[^\s<>()\]\[\"']+", re.I)
 WHITESPACE_RE = re.compile(r"\s+")
 
-# These candidates are retained only when their literal evidence is present in
-# the saved official course description. The listed role is the source's wording.
 NAMED_RESOURCES: dict[str, list[dict[str, Any]]] = {
     "cmu:09-710:ac762f711e8a": [
         {
@@ -438,7 +435,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Offline evidence screen of saved CMU graduate course descriptions.')
     parser.add_argument("--catalog", type=Path, default=CATALOG_FILE)
     parser.add_argument("--undergraduate", type=Path, default=UNDERGRAD_FILE)
     parser.add_argument("--out", type=Path, default=OUT)

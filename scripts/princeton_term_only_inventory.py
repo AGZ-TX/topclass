@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-"""Persist Princeton eCampus Fall 2026 identities absent from its catalog map.
-
-The input is the cached public eCampus selector/result capture produced by
-``princeton_ecampus_materials.py``. These rows are bookstore-listed, not
-Registrar-verified offerings, and deliberately remain academically unmapped.
-"""
 from __future__ import annotations
 
 import argparse
@@ -205,7 +199,7 @@ def build_pair(root: Path = EXPANSION, *, checked_on: str | None = None) -> tupl
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Persist Princeton eCampus Fall 2026 identities absent from its catalog map.\n\nThe input is the cached public eCampus selector/result capture produced by\n``princeton_ecampus_materials.py``. These rows are bookstore-listed, not\nRegistrar-verified offerings, and deliberately remain academically unmapped.\n')
     parser.add_argument("--root", type=Path, default=EXPANSION)
     parser.add_argument("--checked-on", default=date.today().isoformat())
     args = parser.parse_args()

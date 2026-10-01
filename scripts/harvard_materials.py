@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Scan imported public Harvard course descriptions for cited materials."""
 from __future__ import annotations
 
 import argparse
@@ -73,7 +72,6 @@ def normalized_title(value: str) -> str:
 
 
 def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """Extract named resources and separate generic catalog statements."""
     text = str(course.get("description") or "")
     materials: list[dict[str, Any]] = []
     statements: list[dict[str, Any]] = []
@@ -125,13 +123,9 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
             "checked_on": checked_on,
         })
 
-    # Preserve no-textbook claims separately. They are not resources and do not
-    # establish that the course uses no readings or other learning materials.
     for match in NO_TEXTBOOK_RE.finditer(text):
         add_statement("no-textbook statement", match)
 
-    # Required/recommended/suggested textbook fields are the strongest direct
-    # catalog evidence. Keep each fully named numbered item separate.
     for field_index, match in enumerate(TEXTBOOK_FIELD_RE.finditer(text)):
         field_scope = match.group(1) or "listed"
         tail = text[match.end():]
@@ -151,8 +145,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
             if item.endswith(("…", "...")):
                 add_statement("partial textbook-list entry", match, excerpt=text[match.start():min(len(text), end)])
                 continue
-            # Catalog annotations after the citation are retained only when
-            # they look bibliographic; unrelated prerequisite prose is excluded.
             item = re.split(r"\s+(?:Prerequisite:|Note:|Not open to|Jointly offered|Offered jointly)", item, maxsplit=1, flags=re.I)[0]
             wording = {
                 "required": "Required textbook, as labeled in the course description.",
@@ -162,8 +154,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
             add_material(item, "textbook", wording, start, end,
                          suffix=f"field-{field_index}-item-{item_index}")
 
-    # Titles explicitly listed as readings, rather than author names or broad
-    # reading categories. Only high-confidence title lists are expanded.
     for match in READING_LIST_RE.finditer(text):
         tail = text[match.end():]
         if re.match(r"\s*(?:from\s+)?(?:authors?|writers?)\s+(?:like|such as|including|by)\b", tail, re.I):
@@ -180,9 +170,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
             continue
         if AUTHOR_YEAR_TITLE_RE.search(candidate_list):
             continue
-        # Exclude broad categories and explicit author lists. A leading article,
-        # bibliography cue, or the exact "but are not limited to" construction
-        # supports treating the individual list entries as named works.
         prefix = text[match.start():match.end()].casefold()
         segments = re.split(r",\s*|\s+and\s+|\s+&\s+", candidate_list, flags=re.I)
         segments = [normalized_title(segment) for segment in segments if normalized_title(segment)]
@@ -195,21 +182,17 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
             title = re.sub(r"^and\s+", "", title, flags=re.I)
             if title.casefold() in {"and", "or", "selections", "a range of modern novels"}:
                 continue
-            # Do not turn a generic list of authors into named books.
             if re.search(r"\b(?:by|authors? like|writers? such as)\b", candidate_list, re.I):
                 continue
             add_material(title, "named reading", "Identified as a reading in the course description; term-level assignment and edition were not independently verified.",
                          match.start(), match.end() + boundary,
                          suffix=f"reading-list-{match.start()}-{index}")
 
-    # Author-title citations with years are direct bibliographic references.
     for match in AUTHOR_YEAR_TITLE_RE.finditer(text):
         cue = text[max(0, match.start() - 240):match.start()].casefold()
         if not re.search(r"\b(?:texts?|readings?|novels?|books?|works?|films?)\s+(?:will\s+)?(?:include|consist|feature|such as)\b", cue):
             continue
         title = normalized_title(match.group("title"))
-        # Restrict this pattern to plausible book/film title spans and preserve
-        # the author's name and year in the citation.
         if 2 <= len(title) <= 160:
             add_material(title, "named reading", "Identified as a course text; the course description supplies this author and year but no term syllabus was checked.",
                          match.start(), match.end(), author=f"{match.group('author')} ({match.group('year')})",
@@ -220,7 +203,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                      "Identified as Shakespeare's history play in the public course description.",
                      match.start(), match.end(), suffix=f"richard-iii-{match.start()}")
 
-    # Author-title pairs following a colon after "key texts" are direct citations.
     for lead in re.finditer(r"\b(?:key\s+)?texts?\b[^.!?]{0,100}:\s*", text, re.I):
         tail = text[lead.end():]
         stop = re.search(r"[.!?…]", tail)
@@ -233,13 +215,10 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                          lead.end() + match.start(), lead.end() + match.end(),
                          author=match.group("author"), suffix=f"key-text-{lead.start()}-{index}")
 
-    # A named work without quotes is captured only after a material noun such as
-    # "screenwriting texts such as"; technical methods are not book citations.
     for match in AUTHOR_UNQUOTED_TITLE_RE.finditer(text):
         cue = text[max(0, match.start() - 110):match.start()].casefold()
         if not re.search(r"\b(?:texts?|readings?|books?|works?|novels?|screenplays?|poems?|films?|plays?)\s+such as\b", cue):
             continue
-        # Quoted and italicized works are handled below with their own exact span.
         if "<em>" in match.group(0).casefold():
             continue
         title = normalized_title(match.group("title"))
@@ -247,8 +226,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                      match.start(), match.end(), author=match.group("author"),
                      suffix=f"author-title-{match.start()}")
 
-    # Quoted and italicized works are included only when nearby wording says they
-    # are read, discussed, or used as a text/resource.
     for regex, quoted in ((ITALIC_TITLE_RE, False), (QUOTED_TITLE_RE, True)):
         for match in regex.finditer(text):
             before = text[max(0, match.start() - 150):match.start()].casefold()
@@ -286,7 +263,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                          start, match.end(), author=author,
                          suffix=f"quoted-title-{match.start()}")
 
-    # Explicitly named canonical texts in close-reading descriptions.
     for match in re.finditer(
         r"\b(?:(?:close\s+and\s+rapid|close\s+critical|close|rapid|critical)\s+)?"
         r"reading(?:\s+in\s+English)?\s+of\s+the\s+(?P<title>books?\s+of\s+[A-Z][A-Za-zÀ-ž’'-]+(?:\s+and\s+[A-Z][A-Za-zÀ-ž’'-]+)?|book\s+of\s+[A-Z][A-Za-zÀ-ž’'-]+)",
@@ -352,8 +328,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
                          match.start(), match.end(), suffix=f"possible-example-{match.start()}-{index}",
                          recurrence_eligible=False)
 
-    # Harvard catalogue URLs are counted as learning resources only when the
-    # visible description itself identifies an actual course overview/reference.
     for match in URL_RE.finditer(text):
         before = text[max(0, match.start() - 120):match.start()]
         cue = re.search(r"(?:course overview|Giza Project[^)]*\(and website:|readings? at|resource at|reference at|\bsee)\s*(?:here\s*)?$", before, re.I)
@@ -371,8 +345,6 @@ def extract_materials(course: dict[str, Any], checked_on: str) -> tuple[list[dic
         add_material(url, "linked learning resource", f"Linked from the course description in the context '{label}'; use is not confirmed by a term syllabus.",
                      match.start(), match.end(), suffix=f"url-{match.start()}")
 
-    # Generic reading mentions and access/course-site statements remain searchable
-    # evidence but are never material records or recurrence candidates.
     for match in READING_STATEMENT_RE.finditer(text):
         excerpt, location = excerpt_at(text, match.start(), match.end())
         if re.search(r"\b(?:include|selected|assigned|required|draw|from|available|provided)\b", excerpt, re.I):
@@ -486,7 +458,7 @@ def write_snapshot(out_dir: Path, ledger: dict[str, Any], manifest: dict[str, An
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Scan imported public Harvard course descriptions for cited materials.')
     parser.add_argument("--input", type=Path, default=INPUT)
     parser.add_argument("--out", type=Path, default=OUTPUT)
     parser.add_argument("--checked-on", default="2026-09-27")

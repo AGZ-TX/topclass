@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Build a source-scoped UC Berkeley and Stanford course-material research ledger."""
 from __future__ import annotations
 
 import argparse
@@ -80,7 +79,6 @@ BERKELEY_BNC_FAILURES = {
 
 
 def plain_description(value: str) -> str:
-    """Decode catalog text while preserving its words, including angle-bracketed titles."""
     return html.unescape(value or "").replace("\xa0", " ").replace("\u200b", "")
 
 
@@ -345,7 +343,7 @@ def write_snapshot(out_dir: Path, ledger: list[dict[str, Any]], manifest: dict[s
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Build a source-scoped UC Berkeley and Stanford course-material research ledger.')
     parser.add_argument("--source", type=Path, default=INVENTORY_DIR)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--checked-on", default=date.today().isoformat())

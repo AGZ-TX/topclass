@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Import Cornell's public term-specific Class Roster with its documented rate limit."""
 from __future__ import annotations
 
 import argparse
@@ -210,7 +209,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Import Cornell's public term-specific Class Roster with its documented rate limit.")
     parser.add_argument("--rosters", default="FA26", help="Comma-separated published roster codes")
     parser.add_argument("--cache-dir", type=Path, default=Path("/tmp/topclass-cornell-roster-cache"))
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "cornell-roster-2026-27")

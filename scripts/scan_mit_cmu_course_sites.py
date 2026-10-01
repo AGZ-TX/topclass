@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""One-pass, rate-limited scan of publicly linked MIT/CMU course pages."""
 from __future__ import annotations
 
 import argparse
@@ -56,7 +55,6 @@ class RedirectBlocked(Exception):
 
 
 class NoRedirect(HTTPRedirectHandler):
-    """Do not follow redirects; the source URL gets one request only."""
 
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         raise RedirectBlocked(newurl, code, headers.get("Retry-After"))
@@ -279,7 +277,6 @@ def source_term_context(page: dict[str, Any]) -> dict[str, str | None]:
 
 
 def non_material_reason(candidate: dict[str, Any]) -> str | None:
-    """Identify linked labels that name teaching activities/models, not sources."""
     title = normalize(candidate.get("exact_source_title") or "").strip(" .,:;-'\"“”()")
     exact_activity = re.compile(
         r"(?i)(?:the )?(?:flipped classroom(?: model| of instruction)?|"
@@ -300,7 +297,6 @@ def non_material_reason(candidate: dict[str, Any]) -> str | None:
 
 
 def sanitize_site_results(results: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Remove course-directory links that a broad heading misclassified as reading items."""
     material_context = re.compile(r"(?i)(reading|textbook|book|paper|slide|video|syllabus|bibliograph|reference|material|resource)")
     for page in results:
         page["source_term_context"] = source_term_context(page)
@@ -380,7 +376,6 @@ def sanitize_site_results(results: list[dict[str, Any]]) -> list[dict[str, Any]]
             candidates.append(candidate)
         page["resource_candidates"] = candidates
         if excluded:
-            # Preserve source wording for audit, outside the named-resource set.
             unique = {}
             for item in excluded:
                 key = (item.get("evidence_type"), item.get("evidence_excerpt"),
@@ -528,7 +523,6 @@ def scan_sites(url_rows: list[dict[str, Any]], progress_path: Path,
         if page_text:
             matched, ambiguous = matching_course_keys(page_text, entry["courses"])
         elif len(entry["courses"]) == 1:
-            # The official catalog itself directly links this unique course to the URL.
             matched, ambiguous = [entry["courses"][0]["course_key"]], False
         else:
             matched, ambiguous = [], len(entry["courses"]) > 1
@@ -671,7 +665,6 @@ def write_enriched(ledger: dict[str, Any], scan_results: list[dict[str, Any]],
     summary["status_counts"] = dict(sorted(Counter(row["status"] for row in scan_results).items()))
     summary["course_pages_with_material_evidence"] = sum(row["status"] == "material-evidence-found" for row in scan_results)
     summary["course_pages_checked_without_material_entries"] = sum(row["status"] == "checked-no-material-entry" for row in scan_results)
-    # Page excerpts and resource links are stored once here; course rows point to them.
     site_payload = {"checked_on": checked_on, "pages": scan_results}
     site_raw = (json.dumps(site_payload, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
     site_compressed = lzma.compress(site_raw, preset=6)
@@ -715,7 +708,7 @@ def write_enriched(ledger: dict[str, Any], scan_results: list[dict[str, Any]],
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='One-pass, rate-limited scan of publicly linked MIT/CMU course pages.')
     parser.add_argument("--delay", type=float, default=1.0, help="minimum seconds between requests to the same host")
     parser.add_argument("--timeout", type=int, default=12)
     parser.add_argument("--apply-saved-results", action="store_true",
@@ -746,8 +739,6 @@ def main() -> int:
     with lzma.open(LEDGER_PATH, "rt", encoding="utf-8") as stream:
         ledger = json.load(stream)
     _, url_rows = linked_courses(catalogs)
-    # The 10-703 link was already tested once via the public course URL and returned 404.
-    # Preserve that result and never request it again.
     prechecked_url = "https://cmudeeprl.github.io/703website/"
     scan_input = [item for item in url_rows if item["url"] != prechecked_url]
     results, summary = scan_sites(scan_input, progress_path, args.delay, args.timeout)

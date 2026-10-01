@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Import Dartmouth Tuck's public core and representative elective course cards."""
 from __future__ import annotations
 
 import argparse
@@ -229,8 +228,6 @@ def import_catalog(*, checked_on: str | None = None, delay: float = 0.1,
         futures = [pool.submit(inspect_detail, course) for course in courses]
         for future in as_completed(futures):
             course, http_status, resolved_url, public_text = future.result()
-            # Tuck public course detail pages provide course descriptions and faculty data.
-            # Their materials, reading, and textbook sections are not public in the page body.
             status = "searched-no-public-material" if http_status == 200 else "source-access-limited"
             note = ("Public Tuck detail page was reviewed; it provides course description and course metadata, with no book, reading, or materials section found. This is not a finding that no books are used." if http_status == 200 else
                     f"Public Tuck course detail page returned HTTP {http_status}; no material claim was inferred.")
@@ -300,7 +297,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], ledger: dict[str, Any
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Import Dartmouth Tuck's public core and representative elective course cards.")
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "dartmouth-tuck-catalog-2026-27")
     parser.add_argument("--delay", type=float, default=0.1)
     parser.add_argument("--workers", type=int, default=6)

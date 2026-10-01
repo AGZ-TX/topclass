@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Import Harvard's public 2026-27 cross-school course-search offerings."""
 from __future__ import annotations
 
 import argparse
@@ -27,7 +26,6 @@ MAX_RESPONSE_BYTES = 6_000_000
 
 
 class CourseCards(HTMLParser):
-    """Extract one record per official public-search card."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -307,7 +305,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Import Harvard's public 2026-27 cross-school course-search offerings.")
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "harvard-offerings-2026-27")
     parser.add_argument("--cache-dir", type=Path, default=Path("/tmp/topclass-harvard-search-cache"))
     parser.add_argument("--delay", type=float, default=0.1)

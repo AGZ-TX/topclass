@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Capture Princeton Fall 2026 CS course offerings and public course-material evidence."""
 from __future__ import annotations
 
 import argparse
@@ -408,7 +407,6 @@ def curated_materials() -> dict[str, list[dict[str, Any]]]:
         item["source_url"] = url
         item["source_title"] = "Princeton COS 597L Fall 2026 course calendar"
 
-    # These course-page lines explicitly separate required and optional research readings.
     y_required = [
         ("Highly accurate protein structure prediction with Alphafold.", "https://www.nature.com/articles/s41586-021-03819-2", "Week 2"),
         ("Auto-Encoding Variational Bayes.", "https://arxiv.org/abs/1312.6114", "Week 3"),
@@ -443,7 +441,6 @@ def curated_materials() -> dict[str, list[dict[str, Any]]]:
         out["COS 597Y"][-1]["source_url"] = url
         out["COS 597Y"][-1]["source_title"] = "Princeton COS 597Y Fall 2026 course schedule"
 
-    # COS 330's public resources page provides current course notes/policy documents, not a reading list.
     out["COS 330"] = [
         material("COS 330", "course information", "COS 330 course FAQ, course-policy infosheet, and coaching sheet.",
                  "The public Resources page links these course documents; no book or reading list is shown there.",
@@ -565,7 +562,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], ledger: dict[str, Any
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Capture Princeton Fall 2026 CS course offerings and public course-material evidence.')
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "princeton-cs-fall-2026")
     parser.add_argument("--delay", type=float, default=0.1)
     parser.add_argument("--workers", type=int, default=6)

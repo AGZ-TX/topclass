@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-"""Capture course-material statements in MIT's public Fall 2026 subject listing.
-
-Requests are sequential, cached per URL, limited to student.mit.edu, and never
-retried. This records the Subject Listing's own textbook statements separately
-from the annual catalog and from historical OpenCourseWare materials.
-"""
 from __future__ import annotations
 
 import argparse
@@ -74,7 +68,6 @@ class IndexParser(HTMLParser):
 
 
 class SubjectPageParser(HTMLParser):
-    """Split a departmental page into one block per h3 subject entry."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -151,7 +144,6 @@ class SubjectPageParser(HTMLParser):
 
 
 class TextbookPopupParser(HTMLParser):
-    """Parse MIT's public, subject-specific Academic Textbooks tables."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -438,7 +430,6 @@ def classify_entry(block: dict[str, Any], listing_page_url: str, listing_term: s
     for section in textbook_sections:
         section_term = " ".join(section.group("term").split())
         tail = text[section.end():]
-        # The section is bounded by the next textbook heading, if any.
         next_marker = TEXTBOOK_SECTION_RE.search(tail)
         if next_marker:
             tail = tail[:next_marker.start()]
@@ -748,7 +739,7 @@ def write_snapshot(payload: dict[str, Any], report: dict[str, Any], output_dir: 
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Capture course-material statements in MIT's public Fall 2026 subject listing.\n\nRequests are sequential, cached per URL, limited to student.mit.edu, and never\nretried. This records the Subject Listing's own textbook statements separately\nfrom the annual catalog and from historical OpenCourseWare materials.\n")
     parser.add_argument("--cache-dir", type=Path, default=Path("/tmp/topclass-mit-online-subject-cache-2026-fall"))
     parser.add_argument("--out", type=Path, default=OUTPUT_DIR)
     parser.add_argument("--delay", type=float, default=MIN_DELAY_SECONDS)

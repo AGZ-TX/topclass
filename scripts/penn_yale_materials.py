@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Create separate course-keyed materials evidence/status ledgers for Penn and Yale."""
 from __future__ import annotations
 
 import argparse
@@ -80,14 +79,12 @@ def add_evidence(course: dict[str, Any], materials: list[dict[str, Any]],
 
 
 def named_book_from_context(text: str, match: re.Match[str]) -> str:
-    """Return a work title only when it is explicitly adjacent to the read-book wording."""
     after = text[match.end():match.end() + 200]
     quoted = re.search(r"[\"“]([^\"”]{2,180})[\"”]", after)
     if quoted:
         return " ".join(quoted.group(1).split()).strip(" .,:;")
 
     before = text[max(0, match.start() - 240):match.start()]
-    # Course-description lists sometimes number the book in parentheses.
     numberings = list(re.finditer(r"\(\d+\)\s*", before))
     if numberings:
         candidate = before[numberings[-1].end():].strip(" \t\r\n:,.\"“”")
@@ -123,8 +120,6 @@ def catalog_description_evidence(course: dict[str, Any], checked_on: str) -> lis
                          wording=wording, excerpt=excerpt, checked_on=checked_on,
                          suffix=str(match.start()))
 
-    # Capture official catalog Textbook(s) fields as exact listing blocks, without
-    # guessing where one title ends when punctuation or multiple works are ambiguous.
     for index, match in enumerate(TEXTBOOK_FIELD_RE.finditer(text)):
         tail = text[match.end():]
         metadata = COURSE_METADATA_RE.search(tail)
@@ -148,7 +143,6 @@ def catalog_description_evidence(course: dict[str, Any], checked_on: str) -> lis
                      resource_title=resource_title,
                      recurrence_eligible=bool(resource_title))
 
-    # The SSPP catalog description exposes a structured required-textbook block.
     marker = re.search(r"\bTextbooks?\s+", text, re.I)
     if marker and (course.get("school") == "School of Social Policy & Practice" or course.get("code") == "SSPP 6230"):
         tail = text[marker.end():]
@@ -175,7 +169,6 @@ def catalog_description_evidence(course: dict[str, Any], checked_on: str) -> lis
                          suffix="required-book-" + str(index),
                          resource_title=title, recurrence_eligible=True)
 
-    # Preserve explicitly named works when the description says students will read a book.
     for index, match in enumerate(READ_THIS_BOOK_RE.finditer(text)):
         title = named_book_from_context(text, match)
         excerpt = sentence_excerpt(text, match)
@@ -286,7 +279,7 @@ def write_snapshot(out_dir: Path, ledger: dict[str, Any], manifest: dict[str, An
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Create separate course-keyed materials evidence/status ledgers for Penn and Yale.')
     parser.add_argument("--penn", type=Path, default=PENN_INPUT)
     parser.add_argument("--yale", type=Path, default=YALE_INPUT)
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "penn-yale-materials-2026-27")

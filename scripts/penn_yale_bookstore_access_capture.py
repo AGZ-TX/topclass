@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-"""Write cached Penn/Yale bookstore route outcomes without retrying blocked pages.
-
-The B&N routes returned HTTP 403 to the single current direct request. Penn's
-public web-reader page exposed only a cached form shell. This script writes that
-access evidence; it does not query terms or infer per-course material results.
-"""
 from __future__ import annotations
 
 import argparse
@@ -99,7 +93,7 @@ def write_snapshot(out_dir: Path = OUT) -> dict[str, Any]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Write cached Penn/Yale bookstore route outcomes without retrying blocked pages.\n\nThe B&N routes returned HTTP 403 to the single current direct request. Penn's\npublic web-reader page exposed only a cached form shell. This script writes that\naccess evidence; it does not query terms or infer per-course material results.\n")
     parser.add_argument("--out", type=Path, default=OUT)
     args = parser.parse_args()
     manifest = write_snapshot(args.out)

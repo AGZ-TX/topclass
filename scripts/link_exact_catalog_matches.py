@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Transfer reviewable area labels across exact Harvard-MIT course identities."""
 from __future__ import annotations
 
 import argparse
@@ -80,9 +79,6 @@ def link_classifications(target_courses: list[dict[str, Any]], target_labels: li
                 candidates = []
         if course.get("catalog_department") == "Mass Institute of Technology" and len(candidates) == 1:
             reference_course, reference_label = candidates[0]
-            # Exact code and title transfer the full candidate classification.
-            # A unique code with a changed title transfers the area as a review
-            # candidate and keeps the title conflict visible.
             label = dict(label)
             label["academic_areas"] = reference_label["academic_areas"]
             label["primary_academic_area"] = reference_label["primary_academic_area"]
@@ -204,7 +200,7 @@ def update_harvard_index(root: Path) -> int:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Transfer reviewable area labels across exact Harvard-MIT course identities.')
     parser.add_argument("--root", type=Path, default=ROOT / "data" / "expansion")
     args = parser.parse_args()
     try:

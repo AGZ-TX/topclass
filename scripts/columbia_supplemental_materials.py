@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-"""Build an additive, source-cited Columbia course-materials evidence ledger.
-
-This pass uses saved official captures and catalog identities only. It does not
-query Columbia's restricted Registrar feeds, download materials, or infer
-materials from course titles.
-"""
 from __future__ import annotations
 
 import argparse
@@ -77,7 +71,6 @@ def load_saved_inputs() -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, 
 
 
 def short_source_line(source: dict[str, Any], needle: str, location_hint: str = "") -> tuple[str, str]:
-    """Return exact captured line text and the reader line/page location."""
     text = source.get("reader_excerpt") or source.get("reader_result") or ""
     wanted = normalized(needle)
     if not wanted:
@@ -92,7 +85,6 @@ def short_source_line(source: dict[str, Any], needle: str, location_hint: str = 
         marker = re.match(r"(L\d+(?:@P\d+(?:-\d+)?)?):", line)
         if marker:
             location = marker.group(1)
-        # PDF references sometimes break a title/citation across adjacent lines.
         excerpt = clean(" ".join(lines[index:index + 3]))
         excerpt = re.sub(r"\ue200cite\ue202[^\ue201]+\ue201", "", excerpt)
         return excerpt[:700], location or "Captured official source text"
@@ -112,8 +104,6 @@ def short_source_line(source: dict[str, Any], needle: str, location_hint: str = 
 
 
 def identity_key(title: str, author: str = "", edition: str = "", isbn: str = "") -> str:
-    # Candidate key only: an ISBN is strong bibliographic evidence; otherwise
-    # preserve exact title/author/edition components without asserting identity.
     basis = "\0".join((normalized(title), normalized(author), normalized(edition), clean(isbn).casefold()))
     return hashlib.sha256(basis.encode("utf-8")).hexdigest()[:20]
 
@@ -162,8 +152,6 @@ class LedgerBuilder:
             }
             self.rows[course_key] = row
         else:
-            # A course may have more than one official source/status. Keep the
-            # strongest material evidence while retaining each source check.
             if row["status"] != "found" and status == "found":
                 row["status"] = status
             elif row["status"] == "not-researched" and status in {"source-access-limited", "searched-no-book-evidence", "searched-no-public-material"}:
@@ -237,9 +225,6 @@ class LedgerBuilder:
             "checked_on": source.get("checked_on") or CHECKED_ON,
         }
         row = self.row(course_key, status="found", source_ids=[source_id], note="Named material recorded only where the captured official source provides a title and course connection.")
-        # Merge repeated mentions of the exact title in one course, while keeping
-        # their separate evidence locations and roles. This is not cross-course
-        # bibliographic deduplication.
         key = (normalized(title), normalized(author), normalized(edition), clean(isbn).casefold())
         previous = next((item for item in row["materials"] if item.get("_merge_key") == key), None)
         if previous is None:
@@ -329,7 +314,6 @@ class LedgerBuilder:
 
 def build_supplemental_sources(existing: dict[str, Any], public_captures: dict[str, Any],
                                other_catalog_by_key: dict[str, dict[str, Any]]) -> dict[str, Any]:
-    """Capture the new official source-page scope and access-path evidence."""
     sources = list(existing["sources"])
     sources.extend({
         "source_id": item["source_id"],
@@ -435,11 +419,8 @@ def build_ledger() -> tuple[dict[str, Any], dict[str, Any]]:
     courses, sources, existing_captures, public_captures, other_catalog_by_key = load_saved_inputs()
     captured_sources = build_supplemental_sources(existing_captures, public_captures, other_catalog_by_key)
     source_map = {item["source_id"]: item for item in captured_sources["sources"]}
-    # The new Journalism/SIPA source capture is retained separately by the
-    # public-school catalog; source IDs identify the precise source snippets.
     builder = LedgerBuilder(courses, source_map)
 
-    # Current Biological Sciences material connected from the independent-research page.
     course = "columbia:fas:BIOL UN2600:f205193172a4"
     builder.outcome(course, status="found", source_ids=["fas-biol-un2600", "fas-laboratory-safety-page"],
                     note="The course page says it is a good idea to read one of the linked online laboratory-safety manuals; the page lists several resources but does not select one as required.")
@@ -457,7 +438,6 @@ def build_ledger() -> tuple[dict[str, Any], dict[str, Any]]:
     builder.mention(course, "fas-biol-un2600", "read through one of the on-line manuals of laboratory safety",
                     role="General suggestion; it does not identify a specific manual.", location="L50-L51", needle="manuals of laboratory safety")
 
-    # Historic Spring 2022 BIOL UN3005 syllabus: keep its year and role explicit.
     course = "columbia:fas:BIOL UN3005:b37e471ed125"
     term = "Spring 2022 syllabus; current 2026-27 adoption unverified."
     builder.outcome(course, status="found", source_ids=["fas-biol-un3005-spring-2022-syllabus"],
@@ -496,13 +476,11 @@ def build_ledger() -> tuple[dict[str, Any], dict[str, Any]]:
                     kind="primary research paper", author=author, year=year, publisher=citation,
                     material_url=url, location=f"Syllabus p.4-5, {loc}", needle=title[:35], eligible=True, term=term)
 
-    # BIOL UN3050 target is inaccessible by its own 2026-27 catalog statement.
     course = "columbia:fas:BIOL UN3050:c7ff52b603b7"
     builder.outcome(course, status="source-access-limited", source_ids=["fas-biol-un3050-catalog-description"],
                     note="The official 2026-27 catalog description for BIOL UN3050 says its example-project course site requires a cunix login; no attempt was made to bypass that access requirement.",
                     gaps=["No named books or course readings were available in the saved catalog evidence; the linked example-project site is login-protected."])
 
-    # BIOT GU4180 course site is explicitly recommended, but its vintage/current status is unknown.
     course = "columbia:fas:BIOT GU4180:40ae34965c44"
     undated = "Undated instructor-maintained BIOT 4180 course site; 2026-27 adoption is unverified."
     builder.outcome(course, status="found", source_ids=["fas-biot-gu4180-books-and-resources", "fas-biot-gu4180-additional-reading", "fas-biot-gu4180-resources-and-links"],
@@ -645,7 +623,6 @@ def build_ledger() -> tuple[dict[str, Any], dict[str, Any]]:
                     kind="resource link", location=f"Resources and links page, {loc}", needle=title[:38],
                     eligible=False, term=undated)
 
-    # GSAPP Fall 2026 syllabi: schedules and citations keep required/possible/optional roles separate.
     course = "columbia:gsapp:ARCH4441:3f3a15a6dfff"
     term = "Fall 2026 syllabus; current offering-specific evidence."
     builder.outcome(course, status="found", source_ids=["gsapp-arch4441-fall-2026-syllabus"],
@@ -820,7 +797,6 @@ def build_ledger() -> tuple[dict[str, Any], dict[str, Any]]:
                     needle=title, eligible=False, term=term,
                     exact_role="Course resource; not a book or reading.")
 
-    # Columbia Journalism School: descriptions are public, but no named readings are listed.
     journalism_source_id = "journalism-fall-2026-cross-registration"
     journal_source = source_map[journalism_source_id]
     journalism_keys = [key for key, row in courses.items()
@@ -849,8 +825,6 @@ def build_ledger() -> tuple[dict[str, Any], dict[str, Any]]:
                             note="The Fall 2026 public cross-registration description was checked and contains no named course books or resource list.",
                             gaps=["The cross-registration description is not a syllabus or materials list; current section readings remain unresearched."])
 
-    # SIPA public bulletin snippets: distinguish partial-description checks from
-    # current syllabi, which the official page locates in Vergil.
     sipa_keys = [key for key, row in courses.items()
                  if row.get("school") == "School of International and Public Affairs"]
     for course_key in sipa_keys:
@@ -868,16 +842,11 @@ def build_ledger() -> tuple[dict[str, Any], dict[str, Any]]:
             builder.outcome(course_key, status="not-researched", source_ids=source_ids,
             note="The saved SIPA public web-reader excerpt is title-only; no course material claim is made from the course title.",
             gaps=["A current syllabus and course-specific textbook listing were not retrieved; this title-only row remains unresearched for materials."])
-    # The official shared access-channel page supports the scope note, but is not
-    # a per-course material check. Store it at dataset level, not on every class.
 
-    # Preserve known single-attempt inaccessible GSAPP PDFs as course-key gaps.
     gsapp_limited = [
         ("columbia:gsapp:PLAN6923:f84e15b1cb71", "gsapp-plan6923-syllabus"),
         ("columbia:gsapp:PLAN6928:ed798f700c89", "gsapp-plan6928-syllabus"),
     ]
-    # These failed pages are represented as source-access gaps only. Course page
-    # evidence remains the saved Fall 2026 list; do not try to recover the PDF.
     for course_key, source_id in gsapp_limited:
         course_row = courses[course_key]
         row = builder.row(course_key, status="source-access-limited", source_ids=[],
@@ -900,7 +869,6 @@ def build_ledger() -> tuple[dict[str, Any], dict[str, Any]]:
             "checked_on": "2026-09-27",
         })
 
-    # Finalize row statuses and deduplicate checks/evidence records deterministically.
     for row in builder.rows.values():
         if row["materials"] and row["status"] != "found":
             row["status"] = "found"
@@ -993,7 +961,7 @@ def write_outputs() -> dict[str, Any]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Build an additive, source-cited Columbia course-materials evidence ledger.\n\nThis pass uses saved official captures and catalog identities only. It does not\nquery Columbia's restricted Registrar feeds, download materials, or infer\nmaterials from course titles.\n")
     parser.add_argument("build", nargs="?", choices=["build"], default="build")
     args = parser.parse_args()
     manifest = write_outputs()

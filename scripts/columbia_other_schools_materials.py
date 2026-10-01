@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Offline screen of saved Columbia non-Engineering catalog text for material evidence."""
 from __future__ import annotations
 
 import argparse
@@ -165,8 +164,6 @@ def extract_named_resources(description: str, course: dict[str, Any], checked_on
         if quoted_prefix.search(prefix):
             add(title, "", match.start(), match.end(), "quoted title in explicit course-reading context")
 
-    # Pull author-possessive titles only when they occur inside explicit reading
-    # lists. The next comma/semicolon/period ends each citation candidate.
     author_pattern = re.compile(
         r"(?P<author>[A-Z][A-Za-zÀ-ž.&'’\-]+(?:\s+[A-Z][A-Za-zÀ-ž.&'’\-]+){0,3})[’']s\s+")
     author_matches = list(author_pattern.finditer(text))
@@ -194,9 +191,6 @@ def extract_named_resources(description: str, course: dict[str, Any], checked_on
                             if candidate.start() < match.end() + len(tail)), None)
         if next_author:
             next_offset = next_author.start() - match.end()
-            # Use the conjunction only when the next author occurs in the same
-            # citation clause. A later author after a comma belongs to the next
-            # item in the list, not to the current title.
             if next_offset < punctuation_end:
                 positions.append(next_offset)
                 conjunctions = [m.start() for m in re.finditer(r"\s+and\s+", tail[:next_offset], re.I)]
@@ -221,7 +215,6 @@ def extract_named_resources(description: str, course: dict[str, Any], checked_on
                 "author-and-title in explicit course-reading context",
                 kind="")
 
-    # A small, direct pattern for the stated reading sequence in AHUM UN1399.
     if re.search(r"(?i)\bwe will read books, plays, stories, and poems\b", text):
         for match in re.finditer(r"(?i)\bfrom\s+(?:the\s+)?([A-Z][^,.;\n]{2,70}?)\s+to\b", text):
             title = normalize_title(match.group(1))
@@ -526,7 +519,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Offline screen of saved Columbia non-Engineering catalog text for material evidence.')
     parser.add_argument("--source", type=Path, default=CATALOG_FILE)
     parser.add_argument("--out", type=Path, default=OUT)
     parser.add_argument("--checked-on", default=date.today().isoformat())

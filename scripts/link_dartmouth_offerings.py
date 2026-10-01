@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Link Fall 2026 course classifications to Dartmouth's annual ORC catalog."""
 from __future__ import annotations
 
 import argparse
@@ -61,8 +60,6 @@ def link_offerings(annual_courses: list[dict[str, Any]], annual_labels: list[dic
         if prefix_match:
             by_prefix[prefix_match.group(1).casefold()].append((course, label))
 
-    # A department-code prefix can be used only when the current official ORC
-    # catalog has one primary academic area across every course under that code.
     prefix_areas: dict[str, tuple[str, str, int, list[str]]] = {}
     for prefix, members in by_prefix.items():
         area_ids = {label["primary_academic_area"] for _, label in members}
@@ -185,7 +182,7 @@ def update_fall_index(root: Path) -> dict[str, int]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Link Fall 2026 course classifications to Dartmouth's annual ORC catalog.")
     parser.add_argument("--root", type=Path, default=ROOT / "data" / "expansion")
     args = parser.parse_args()
     try:

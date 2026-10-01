@@ -1,2 +1,1 @@
-# Only needed for PDF extraction/rendering. Core graph and text jobs use stdlib.
 PyMuPDF>=1.24,<2

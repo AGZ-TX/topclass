@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Import public Carnegie Mellon graduate course lists and Fall 2026 offerings."""
 from __future__ import annotations
 
 import argparse
@@ -68,7 +67,6 @@ TITLE_CANCELLED = re.compile(r"\s+This Section Cancelled\s*$", re.I)
 
 
 class PageParser(HTMLParser):
-    """Capture headings, table rows, paragraphs, list text, and bold entry labels."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -145,7 +143,6 @@ class PageParser(HTMLParser):
 
 
 class ChemCourseParser(HTMLParser):
-    """Capture Chemistry course headings and text through the next h3."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -270,7 +267,6 @@ class ScheduleRowsParser(HTMLParser):
 
 
 class CourseDetailParser(HTMLParser):
-    """Capture public schedule course descriptions and labeled metadata."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -593,7 +589,6 @@ def schedule_rows(html: str, term: str) -> list[dict[str, Any]]:
 
 
 def schedule_course_code(class_id: str) -> str:
-    """CMU's public schedule uses the five-digit course number without its display hyphen."""
     if not re.fullmatch(r"\d{5}", str(class_id)):
         return ""
     return str(class_id)[:2] + "-" + str(class_id)[2:]
@@ -778,7 +773,6 @@ def import_catalog(*, delay: float = 0.05, checked_on: str | None = None,
                              "catalog_year": page["academic_year"], "candidate_source_rows": candidates,
                              "imported_source_records": len(records)})
 
-    # A public, course-level Registrar search is term-specific, not a graduate catalog.
     soc_index_html = fetch_html(SOC_SEARCH, delay=delay, cache_dir=cache_dir)
     terms = discover_soc_terms(soc_index_html)
     academic_term_codes = [code for code in terms if code in {"F26", "S27"}]
@@ -982,7 +976,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Import public Carnegie Mellon graduate course lists and Fall 2026 offerings.')
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "cmu-graduate-catalog-2026-27")
     parser.add_argument("--cache-dir", type=Path, default=Path("/tmp/topclass-cmu-graduate-course-cache"))
     parser.add_argument("--delay", type=float, default=0.05)

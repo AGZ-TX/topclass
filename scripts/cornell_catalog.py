@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-"""Import Cornell's public 2026-27 annual University Catalog course pages.
-
-This annual catalog source is kept separate from the term-specific Class
-Roster. An annual catalog entry is not evidence that a course is scheduled in
-Fall 2026 or any other term.
-"""
 from __future__ import annotations
 
 import argparse
@@ -66,7 +60,6 @@ class CatalogError(RuntimeError):
 
 
 class CourseIndexParser(HTMLParser):
-    """Read the annual catalog's alphabetical list of department course pages."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -99,7 +92,6 @@ class CourseIndexParser(HTMLParser):
 
 
 class CourseBlockParser(HTMLParser):
-    """Capture CourseLeaf fields and reference links within annual course blocks."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -234,7 +226,6 @@ def course_identity(raw_code: str, title: str, department: dict[str, str]) -> tu
         subject_code, catalog_number = match.groups()
         subject_code = subject_code.upper()
         return f"cornell:{subject_code}:{catalog_number}", f"{subject_code} {catalog_number}", subject_code, catalog_number
-    # Preserve even a malformed source row with an auditable fallback key.
     identity = "\x1f".join((department.get("subject_code", ""), raw_code, _clean(title)))
     suffix = hashlib.sha256(identity.encode("utf-8")).hexdigest()[:16]
     return f"cornell:catalog-unparsed:{suffix}", raw_code, department.get("subject_code", ""), ""
@@ -322,7 +313,6 @@ def normalize_course_block(block: dict[str, Any], department: dict[str, str], *,
 
 
 class CornellCatalogClient:
-    """Small public-page fetcher with cache-first behavior and no retries."""
 
     def __init__(self, cache_dir: Path, *, delay: float = 0.25) -> None:
         self.cache_dir = cache_dir
@@ -556,7 +546,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Import Cornell's public 2026-27 annual University Catalog course pages.\n\nThis annual catalog source is kept separate from the term-specific Class\nRoster. An annual catalog entry is not evidence that a course is scheduled in\nFall 2026 or any other term.\n")
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--cache-dir", type=Path,
                         default=Path("/tmp/topclass-cornell-annual-catalog-cache"))

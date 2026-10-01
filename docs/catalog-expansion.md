@@ -77,5 +77,5 @@ python3 scripts/course_map.py --resource "The Color of Money" --format json --ou
 python3 scripts/materials_ledger.py --out /tmp/course-materials-snapshot
 python3 scripts/catalog.py verify
 python3 scripts/catalog.py recurrence
-python3 -m unittest discover -s tests -v
+python3 -m unittest discover -s scripts/tests -v
 ~~~

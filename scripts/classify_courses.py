@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Add reviewable subject-area and cross-cutting expertise candidates to a catalog."""
 from __future__ import annotations
 
 import argparse
@@ -178,7 +177,7 @@ def classify_inventory(source_dir: Path, taxonomy_path: Path = TAXONOMY_PATH) ->
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Add reviewable subject-area and cross-cutting expertise candidates to a catalog.')
     parser.add_argument("--source", type=Path,
                         default=ROOT / "data" / "expansion" / "course-inventory-2026-27")
     parser.add_argument("--out", type=Path,

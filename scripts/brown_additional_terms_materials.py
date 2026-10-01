@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-"""Build Brown's supplemental 2026-27 materials coverage artifacts.
-
-The official public Brown Bookstore selector was checked on 2026-09-28 and
-exposed only a Fall 2026 term option. This importer records every Winter 2027
-and Spring 2027 course identity as source-access-limited, and inventories
-separately checked public course-site materials. It never converts the missing
-Store term selector into a no-material finding.
-"""
 from __future__ import annotations
 
 import argparse
@@ -227,7 +219,7 @@ def build_artifacts(root: Path = ROOT) -> dict[str, Any]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Build Brown's supplemental 2026-27 materials coverage artifacts.\n\nThe official public Brown Bookstore selector was checked on 2026-09-28 and\nexposed only a Fall 2026 term option. This importer records every Winter 2027\nand Spring 2027 course identity as source-access-limited, and inventories\nseparately checked public course-site materials. It never converts the missing\nStore term selector into a no-material finding.\n")
     parser.add_argument("--root", type=Path, default=ROOT)
     args = parser.parse_args()
     result = build_artifacts(args.root)

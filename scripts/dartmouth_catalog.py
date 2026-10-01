@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Import Dartmouth's 2026-27 ORC catalog and Fall 2026 timetable records."""
 from __future__ import annotations
 
 import argparse
@@ -33,7 +32,6 @@ COURSE_TREE_NAME = re.compile(r"^[A-Z&]{2,8}(?:\s+|-)?\d{1,3}(?:\.\d{1,2})?[A-Z]
 
 
 class PageParser(HTMLParser):
-    """Extract source links, the page H1, and plain text inside the main content."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -210,7 +208,6 @@ def fetch_page(url: str, *, delay: float = 0) -> tuple[str, PageParser]:
 
 
 def course_pages_from_tree(tree: dict[str, Any]) -> list[dict[str, str]]:
-    """Read course page identities from Dartmouth's official ORC JSON tree."""
     pages: list[dict[str, str]] = []
     categories = {
         "/current/orc/departments-programs-undergraduate": ("undergraduate", ORC_UG_INDEX),
@@ -265,7 +262,6 @@ def course_pages_from_tree(tree: dict[str, Any]) -> list[dict[str, str]]:
 
 
 def discover_orc_pages(*, delay: float = 0) -> tuple[list[dict[str, str]], int]:
-    """Fetch the official ORC JSON index and return its course-page identities."""
     try:
         tree = json.loads(get_bytes(ORC_TREE_URL, delay=delay).decode("utf-8"))
     except json.JSONDecodeError as exc:
@@ -494,7 +490,6 @@ def _section_record(result: dict[str, Any], course_key: str, term: str) -> dict[
 def import_fall_timetable(*, delay: float = 0.08, workers: int = 4,
                           checked_on: str | None = None,
                           cache_dir: Path | None = None) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any]]:
-    """Capture all public Fall 2026 sections and the official materials field per course."""
     checked_on = checked_on or date.today().isoformat()
     sections = search_term(TIMETABLE_TERM)
     by_code: dict[str, list[dict[str, Any]]] = {}
@@ -646,7 +641,7 @@ def write_files(out_dir: Path, payload: dict[str, Any], manifest: dict[str, Any]
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Import Dartmouth's 2026-27 ORC catalog and Fall 2026 timetable records.")
     parser.add_argument("--source", choices=("catalog", "fall-2026", "all"), default="all")
     parser.add_argument("--out", type=Path)
     parser.add_argument("--delay", type=float, default=0.1)

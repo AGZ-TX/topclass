@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Fetch public Coursedog university catalogs observed in the official catalog UI."""
 from __future__ import annotations
 
 import argparse
@@ -223,7 +222,7 @@ def write_snapshot(out_dir: Path, snapshots: list[dict[str, Any]]) -> None:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Fetch public Coursedog university catalogs observed in the official catalog UI.')
     parser.add_argument("--catalog", choices=("all", "berkeley-undergraduate", "berkeley-graduate", "stanford"), default="all")
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "coursedog-2026-27")
     parser.add_argument("--limit", type=int, default=500)

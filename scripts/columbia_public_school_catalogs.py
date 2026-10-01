@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Normalize explicitly surfaced public Columbia professional-school course excerpts."""
 from __future__ import annotations
 
 import argparse
@@ -90,7 +89,6 @@ def is_title_candidate(value: str) -> bool:
 
 
 def card_title(lines: list[str], line_numbers: list[int], link_index: int, code: str) -> tuple[str, int | None, str | None]:
-    # A code/title/points line is the strongest evidence when the web-reader excerpt includes it.
     for index in range(len(lines)):
         if abs(line_numbers[index] - line_numbers[link_index]) > 30:
             continue
@@ -99,7 +97,6 @@ def card_title(lines: list[str], line_numbers: list[int], link_index: int, code:
         if match and normalize_code(match.group("code")) == normalize_code(code):
             return clean(match.group("title")), index, value
 
-    # Some web-reader snippets place the course title immediately before or after its course link.
     candidates = []
     for index in range(len(lines)):
         if index == link_index or abs(line_numbers[index] - line_numbers[link_index]) > 14:
@@ -163,7 +160,6 @@ def parse_web_reader_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]
                          "reason": "Course code link surfaced without a reliably adjacent title in the saved web-reader excerpt."})
             continue
         next_link = links[position + 1][0] if position + 1 < len(links) else len(lines)
-        # Retain only paragraph-like text from this excerpt. Course-card points and headings are not descriptions.
         description_parts = []
         body_start = (combined and (title_line or index))
         if body_start is None:
@@ -185,7 +181,6 @@ def parse_web_reader_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]
             description_parts.append(value)
             last_source_line = line_numbers[chunk_index]
         excerpt = clean(" ".join(description_parts))[:1800]
-        # A search excerpt may omit the paragraph entirely. Keep title/code evidence without manufacturing a description.
         if len(excerpt) < 28 or re.fullmatch(r"(?:[A-Z]{2,4}\s+\d{4}\s*)+", excerpt):
             excerpt = ""
         offerings = term_facts(lines, line_numbers, index, next_link, code, source["url"])
@@ -509,7 +504,7 @@ def write_snapshot(out_dir: Path, captures: dict[str, Any], payload: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Normalize explicitly surfaced public Columbia professional-school course excerpts.')
     parser.add_argument("--captures", type=Path, default=CAPTURE_FILE)
     parser.add_argument("--out", type=Path, default=OUT)
     parser.add_argument("--checked-on", default=date.today().isoformat())

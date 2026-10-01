@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Capture Stanford's public syllabus archive term/subject search at a polite pace.
-
-Uses only the public endpoints called by the saved official Syllabus Archive
-front end. Each successful subject response is compressed and written before
-the next request. A login/access/rate error stops the run and disables resume
-network access; already cached responses are reused.
-"""
 from __future__ import annotations
 
 import argparse
@@ -105,7 +98,6 @@ def build_capture(query_network: bool = True) -> dict[str, Any]:
     if stop_status:
         query_network = False
 
-    # The first Computer Science response was saved before the sweep began.
     if "CS" not in metadata_by_subject and CS_CACHE_FILE.exists() and CS_HTTP_FILE.exists():
         body = CS_CACHE_FILE.read_bytes()
         data = json.loads(body)
@@ -249,7 +241,7 @@ def make_manifest(terms: list[dict[str, Any]], subjects: list[dict[str, Any]],
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Capture Stanford's public syllabus archive term/subject search at a polite pace.\n\nUses only the public endpoints called by the saved official Syllabus Archive\nfront end. Each successful subject response is compressed and written before\nthe next request. A login/access/rate error stops the run and disables resume\nnetwork access; already cached responses are reused.\n")
     parser.add_argument("--offline", action="store_true", help="Recompute summary from saved per-subject responses without requests.")
     args = parser.parse_args()
     try:

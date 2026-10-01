@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Import Yale's additional public professional-school course catalogs for 2026–27."""
 from __future__ import annotations
 
 import argparse
@@ -45,7 +44,6 @@ TERM_BY_PATH = {
 
 
 class ParagraphBlocks(HTMLParser):
-    """Capture paragraph text, its strong text, class, aria-label, and nearest heading."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -187,7 +185,6 @@ def build_source_pages(*, delay: float = 0.1, cache_dir: Path | None = None) -> 
         add(url, "drama", "David Geffen School of Drama at Yale", label,
             "2026–2027 program bulletin course descriptions", "paragraph", source_section=label)
 
-    # Keep one entry per source URL. Discovery pages may repeat menu links under distinct labels.
     unique: dict[str, dict[str, str]] = {}
     for page in pages:
         current = unique.get(page["url"])
@@ -546,7 +543,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Import Yale's additional public professional-school course catalogs for 2026–27.")
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "yale-professional-catalogs-2026-27")
     parser.add_argument("--cache-dir", type=Path, default=Path("/tmp/topclass-yale-professional-catalog-cache"))
     parser.add_argument("--delay", type=float, default=0.1)

@@ -37,9 +37,9 @@ Named records include books and other learning resources where official course d
 
 Program-specific core/elective requirement maps are still limited; only roles explicitly stated in a named program source are represented. No source books are downloaded, no paid processing service is used, and no assignments are required. Lectures remain optional. GLiNER, Jev, a specific embedding service, graph database, or agent framework is not mandatory.
 
-The three-pass prompts and processing documents describe the source-first method. They are not evidence that any textbook has been digested. Agent integrations and performance benchmarks remain deferred.
+The processing documents describe the source-first method. They are not evidence that any textbook has been digested. Agent integrations and performance benchmarks remain deferred.
 
-## Education graph implementation on this branch
+## Education graph implementation
 
 `scripts/education_graph.py` implements typed curriculum/material evidence nodes, candidate bibliography links, local FTS discovery, and explainable candidate plans. `scripts/source_education.py` registers TXT/Markdown/PDF regions and exports/imports map/refine jobs for existing agents; it validates anchors, enforces explicit review, and packages reviewed references. `scripts/gemini_education.py` adds opt-in, resumable Gemini Embedding 2 indexing and compatible-space retrieval with local request budgets.
 

@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Build an evidence ledger for Cornell Fall 2026 books and course materials.
-
-The official class roster is used for course identities and descriptions. The
-Cornell Store's public "View Textbooks by Course" service is queried for
-Fall 2026 section adoptions. The importer never treats a missing listing as
-proof that a course has no books or readings.
-"""
 from __future__ import annotations
 
 import argparse
@@ -39,7 +32,7 @@ ROSTER = "FA26"
 CHECKED_ON = date.today().isoformat()
 USER_AGENT = "Topclass public course materials research/0.5 (course catalog citations)"
 MAX_RESPONSE_BYTES = 20_000_000
-MAX_ADOPTION_IDS = 20  # 60-section batches hit a Store execution limit; 20 is below the successful 23-section probe.
+MAX_ADOPTION_IDS = 20
 
 MATERIAL_CUE = re.compile(
     r"\b(?:textbooks?|course readers?|course packets?|readings?|reading list|"
@@ -75,7 +68,6 @@ class SourceError(RuntimeError):
 
 
 class CornellStoreClient:
-    """Read-only Cornell Store client with response caching and no retries."""
 
     def __init__(self, cache_dir: Path, delay: float = 1.0) -> None:
         self.cache_dir = cache_dir
@@ -148,7 +140,6 @@ def load_inventory(directory: Path = INVENTORY_DIR) -> tuple[dict[str, Any], lis
     manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
     entries = manifest.get("files", [])
     if not entries:
-        # The Cornell roster snapshot predates the generic course-inventory file index.
         path = directory / "cornell.json.xz"
         raw = path.read_bytes()
         payload = json.loads(lzma.decompress(raw))
@@ -173,13 +164,11 @@ def plain_description(value: str) -> str:
 
 
 def description_evidence(course: dict[str, Any], checked_on: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """Keep explicit description statements; only resource identifiers are recurrence-eligible."""
     description = " ".join(plain_description(course.get("description", "")).split())
     source_urls = course.get("source_urls") or [course.get("source_url", "")]
     source_urls = [url for url in source_urls if url]
     statements: list[dict[str, Any]] = []
     items: list[dict[str, Any]] = []
-    # Descriptions are generally prose, so preserve each material-specific sentence verbatim.
     sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z\"'\u2018\u201c\u2014])", description)
     seen: set[str] = set()
     for sentence in sentences:
@@ -338,7 +327,6 @@ def build_ledger(courses: list[dict[str, Any]], *, checked_on: str = CHECKED_ON,
                  store_lookup_status: dict[str, dict[str, Any]] | None = None,
                  store_section_ids: dict[str, list[dict[str, Any]]] | None = None,
                  store_source_state: dict[str, Any] | None = None) -> tuple[dict[str, Any], dict[str, Any]]:
-    """Build one evidence row per roster identity from already obtained public-store evidence."""
     store_responses = store_responses or {}
     store_lookup_status = store_lookup_status or {}
     store_section_ids = store_section_ids or {}
@@ -371,7 +359,6 @@ def build_ledger(courses: list[dict[str, Any]], *, checked_on: str = CHECKED_ON,
             for result_ref in results:
                 result = result_ref["result"]
                 if str(result.get("courseName", "")).casefold() != str(section.get("courseName", result.get("courseName", ""))).casefold():
-                    # CRNs identify registrations; preserve the actual Store title even if cross-listed.
                     pass
                 section.update({
                     "courseName": result.get("courseName", section.get("courseName", "")),
@@ -563,7 +550,6 @@ def build_ledger(courses: list[dict[str, Any]], *, checked_on: str = CHECKED_ON,
 
 def run_store_research(courses: list[dict[str, Any]], client: CornellStoreClient,
                        *, checked_on: str) -> tuple[dict[str, Any], dict[str, dict[str, Any]], dict[str, list[dict[str, Any]]], dict[str, Any]]:
-    """Discover Fall 2026 Store options; stop immediately on the first source failure."""
     lookups: dict[str, dict[str, Any]] = {}
     section_ids: dict[str, list[dict[str, Any]]] = defaultdict(list)
     adoption_responses: dict[str, Any] = {}
@@ -660,7 +646,6 @@ def run_store_research(courses: list[dict[str, Any]], client: CornellStoreClient
             lookups[key] = {"status": "source-access-limited", "source_url": STORE_URL,
                             "request_url": exc.url, "evidence": str(exc), "checked_on": checked_on}
             remaining = False
-            # The Store lookup was stopped after this first failure; do not retry or continue requesting.
             for course in course_query_rows[index:]:
                 lookups[course["course_key"]] = {
                     "status": "unqueried-after-access-limit", "source_url": STORE_URL,
@@ -717,7 +702,6 @@ def run_store_research(courses: list[dict[str, Any]], client: CornellStoreClient
             if (start // MAX_ADOPTION_IDS + 1) % 25 == 0:
                 print(f"Store adoption lookup: {min(start + len(batch), len(flat_ids))}/{len(flat_ids)} section IDs", flush=True)
 
-    # Mark courses with empty section item fields as ambiguous; rows with item details will be promoted in build_ledger.
     if failure:
         for course in courses:
             lookups.setdefault(course["course_key"], {
@@ -808,7 +792,7 @@ def write_ledger(out_dir: Path, payload: dict[str, Any], manifest: dict[str, Any
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Build an evidence ledger for Cornell Fall 2026 books and course materials.\n\nThe official class roster is used for course identities and descriptions. The\nCornell Store\'s public "View Textbooks by Course" service is queried for\nFall 2026 section adoptions. The importer never treats a missing listing as\nproof that a course has no books or readings.\n')
     parser.add_argument("--inventory", type=Path, default=INVENTORY_DIR)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--cache-dir", type=Path, default=Path("/tmp/topclass-cornell-store-materials-cache"))

@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Import course descriptions published in Yale's public 2026-27 HTML catalogs."""
 from __future__ import annotations
 
 import argparse
@@ -52,7 +51,6 @@ class LinkIndex(HTMLParser):
 
 
 class CourseBlocks(HTMLParser):
-    """Read CourseLeaf's courseblock title and description without other page text."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -159,8 +157,6 @@ def parse_course_code_title(raw_title: str) -> tuple[str, list[str], str, str]:
     if not matches or not text[:matches[0].start()].strip() == "":
         return "", [], text, "needs-review"
     codes = [match.group(0).strip() for match in matches]
-    # A title can have multiple cross-listed codes, but only codes before the
-    # first title separator are identities. Stop if ordinary prose intervenes.
     accepted = [matches[0]]
     for match in matches[1:]:
         between = text[accepted[-1].end():match.start()]
@@ -289,7 +285,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Import course descriptions published in Yale's public 2026-27 HTML catalogs.")
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "yale-catalog-2026-27")
     parser.add_argument("--cache-dir", type=Path, default=Path("/tmp/topclass-yale-catalog-cache"))
     parser.add_argument("--delay", type=float, default=0.1)

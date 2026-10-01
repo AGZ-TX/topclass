@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Import all course-description pages from MIT's public 2026-27 subject catalog."""
 from __future__ import annotations
 
 import argparse
@@ -260,7 +259,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Import all course-description pages from MIT's public 2026-27 subject catalog.")
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "mit-catalog-2026-27")
     parser.add_argument("--delay", type=float, default=0.1, help="Pause between official catalog pages")
     args = parser.parse_args()

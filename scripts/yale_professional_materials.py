@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Scan the already captured Yale professional catalog descriptions for named materials."""
 from __future__ import annotations
 
 import argparse
@@ -373,7 +372,7 @@ def write_snapshot(out_dir: Path, ledger: dict[str, Any], manifest: dict[str, An
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Scan the already captured Yale professional catalog descriptions for named materials.')
     parser.add_argument("--inventory", type=Path, default=INVENTORY_DIR / INVENTORY_FILE)
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "yale-professional-materials-2026-27")
     args = parser.parse_args()

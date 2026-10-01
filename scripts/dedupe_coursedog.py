@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Create a lossless, provenance-preserving course view from Coursedog snapshots."""
 from __future__ import annotations
 
 import argparse
@@ -46,7 +45,6 @@ def load_snapshots(folder: Path) -> tuple[dict[str, Any], list[dict[str, Any]]]:
 
 
 def deduplicate(snapshots: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    """Collapse exact repeated rows and identical course records across catalog views."""
     groups: dict[tuple[str, str, str], dict[str, Any]] = {}
     source_stats = []
     raw_count = 0
@@ -95,7 +93,6 @@ def deduplicate(snapshots: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], 
                 group["source_urls"].append(view["source_url"])
             if view["source_url"] not in group:
                 group["source_url"] = view["source_url"]
-        # Preserve the number of exact duplicate rows observed within each view.
         for identity, duplicate_count in view_duplicate_counts.items():
             group_key = (source["institution"], identity[0], identity[1])
             group = groups[group_key]
@@ -160,7 +157,7 @@ def write_output(out_dir: Path, records: list[dict[str, Any]], summary: dict[str
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Create a lossless, provenance-preserving course view from Coursedog snapshots.')
     parser.add_argument("--from", dest="source_dir", type=Path, default=SOURCE_DIR)
     parser.add_argument("--out", type=Path,
                         default=ROOT / "data" / "expansion" / "course-inventory-2026-27")

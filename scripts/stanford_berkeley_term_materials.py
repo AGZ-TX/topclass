@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Build a separate 2026-27 Stanford/Berkeley term-materials access ledger.
-
-The annual catalogs stay untouched. Stanford rows come only from cached public
-Fall 2026 Syllabus Archive queries; Berkeley rows reuse two exact term-section
-lookup outcomes already saved in the existing checkpoint. No endpoint is
-retried or substituted after a WAF, timeout, or server error.
-"""
 from __future__ import annotations
 
 import argparse
@@ -62,7 +55,6 @@ def read_xz(path: Path) -> Any:
 def catalog_lookup() -> tuple[dict[str, list[dict[str, Any]]], dict[str, list[dict[str, Any]]]]:
     stanford = read_xz(INVENTORY_DIR / "stanford-university.json.xz")["courses"]
     berkeley = read_xz(INVENTORY_DIR / "uc-berkeley.json.xz")["courses"]
-    # Preserve all identities if an institution has multiple catalog records for the same normalized code.
     output: dict[str, dict[str, list[dict[str, Any]]]] = {"Stanford University": {}, "UC Berkeley": {}}
     for school, rows in (("Stanford University", stanford), ("UC Berkeley", berkeley)):
         for row in rows:
@@ -383,7 +375,7 @@ def write_snapshot() -> dict[str, Any]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Build a separate 2026-27 Stanford/Berkeley term-materials access ledger.\n\nThe annual catalogs stay untouched. Stanford rows come only from cached public\nFall 2026 Syllabus Archive queries; Berkeley rows reuse two exact term-section\nlookup outcomes already saved in the existing checkpoint. No endpoint is\nretried or substituted after a WAF, timeout, or server error.\n')
     parser.parse_args()
     manifest = write_snapshot()
     print(json.dumps({

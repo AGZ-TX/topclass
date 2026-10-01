@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Build Columbia's course-keyed materials evidence ledger."""
 from __future__ import annotations
 
 import argparse
@@ -36,7 +35,6 @@ def identity_hash(value: str) -> str:
 
 
 class CoursePageParser(HTMLParser):
-    """Read schedule rows and their course-site slide links."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -74,7 +72,6 @@ class CoursePageParser(HTMLParser):
 
 
 class ReadingListParser(HTMLParser):
-    """Capture week, required/optional label, exact reading titles, and URLs."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -245,7 +242,6 @@ def simple_material(course_id: str, resource_type: str, source_url: str, evidenc
 
 
 def catalog_material_cues(course: dict[str, Any]) -> list[dict[str, Any]]:
-    """Keep only materials explicitly named or described in the official course block."""
     description = clean_text(course.get("description", ""))
     source_url = course["source_url"]
     course_key = course["course_key"]
@@ -409,7 +405,6 @@ def reviewed_baseline_evidence(designing_html: str, ai_native_html: str, checked
     results["C043"] = record("not-researched", [], [],
         ["The department listing links a separate course syllabus, but that syllabus was not audited for bibliography in this pass."])
 
-    # MBA materials are tied to the official MBA core course descriptions and current public section pages.
     cbs = {
         "C044": ("searched-no-public-material", "B6500", "Lead: People, Teams, Organizations",
                  "Methods of instruction include individualized feedback, cases, role-plays and experiential exercises.",
@@ -591,7 +586,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Build Columbia's course-keyed materials evidence ledger.")
     parser.add_argument("--catalog", type=Path, default=CATALOG_PATH)
     parser.add_argument("--baseline", type=Path, default=BASELINE_PATH)
     parser.add_argument("--out", type=Path, default=OUTPUT_DIR)

@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Filter the expanded university course map without ranking or hiding evidence."""
 from __future__ import annotations
 
 import argparse
@@ -263,7 +262,7 @@ def export_courses(rows: list[dict[str, Any]], format_name: str, out: Path | Non
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Filter the expanded university course map without ranking or hiding evidence.')
     parser.add_argument("--root", type=Path, default=ROOT / "data" / "expansion")
     parser.add_argument("--institution", default="", help="Case-insensitive university-name substring")
     parser.add_argument("--area", default="", help="Academic-area ID or label substring")

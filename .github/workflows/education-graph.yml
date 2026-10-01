@@ -14,10 +14,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements-education.txt beautifulsoup4
-      - run: python3 -m unittest discover -s tests -v
+      - run: python3 -m unittest discover -s scripts/tests -v
       - run: python3 scripts/catalog.py verify
       - run: python3 scripts/verify_expansion.py
       - name: Build the complete graph from the checked snapshot
         run: python3 scripts/education_graph.py --db /tmp/education.db build
       - name: Produce a candidate plan without provider calls
-        run: python3 scripts/education_graph.py --db /tmp/education.db plan --brief templates/agent-education-brief.json --out /tmp/education-plan.json
+        run: python3 scripts/education_graph.py --db /tmp/education.db plan --brief docs/agent-education-brief.json --out /tmp/education-plan.json

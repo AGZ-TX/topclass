@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Build the explicitly unversioned public Weill Cornell PHS course supplement."""
 from __future__ import annotations
 
 import argparse
@@ -341,7 +340,7 @@ def build(output_inventory: Path = INVENTORY_DIR, output_materials: Path = MATER
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Build the explicitly unversioned public Weill Cornell PHS course supplement.')
     parser.add_argument("--source-dir", type=Path, default=SOURCE_DIR)
     parser.add_argument("--out", type=Path, required=True, help="New or empty inventory output directory")
     parser.add_argument("--materials-out", type=Path, required=True,

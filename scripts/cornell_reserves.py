@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-"""Capture publicly listed Cornell Library course-reserve metadata.
-
-The Cornell Library's public Course Reserves page populates a course selector
-and reserve-item table through its public WordPress AJAX client. This importer
-follows those page calls, records bibliographic metadata only, and joins reserve
-course codes to the official Cornell annual catalog/roster keys when they match
-exactly. A reserve listing is not treated as proof that an item is required.
-"""
 from __future__ import annotations
 
 import argparse
@@ -60,7 +52,6 @@ def load_course_keys(paths: tuple[Path, ...] = CATALOG_PATHS) -> set[str]:
 
 
 def course_key_matches(course_number: str, available_keys: set[str]) -> tuple[list[str], list[str]]:
-    """Return exact subject/number matches and all parsed course-code candidates."""
     candidates = []
     for match in COURSE_CODE_RE.finditer(course_number or ""):
         key = f"cornell:{match.group(1).upper()}:{match.group(2).upper()}"
@@ -89,7 +80,6 @@ def _course_page_nonce() -> str:
 
 
 class CornellReservesClient:
-    """Respectful client for the exact public requests made by Cornell's page."""
 
     def __init__(self, cache_dir: Path = DEFAULT_CACHE, delay: float = 1.0) -> None:
         self.cache_dir = cache_dir
@@ -384,7 +374,7 @@ def write_payload(out_dir: Path, payload: dict[str, Any], manifest: dict[str, An
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Capture publicly listed Cornell Library course-reserve metadata.\n\nThe Cornell Library's public Course Reserves page populates a course selector\nand reserve-item table through its public WordPress AJAX client. This importer\nfollows those page calls, records bibliographic metadata only, and joins reserve\ncourse codes to the official Cornell annual catalog/roster keys when they match\nexactly. A reserve listing is not treated as proof that an item is required.\n")
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--cache-dir", type=Path, default=DEFAULT_CACHE)
     parser.add_argument("--delay", type=float, default=1.0)

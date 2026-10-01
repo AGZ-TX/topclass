@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Import Columbia Engineering's public 2026-27 Bulletin course descriptions."""
 from __future__ import annotations
 
 import argparse
@@ -33,7 +32,6 @@ def clean_text(value: str) -> str:
 
 
 class CatalogPageParser(HTMLParser):
-    """Extract course blocks and department links without third-party parsers."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -272,7 +270,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Import Columbia Engineering's public 2026-27 Bulletin course descriptions.")
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "columbia-engineering-2026-27")
     parser.add_argument("--timeout", type=int, default=30)
     parser.add_argument("--delay", type=float, default=0.5)

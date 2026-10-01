@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Combine per-course material evidence and report recurring resource candidates."""
 from __future__ import annotations
 
 import argparse
@@ -130,7 +129,6 @@ def material_gaps(row: dict[str, Any]) -> list[str]:
 
 
 def read_source_rows(root: Path) -> dict[str, list[dict[str, Any]]]:
-    """Discover supplemental course-keyed ledgers without re-reading course catalogs."""
     by_key: dict[str, list[dict[str, Any]]] = defaultdict(list)
     excluded = {OUTPUT_NAME}
     for folder in sorted(path for path in root.iterdir() if path.is_dir() and path.name not in excluded):
@@ -295,7 +293,6 @@ def material_entry(course: dict[str, Any], supplemental: list[dict[str, Any]] | 
 
 
 def baseline_material_entries(root: Path = ROOT) -> list[dict[str, Any]]:
-    # The v0.4 loader validates its own compressed source before we use it.
     data, _, manifest = load_catalog()
     courses = {row["course_id"]: row for row in data["courses"]}
     coverage = {row["course_id"]: row for row in data["book_coverage"]}
@@ -428,7 +425,6 @@ def status_for_material_text(title: str) -> str:
 
 
 def is_unparsed_material_block(title: str) -> bool:
-    """Avoid treating a compound reading list as one recurring resource."""
     plain = html.unescape(re.sub(r"<[^>]*>", " ", title or ""))
     if len(plain.strip()) > 280:
         return True
@@ -495,7 +491,6 @@ def is_no_textbook_statement(material: dict[str, Any]) -> bool:
 
 
 def is_resource_record(material: dict[str, Any]) -> bool:
-    """True when an item names a specific resource rather than course-level evidence."""
     if material.get("recurrence_eligible") is False:
         return False
     kind = material_kind(material)
@@ -511,7 +506,6 @@ def is_resource_record(material: dict[str, Any]) -> bool:
 
 
 def resource_identity(material: dict[str, Any]) -> dict[str, str] | None:
-    """Build the same cautious bibliographic candidate key used in recurrence reports."""
     title = material_title(material)
     if not title or not is_resource_record(material):
         return None
@@ -537,7 +531,6 @@ def resource_identity(material: dict[str, Any]) -> dict[str, str] | None:
 
 
 def is_book_material(material: dict[str, Any]) -> bool:
-    """Recognize explicit book formats/types while keeping chapters and other media separate."""
     if not is_resource_record(material):
         return False
     for field in ("is_book_format", "is_book", "isBook"):
@@ -554,7 +547,6 @@ def is_book_material(material: dict[str, Any]) -> bool:
 
 
 def book_metrics(entries: list[dict[str, Any]]) -> dict[str, Any]:
-    """Count evidence rows, deduplicated course links, and bibliographic candidates."""
     source_records = 0
     links: set[tuple[str, str]] = set()
     courses: set[str] = set()
@@ -747,7 +739,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], manifest: dict[str, A
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Combine per-course material evidence and report recurring resource candidates.')
     parser.add_argument("--root", type=Path, default=ROOT / "data" / "expansion")
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / OUTPUT_NAME)
     args = parser.parse_args()

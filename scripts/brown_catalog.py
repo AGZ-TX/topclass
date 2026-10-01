@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Snapshot Brown's public academic-year course offerings and source-linked materials evidence."""
 from __future__ import annotations
 
 import argparse
@@ -119,7 +118,6 @@ def plain_html(value: str) -> str:
 
 def find_course_materials(html_value: str, *, course_key: str, term: str, crns: list[str], source_url: str,
                          checked_on: str) -> list[dict[str, Any]]:
-    """Extract only material names and citations explicitly present in Brown's materials field."""
     if not html_value:
         return []
     parser = TextAndLinks()
@@ -547,7 +545,7 @@ def import_live(*, out_dir: Path, detail_delay: float = 0.05, checked_on: str | 
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Snapshot Brown's public academic-year course offerings and source-linked materials evidence.")
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "brown-cab-2026-27")
     parser.add_argument("--detail-delay", type=float, default=0.05,
                         help="Pause between per-course/term detail lookups (seconds; default 0.05)")

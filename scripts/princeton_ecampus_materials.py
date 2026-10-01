@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Capture public Fall 2026 coursebook adoptions from Princeton's official eCampus.
-
-The eCampus pages are public through Princeton's official online bookstore. This
-script reads the public course selector and the linked course result cards; it
-does not sign in, shop, or buy books. It writes a per-course evidence ledger and
-keeps the bookstore's Fall 2026 scope distinct from annual catalog entries.
-"""
 from __future__ import annotations
 
 import argparse
@@ -102,7 +95,6 @@ class SelectorTerms(HTMLParser):
 
 
 class EcampusResultsParser(HTMLParser):
-    """Parse the official bookstore's course cards and individual adopted books."""
 
     VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 
@@ -585,8 +577,6 @@ def create_ledger(discovery: dict[str, Any], batches: list[dict[str, Any]], *,
                                       "course_section_id": selection_id, "section": course.get("section", ""),
                                       "result": "named coursebook cards" if books else "no coursebook cards displayed"})
 
-    # Import the established CS public-site material status as a source check, but
-    # leave its resource records in its original ledger to avoid duplicate copies.
     for key, row in cs_by_key.items():
         if key not in by_key:
             continue
@@ -604,8 +594,6 @@ def create_ledger(discovery: dict[str, Any], batches: list[dict[str, Any]], *,
                                        "evidence_excerpt": row.get("evidence_excerpt", ""),
                                        "checked_on": row.get("checked_on", "")})
 
-    # Every catalog identity gets one explicit state. If eCampus did not offer a
-    # term listing for the catalog code, that is not a bookstore no-hit.
     ledger_rows = []
     all_targets = dict(by_course)
     all_targets.update(orphan_rows)
@@ -813,7 +801,7 @@ def build_all(*, root: Path, discovery_path: Path, checked_on: str,
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Capture public Fall 2026 coursebook adoptions from Princeton's official eCampus.\n\nThe eCampus pages are public through Princeton's official online bookstore. This\nscript reads the public course selector and the linked course result cards; it\ndoes not sign in, shop, or buy books. It writes a per-course evidence ledger and\nkeeps the bookstore's Fall 2026 scope distinct from annual catalog entries.\n")
     parser.add_argument("--root", type=Path, default=ROOT / "data" / "expansion")
     parser.add_argument("--discovery", type=Path, default=DISCOVERY_PATH)
     parser.add_argument("--checked-on", default=date.today().isoformat())

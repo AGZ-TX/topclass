@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Import the public Geisel 2026-27 MD curriculum matrix and materials-access status."""
 from __future__ import annotations
 
 import argparse
@@ -17,7 +16,6 @@ OASIS_SELECTOR_URL = "https://geisel-oasis.dartmouth.edu/public/courses/select_s
 OASIS_CATALOG_URL = "https://geisel-oasis.dartmouth.edu/public/courses/"
 CATALOG_TITLE = "Geisel School of Medicine 2026-2027 Courses and Credits"
 
-# Values transcribed from the official two-page 2026-27 curriculum matrix.
 OCCURRENCES = [
     ("MDFD 111", "Foundations of Medical Science and Practice: Applicat. to Cancer", "M1 Fall", "4"),
     ("MDFD 121", "Infection, Inflammation, and Immunity", "M1 Fall", "6"),
@@ -172,7 +170,7 @@ def write_snapshot(out_dir: Path, payload: dict[str, Any], ledger: dict[str, Any
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Import the public Geisel 2026-27 MD curriculum matrix and materials-access status.')
     parser.add_argument("--out", type=Path, default=ROOT / "data" / "expansion" / "dartmouth-geisel-md-2026-27")
     args = parser.parse_args()
     try:
