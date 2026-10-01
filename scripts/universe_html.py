@@ -107,6 +107,9 @@ def render_book(book):
     years = sorted({str(row["source_year"]) for row in rows if row.get("source_year")})
     if years:
         details.append("Source year: " + text("; ".join(years)))
+    verification = sorted({str(row['source_verification_status']) for row in rows if row.get('source_verification_status')})
+    if verification:
+        details.append('Source verification: ' + text('; '.join(verification)))
     links = source_links(rows)
     if links:
         details.append(links)
@@ -123,6 +126,12 @@ def render_course(course):
         content = '<ol class="books">' + "".join(render_book(book) for book in books) + "</ol>"
     else:
         content = '<p class="muted">No documented book. This does not mean no books are used.</p>'
+    archived = any(str(record.get('offering_status') or '').startswith('historical-')
+                     or '-course-archives-' in str(record.get('inventory') or '')
+                     for source in course.get('source_records', []) if isinstance(source, dict)
+                     for record in source.get('source_records', []) if isinstance(record, dict))
+    if archived:
+        content = '<p class="muted">Includes archived course-source identity; current offering is not established by the archive.</p>' + content
     return f'<details class="course"><summary>{heading} <span class="muted">({len(books)} book links)</span></summary>{content}</details>'
 
 

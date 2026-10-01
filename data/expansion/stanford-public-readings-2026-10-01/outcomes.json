@@ -1,0 +1,332 @@
+[
+  {
+    "source_url": "https://web.stanford.edu/class/cs1u/",
+    "status": 200,
+    "body_sha256": "0ef819c799755702b80b9e521b45338c3e538b120755dbf7ab04327fb8f1316c",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs7/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs9/",
+    "status": 200,
+    "body_sha256": "f780b924017624f6de4f4cfb31b8c26e2ad16478507bd1cecfa4b5404f676ff8",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs10n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs11si/",
+    "status": 200,
+    "body_sha256": "827c5905b5b34938c6463903d7703ea92b3e3be6d6b3914521a28666ead58279",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs12si/",
+    "status": 200,
+    "body_sha256": "ffc41b741a5ad5308cc4ad773f35c1b3f88e3cdc572f96dd06ad6620933c228b",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs13si/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs21si/",
+    "status": 200,
+    "body_sha256": "83175e0d3e85b31b902e284b520325aaae31348a71a219d39279aa5161938ab4",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs22a/",
+    "status": 200,
+    "body_sha256": "88a3a85d06933f85782a5d97ad2d66cd629d8601834e47cad851f00bd2cd311c",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs24/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs25/",
+    "status": 200,
+    "body_sha256": "369bcb600be4a638e9bdda78f529f92318d4ccbe099405c9ce918c36d7685567",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs25n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs26si/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs29n/",
+    "status": 200,
+    "body_sha256": "acc6fce32cb54cad20768ec4cd997e3c9795f1942d06781caa4910cc610d55fe",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs31n/",
+    "status": 200,
+    "body_sha256": "7c60367bb7c5860c3fe96993d2691e9bbf690c9487bf47efc5f54949a3c06e49",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs33/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs40/",
+    "status": 200,
+    "body_sha256": "d5c1377fe810b0dea5a8d97423a04791812570762f333f16d1510ddde7908784",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs41/",
+    "status": 200,
+    "body_sha256": "0b87cf00f776c6cf06706c0318e4d3097255b8661c051ce10d250b0756fdfba2",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs42si/",
+    "status": 200,
+    "body_sha256": "76c154fe2d0452fc5838028cb14dfb679bae28058ad03dc68eddb13303dcf67c",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs44n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs45/",
+    "status": 200,
+    "body_sha256": "9db3cb9eaf9efc4ab53f27edce7ef98a5d2edcf5ff28d8866bcc93a78230686d",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs46/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs47/",
+    "status": 200,
+    "body_sha256": "5bec683d54e41e63056ee64d4caec8d95c6d4ce50e5b3c228455e420984f7685",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs47n/",
+    "status": 200,
+    "body_sha256": "8e2a10cd0b60a87a7ec060d164db537fc3fd51909a0a0885e00edf38c98495b2",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs49n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs50n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs51/",
+    "status": 200,
+    "body_sha256": "0003c8b8c167497a6c003be8dd6420bf593794f24529ce74fb757c0b0bde0e2d",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs52/",
+    "status": 200,
+    "body_sha256": "0f06de67cb738686df2381f3afdbaee2da4a0d73dc97dee1009800a61f017670",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs53n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs56n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs57n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs59si/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs64/",
+    "status": 200,
+    "body_sha256": "ee8b794c0ed509c5baf25d8cace27ee65f5eeaee17826ba00b12f7705168d153",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs80e/",
+    "status": 200,
+    "body_sha256": "9b7467697246d53618c900358fd563b4df540397489078e68f484c5d6267c7c4",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs80q/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs83n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs88/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs91/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs91si/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/cs99/",
+    "status": 200,
+    "body_sha256": "d3f92eb1c748c87378ad8de8ed94769c15b63dcecd5ad808e822a9414429b37d",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee11sc/",
+    "status": 200,
+    "body_sha256": "ac2f224a4e46dc4ed824cf5ba6bf00c1097215ab90bcdf3f4516899ed0385256",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee12q/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee14n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee15q/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee17n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee21n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee26n/",
+    "status": 200,
+    "body_sha256": "db105723a5d6b51c173bb944a058b7dd8dc946ba7849b004fd9f1d58a62de637",
+    "outcome": "no-supported-bibliography-parser-result"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee42/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee60n/",
+    "status": null,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee64/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee65/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee84n/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee100/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee101a/",
+    "status": 404,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  },
+  {
+    "source_url": "https://web.stanford.edu/class/ee101b/",
+    "status": 403,
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outcome": "source-unavailable"
+  }
+]

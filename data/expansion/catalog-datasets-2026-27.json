@@ -121,6 +121,21 @@
       "inventory": "princeton-fall-2026-ecampus-term-only",
       "classification_index": "classified-princeton-ecampus-fall-2026-term-only",
       "scope": "487 Fall 2026 eCampus bookstore-listed identities absent from the captured Princeton course map; Registrar offering unverified and classification deliberately unmapped"
+    },
+    {
+      "inventory": "stanford-public-course-archives-2026-10-01",
+      "classification_index": "classified-stanford-public-course-archives-2026-10-01",
+      "scope": "Explicitly dated historical official Stanford course identities from indexed excerpts; live pages, current offerings, and current book adoption remain unverified"
+    },
+    {
+      "inventory": "columbia-public-course-archives-2026-10-01",
+      "classification_index": "classified-columbia-public-course-archives-2026-10-01",
+      "scope": "Literal public Columbia syllabus identities with explicit source dates or undated status; compilation year is separate, and current offering and book adoption remain unverified"
+    },
+    {
+      "inventory": "mit-ocw-course-archives-2026-10-01",
+      "classification_index": "classified-mit-ocw-course-archives-2026-10-01",
+      "scope": "Dated historical MIT OpenCourseWare identities; printed source dates take priority over URL dates, and current offerings and book adoption remain unverified"
     }
   ]
 }

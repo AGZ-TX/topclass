@@ -67,6 +67,14 @@ class ReadingCoverageTests(unittest.TestCase):
         self.assertEqual(report["universities"][0]["courses_with_inspected_reading_sources"], 0)
         self.assertEqual(report["universities"][0]["courses_with_named_book_evidence"], 2)
 
+    def test_indexed_only_books_do_not_count_as_live_source_inspection(self):
+        self.supplement[0].update(reading_source_inspected=False,
+                                  reading_source_scope='official-indexed-reading-evidence')
+        mit = build_report(self.entries, self.supplement, university='MIT')['universities'][0]
+        self.assertEqual(mit['courses_with_inspected_reading_sources'], 0)
+        self.assertEqual(mit['curated_reading_source_records'], 0)
+        self.assertEqual(mit['courses_with_named_book_evidence'], 2)
+
     def test_rejects_duplicate_unknown_status_outside_scope_and_unmapped_inspection(self):
         for entries in (self.entries + [self.entries[0]],
                         [dict(self.entries[0], status="fully-researched")],

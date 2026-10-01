@@ -1,0 +1,2082 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "evidence": [
+    {
+      "evidence_id": "stanford-indexed-aec10447ff438df28cd4",
+      "institution": "Stanford University",
+      "source_url": "https://math.stanford.edu/~church/teaching/113/",
+      "source_title": "MATH113: Linear Algebra and Matrix Theory",
+      "source_course_code": "MATH113",
+      "source_course_title": "Linear Algebra and Matrix Theory",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "Math 113: Linear Algebra and Matrix Theory. In Winter 2013 I taught Math 113 at Stanford University.",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Sheldon Axler, Linear Algebra Done Right (2nd ed), required.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1172961-2022-08-01:836d8f76",
+          "code": "MATH113",
+          "title": "Linear Algebra and Matrix Theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Linear Algebra Done Right",
+          "authors": "Sheldon Axler",
+          "edition": "2nd ed",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Textbook: Sheldon Axler, Linear Algebra Done Right (2nd ed), required.",
+          "role_evidence": "required"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "fc97888c9f262b1df914af791c131fe1cc2d00993e9c1d6e0d683d1c6f0898fe"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-41276b6d4e6b7a02a648",
+      "institution": "Stanford University",
+      "source_url": "https://math.stanford.edu/~church/teaching/113-F15/",
+      "source_title": "MATH113: Linear Algebra and Matrix Theory",
+      "source_course_code": "MATH113",
+      "source_course_title": "Linear Algebra and Matrix Theory",
+      "source_year": "2015",
+      "source_course_identity_excerpt": "Math 113: Linear Algebra and Matrix Theory. In Fall 2015 I taught Math 113 at Stanford University.",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Sheldon Axler, Linear Algebra Done Right (3rd ed), required.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1172961-2022-08-01:836d8f76",
+          "code": "MATH113",
+          "title": "Linear Algebra and Matrix Theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Linear Algebra Done Right",
+          "authors": "Sheldon Axler",
+          "edition": "3rd ed",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Textbook: Sheldon Axler, Linear Algebra Done Right (3rd ed), required.",
+          "role_evidence": "required"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "9c6fe6ed58e27691ed1dca43270f3dd6e7e3187f619d9b9e9c8b1907ed3b9dfe"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-f8f0469bf5aadbf2512a",
+      "institution": "Stanford University",
+      "source_url": "https://math.stanford.edu/~ralph/math113/",
+      "source_title": "MATH113: Linear algebra and matrix theory",
+      "source_course_code": "MATH113",
+      "source_course_title": "Linear algebra and matrix theory",
+      "source_year": "2009",
+      "source_course_identity_excerpt": "Math 113 Homepage, Winter 2009. Linear algebra and matrix theory",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Axler: `Linear Algebra Done Right' (2nd edition) (required).",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1172961-2022-08-01:836d8f76",
+          "code": "MATH113",
+          "title": "Linear Algebra and Matrix Theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Linear Algebra Done Right",
+          "authors": "Axler",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Textbook: Axler: `Linear Algebra Done Right' (2nd edition) (required).",
+          "role_evidence": "required"
+        },
+        {
+          "title": "Finite-Dimensional Vector Spaces",
+          "authors": "Halmos",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "The text Halmos: `Finite-Dimensional Vector Spaces' covers somewhat different topics, from a different point of view, and is recommended for those who would like to do some further reading.",
+          "role_evidence": "recommended"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "e3ef0662972583487a36fd5789888da26a782a3721de147366dcfcd539b2ee41"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-82fdc8016a068aab22bb",
+      "institution": "Stanford University",
+      "source_url": "https://math.stanford.edu/~ralph/math120/",
+      "source_title": "MATH120: Modern Algebra",
+      "source_course_code": "MATH120",
+      "source_course_title": "Modern Algebra",
+      "source_year": "2008",
+      "source_course_identity_excerpt": "Math 120. Spring 2008. Modern Algebra",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Dummit and Foote, \"Abstract Algebra\", 3rd edition (required).",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:bfc15f3bb15ab93b86ac",
+          "code": "MATH120",
+          "title": "Modern Algebra",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Abstract Algebra",
+          "authors": "Dummit and Foote",
+          "edition": "3rd edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Textbook: Dummit and Foote, \"Abstract Algebra\", 3rd edition (required).",
+          "role_evidence": "required"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "f1f4593d5741572a1b4549640c87171a3bc17a72650a96a3cda47fc3fda67fd9"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-d20bfe87af20987ad65e",
+      "institution": "Stanford University",
+      "source_url": "https://math.stanford.edu/~gunnar/122webpage.html",
+      "source_title": "MATH122: Modules and Group Representations",
+      "source_course_code": "MATH122",
+      "source_course_title": "Modules and Group Representations",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "Math 122 - Modules and Group Representations - Spring 2013",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Abstract Algebra, by Dummitt and Foote.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2101241-2023-08-01:a2304afd",
+          "code": "MATH122",
+          "title": "Modules and Group Representations",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Abstract Algebra",
+          "authors": "Dummitt and Foote",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbook: Abstract Algebra, by Dummitt and Foote.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "47a1cb8ed8865118137f6bb635d1bf0590d9a057e26e6354e46083cf15b98385"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-989d67eaaf4cb2d3e65b",
+      "institution": "Stanford University",
+      "source_url": "https://math.stanford.edu/~ksound/Math152A10/Math152.html",
+      "source_title": "MATH152: Number Theory",
+      "source_course_code": "MATH152",
+      "source_course_title": "Number Theory",
+      "source_year": "2010",
+      "source_course_identity_excerpt": "Math 152: Number Theory, Autumn 2010",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "One recommendation is Niven, Zuckerman, and Montgomery's An Introduction to the Theory of Numbers.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:d6bd75c18c160e0793a0",
+          "code": "MATH152",
+          "title": "Number Theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "An Introduction to the Theory of Numbers",
+          "authors": "Niven, Zuckerman, and Montgomery",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "One recommendation is Niven, Zuckerman, and Montgomery's An Introduction to the Theory of Numbers.",
+          "role_evidence": null
+        },
+        {
+          "title": "Fundamentals of Number Theory",
+          "authors": "LeVeque",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Other useful books are LeVeque's Fundamentals of Number Theory, and Stark's An introduction to number theory.",
+          "role_evidence": null
+        },
+        {
+          "title": "An introduction to number theory",
+          "authors": "Stark",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Other useful books are LeVeque's Fundamentals of Number Theory, and Stark's An introduction to number theory.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "dddd9e2c1a7a86767a59a8342b0028094ae80aacff5252d61c98896149179bac"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-cdb002481ee389768cd6",
+      "institution": "Stanford University",
+      "source_url": "https://math.stanford.edu/~ksound/Math155Spr12/Math155.html",
+      "source_title": "MATH155: Introduction to analytic number theory",
+      "source_course_code": "MATH155",
+      "source_course_title": "Introduction to analytic number theory",
+      "source_year": "2012",
+      "source_course_identity_excerpt": "Math 155: Introduction to analytic number theory, Spring 2012",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "G.J.O. Jameson, The prime number theorem. Cambridge 2003 LMS Student texts vol 53.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:31f14a266ce89a1b1f08",
+          "code": "MATH155",
+          "title": "Introduction to analytic number theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The prime number theorem",
+          "authors": "G.J.O. Jameson",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "G.J.O. Jameson, The prime number theorem. Cambridge 2003 LMS Student texts vol 53.",
+          "role_evidence": null
+        },
+        {
+          "title": "Introduction to analytic number theory",
+          "authors": "T. Apostol",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "T. Apostol, Introduction to analytic number theory, Undergraduate texts in Mathematics, Springer Verlag, 1976.",
+          "role_evidence": null
+        },
+        {
+          "title": "Multiplicative number theory, I. Classical theory",
+          "authors": "H.L. Montgomery and R.C. Vaughan",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "H.L. Montgomery and R.C. Vaughan, Multiplicative number theory, I. Classical theory. Cambridge university press, Cambridge studies in advanced math vol 97, 2007.",
+          "role_evidence": null
+        },
+        {
+          "title": "The prime numbers and their distribution",
+          "authors": "Mendes-France and Tenenbaum",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Mendes-France and Tenenbaum, The prime numbers and their distribution, American Math. Soc. Student Math. Library 6, 2000.",
+          "role_evidence": null
+        },
+        {
+          "title": "A primer of analytic number theory",
+          "authors": "J. Stopple",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "J. Stopple, A primer of analytic number theory, Cambridge 2003.",
+          "role_evidence": null
+        },
+        {
+          "title": "An introduction to the Analytic theory of numbers",
+          "authors": "R. Ayoub",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "R. Ayoub, An introduction to the Analytic theory of numbers. AMS 1963.",
+          "role_evidence": null
+        },
+        {
+          "title": "Multiplicative number theory",
+          "authors": "H. Davenport",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "H. Davenport, Multiplicative number theory. Springer GTM.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "de15d4e56427187d07c86e7a2ac02fc0b68120160c783ac8985b8e00cb82792d"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-dee17b07bdd34e546948",
+      "institution": "Stanford University",
+      "source_url": "https://math.stanford.edu/~ksound/Math171S10/Math171.html",
+      "source_title": "MATH171: Fundamental concepts of analysis",
+      "source_course_code": "MATH171",
+      "source_course_title": "Fundamental concepts of analysis",
+      "source_year": "2010",
+      "source_course_identity_excerpt": "Math 171: Fundamental concepts of analysis, Spring 2010",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "The text for the course is Foundations of Mathematical Analysis by Johnsonbaugh and Pfaffenberger.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1173491-2026-08-01:e9eee991",
+          "code": "MATH171",
+          "title": "Fundamental Concepts of Analysis",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Foundations of Mathematical Analysis",
+          "authors": "Johnsonbaugh and Pfaffenberger",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The text for the course is Foundations of Mathematical Analysis by Johnsonbaugh and Pfaffenberger.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "366f1a151989322256556b080fabb7fb8e517c908658661dac2b4f8d3521374d"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-10cba5b9a263168d12f0",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/math115/",
+      "source_title": "MATH115: Analysis",
+      "source_course_code": "MATH115",
+      "source_course_title": "Analysis",
+      "source_year": "2025",
+      "source_course_identity_excerpt": "Math 115 Analysis. Fall 2025",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Elementary Analysis: The Theory of Calculus by Kenneth A. Ross (2nd edition)",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:ae8c33147da021845cb8",
+          "code": "MATH115",
+          "title": "Analysis",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elementary Analysis: The Theory of Calculus",
+          "authors": "Kenneth A. Ross",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Elementary Analysis: The Theory of Calculus by Kenneth A. Ross (2nd edition)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "898b78111b5739181175f2d780ac3072702cb7a7660c0c7dfd549e3853824254"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-713c530ba243dcbc853f",
+      "institution": "Stanford University",
+      "source_url": "https://math.stanford.edu/~church/teaching/210A-F17/math210A-F17-syllabus.pdf",
+      "source_title": "MATH210A: Modern Algebra",
+      "source_course_code": "MATH210A",
+      "source_course_title": "Modern Algebra",
+      "source_year": "2017",
+      "source_course_identity_excerpt": "Math 210A: Modern Algebra (Fall 2017)",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbooks: The official textbook for the course is Algebra (3rd ed.) by Lang, but we will not follow it linearly or very closely.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:5e85f0e2bd9c763c8341",
+          "code": "MATH210A",
+          "title": "Modern Algebra",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Algebra",
+          "authors": "Lang",
+          "edition": "3rd ed",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbooks: The official textbook for the course is Algebra (3rd ed.) by Lang, but we will not follow it linearly or very closely.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "62e0f9cf9fb8a8c2347d2260a94e5136ca7360fa159a5663f068243ef7d4f176"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-de89bc4fbbef486eba91",
+      "institution": "Stanford University",
+      "source_url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=Sp25-MATH-52-01",
+      "source_title": "MATH52: CALCULUS",
+      "source_course_code": "MATH52",
+      "source_course_title": "CALCULUS",
+      "source_year": "2025",
+      "source_course_identity_excerpt": "MATH 52, CALCULUS SPRING 2025",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Calculus: Volume 3 by Edwin Herman and Gilbert Strang, available for free online.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:088d1b42ac61ee8e0272",
+          "code": "MATH52",
+          "title": "CALCULUS",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Calculus: Volume 3",
+          "authors": "Edwin Herman and Gilbert Strang",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbook: Calculus: Volume 3 by Edwin Herman and Gilbert Strang, available for free online.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "78bd6e207960123e0d9cd4e8d665067b0d61172dd9fbfc0b5362e0651b08c05b"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-e64484f5015bf8c9582c",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/stats116/texts.html",
+      "source_title": "STATS116: Introduction to Probability",
+      "source_course_code": "STATS116",
+      "source_course_title": "Introduction to Probability",
+      "source_year": "2022",
+      "source_course_identity_excerpt": "Stats 116: Introduction to Probability. John Duchi, Stanford University, Spring 2022",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "A First Course in Probability, by Sheldon Ross, Pearson, 10th Edition.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:0d50f712ca5b122f991c",
+          "code": "STATS116",
+          "title": "Introduction to Probability",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A First Course in Probability",
+          "authors": "Sheldon Ross",
+          "edition": "10th Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "A First Course in Probability, by Sheldon Ross, Pearson, 10th Edition.",
+          "role_evidence": null
+        },
+        {
+          "title": "Introduction to Probability",
+          "authors": "Joe Blitztein and Jessica Hwang",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Introduction to Probability, Joe Blitztein and Jessica Hwang, CRC Press, 2nd edition.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "22e0791467a05f7f1fc2bc3d4e8040c6cfab2317344cf5f4259ecb67a13e4024"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-74d544bf03afe287d545",
+      "institution": "Stanford University",
+      "source_url": "https://edit-summer.stanford.edu/sites/summer/files/media/file/csv/STATS%20200%20Syllabus%20Summer%202024.pdf",
+      "source_title": "STATS200: Introduction to Statistical Inference",
+      "source_course_code": "STATS200",
+      "source_course_title": "Introduction to Statistical Inference",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "STATS 200: Introduction to Statistical Inference Summer 2024",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Rice, Mathematical Statistics and Data Analysis. The textbook is completely optional.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:8db5c342663bb1db78f9",
+          "code": "STATS200",
+          "title": "Introduction to Statistical Inference",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Mathematical Statistics and Data Analysis",
+          "authors": "Rice",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Textbook: Rice, Mathematical Statistics and Data Analysis. The textbook is completely optional.",
+          "role_evidence": "optional"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "6637c9652ab8da229d8f9599abf2f0f34afd5791eb4d618c93cd9a8a7852699d"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-8e126aba18496f3178aa",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/archive/stats/stats202/stats202.1192/",
+      "source_title": "STATS202: Data Mining and Analysis",
+      "source_course_code": "STATS202",
+      "source_course_title": "Data Mining and Analysis",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "Stats 202: Data Mining and Analysis. Fall 2018",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "The only textbook required is An Introduction to Statistical Learning with Applications in R by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani (Springer,",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:a451e0b3ce8484c39291",
+          "code": "STATS202",
+          "title": "Data Mining and Analysis",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "An Introduction to Statistical Learning with Applications in R",
+          "authors": "Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani",
+          "edition": "1st ed",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "The only textbook required is An Introduction to Statistical Learning with Applications in R by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani (Springer, 1st ed., 2013).",
+          "role_evidence": "required"
+        },
+        {
+          "title": "The Elements of Statistical Learning",
+          "authors": "Hastie, Tibshirani, and Friedman",
+          "edition": "2nd ed",
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "We may occasionally assign (optional) supplementary readings from the optional text The Elements of Statistical Learning by Hastie, Tibshirani, and Friedman (Springer, 2nd ed.).",
+          "role_evidence": "optional"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "8d9e0c98121d9d47244142972c478d697b7e6b65deb0c736b7d3919a00ec5fe4"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-03630e4220a9e7864be4",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/archive/cs/cs143/cs143.1112/announcements.html",
+      "source_title": "CS143: Compilers",
+      "source_course_code": "CS143",
+      "source_course_title": "Compilers",
+      "source_year": "2010",
+      "source_course_identity_excerpt": "CS143 Fall 2010-11. Welcome to the home page for Computer Science 143 -- Compilers.",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "The bookstore is stocking Compilers: Principles, Techniques, and Tools (2nd Edition) by Aho, Sethi, Lam, and Ullman (a.k.a. the \"purple dragon\" book).",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1056721-2021-08-01:009bb2df",
+          "code": "CS143",
+          "title": "Compilers",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Compilers: Principles, Techniques, and Tools",
+          "authors": "Aho, Sethi, Lam, and Ullman",
+          "edition": "2nd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The bookstore is stocking Compilers: Principles, Techniques, and Tools (2nd Edition) by Aho, Sethi, Lam, and Ullman (a.k.a. the \"purple dragon\" book).",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "248803e918fe42f678b98f49b6b25843de4cd7cb4e39358d2f289533402b7a86"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-0a8ef9d8487938a88f68",
+      "institution": "Stanford University",
+      "source_url": "https://cs.stanford.edu/people/trevisan/cs154-12/index.html",
+      "source_title": "CS154: Automata and Complexity Theory",
+      "source_course_code": "CS154",
+      "source_course_title": "Automata and Complexity Theory",
+      "source_year": "2012",
+      "source_course_identity_excerpt": "CS 154 -- Automata and Complexity Theory -- Winter 2012",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Micheal Sipser Introduction to the theory of computation (2nd Edition), Thomson",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:1d0308de2130aa2175fd",
+          "code": "CS154",
+          "title": "Automata and Complexity Theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to the theory of computation",
+          "authors": "Micheal Sipser",
+          "edition": "2nd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Micheal Sipser Introduction to the theory of computation (2nd Edition), Thomson",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "e21665a215334294f29f35d06cf99609ed34a1a2a6a739031bbc5f395b42ea69"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-c31a121ef1bbf2ba7063",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/archive/cs/cs161/cs161.1176/",
+      "source_title": "CS161: Design and Analysis of Algorithms",
+      "source_course_code": "CS161",
+      "source_course_title": "Design and Analysis of Algorithms",
+      "source_year": "2017",
+      "source_course_identity_excerpt": "CS 161: Design and Analysis of Algorithms (Spring 2017)",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein, Introduction to Algorithms, 3rd Edition, MIT Press",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1056871-2024-08-01:294fc02b",
+          "code": "CS161",
+          "title": "Design and Analysis of Algorithms",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Algorithms",
+          "authors": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
+          "edition": "3rd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein, Introduction to Algorithms, 3rd Edition, MIT Press",
+          "role_evidence": null
+        },
+        {
+          "title": "Algorithm Design",
+          "authors": "Jon Kleinberg, Éva Tardos",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Jon Kleinberg, Éva Tardos, Algorithm Design, Pearson/Addison-Wesley",
+          "role_evidence": null
+        },
+        {
+          "title": "Algorithms",
+          "authors": "Sanjoy Dasgupta, Christos Papadimitriou, Umesh Vazirani",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Sanjoy Dasgupta, Christos Papadimitriou, Umesh Vazirani, Algorithms, McGraw-Hill Education",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "3e494bb2dc4d7a02efd52ded301f559c01f1b18293dc5d2c800f636a6b576589"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-d1c2090778c7047611bc",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/cs161/tentative_syllabus.pdf",
+      "source_title": "CS161: Design and Analysis of Algorithms",
+      "source_course_code": "CS161",
+      "source_course_title": "Design and Analysis of Algorithms",
+      "source_year": "2025",
+      "source_course_identity_excerpt": "CS 161: Design and Analysis of Algorithms. Summer 2025",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Robert Sedgewick and Kevin Wayne; Algorithms (SW)",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1056871-2024-08-01:294fc02b",
+          "code": "CS161",
+          "title": "Design and Analysis of Algorithms",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Algorithms",
+          "authors": "Robert Sedgewick and Kevin Wayne",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Robert Sedgewick and Kevin Wayne; Algorithms (SW)",
+          "role_evidence": null
+        },
+        {
+          "title": "Algorithms",
+          "authors": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein; Algorithms (CLRS)",
+          "role_evidence": null
+        },
+        {
+          "title": "The Art of Computer Programming",
+          "authors": "Donald E. Knuth",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Donald E. Knuth; The Art of Computer Programming (TAOCP)",
+          "role_evidence": null
+        },
+        {
+          "title": "Algorithms",
+          "authors": "Jeff Erickson",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Jeff Erickson; Algorithms (JE)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "9754b06f557b656ee8dfd74a681c59b81f1fd1fc297fc74f50e97271f42ccc99"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-c04b9124d2bc9dc431cd",
+      "institution": "Stanford University",
+      "source_url": "https://cs.stanford.edu/~ermon/cs228/index.html",
+      "source_title": "CS228: Probabilistic Graphical Models",
+      "source_course_code": "CS228",
+      "source_course_title": "Probabilistic Graphical Models",
+      "source_year": "2018",
+      "source_course_identity_excerpt": "CS 228: Probabilistic Graphical Models. Stanford / Computer Science / Winter 2017-2018",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Required Textbook: Probabilistic Graphical Models: Principles and Techniques by Daphne Koller and Nir Friedman. MIT Press.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:c58460ba71a4f97cd673",
+          "code": "CS228",
+          "title": "Probabilistic Graphical Models",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Probabilistic Graphical Models: Principles and Techniques",
+          "authors": "Daphne Koller and Nir Friedman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required Textbook: Probabilistic Graphical Models: Principles and Techniques by Daphne Koller and Nir Friedman. MIT Press.",
+          "role_evidence": "required"
+        },
+        {
+          "title": "Modeling and Reasoning with Bayesian networks",
+          "authors": "Adnan Darwiche",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Modeling and Reasoning with Bayesian networks by Adnan Darwiche.",
+          "role_evidence": null
+        },
+        {
+          "title": "Pattern Recognition and Machine Learning",
+          "authors": "Chris Bishop",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Pattern Recognition and Machine Learning by Chris Bishop.",
+          "role_evidence": null
+        },
+        {
+          "title": "Machine Learning: a Probabilistic Perspective",
+          "authors": "Kevin P. Murphy",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Machine Learning: a Probabilistic Perspective by Kevin P. Murphy.",
+          "role_evidence": null
+        },
+        {
+          "title": "Information Theory, Inference, and Learning Algorithms",
+          "authors": "David J. C. Mackay",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Information Theory, Inference, and Learning Algorithms by David J. C. Mackay. Available online.",
+          "role_evidence": null
+        },
+        {
+          "title": "Bayesian Reasoning and Machine Learning",
+          "authors": "David Barber",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Bayesian Reasoning and Machine Learning by David Barber. Available online.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "f74a993d909142cd79a5635e29578577a4281ff41fb111d390f03da7c68141ea"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-a626eaccb4a6e3c52dcf",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/cs234/",
+      "source_title": "CS234: Reinforcement Learning",
+      "source_course_code": "CS234",
+      "source_course_title": "Reinforcement Learning",
+      "source_year": "2026",
+      "source_course_identity_excerpt": "CS234: Reinforcement Learning Winter 2026",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Reinforcement Learning: An Introduction, Sutton and Barto, 2nd Edition.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2190451-2018-10-27:50adc0c9",
+          "code": "CS234",
+          "title": "Reinforcement Learning",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Reinforcement Learning: An Introduction",
+          "authors": "Sutton and Barto",
+          "edition": "2nd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Reinforcement Learning: An Introduction, Sutton and Barto, 2nd Edition.",
+          "role_evidence": null
+        },
+        {
+          "title": "Reinforcement Learning: State-of-the-Art",
+          "authors": "Marco Wiering and Martijn van Otterlo",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Reinforcement Learning: State-of-the-Art, Marco Wiering and Martijn van Otterlo, Eds.",
+          "role_evidence": null
+        },
+        {
+          "title": "Artificial Intelligence: A Modern Approach",
+          "authors": "Stuart J. Russell and Peter Norvig",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Artificial Intelligence: A Modern Approach, Stuart J. Russell and Peter Norvig.",
+          "role_evidence": null
+        },
+        {
+          "title": "Deep Learning",
+          "authors": "Ian Goodfellow, Yoshua Bengio, and Aaron Courville",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Deep Learning, Ian Goodfellow, Yoshua Bengio, and Aaron Courville.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "1f8045eb6d4f89aa3402775264709928a168b1089a01b070fd30238bcf4910b1"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-0524012f7bd11d5c8999",
+      "institution": "Stanford University",
+      "source_url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=Sp24-CS-244-01",
+      "source_title": "CS244: Advanced Topics in Networking",
+      "source_course_code": "CS244",
+      "source_course_title": "Advanced Topics in Networking",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "CS244: Advanced Topics in Networking, Spring 2024",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "For a refresher, you could look at the textbook “Computer Networking: A Top-Down Approach” by J. Kurose and K. Ross or “Computer Networks: A Systems",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2085481-2016-08-01:2a7d6bbc",
+          "code": "CS244",
+          "title": "Advanced Topics in Networking",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Computer Networking: A Top-Down Approach",
+          "authors": "J. Kurose and K. Ross",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "For a refresher, you could look at the textbook “Computer Networking: A Top-Down Approach” by J. Kurose and K. Ross or “Computer Networks: A Systems Approach” by L. Peterson and B. Davie.",
+          "role_evidence": null
+        },
+        {
+          "title": "Computer Networks: A Systems Approach",
+          "authors": "L. Peterson and B. Davie",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "For a refresher, you could look at the textbook “Computer Networking: A Top-Down Approach” by J. Kurose and K. Ross or “Computer Networks: A Systems Approach” by L. Peterson and B. Davie.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "57556a99dcbfa5f763ebef6c64df82a4438cbf0a349d3673e61c650e8233fed2"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-c169bd01ad88bb733e2e",
+      "institution": "Stanford University",
+      "source_url": "https://cs255.stanford.edu/info.html",
+      "source_title": "CS255: Introduction to Cryptography",
+      "source_course_code": "CS255",
+      "source_course_title": "Introduction to Cryptography",
+      "source_year": "2026",
+      "source_course_identity_excerpt": "CS 255: Introduction to Cryptography. Winter 2026",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Optional: A Graduate Course in Applied Cryptography by D. Boneh and V. Shoup. (free)",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1057791-2013-08-01:a0d3c7a2",
+          "code": "CS255",
+          "title": "Introduction to Cryptography",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Graduate Course in Applied Cryptography",
+          "authors": "D. Boneh and V. Shoup",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Optional: A Graduate Course in Applied Cryptography by D. Boneh and V. Shoup. (free)",
+          "role_evidence": "optional"
+        },
+        {
+          "title": "Introduction to Modern Cryptography",
+          "authors": "J. Katz and Y. Lindell",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Optional: Introduction to Modern Cryptography by J. Katz and Y. Lindell.",
+          "role_evidence": "optional"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "194119c73bd3ffe27beed0f40c90226e26707fb31f7edfe5166fcd88d7b85526"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-13a185e75f9d50c5697c",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/cs124/",
+      "source_title": "CS124: From Languages to Information",
+      "source_course_code": "CS124",
+      "source_course_title": "From Languages to Information",
+      "source_year": "2026",
+      "source_course_identity_excerpt": "CS124 - From Languages to Information (Winter 2026)",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Online chapters from Jurafsky and Martin. third edition August 2025 release. Speech and Language Processing.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2085111-2025-08-01:37d0ff84",
+          "code": "CS124",
+          "title": "From Languages to Information",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Speech and Language Processing",
+          "authors": "Jurafsky and Martin",
+          "edition": "third edition August 2025 release",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Online chapters from Jurafsky and Martin. third edition August 2025 release. Speech and Language Processing.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "b756d450eb3df72da84942d926a47fe3c72fe64dbb9f1a7959e4e9be08e5bc3b"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-c7f9df856e499f50eeaa",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/ee180/",
+      "source_title": "EE180: Digital Systems Architecture",
+      "source_course_code": "EE180",
+      "source_course_title": "Digital Systems Architecture",
+      "source_year": "2026",
+      "source_course_identity_excerpt": "EE180 Digital Systems Architecture, Winter 2026",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Required Textbook. H&P: J. Hennessy & D. Patterson, Computer Organization & Design: The Hardware/Software Interface, 6th edition, Morgan-Kaufmann, 2020.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2027851-2026-08-01:18d37d43",
+          "code": "EE180",
+          "title": "Digital Systems Architecture",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Computer Organization & Design: The Hardware/Software Interface",
+          "authors": "J. Hennessy & D. Patterson",
+          "edition": "6th edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required Textbook. H&P: J. Hennessy & D. Patterson, Computer Organization & Design: The Hardware/Software Interface, 6th edition, Morgan-Kaufmann, 2020.",
+          "role_evidence": "required"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "be6775308b7a9436e7223bbf2a6cbb465f68b1199f112066cc61fe1186687ee6"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-766bd2389da537359787",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/ee282/",
+      "source_title": "EE282: Computer Systems Architecture",
+      "source_course_code": "EE282",
+      "source_course_title": "Computer Systems Architecture",
+      "source_year": "2026",
+      "source_course_identity_excerpt": "EE282 Computer Systems Architecture, Spring 2026",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Required Textbook: HP: J. Hennessy & D. Patterson, Computer Architecture: A Quantitative Approach, 7th edition.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1039231-2025-08-01:c885ed1c",
+          "code": "EE282",
+          "title": "Computer Systems Architecture",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Computer Architecture: A Quantitative Approach",
+          "authors": "J. Hennessy & D. Patterson",
+          "edition": "7th edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required Textbook: HP: J. Hennessy & D. Patterson, Computer Architecture: A Quantitative Approach, 7th edition.",
+          "role_evidence": "required"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "31e9577376c649ff31660dd1eb1c08b798bb9b7795f7631869e11242d79bd41c"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-e85ad787348adc2216b0",
+      "institution": "Stanford University",
+      "source_url": "https://ee104.stanford.edu/",
+      "source_title": "EE104: Introduction to Machine Learning",
+      "source_course_code": "EE104",
+      "source_course_title": "Introduction to Machine Learning",
+      "source_year": "2025",
+      "source_course_identity_excerpt": "EE104/CME107: Introduction to Machine Learning. Stanford University, Spring Quarter, 2025",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "A useful reference will be the ENGR108 course textbook, Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2195781-2025-08-01:92420047",
+          "code": "EE104",
+          "title": "Introduction to Machine Learning",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "A useful reference will be the ENGR108 course textbook, Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "29eab68cf3ce1521f0aa620219194907a03e2fdd4aa51081a20f44b3e00d2c21"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-ca6df15fcc6e73880049",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/ee364a/",
+      "source_title": "EE364A: Convex Optimization I",
+      "source_course_code": "EE364A",
+      "source_course_title": "Convex Optimization I",
+      "source_year": "2026",
+      "source_course_identity_excerpt": "EE364a: Convex Optimization I. Welcome to EE364a, Summer quarter 2025–2026.",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "The textbook is Convex Optimization, available online, or in hard copy from your favorite book store.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2066521-2025-08-01:69edde0a",
+          "code": "EE364A",
+          "title": "Convex Optimization I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Convex Optimization",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The textbook is Convex Optimization, available online, or in hard copy from your favorite book store.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "a6f65156431785fc351fa107fb5df8f158ecb8cf1abcdd4997f3a5517ca9641e"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-f57deda87a367674cf0c",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics130/",
+      "source_title": "PHYSICS130: Quantum Mechanics",
+      "source_course_code": "PHYSICS130",
+      "source_course_title": "Quantum Mechanics",
+      "source_year": "2013",
+      "source_course_identity_excerpt": "Physics 130 is a one-quarter course in Quantum Mechanics given by Michael Peskin during the Winter 2013 term at Stanford University.",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "The textbook for the course will be Introduction to Quantum Mechanics, 2nd ed., by David Griffiths.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:52e5983f9031625902c1",
+          "code": "PHYSICS130",
+          "title": "Quantum Mechanics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Quantum Mechanics",
+          "authors": "David Griffiths",
+          "edition": "2nd ed",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The textbook for the course will be Introduction to Quantum Mechanics, 2nd ed., by David Griffiths.",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Physics",
+          "authors": "Stephen Gasiorowicz",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Quantum Physics, by Stephen Gasiorowicz.",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Mechanics",
+          "authors": "Claude Cohen-Tannoudji, Barnard Diu, and Franck Laloe",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Quantum Mechanics, by Claude Cohen-Tannoudji, Barnard Diu, and Franck Laloe.",
+          "role_evidence": null
+        },
+        {
+          "title": "Principles of Quantum Mechanics",
+          "authors": "Ramamurti Shankar",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Principles of Quantum Mechanics, by Ramamurti Shankar.",
+          "role_evidence": null
+        },
+        {
+          "title": "The Feynman Lectures in Physics",
+          "authors": "Richard P. Feynman, Ralph Leighton, and Matthew Sands",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The Feynman Lectures in Physics, vol. 3, by Richard P. Feynman, Ralph Leighton, and Matthew Sands.",
+          "role_evidence": null
+        },
+        {
+          "title": "A Modern Approach to Quantum Mechanics",
+          "authors": "John Townsend",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "A Modern Approach to Quantum Mechanics, by John Townsend.",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Mechanics: Fundamentals",
+          "authors": "Kurt Gottfried and Tung-Mow Yan",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Quantum Mechanics: Fundamentals, by Kurt Gottfried and Tung-Mow Yan.",
+          "role_evidence": null
+        },
+        {
+          "title": "Lectures on Quantum Mechanics",
+          "authors": "Gordon Baym",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Lectures on Quantum Mechanics, by Gordon Baym.",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Mechanics",
+          "authors": "Leonard Schiff",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Quantum Mechanics, by Leonard Schiff.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "6710d201c39b558dce867696cc48667f1fd9c96db105fa673335c46b4df838a7"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-6c365e3fd77e0ed8e563",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics212/",
+      "source_title": "PHYSICS212: Statistical Mechanics",
+      "source_course_code": "PHYSICS212",
+      "source_course_title": "Statistical Mechanics",
+      "source_year": "2022",
+      "source_course_identity_excerpt": "Physics 212 -- Statistical Mechanics. Physics 212 is a one-quarter graduate-level course in Statistical Mechanics that will be given by Michael Peskin in the Fall 2022 term at Stanford University.",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "J. Sethna, Statistical Mechanics: Entropy, Order Parameters, and Complexity, (SearchWorks).",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2174381-2026-08-01:9f0e482e",
+          "code": "PHYSICS212",
+          "title": "Statistical Mechanics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Statistical Mechanics: Entropy, Order Parameters, and Complexity",
+          "authors": "J. Sethna",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "J. Sethna, Statistical Mechanics: Entropy, Order Parameters, and Complexity, (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "Statistical Physics",
+          "authors": "L. D. Landau and E. M. Lifshitz",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "L. D. Landau and E. M. Lifshitz, Statistical Physics, (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "Statistical Physics of Particles",
+          "authors": "M. Kardar",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "M. Kardar, Statistical Physics of Particles, (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "Statistical Physics of Fields",
+          "authors": "M. Kardar",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "M. Kardar, Statistical Physics of Fields, (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "The Theory of Magnetism Made Simple",
+          "authors": "D. Mattis",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "D. Mattis, The Theory of Magnetism Made Simple, (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "Statistical Mechanics Made Simple",
+          "authors": "D. Mattis and R. Swendsen",
+          "edition": "2nd ed",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "D. Mattis and R. Swendsen, Statistical Mechanics Made Simple (2nd ed.), (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "Lectures on Phase Transitions and the Renormalization Group",
+          "authors": "N. Goldenfeld",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "N. Goldenfeld, Lectures on Phase Transitions and the Renormalization Group, (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Phase Transitions",
+          "authors": "S. Sachdev",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "S. Sachdev, Quantum Phase Transitions, (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "Introduction to Superconductivity",
+          "authors": "M. Tinkham",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "M. Tinkham, Introduction to Superconductivity, (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "Equilibrium Statistical Mechanics",
+          "authors": "G. Mazenko",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "G. Mazenko, Equilibrium Statistical Mechanics, (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "A Modern Course in Statistical Physics",
+          "authors": "L. E. Reichl",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "L. E. Reichl, A Modern Course in Statistical Physics (SearchWorks).",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Field Theory: An Integrated Approach",
+          "authors": "E. Fradkin",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "E. Fradkin, Quantum Field Theory: An Integrated Approach, (SearchWorks).",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "be2180e6f40b0352d680c120e07b198f0f21186786ee22e67ced52d165a2cba3"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-7dec34a3c2b73f94933f",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/english274a/pages/syllabus.htm",
+      "source_title": "ENGLISH274A: MARY SHELLEY IN CONTEXT",
+      "source_course_code": "ENGLISH274A",
+      "source_course_title": "MARY SHELLEY IN CONTEXT",
+      "source_year": "2002",
+      "source_course_identity_excerpt": "WINTER 2002 ENGLISH 274A: MARY SHELLEY IN CONTEXT",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Frankenstein; or, The Modern Prometheus",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:40a13670c9b6eae09d94",
+          "code": "ENGLISH274A",
+          "title": "MARY SHELLEY IN CONTEXT",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Frankenstein; or, The Modern Prometheus",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Frankenstein; or, The Modern Prometheus",
+          "role_evidence": null
+        },
+        {
+          "title": "The Last Man",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The Last Man",
+          "role_evidence": null
+        },
+        {
+          "title": "Lodore",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Lodore",
+          "role_evidence": null
+        },
+        {
+          "title": "Valperga; or The Life and Adventures of Castruccio, Prince of Lucca",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Valperga; or The Life and Adventures of Castruccio, Prince of Lucca",
+          "role_evidence": null
+        },
+        {
+          "title": "Mary Wollstonecraft Shelley: An Introduction",
+          "authors": "Bennett",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Bennett, Mary Wollstonecraft Shelley: An Introduction",
+          "role_evidence": null
+        },
+        {
+          "title": "The Letters of Mary Wollstonecraft Shelley (1797-1851)",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The Letters of Mary Wollstonecraft Shelley (1797-1851)",
+          "role_evidence": null
+        },
+        {
+          "title": "The Journals of Mary Shelley (1814-1844)",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The Journals of Mary Shelley (1814-1844)",
+          "role_evidence": null
+        },
+        {
+          "title": "Collected Tales and Stories",
+          "authors": "Shelley",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Shelley, Collected Tales and Stories",
+          "role_evidence": null
+        },
+        {
+          "title": "A Philosophical Enquiry into the Origins of our Ideas of the Sublime and Beautiful",
+          "authors": "Burke",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Burke, A Philosophical Enquiry into the Origins of our Ideas of the Sublime and Beautiful",
+          "role_evidence": null
+        },
+        {
+          "title": "The Critique of Judgement",
+          "authors": "Kant",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Kant, The Critique of Judgement",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "b608c9c8cb17a046a0d6791c637582cac9482ced4fa03cd1616ecb275bc1c6c5"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-015ad8022eccce644e1a",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/history271a/coursework/syllabus.html",
+      "source_title": "HISTORY271A: The Suburban West",
+      "source_course_code": "HISTORY271A",
+      "source_course_title": "The Suburban West",
+      "source_year": "2004",
+      "source_course_identity_excerpt": "HISTORY 271A: The Suburban West. Winter 2004",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Carl Abbott, The Metropolitan Frontier: Cities in the Modern American West",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:e83c37840863f05be44d",
+          "code": "HISTORY271A",
+          "title": "The Suburban West",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Metropolitan Frontier: Cities in the Modern American West",
+          "authors": "Carl Abbott",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Carl Abbott, The Metropolitan Frontier: Cities in the Modern American West",
+          "role_evidence": null
+        },
+        {
+          "title": "Blue Sky Dream: A Memoir of America’s Fall From Grace",
+          "authors": "David Beers",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "David Beers, Blue Sky Dream: A Memoir of America’s Fall From Grace",
+          "role_evidence": null
+        },
+        {
+          "title": "Magic Lands: Western Cityscapes and American Culture after 1940",
+          "authors": "John Findlay",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "John Findlay, Magic Lands: Western Cityscapes and American Culture after 1940",
+          "role_evidence": null
+        },
+        {
+          "title": "Suburban Warriors: The Origins of the New American Right",
+          "authors": "Lisa McGirr",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Lisa McGirr, Suburban Warriors: The Origins of the New American Right",
+          "role_evidence": null
+        },
+        {
+          "title": "The Bulldozer in the Countryside: Suburban Sprawl and the Rise of American Environmentalism",
+          "authors": "Adam Rome",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Adam Rome, The Bulldozer in the Countryside: Suburban Sprawl and the Rise of American Environmentalism",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "8da07d899cc81876455a0e88e8a77db25e130c34bcf85b11e785481a5b8d7cec"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-1fb9cfdeb1a6810b829c",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/english366e/coursework/syllabus.html",
+      "source_title": "ENGLISH366E: Electronic Data, Literary Theory",
+      "source_course_code": "ENGLISH366E",
+      "source_course_title": "Electronic Data, Literary Theory",
+      "source_year": "2004",
+      "source_course_identity_excerpt": "Stanford University ENGLISH 366E: Electronic Data, Literary Theory - Syllabus Winter 2004",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Finneran, Richard. Editor. The Literary Text in the Digital Age. Michigan: University of Michigan Press, 1996.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:336901b61d301cd39b6f",
+          "code": "ENGLISH366E",
+          "title": "Electronic Data, Literary Theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Literary Text in the Digital Age",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Finneran, Richard. Editor. The Literary Text in the Digital Age. Michigan: University of Michigan Press, 1996.",
+          "role_evidence": null
+        },
+        {
+          "title": "Electronic Texts in the Humanities",
+          "authors": "Hockey, Susan",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Hockey, Susan. Electronic Texts in the Humanities. New York: Oxford UP, 2000.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "f5e2184a6fb28a68e38a8cfb396dd054ca9d4ff14be5ae68fd5cdb4d9d730560"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-181437bfe0b42caff35e",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/~daveyh/jennifer_summit/jennifersummit-images/Syllabus%20for%20Seminar%20on%20the%20Teaching%20of%20Literature.pdf",
+      "source_title": "ENGLISH397X: Seminar on the Teaching of Literature: How We Teach & Why",
+      "source_course_code": "ENGLISH397X",
+      "source_course_title": "Seminar on the Teaching of Literature: How We Teach & Why",
+      "source_year": "2009",
+      "source_course_identity_excerpt": "Seminar on the Teaching of Literature: How We Teach & Why Education 405x English 397x Fall 2009",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Rabinowitz, P. J. & Smith, M. W. (1998). Authorizing readers: Resistance and respect in the teaching of literature. New York, NY: Teachers College Press.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-public-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:b2e0c11469f3bf4b9dbc",
+          "code": "ENGLISH397X",
+          "title": "Seminar on the Teaching of Literature: How We Teach & Why",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Authorizing readers: Resistance and respect in the teaching of literature",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Rabinowitz, P. J. & Smith, M. W. (1998). Authorizing readers: Resistance and respect in the teaching of literature. New York, NY: Teachers College Press.",
+          "role_evidence": null
+        },
+        {
+          "title": "The crafty reader",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Scholes, R. (2001). The crafty reader. New Haven, CT: Yale University Press.",
+          "role_evidence": null
+        },
+        {
+          "title": "Teaching literature",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Showalter, E. (2003). Teaching literature. Wiley Blackwell.",
+          "role_evidence": null
+        },
+        {
+          "title": "Reading reconsidered: Literature and literacy in high school",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Wolf, D. P. (1998). Reading reconsidered: Literature and literacy in high school. New York, NY: The College Board.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "ccc4bc7ea6ffec5e0103ca3cb2c91b0b0bf01fb046d1e8688082a4da1c49fb17"
+      },
+      "source_identity_basis": "source-header"
+    }
+  ]
+}

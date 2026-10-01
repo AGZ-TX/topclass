@@ -1,0 +1,53 @@
+{
+  "checked_on": "2026-10-01",
+  "institution": "Stanford University",
+  "scope": "Explicitly dated historical official course identities from indexed source excerpts; not current offerings or adoptions.",
+  "source_years": [
+    "2002",
+    "2004",
+    "2008",
+    "2009",
+    "2010",
+    "2012",
+    "2013",
+    "2017",
+    "2018",
+    "2022",
+    "2024",
+    "2025"
+  ],
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "courses.json.xz",
+      "institution": "Stanford University",
+      "records": 16,
+      "primary_area_counts": {
+        "humanities-history-languages": 4,
+        "mathematics-statistics": 1,
+        "natural-physical-sciences": 1,
+        "other-academic-subject": 10
+      },
+      "expertise_tag_counts": {
+        "ai-data": 1,
+        "education-teaching": 1,
+        "history-archaeology": 1,
+        "literature-cultural-studies": 2,
+        "math-foundations": 2,
+        "physics-astronomy": 1,
+        "statistics-research-methods": 1
+      },
+      "classification_status_counts": {
+        "candidate": 6,
+        "needs-review": 10
+      },
+      "review_needed": 10,
+      "unmapped_area_count": 10,
+      "compressed_bytes": 3756,
+      "compressed_sha256": "b261ee34ce506376e6c4aaa6c1ad6af7fb0f238b7c9b27b388b6d1db46b321c5"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "institution": "Columbia University",
+  "catalog_year": "mixed explicit source years and undated",
+  "compilation_year": "2025-2026",
+  "checked_on": "2026-10-01",
+  "source_kind": "public historical syllabus course identity supplement",
+  "catalog_scope": "Literal public Mechanical Engineering syllabus archive identities without a supported existing catalog title/code join; not a current catalog or term schedule.",
+  "not_a_current_catalog": true,
+  "not_a_term_schedule": true,
+  "knowledge_corpus_processed": false,
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "columbia-public-syllabus-courses.json.xz",
+      "institution": "Columbia University",
+      "records": 21,
+      "primary_area_counts": {
+        "engineering-applied-technology": 21
+      },
+      "expertise_tag_counts": {
+        "ai-data": 1,
+        "biology-genetics": 1,
+        "math-foundations": 1,
+        "mechanical-manufacturing": 4,
+        "robotics-controls": 3
+      },
+      "classification_status_counts": {
+        "candidate": 21
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 4180,
+      "compressed_sha256": "c1fd64959f4513a705814b6a24d121b0d0ccc57e0e7f7604d5a9240c71d6d7fc"
+    }
+  ]
+}

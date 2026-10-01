@@ -1,0 +1,20 @@
+{
+  "institution": "Columbia University",
+  "catalog_year": "mixed explicit source years and undated",
+  "compilation_year": "2025-2026",
+  "checked_on": "2026-10-01",
+  "source_kind": "public historical syllabus course identity supplement",
+  "catalog_scope": "Literal public Mechanical Engineering syllabus archive identities without a supported existing catalog title/code join; not a current catalog or term schedule.",
+  "not_a_current_catalog": true,
+  "not_a_term_schedule": true,
+  "knowledge_corpus_processed": false,
+  "files": [
+    {
+      "file": "columbia-public-syllabus-courses.json.xz",
+      "collection": "courses",
+      "records": 21,
+      "compressed_bytes": 2452,
+      "compressed_sha256": "953b666d0e10a181124b4197f03814570d7b419ad5590cc25838eeb47a325419"
+    }
+  ]
+}

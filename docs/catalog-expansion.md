@@ -4,7 +4,9 @@
 
 On 27 September 2026 the user expanded the map to every academic subject at the same 12 universities: Berkeley, Brown, Carnegie Mellon, Columbia, Cornell, Dartmouth, Harvard, MIT, Penn, Princeton, Stanford, and Yale. The original v0.4 dataset and C001-C366 identifiers remain unchanged.
 
-The current snapshot contains 100,714 source course rows across 24 dataset pairs and 25 course inventory files. Merging stable course keys produces 94,657 map identities. The sources comprise 100,179 year-labelled catalog, offering, and program-curriculum rows; 487 additional Fall 2026 Princeton eCampus bookstore identities whose Registrar status is unverified; and 48 undated Weill Cornell PHS catalog records. These mixed scopes are not a count of courses confirmed to run in one term. The 366 v0.4 records remain a separate historical baseline.
+The current registered inventory contains 102,532 source course rows across 27 dataset pairs and 28 course inventory files. This includes the earlier 100,714-row snapshot and 1,818 separately scoped historical source identities added on 1 October 2026. These rows are not courses confirmed to run in 2026–27. The 366 v0.4 records remain a separate historical baseline.
+
+The earlier snapshot contains 100,714 source rows across 24 dataset pairs and 25 inventory files. Merging its stable course keys produces 94,657 map identities. Its sources comprise 100,179 year-labelled catalog, offering, and program-curriculum rows; 487 additional Fall 2026 Princeton eCampus bookstore identities whose Registrar status is unverified; and 48 undated Weill Cornell PHS catalog records. The table below preserves these earlier counts and scopes; it excludes the three historical additions.
 
 - A **catalog entry** is an institution's description of a course. It does not prove a course is scheduled in a given term.
 - A **term offering** is evidence that an institution scheduled a course for a named term. It is distinct from its lecture, lab, discussion, or section rows.
@@ -36,11 +38,25 @@ The official sources are linked from each course record and the import manifests
 
 The all-12 request is represented in the inventory, but coverage remains partial where a source is school-specific, term-specific, incomplete, undated, or inaccessible. Princeton annual catalogs are broader than the available term schedule; Columbia SIPA and Journalism sources are partial; Yale still excludes several professional schools; WCM’s unified course catalog requires a login; and Brown, Harvard, Dartmouth, and CMU retain the limits listed above. Do not describe this snapshot as every course offered across all schools at all 12 universities.
 
+## Historical source inventories added on 1 October 2026
+
+These three collections preserve official source identities that do not have a supported join to an existing saved catalog identity. Each has a separate classification index. They add course evidence, not term schedules or current book-adoption claims.
+
+| Collection | Source rows | Date and access limits |
+|---|---:|---|
+| `mit-ocw-course-archives-2026-10-01` | 1,781 | Historical MIT OpenCourseWare identities. Printed course-header dates take precedence over dates in URLs. A historical reading list does not prove a current offering or current book adoption. |
+| `stanford-public-course-archives-2026-10-01` | 16 | Historical official Stanford identities supported by indexed excerpts only. The live source returned HTTP 403. Live content, current offerings, and current adoption remain unverified. |
+| `columbia-public-course-archives-2026-10-01` | 21 | Literal public Mechanical Engineering syllabus identities. An individual syllabus uses its explicitly stated date or `undated`. The separate compilation year is 2025–2026; it is not an inferred course date or adoption year. |
+| **Historical additions** | **1,818** | **Preserved separately from the earlier catalog and offering snapshot.** |
+| **Combined registered source rows** | **102,532** | **100,714 earlier rows plus 1,818 historical additions; 27 dataset pairs and 28 inventory files.** |
+
+Source rows can overlap across versions and do not equal unique course identities. The collection date, 1 October 2026, also does not establish when a course ran. Exact course codes, titles, source dates, URLs, and access limits remain in the source inventories.
+
 ## Academic and expertise labels
 
 Each imported course has academic-area candidates and may have several cross-cutting specialty tags. Taxonomy 2.0 has 21 broad areas plus an explicit unmapped bucket, and 37 specialties. Classification evidence stores official labels, matched fields and phrases, and source fingerprints. Equal-strength primary conflicts remain unresolved rather than being decided alphabetically. These rules do not establish learning outcomes. The 487 Princeton eCampus-only rows have no verified Registrar department/course descriptions, so they remain unmapped and flagged for review.
 
-Verification covers all 100,714 source rows under taxonomy 2.0 and rules-v2. There are 17,599 source rows marked for review, including description-only classifications, conflicting primary subjects, and the earlier source/parser gaps. This is not a measured error count. A course can occur in several source views, and merged views can add further review flags. Source-bound reviews, sampling, and evaluation are described in [the education map](education-map.md). Course filters and exports remain available through scripts/course_map.py.
+The current verifier passes all 102,532 source rows under taxonomy 2.0 and rules-v2. It reports 18,658 source rows marked for review across the mixed current-catalog and historical-archive scopes. The earlier 100,714-row snapshot had 17,599 review rows. These flags include description-only classifications, conflicting primary subjects, and source/parser gaps; they are not a measured error count. The three historical additions have separate classification indexes. A course can occur in several source views, and merged views can add further review flags. Source-bound reviews, sampling, and evaluation are described in [the education map](education-map.md). Course filters and exports remain available through scripts/course_map.py.
 
 ## Course materials and repeated resources
 

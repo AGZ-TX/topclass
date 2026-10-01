@@ -1,0 +1,41 @@
+{
+  "format": "topclass-public-course-reading-collection-v1",
+  "institution": "Stanford University",
+  "checked_on": "2026-10-01",
+  "scope": "Selected registered subject course HTML routes and explicitly linked same-course bibliography metadata HTML pages; not all Stanford courses.",
+  "inventory_sha256": "1807602b05b1e6c6b19363ab168ead0c3e28ba3f4b51d4c6b002ce368ebbcbac",
+  "initial_page_candidates": 640,
+  "pages_inspected": 55,
+  "network_requests_this_run": 55,
+  "source_records": 0,
+  "course_keys": 0,
+  "book_mentions": 0,
+  "unlinked_candidates": 0,
+  "outcome_counts": {
+    "no-supported-bibliography-parser-result": 22,
+    "source-unavailable": 33
+  },
+  "stop": {
+    "url": "https://web.stanford.edu/class/ee101b/",
+    "status": 403
+  },
+  "files": [
+    {
+      "file": "evidence.json",
+      "sha256": "7c1ebe2be144d42e1abdcdf5ee4337afb535eb929a26d7eca2bbfaea7d67c12a"
+    },
+    {
+      "file": "candidates.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "outcomes.json",
+      "sha256": "18c144707ddd5f40aa1f083de185f7c246a5eae9e7ab9e94677ef10ced802a1f"
+    }
+  ],
+  "boundaries": [
+    "Public HTML metadata only; no books, PDFs, authentication, model calls, or class schedules collected.",
+    "No parser result is not evidence that a course needs no books.",
+    "Checkpoints are private, hash-verified, and resumable; access denials and rate limits globally stop collection."
+  ]
+}

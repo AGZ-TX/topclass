@@ -6,7 +6,7 @@ Topclass is not a book library. Save book titles, source-stated authors and edit
 
 ## Saved evidence
 
-The evidence is saved in `data/expansion/reading-enrichment-2026-10-01/`. It uses public university syllabi, reading lists, course pages, and authorized public library reserve metadata. It adds reading evidence to existing course identities; it does not add courses or change the original catalogs. [Bulk collection](bulk-readings.md) explains the repeatable collectors and their source limits.
+The evidence is saved in `data/expansion/reading-enrichment-2026-10-01/`. It uses public university syllabi, reading lists, course pages, and authorized public library reserve metadata. It adds reading evidence to registered course identities; the reading compiler does not create courses or change original catalogs. Separate official historical inventories can register an archived course when its literal identity does not match a current catalog entry. They do not establish a current offering. [Bulk collection](bulk-readings.md) explains the repeatable collectors and their source limits.
 
 Each record keeps the source URL, course code and title, source year, exact book citation, reading role, and the saved catalog identity. Authors, editions, and ISBNs remain unknown unless a source states them. An ISBN checksum is not independent proof of an edition.
 
@@ -21,7 +21,7 @@ mkdir -p derived_private
 python3 scripts/book_matches.py --all-saved --format csv --out derived_private/course-books.csv
 ```
 
-The default view uses the named-book mentions in the latest reading supplement. Its manifest counts all materials, including a non-book online guide; the book view excludes non-book resources. `--all-saved` uses the complete saved materials ledger. Each reading-list mention stays separate, including older course versions. These are reading records, not a count of unique books or complete university coverage. Output folders must already exist. The exporter does not overwrite a file.
+The default view uses the named-book mentions in the latest reading supplement. Its manifest counts all materials, including online guides and literary works not identified as book editions; the book view excludes non-book resources. `--all-saved` uses the complete saved materials ledger. Each reading-list mention stays separate, including older course versions. These are reading records, not a count of unique books or complete university coverage. Output folders must already exist. The exporter does not overwrite a file.
 
 `assigned_isbn` is a checksum-valid ISBN stated in the course evidence. `matched_isbn` is that ISBN or a publisher ISBN matched to an explicitly stated edition. A checksum-valid course ISBN is not independently verified. `candidate_isbn` can be an unresolved publisher match or a library reserve ISBN. Library candidates leave assigned ISBNs and editions blank; `isbn_origin` and `library_edition` keep their provenance clear. Missing ISBNs stay blank.
 
@@ -29,7 +29,9 @@ The two `isbn-evidence-*.json` files save publisher metadata separately from the
 
 The first ISBN pass adds 12 edition matches and three unconfirmed reissue or regional-format candidates. Together with 26 original course-listed ISBNs, these account for 41 of the initial sample's 103 reading mentions. The other 62 initially remained unresolved. Two explicitly stated editions lack accessible publisher ISBN evidence; their checked endpoints and gaps are saved with the research records. These historical counts refer to mentions, not unique books. Later reading additions do not inherit those publisher resolutions.
 
-The complete saved-ledger export has 16,798 named-book records across 3,302 course keys. The curated supplement has 8,886 book mentions at 1,160 keys, with 3,545 course-listed ISBNs, 12 publisher edition matches, 1,828 library ISBN candidates, three publisher candidates, 3,475 missing ISBNs, and 23 invalid source ISBNs. All rows retain a course code and title. Course keys can represent the same course in separate saved datasets or historical versions; they are not a count of distinct courses or complete coverage.
+The complete saved ledger has 33,356 raw book-evidence rows and 4,856 raw keys with named books. The curated supplement has 7,700 source records, 25,469 materials, and 25,444 book mentions at 2,720 raw course keys. Its ISBN summary has 17,306 checksum-valid course-source ISBN rows, 12 publisher edition matches, 1,828 library ISBN candidates, three publisher candidates, 6,200 missing ISBNs, and 95 invalid source ISBNs. All rows retain a course code and title. Raw keys can represent separate saved datasets or historical versions; they are not a count of distinct courses or complete coverage.
+
+The main university → courses → books projection groups those source versions conservatively. It has 96,325 course groups, 4,788 with named books, and 31,256 displayed course-to-book links; 91,537 groups remain without named-book evidence. The registered inventories hold 102,532 source rows in 27 dataset pairs and 28 files. Their 96,475 stable expansion keys plus 366 baseline keys produce 96,841 ledger keys. These different counts describe different views, not conflicting course totals.
 
 Do not fill an unknown edition with the publisher's newest edition. A later reissue or regional printing can be useful as a candidate, but it is not evidence of the edition assigned by an older course. Publisher author and title corrections stay separate from the source wording. The export does not change course reading roles or mark books as downloaded, processed, or currently adopted.
 
@@ -48,13 +50,13 @@ python3 scripts/reading_coverage.py --university Yale --format csv
 python3 scripts/reading_coverage.py --format csv --out derived_private/reading-coverage.csv
 ```
 
-The default report gives one row for each university. It separates expansion and historical baseline course keys, courses with named books, book mentions and roles, inspected curated reading sources, and courses without a curated reading source. `--by-code-prefix` adds groups based on saved course codes; these are not verified departments. These are saved keys, not a complete university denominator or verified distinct courses.
+The default report gives one row for each university. It separates expansion and historical baseline course keys, courses with named books, book mentions and roles, inspected curated reading sources, and courses without a curated reading source. The current report has 7,667 inspected source records at 2,698 raw keys; it excludes 33 new Stanford indexed-only records from inspected live-source counts. `--by-code-prefix` adds groups based on saved course codes; these are not verified departments. These are saved keys, not a complete university denominator or verified distinct courses.
 
 Inspection means that a validated curated source was read for named material evidence. It does not mean the entire current reading list was captured. Catalog-description searches and older bookstore records do not automatically become inspected curated reading sources. The report retains earlier source-status counts as a separate, overlapping axis, even when a later source names a book. Unsearched, blocked, and no-citation lookups do not mean no books are needed.
 
 The local report validates saved manifest hashes. It makes no network calls, and it does not recheck adoption. Complete current reading lists remain `not-established`.
 
-Some evidence comes from readable indexed copies of official pages whose live URL now fails. Those records state the indexed-source provenance and live access gap. An inspected saved citation does not mean its public link still works.
+Some evidence comes from readable indexed copies of official pages whose live URL now fails. Those records state the indexed-source provenance and live access gap. New indexed-only evidence uses an explicit unverified-live status, does not count as live source inspection, and shows that status in the book export and HTML map. An inspected saved citation does not mean its public link still works.
 
 ## Reproduce the supplement
 
@@ -71,9 +73,11 @@ The verifier checks saved hashes, citations, reading roles, declared course iden
 ## Add another source
 
 1. Read the official course source and confirm its code, title, date, and reading list.
-2. Find the exact course key in a registered raw inventory. Keep an unsupported match as a research gap.
+2. Find the exact course key in a registered raw inventory. If an official archive has a supported but different course identity, register a separate source-bound historical inventory and classification index first. Do not infer equivalence to a current same-code course. Keep unsupported identities as research gaps.
 3. Save the exact citation and its required, optional, recommended, or unstated role in an `evidence-*.json` file. Do not fill missing metadata from memory. A negated requirement does not support a required role; the validator requires clear positive wording and is not a complete language parser.
 4. Validate and rebuild the supplement, then rebuild the consolidated materials map.
 5. Report net new course-to-book candidates and newly supported courses. Repeated mentions are not new books or processed knowledge.
 
-The original passes were small samples. The bulk pass greatly expands MIT and Harvard, with smaller gains at CMU and Dartmouth. Coverage remains partial and uneven. Only sources with a supported course match add reading links; malformed reserve headings retain their raw metadata as unparsed leads. Further work should target the remaining public course and subject gaps, not term schedules. See [bulk collection](bulk-readings.md), [catalog coverage](catalog-expansion.md), [progress](status.md), and [resource recurrence](resource-recurrence.md) for the current counts and limits.
+The original passes were small samples. The historical bulk pass expanded MIT and Harvard, with smaller gains at CMU and Dartmouth. The later targeted pass raises main-map Stanford coverage from 14 to 42 groups and 51 to 142 book links; MIT from 446 to 1,857 groups and 3,704 to 19,189 links; and Columbia from 24 to 84 groups and 33 to 243 links. It preserves all 95,023 earlier ledger keys and 26,562 earlier material dictionaries, adding 1,818 historical keys and 16,581 material dictionaries.
+
+Stanford's new sources are indexed-only after a live HTTP 403. MIT's printed source dates take precedence over URL dates. Columbia preserves explicit individual syllabus dates or `undated`, separately from its compilation year. None establishes current adoption. Coverage remains partial and uneven. Only supported course matches add reading links; malformed reserve headings remain unparsed leads. Further work should target public course and subject gaps, not term schedules. See [bulk collection](bulk-readings.md), [catalog coverage](catalog-expansion.md), [progress](status.md), and [resource recurrence](resource-recurrence.md) for counts and limits.

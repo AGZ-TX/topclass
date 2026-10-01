@@ -1,0 +1,16 @@
+{
+  "checked_on": "2026-10-01",
+  "scope": "Manually transcribed explicit indexed official course bibliography metadata; native live collection remains stopped.",
+  "source_records": 33,
+  "book_mentions": 95,
+  "course_keys": 30,
+  "historical_archive_course_rows": 16,
+  "indexed_only": true,
+  "files": [
+    {
+      "file": "evidence.json",
+      "sha256": "c759222726f6875e7aab2ce11b625ec72b9ffa1a5b36ffda89656a8c814251e5"
+    }
+  ],
+  "observations_sha256": "d5f1a1a8912ecf9d8f03d5c924a71302c5418eac025af06319b7849c28c0c970"
+}

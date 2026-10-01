@@ -1,0 +1,69 @@
+{
+  "checked_on": "2026-10-01",
+  "institution": "Massachusetts Institute of Technology",
+  "source_kind": "historical-official-course-archive",
+  "source_url": "https://ocw.mit.edu/sitemap.xml",
+  "scope": "All dated academic OCW course versions exposed by the public sitemap. Historical source identities are separate from current catalog subjects; no term schedules or current-adoption claim.",
+  "candidate_count": 2574,
+  "completed_candidates": 2574,
+  "source_pages": 4724,
+  "linked_sources": 2077,
+  "linked_course_keys": 1502,
+  "book_mentions": 16253,
+  "historical_course_rows": 1781,
+  "quarantined_sources": 0,
+  "stopped": null,
+  "metadata_access": {
+    "protocol": "Public HTTPS HTML/XML metadata only",
+    "maximum_response_bytes": 3000000,
+    "timeout_seconds": 25,
+    "workers": 2,
+    "delay_seconds": 0.25,
+    "global_stop_statuses": [
+      401,
+      403,
+      429
+    ],
+    "offline_reproduction": true,
+    "network_requests": 0,
+    "cached_requests": 7096,
+    "legacy_unhashed_cache_entries_reused": 4552,
+    "legacy_cache_policy": "Legacy source checkpoints are reused unchanged and explicitly recorded; new checkpoints carry validated content hashes. Source outcome hashes bind the exact bytes parsed in this replay."
+  },
+  "inputs": [
+    {
+      "path": "/tmp/topclass-mit-public-foeM0yRv/sitemap.xml",
+      "sha256": "f5a6b2f7b28f4bcfb0fe3d455d4176b488c5fa3f208f7ae2cdf61de767d2b922"
+    },
+    {
+      "path": "data/expansion/mit-catalog-2026-27/mit.json.xz",
+      "sha256": "2023a6d1b27aabc7aff15b2f0c6ac037df54501cb50cd5bdf854490aad2830ef"
+    },
+    {
+      "path": "data/expansion/mit-ocw-readings-2026-10-01/evidence-f.json",
+      "sha256": "120c4189e1b787ce9c1cea7986cc1f062be28402216b2484dd0c926977aee6de"
+    },
+    {
+      "path": "data/expansion/mit-ocw-readings-2026-10-01/eecs-renumbering.json",
+      "sha256": "4f2aa79c304be04fb99e1d362dba3948abfbd61536281e78070582a35958c3ac"
+    }
+  ],
+  "files": [
+    {
+      "file": "candidates.json",
+      "sha256": "eeef80933d50b58661eb8f768c10d95b1ec61e8b8341c68de8f110fd8b8a3377"
+    },
+    {
+      "file": "evidence.json",
+      "sha256": "f4b6891fb2d9e4c7cff0c2f3f866aa61b1262332f88b52b8c739be9bee27aa89"
+    },
+    {
+      "file": "source-outcomes.json",
+      "sha256": "34c7d1c3f26be6cb3e369caa9163280b11dbd65650ce620c6b3b4ee4571fec29"
+    },
+    {
+      "file": "public-sitemap.xml",
+      "sha256": "f5a6b2f7b28f4bcfb0fe3d455d4176b488c5fa3f208f7ae2cdf61de767d2b922"
+    }
+  ]
+}

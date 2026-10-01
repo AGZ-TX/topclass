@@ -1,5 +1,6 @@
 import json
 import hashlib
+import lzma
 import io
 import sys
 import tempfile
@@ -11,7 +12,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from mit_ocw_readings import AccessLimit, CachedClient, build_record, discover_candidates, discover_links, main, parse_page
+from mit_ocw_readings import AccessLimit, CachedClient, archive_candidates, archive_target, build_record, discover_candidates, discover_links, main, parse_page, research_archive, load_archive_results, validate_archive_paths, harvest_archives, save_json, write_archive_snapshot
 
 
 def html(body, code="18.100B", title="Real Analysis"):
@@ -19,6 +20,258 @@ def html(body, code="18.100B", title="Real Analysis"):
 
 
 class MitOcwReadingsTests(unittest.TestCase):
+    def test_archive_source_year_uses_the_printed_header_not_a_stale_url_year(self):
+        candidate = {'url': 'https://ocw.mit.edu/courses/6-s191-introduction-to-deep-learning-january-iap-2020', 'year': 2020}
+        body = html('<p>Smith. <em>A Named Book</em>. Springer, 2000.</p>', code='6.S191', title='Introduction to Deep Learning').replace('Spring 2025', 'January IAP 2026').encode()
+        with tempfile.TemporaryDirectory() as folder:
+            client = CachedClient(Path(folder), delay=0, fetcher=lambda url: body)
+            records, outcomes, archive = research_archive(candidate, client, [])
+        self.assertEqual(archive['source_year'], '2026')
+        self.assertEqual(archive['source_url_year'], '2020')
+        self.assertEqual(records[0]['source_year'], '2026')
+        self.assertEqual(records[0]['source_url_year'], '2020')
+        self.assertTrue(any('year' in gap for gap in records[0]['gaps']))
+        self.assertEqual(outcomes[0]['source_year'], '2026')
+
+    def test_printed_course_number_digits_are_not_mistaken_for_the_source_year(self):
+        page = parse_page(html('<p>Smith. <em>A Named Book</em>. Springer, 2000.</p>', code='6.2004').replace('Spring 2025', 'Spring 2024'))
+        self.assertEqual(page['source_course_year'], '2024')
+
+    def test_archive_publication_uses_the_exact_inputs_captured_before_acquisition(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            sitemap = root/'sitemap.xml'
+            original_sitemap = '<sitemapindex><sitemap><loc>https://ocw.mit.edu/courses/18-100b-analysis-spring-2005/sitemap.xml</loc></sitemap></sitemapindex>'
+            sitemap.write_text(original_sitemap)
+            catalog = root/'catalog.json'
+            original_catalog = json.dumps({'courses': [{'code': '18.100B', 'title': 'Real Analysis', 'course_key': 'mit:one'}]})
+            catalog.write_text(original_catalog)
+            previous = root/'previous.json'
+            previous.write_text(json.dumps({'evidence': []}))
+            actual_research = research_archive
+            def mutate_input(candidate, client, rows, mappings):
+                sitemap.write_text('<sitemapindex/>')
+                catalog.write_text(json.dumps({'courses': []}))
+                return actual_research(candidate, client, rows, mappings)
+            actual_client = CachedClient
+            body = html('<p>Smith. <em>A Named Book</em>. Springer, 2000.</p>').encode()
+            with patch('mit_ocw_readings.CachedClient', side_effect=lambda folder, **kwargs: actual_client(folder, delay=0, fetcher=lambda url: body, **kwargs)), patch('mit_ocw_readings.research_archive', side_effect=mutate_input), redirect_stdout(io.StringIO()):
+                main(['--all-archives', '--sitemap', str(sitemap), '--catalog', str(catalog), '--previous-evidence', str(previous), '--cache', str(root/'cache'), '--out', str(root/'out'), '--archive-out', str(root/'archive')])
+            manifest = json.loads((root/'out'/'manifest.json').read_text())
+            self.assertEqual(manifest['inputs'][0]['sha256'], hashlib.sha256(original_sitemap.encode()).hexdigest())
+            self.assertEqual(manifest['inputs'][1]['sha256'], hashlib.sha256(original_catalog.encode()).hexdigest())
+            self.assertEqual((root/'out'/'public-sitemap.xml').read_text(), original_sitemap)
+
+    def test_archive_output_changes_during_acquisition_are_not_overwritten(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            out = root/'out'
+            out.mkdir()
+            (out/'evidence.json').write_text('preserve existing material')
+            sitemap = root/'sitemap.xml'
+            sitemap.write_text('<sitemapindex/>')
+            self.assertRaises(FileExistsError, write_archive_snapshot, out, root/'archive', [], [], [], [], [], None, 0, '2026-10-01', [sitemap])
+            self.assertEqual((out/'evidence.json').read_text(), 'preserve existing material')
+            self.assertFalse((root/'archive').exists())
+
+    def test_archive_checkpoints_are_batched_and_final_results_are_persisted(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            candidates = [{'url': 'https://ocw.mit.edu/courses/example-' + str(index), 'year': 2000} for index in range(45)]
+            client = CachedClient(root/'cache', delay=0, offline=True)
+            path = root/'cache'/'archive-results.json'
+            with patch('mit_ocw_readings.research_archive', return_value=([], [], None)), patch('mit_ocw_readings.save_json', wraps=save_json) as writes:
+                harvest_archives(candidates, [], [], client, path, [])
+            self.assertLessEqual(writes.call_count, 3)
+            self.assertEqual(len(json.loads(path.read_text())['results']), 45)
+
+    def test_prose_and_section_labels_are_not_imported_as_author_names(self):
+        body = '<h2>Readings</h2><p>9 Models of Organization Change Kanter, Rosabeth Moss, Barry A. Stein, and Todd D. Jick. <em>The Challenge of Organizational Change</em>. Free Press, 1992.</p><p>Etcoff, Nancy. Excerpt from <em>Survival of the Prettiest</em>. MIT Press, 2000.</p>'
+        materials = parse_page(html(body))['materials']
+        self.assertEqual(len(materials), 2)
+        self.assertIsNone(materials[0]['authors'])
+        self.assertIsNone(materials[1]['authors'])
+        self.assertEqual(materials[1]['reading_extent'], 'chapter-or-excerpt')
+
+    def test_prefix_chapter_reference_does_not_claim_assignment_of_the_whole_book(self):
+        material = parse_page(html('<p>Chapters 5 and 6 in <em>A Named Book</em>. Springer, 2000.</p>'))['materials'][0]
+        self.assertIsNone(material['authors'])
+        self.assertEqual(material['reading_extent'], 'chapter-or-excerpt')
+
+    def test_archive_cli_writes_hash_bound_inventory_and_evidence_to_fresh_outputs(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            sitemap = root / 'sitemap.xml'
+            sitemap.write_text('<sitemapindex><sitemap><loc>https://ocw.mit.edu/courses/18-100b-advanced-analysis-spring-2005/sitemap.xml</loc></sitemap></sitemapindex>')
+            catalog = root / 'catalog.json'
+            catalog.write_text(json.dumps({'courses': [{'code': '18.100B', 'title': 'Real Analysis', 'course_key': 'mit:one'}]}))
+            previous = root / 'previous.json'
+            previous.write_text(json.dumps({'evidence': []}))
+            out, archives = root / 'readings', root / 'mit-ocw-course-archives-2026-10-01'
+            body = html('<h2>Textbook</h2><p>Smith. <em>A Named Book</em>. Springer, 2000.</p>', title='Advanced Real Analysis').encode()
+            actual_client = CachedClient
+            with patch('mit_ocw_readings.CachedClient', side_effect=lambda folder, **kwargs: actual_client(folder, delay=0, fetcher=lambda url: body, **kwargs)), redirect_stdout(io.StringIO()):
+                self.assertEqual(main(['--all-archives', '--sitemap', str(sitemap), '--catalog', str(catalog), '--previous-evidence', str(previous), '--cache', str(root/'cache'), '--out', str(out), '--archive-out', str(archives)]), 0)
+            manifest = json.loads((out/'manifest.json').read_text())
+            self.assertEqual(manifest['historical_course_rows'], 1)
+            self.assertEqual(manifest['book_mentions'], 1)
+            for entry in manifest['files']:
+                self.assertEqual(hashlib.sha256((out/entry['file']).read_bytes()).hexdigest(), entry['sha256'])
+            inventory = json.loads(lzma.decompress((archives/'courses.json.xz').read_bytes()))
+            evidence = json.loads((out/'evidence.json').read_text())['evidence'][0]
+            self.assertEqual(evidence['matches'][0]['course_key'], inventory['courses'][0]['course_key'])
+            self.assertEqual(evidence['source_capture_sha256'], hashlib.sha256(body).hexdigest())
+            checkpoint = json.loads((root/'cache'/'archive-results.json').read_text())
+            self.assertEqual(checkpoint['format'], 'topclass-ocw-archive-checkpoint-v1')
+            self.assertTrue(checkpoint['results_sha256'])
+
+    def test_empty_emphasis_does_not_hide_other_valid_books_on_the_page(self):
+        page = parse_page(html('<p>Course information <em>...</em>.</p><h2>Textbook</h2><p>Smith. <em>A Named Book</em>. Springer, 2000.</p>'))
+        self.assertEqual([row['title'] for row in page['materials']], ['A Named Book'])
+
+    def test_new_cache_content_is_hash_bound_and_alteration_fails(self):
+        with tempfile.TemporaryDirectory() as folder:
+            client = CachedClient(Path(folder), delay=0, fetcher=lambda url: b'public metadata')
+            url = 'https://ocw.mit.edu/source'
+            client.get(url)
+            path = Path(folder) / (hashlib.sha256(url.encode()).hexdigest() + '.json')
+            payload = json.loads(path.read_text())
+            self.assertEqual(payload['content_sha256'], hashlib.sha256(b'public metadata').hexdigest())
+            payload['content'] = 'changed metadata'
+            path.write_text(json.dumps(payload))
+            self.assertRaises(ValueError, client.get, url)
+
+    def test_tampered_source_checkpoint_stops_uncached_requests_across_resume(self):
+        calls = []
+        with tempfile.TemporaryDirectory() as folder:
+            url = 'https://ocw.mit.edu/source'
+            path = Path(folder)/(hashlib.sha256(url.encode()).hexdigest()+'.json')
+            path.write_text(json.dumps({'url': url, 'content': 'changed', 'content_sha256': hashlib.sha256(b'original').hexdigest()}))
+            client = CachedClient(Path(folder), delay=0, fetcher=lambda requested: calls.append(requested))
+            self.assertRaises(AccessLimit, client.get, url)
+            resumed = CachedClient(Path(folder), delay=0, fetcher=lambda requested: calls.append(requested))
+            self.assertRaises(AccessLimit, resumed.get, 'https://ocw.mit.edu/not-cached')
+            self.assertEqual(calls, [])
+
+    def test_legacy_cache_is_reused_without_rewriting_and_explicitly_recorded(self):
+        with tempfile.TemporaryDirectory() as folder:
+            url = 'https://ocw.mit.edu/source'
+            path = Path(folder) / (hashlib.sha256(url.encode()).hexdigest() + '.json')
+            original = json.dumps({'url': url, 'content': 'legacy public metadata'})
+            path.write_text(original)
+            client = CachedClient(Path(folder), delay=0, fetcher=lambda url: self.fail('Unexpected network request'))
+            self.assertEqual(client.get(url), b'legacy public metadata')
+            self.assertEqual(client.legacy_cache_urls, {url})
+            self.assertEqual(path.read_text(), original)
+
+    def test_cache_symlinks_are_rejected_before_reading_or_fetching(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            target = root / 'target'
+            target.mkdir()
+            linked = root / 'linked'
+            linked.symlink_to(target, target_is_directory=True)
+            self.assertRaises(ValueError, CachedClient, linked)
+            url = 'https://ocw.mit.edu/source'
+            actual = root / 'actual.json'
+            actual.write_text(json.dumps({'url': url, 'content': 'metadata'}))
+            client = CachedClient(target, delay=0, fetcher=lambda url: self.fail('Unexpected network request'))
+            checkpoint = target / (hashlib.sha256(url.encode()).hexdigest() + '.json')
+            checkpoint.symlink_to(actual)
+            self.assertRaises(ValueError, client.get, url)
+            stop = target / 'access-limit.json'
+            stop.symlink_to(actual)
+            self.assertRaises(ValueError, CachedClient, target)
+
+    def test_offline_archive_replay_cannot_fetch_an_uncached_page(self):
+        calls = []
+        with tempfile.TemporaryDirectory() as folder:
+            client = CachedClient(Path(folder), delay=0, fetcher=lambda url: calls.append(url), offline=True)
+            self.assertRaises(ValueError, client.get, 'https://ocw.mit.edu/not-cached')
+        self.assertEqual(calls, [])
+
+    def test_archive_result_resume_rejects_changed_inputs_and_legacy_cache(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'archive-results.json'
+            path.write_text(json.dumps({"format": "topclass-ocw-archive-checkpoint-v1", "fingerprint": "old", "results": {"a": {}}, "results_sha256": hashlib.sha256(json.dumps({"a": {}}, sort_keys=True, ensure_ascii=False).encode()).hexdigest()}))
+            self.assertRaises(ValueError, load_archive_results, path, "new")
+            self.assertEqual(load_archive_results(path, "old"), {"a": {}})
+            self.assertEqual(load_archive_results(path, "new", reparse=True), {})
+            path.write_text(json.dumps({"a": {}}))
+            self.assertRaises(ValueError, load_archive_results, path, "old")
+
+    def test_archive_result_payload_tampering_is_rejected(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'archive-results.json'
+            path.write_text(json.dumps({"format": "topclass-ocw-archive-checkpoint-v1", "fingerprint": "same", "results": {"changed": {}}, "results_sha256": hashlib.sha256(b'{}').hexdigest()}))
+            self.assertRaises(ValueError, load_archive_results, path, "same")
+
+    def test_archive_output_parent_symlink_is_rejected(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root/'target').mkdir()
+            (root/'linked').symlink_to(root/'target', target_is_directory=True)
+            self.assertRaises(ValueError, validate_archive_paths, root/'linked'/'out', root/'archive', root/'cache')
+
+    def test_archive_outputs_and_cache_cannot_overlap_in_either_direction(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for output, archive, cache in ((root/'out', root/'out'/'archive', root/'cache'), (root/'out'/'nested', root/'out', root/'cache'), (root/'out', root/'archive', root/'out'/'cache'), (root/'cache'/'out', root/'archive', root/'cache'), (root/'out', root/'cache'/'archive', root/'cache'), (root/'out', root/'archive', root/'archive'/'cache')):
+                with self.subTest(output=output, archive=archive, cache=cache):
+                    self.assertRaises(ValueError, validate_archive_paths, output, archive, cache)
+            validate_archive_paths(root/'out', root/'archive', root/'cache')
+
+    def test_archive_discovery_keeps_sources_absent_from_the_current_catalog(self):
+        sitemap = '<sitemapindex><sitemap><loc>https://ocw.mit.edu/courses/sts-011-history-of-science-fall-2007/sitemap.xml</loc></sitemap><sitemap><loc>https://ocw.mit.edu/courses/18-100b-real-analysis-spring-2005/sitemap.xml</loc></sitemap><sitemap><loc>https://ocw.mit.edu/sitemap-www.xml</loc></sitemap></sitemapindex>'
+        candidates = archive_candidates(sitemap)
+        self.assertEqual(len(candidates), 2)
+        self.assertEqual({row["year"] for row in candidates}, {2005, 2007})
+
+    def test_archive_research_binds_readings_to_an_explicit_historical_identity(self):
+        candidate = {"url": "https://ocw.mit.edu/courses/18-100b-advanced-analysis-spring-2005", "year": 2005}
+        body = html('<h2>Required Textbook</h2><p>Smith. <em>A Named Book</em>. Springer, 2005.</p>', title="Advanced Real Analysis").encode()
+        with tempfile.TemporaryDirectory() as folder:
+            client = CachedClient(Path(folder), delay=0, fetcher=lambda url: body)
+            records, outcomes, archive = research_archive(candidate, client, [{"code": "18.100B", "title": "Real Analysis", "course_key": "mit:one"}])
+        self.assertEqual(records[0]["matches"][0]["inventory"], "mit-ocw-course-archives-2026-10-01")
+        self.assertEqual(records[0]["matches"][0]["course_key"], archive["course_key"])
+        self.assertTrue(records[0]["evidence_id"].startswith("mit-ocw-archive-"))
+        self.assertEqual(outcomes[0]["status"], "named-books")
+
+    def test_archive_identity_retains_historical_title_without_reusing_a_catalog_code(self):
+        candidate = {"url": "https://ocw.mit.edu/courses/18-100b-advanced-analysis-spring-2005", "year": 2005}
+        page = {"source_course_code": "18.100B", "source_course_title": "Advanced Real Analysis"}
+        catalog = [{"code": "18.100B", "title": "Real Analysis", "course_key": "mit:one"}]
+        row, archive = archive_target(candidate, page, catalog)
+        self.assertEqual(row["title"], "Advanced Real Analysis")
+        self.assertEqual(row["inventory"], "mit-ocw-course-archives-2026-10-01")
+        self.assertEqual(archive["source_year"], "2005")
+        self.assertEqual(archive["offering_status"], "historical-official-course-archive")
+        self.assertEqual(archive["source_url"], candidate["url"] + "/pages/syllabus/")
+        self.assertNotEqual(row["course_key"], "mit:one")
+        self.assertEqual(archive_target(candidate, page, catalog)[0]["course_key"], row["course_key"])
+
+    def test_archive_identity_prefers_exact_registered_code_and_title(self):
+        candidate = {"url": "https://ocw.mit.edu/courses/18-100b-real-analysis-spring-2005", "year": 2005}
+        page = {"source_course_code": "18.100B", "source_course_title": "Real Analysis"}
+        catalog = [{"code": "18.100B", "title": "Real Analysis", "course_key": "mit:one"}]
+        row, archive = archive_target(candidate, page, catalog)
+        self.assertEqual(row["course_key"], "mit:one")
+        self.assertIsNone(archive)
+
+    def test_archive_identity_rejects_missing_codes_and_text_resource_series(self):
+        candidate = {"url": "https://ocw.mit.edu/courses/example", "year": 2005}
+        for code, title in (("", "Real Analysis"), ("18.100B", ""), ("RES.18-001", "Calculus Online Textbook"), ("18.100B / 18.100C", "Real Analysis")):
+            with self.subTest(code=code, title=title):
+                self.assertRaises(ValueError, archive_target, candidate, {"source_course_code": code, "source_course_title": title}, [])
+
+    def test_sitemap_can_retain_all_historical_versions_for_the_same_subject(self):
+        sitemap = '<sitemapindex><sitemap><loc>https://ocw.mit.edu/courses/18-100b-real-analysis-spring-2020/sitemap.xml</loc></sitemap><sitemap><loc>https://ocw.mit.edu/courses/18-100b-real-analysis-spring-2025/sitemap.xml</loc></sitemap></sitemapindex>'
+        courses = [{"code": "18.100B", "title": "Real Analysis", "course_key": "mit:one"}]
+        candidates = discover_candidates(sitemap, courses, all_versions=True)
+        self.assertEqual([candidate["year"] for candidate in candidates], [2020, 2025])
+        self.assertEqual(len(discover_candidates(sitemap, courses)), 1)
+
     def test_sitemap_discovers_latest_matching_sources_without_department_quota(self):
         sitemap = '<sitemapindex><sitemap><loc>https://ocw.mit.edu/courses/18-100b-analysis-spring-2020/sitemap.xml</loc></sitemap><sitemap><loc>https://ocw.mit.edu/courses/18-100b-analysis-spring-2025/sitemap.xml</loc></sitemap><sitemap><loc>https://ocw.mit.edu/courses/21h-001-history-fall-2010/sitemap.xml</loc></sitemap></sitemapindex>'
         courses = [{"code": "18.100B", "title": "Real Analysis", "course_key": "mit:one"}, {"code": "21H.001", "title": "History", "course_key": "mit:two"}]

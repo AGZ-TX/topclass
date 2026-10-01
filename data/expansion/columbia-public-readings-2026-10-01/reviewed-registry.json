@@ -1,0 +1,1909 @@
+[
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "EEME E3601",
+    "title": "Introduction to Continuous Control Systems",
+    "source_year": "undated",
+    "identity_excerpt": "EEME E3601: Introduction to Continuous Control Systems",
+    "header_page": 3,
+    "end_page": 4,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 3–4; bibliography on physical page 3",
+    "books": [
+      {
+        "title": "Automatic Control Systems",
+        "citation": "Farid Golnaraghi and Benjamin C. Kuo, “Automatic Control Systems,” 10th Edition, McGraw Hill, New York, 2017.",
+        "edition": "10th Edition",
+        "physical_page": 3
+      },
+      {
+        "title": "Fundamentals of Speaker Recognition",
+        "citation": "Homayoon Beigi, “Fundamentals of Speaker Recognition”, Springer, New York, 2011.",
+        "physical_page": 3
+      },
+      {
+        "title": "An Introduction to Linear Control Systems",
+        "citation": "Thomas E. Fortman and Konard L. Hitz, “An Introduction to Linear Control Systems,” Control and Systems Theory Vol. 5, Marcel Dekker, Inc, New York, 1977.",
+        "physical_page": 3
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "EEME E4601",
+    "title": "Discrete Control Systems",
+    "source_year": "undated",
+    "identity_excerpt": "EEME E4601: Discrete Control Systems",
+    "header_page": 5,
+    "end_page": 6,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 5–6; bibliography on physical page 5",
+    "books": [
+      {
+        "title": "Digital Control System Analysis & Design",
+        "citation": "Charles L. Phillips, “Digital Control System Analysis & Design,” Pearson-Prentice Hall, New York, 2015, ISBN: 9780132938310.",
+        "isbn": "9780132938310",
+        "physical_page": 5
+      },
+      {
+        "title": "Fundamentals of Speaker Recognition",
+        "citation": "Homayoon Beigi, “Fundamentals of Speaker Recognition”, Springer, New York, 2011, ISBN: 9780387775913.",
+        "isbn": "9780387775913",
+        "physical_page": 5
+      },
+      {
+        "title": "An Introduction to Linear Control Systems",
+        "citation": "Thomas E. Fortman and Konard L. Hitz, “An Introduction to Linear Control Systems,” Control and Systems Theory Vol. 5, Marcel Dekker, Inc, New York, 1977.",
+        "physical_page": 5
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "EEME E6601",
+    "title": "Introduction to Control Theory",
+    "source_year": "undated",
+    "identity_excerpt": "EEME E6601 Introduction to Control Theory Syllabus",
+    "header_page": 7,
+    "end_page": 9,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 7–9; bibliography on physical page 7",
+    "books": [
+      {
+        "title": "Modern Control Engineering",
+        "citation": "Required Textbook, Modern Control Engineering, by Ogata, 5th Edition, ISBN- 13: 978- 0136156734.",
+        "isbn": "978- 0136156734",
+        "edition": "5th Edition",
+        "physical_page": 7
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "ENGI 4507",
+    "title": "Fundamental Design Tools",
+    "source_year": "undated",
+    "identity_excerpt": "ENGI 4507: Fundamental Design Tools",
+    "header_page": 10,
+    "end_page": 12,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 10–12; bibliography on physical page 10",
+    "books": [
+      {
+        "title": "SolidWorks 2023 Tutorial",
+        "citation": "SolidWorks 2023 Tutorial (older editions are nearly identical), by David C. Planchard, SDC Publications",
+        "physical_page": 10
+      },
+      {
+        "title": "Fundamentals of Graphic Communication",
+        "citation": "Fundamentals of Graphic Communication by Gary R. Bertoline and Eric N. Wiebe",
+        "physical_page": 10
+      },
+      {
+        "title": "Engineering Design Graphics",
+        "citation": "Engineering Design Graphics, by James M. Leake and Jacob L. Borgerson",
+        "physical_page": 10
+      },
+      {
+        "title": "Machine Design an Integrated Approach",
+        "citation": "Machine Design an Integrated Approach by Norton.",
+        "physical_page": 10
+      },
+      {
+        "title": "Design of Machinery",
+        "citation": "Design of Machinery by Norton",
+        "physical_page": 10
+      },
+      {
+        "title": "The Fundamentals of Machine Component Design",
+        "citation": "The Fundamentals of Machine Component Design, by Juvinall and Marshek",
+        "physical_page": 10
+      },
+      {
+        "title": "Shigley’s Mechanical Engineering Design",
+        "citation": "Shigley’s Mechanical Engineering Design by Budynas and Nisbett",
+        "physical_page": 10
+      },
+      {
+        "title": "Mechatronics and Measurement Systems",
+        "citation": "Mechatronics and Measurement Systems by Alciatore",
+        "physical_page": 10
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MEBM E4439",
+    "title": "Modeling and Identification of Dynamic Systems",
+    "source_year": "undated",
+    "identity_excerpt": "MEBM E4439 – Modeling and Identification of Dynamic Systems",
+    "header_page": 13,
+    "end_page": 13,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 13–13; bibliography on physical page 13",
+    "books": [
+      {
+        "title": "System Dynamics, An Introduction",
+        "citation": "Rowell, Wormley System Dynamics, An Introduction",
+        "physical_page": 13
+      },
+      {
+        "title": "Discrete-Time Control Problems using Matlab",
+        "citation": "Chow, Frederick, Chbat Discrete-Time Control Problems using Matlab",
+        "physical_page": 13
+      },
+      {
+        "title": "Dynamic System Biology Modeling and Simulation",
+        "citation": "DiStefano III Dynamic System Biology Modeling and Simulation",
+        "physical_page": 13
+      },
+      {
+        "title": "Identification of Dynamic Systems, Introduction with Applications",
+        "citation": "Iserman, Munchhof Identification of Dynamic Systems, Introduction with Applications",
+        "physical_page": 13
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MEBM E4710",
+    "title": "Morphogenesis: Shape and Structure in Biological Materials",
+    "source_year": "undated",
+    "identity_excerpt": "MEBM E4710 Morphogenesis: Shape and Structure in Biological Materials",
+    "header_page": 14,
+    "end_page": 14,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 14–14; bibliography on physical page 14",
+    "books": [
+      {
+        "title": "Mechanisms of Morphogenesis",
+        "citation": "Mechanisms of Morphogenesis, 2nd Edition, Jamie Davies (required)",
+        "edition": "2nd Edition",
+        "physical_page": 14
+      },
+      {
+        "title": "Biological Physics of the Developing Embryo",
+        "citation": "Biological Physics of the Developing Embryo, 1st Ed., by Forgacs and Newman, Cambridge University Press, 2005.",
+        "edition": "1st Ed.",
+        "physical_page": 14
+      },
+      {
+        "title": "Molecular Biology of the Cell",
+        "citation": "Molecular Biology of the Cell, 6th Ed., by Alberts et al., Garland, 2014.",
+        "edition": "6th Ed.",
+        "physical_page": 14
+      },
+      {
+        "title": "Physical Biology of the Cell",
+        "citation": "Physical Biology of the Cell, 2nd Ed., by Phillips, Kondev, Theriot, and Garcia, Garland Science, 2012.",
+        "edition": "2nd Ed.",
+        "physical_page": 14
+      },
+      {
+        "title": "Mechanics of Motor Proteins and the Cytoskeleton",
+        "citation": "Mechanics of Motor Proteins and the Cytoskeleton, by Jonathan Howard, Sinauer, 2001.",
+        "physical_page": 14
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECS 4510",
+    "title": "Evolutionary Computation and Design Automation",
+    "source_year": "undated",
+    "identity_excerpt": "MECS 4510 – Evolutionary Computation and Design Automation",
+    "header_page": 18,
+    "end_page": 21,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 18–21; bibliography on physical page 19",
+    "books": [
+      {
+        "title": "An introduction to genetic algorithms",
+        "citation": "Melanie Mitchell, (1996) An introduction to genetic algorithms, MIT Press, ISBN 9780262631853",
+        "isbn": "9780262631853",
+        "physical_page": 19
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "ME E4058",
+    "title": "Mechatronics & Embedded Microcomputer Control",
+    "source_year": "undated",
+    "identity_excerpt": "ME E4058 - Mechatronics & Embedded Microcomputer Control",
+    "header_page": 23,
+    "end_page": 26,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 23–26; bibliography on physical page 24",
+    "books": [
+      {
+        "title": "The Art of Embedded System Design",
+        "citation": "The Art of Embedded System Design, Ganssle, J., Newnes, 2nd edition, Butterworth-",
+        "edition": "2nd edition",
+        "physical_page": 24
+      },
+      {
+        "title": "Art Of Electronics",
+        "citation": "Art Of Electronics, Horowitz, P. and Hill, W., 3rd edition, Cambridge University Press, 2015.",
+        "edition": "3rd edition",
+        "physical_page": 24
+      },
+      {
+        "title": "Mechatronics with Experiments",
+        "citation": "Mechatronics with Experiments (Coursemart), Centinkunt, S., 2nd edition, 2015. (on reserve in",
+        "edition": "2nd edition",
+        "physical_page": 24
+      },
+      {
+        "title": "Mechatronics: an Integrated Approach",
+        "citation": "the library) 4. Mechatronics: an Integrated Approach, de Silva, C. W., CRC Press, 2005. (on reserve in the",
+        "physical_page": 24
+      },
+      {
+        "title": "Introduction to Mechatronic Design",
+        "citation": "Introduction to Mechatronic Design, Carryer, J.E., Ohline, R.M., & Kenny, T.W., Prentice",
+        "physical_page": 24
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E3408",
+    "title": "COMPUTER GRAPHICS & DESIGN",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E3408 COMPUTER GRAPHICS & DESIGN",
+    "header_page": 27,
+    "end_page": 28,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 27–28; bibliography on physical page 27",
+    "books": [
+      {
+        "title": "SolidWorks 2025 Tutorial",
+        "citation": "SolidWorks 2025 Tutorial, by David C. Planchard, SDC Publications (older editions should be fine as well)",
+        "physical_page": 27
+      },
+      {
+        "title": "Fundamentals of Graphic Communication",
+        "citation": "Fundamentals of Graphic Communication by Gary R. Bertoline and Eric N. Wiebe Engineering Design Graphics, by James M.",
+        "physical_page": 27
+      },
+      {
+        "title": "Engineering Design Graphics",
+        "citation": "Fundamentals of Graphic Communication by Gary R. Bertoline and Eric N. Wiebe Engineering Design Graphics, by James M.",
+        "physical_page": 27
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E3409",
+    "title": "Machine Design",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E3409 Machine Design",
+    "header_page": 29,
+    "end_page": 30,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 29–30; bibliography on physical page 29",
+    "books": [
+      {
+        "title": "Machine Design an Integrated Approach",
+        "citation": "Machine Design an Integrated Approach by Norton.",
+        "physical_page": 29
+      },
+      {
+        "title": "Design of Machinery",
+        "citation": "Design of Machinery by Norton",
+        "physical_page": 29
+      },
+      {
+        "title": "The Fundamentals of Machine Component Design",
+        "citation": "The Fundamentals of Machine Component Design, by Juvinall and Marshek",
+        "physical_page": 29
+      },
+      {
+        "title": "Shigley’s Mechanical Engineering Design",
+        "citation": "Shigley’s Mechanical Engineering Design by Budynas and Nisbett",
+        "physical_page": 29
+      },
+      {
+        "title": "Mechatronics and Measurement Systems",
+        "citation": "Mechatronics and Measurement Systems by Alciatore",
+        "physical_page": 29
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E3610",
+    "title": "Materials and Processes in Manufacturing",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E3610: Materials and Processes in Manufacturing",
+    "header_page": 37,
+    "end_page": 38,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 37–38; bibliography on physical page 37",
+    "books": [
+      {
+        "title": "Manufacturing Engineering and Technology",
+        "citation": "Kalpakjian, S. and Schmid, S. R., Manufacturing Engineering and Technology, 6th Ed., Prentice Hall, 2010",
+        "edition": "6th Ed.",
+        "physical_page": 37
+      },
+      {
+        "title": "Foundations of Materials Science and Engineering",
+        "citation": "Smith, W. F. and Hashemi, J., Foundations of Materials Science and Engineering, 5th Ed., McGraw Hill, 2010",
+        "edition": "5th Ed.",
+        "physical_page": 37
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4100",
+    "title": "Mechanics of Fluids",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4100 Mechanics of Fluids Course Meeting Times",
+    "header_page": 39,
+    "end_page": 40,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 39–40; bibliography on physical page 39",
+    "books": [
+      {
+        "title": "Fluid mechanics",
+        "citation": "P.K. Kundu, I.M. Cohen, & D.R. Dowling, Fluid mechanics. 6th ed. Academic Press, 2015.",
+        "edition": "6th ed.",
+        "physical_page": 39
+      },
+      {
+        "title": "Incompressible Flows",
+        "citation": "Panton, Incompressible Flows, 4th ed., Wiley, 2013.",
+        "edition": "4th ed.",
+        "physical_page": 39
+      },
+      {
+        "title": "An Album of Fluid Motion",
+        "citation": "Milton van Dyke, An Album of Fluid Motion, Parabolic Press, 1982.",
+        "physical_page": 39
+      },
+      {
+        "title": "An Introduction to Fluid Dynamics",
+        "citation": "G. K. Batchelor, An Introduction to Fluid Dynamics, Cambridge University Press.",
+        "physical_page": 39
+      },
+      {
+        "title": "Fluid Mechanics",
+        "citation": "F. White, Fluid Mechanics. McGraw-Hill, 2015.",
+        "physical_page": 39
+      },
+      {
+        "title": "Fluid Mechanics",
+        "citation": "L. D. Landau and E. M. Lifshitz, Fluid Mechanics, 2nd ed. Course of Theoretical Physics, Vol. 6, Elsevier.",
+        "edition": "2nd ed.",
+        "physical_page": 39
+      },
+      {
+        "title": "Hydrodynamics",
+        "citation": "Sir Hora​         ce Lamb, Hydrodynamics, 6th ed., Cambridge University Press.",
+        "edition": "6th ed.",
+        "physical_page": 39
+      },
+      {
+        "title": "The Wind and Beyond",
+        "citation": "Theodore von Kármán, The Wind and Beyond, Little Brown and Company, 1967 (for fun and historical perspective of",
+        "physical_page": 39
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4211",
+    "title": "Energy Sources and Conversion",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4211 Energy Sources and Conversion",
+    "header_page": 43,
+    "end_page": 43,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 43–43; bibliography on physical page 43",
+    "books": [
+      {
+        "title": "Renewable and Efficient Electric Power Systems",
+        "citation": "Renewable and Efficient Electric Power Systems- Masters​",
+        "physical_page": 43
+      },
+      {
+        "title": "Wind Energy Explained",
+        "citation": "Manwell and McGowan, Wind Energy Explained, (online edition CLIO)",
+        "physical_page": 43
+      },
+      {
+        "title": "Fundamentals of Gas Turbines",
+        "citation": "William Bathie Fundamentals of Gas Turbines 1996. (online thru CLIO)",
+        "physical_page": 43
+      },
+      {
+        "title": "Engines",
+        "citation": "Lumley, J. L., Engines, Cambridge, 1999. (will provide notes)",
+        "physical_page": 43
+      },
+      {
+        "title": "Chemistry of the environment",
+        "citation": "Chemistry of the environment by Spiro and Stigliani. Prentice Hall, 2003.",
+        "physical_page": 43
+      },
+      {
+        "title": "Funda. Classical Thermodynamics",
+        "citation": "Van Wylen/Sonntag/Borganakke, Funda. Classical Thermodynamics, any edition, Wiley ​       ​          ​         ​           ​",
+        "physical_page": 43
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE 4212",
+    "title": "Microelectromechanical Systems",
+    "source_year": "undated",
+    "identity_excerpt": "MECE 4212 Microelectromechanical Systems",
+    "header_page": 44,
+    "end_page": 46,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 44–46; bibliography on physical page 45",
+    "books": [
+      {
+        "title": "Practical MEMS",
+        "citation": "Kajaakari, Ville. Practical MEMS. 2009.",
+        "physical_page": 45
+      },
+      {
+        "title": "Microsystem Design",
+        "citation": "Senturia, Stephen. Microsystem Design. 2001.",
+        "physical_page": 45
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4213",
+    "title": "Bio-Microelectromechanical Systems (BioMEMS): Design, Fabrication and Analysis",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4213 Bio-Microelectromechanical Systems (BioMEMS): Design, Fabrication and Analysis",
+    "header_page": 47,
+    "end_page": 48,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 47–48; bibliography on physical page 47",
+    "books": [
+      {
+        "title": "Microsystem Design",
+        "citation": "S.D. Senturia, Microsystem Design, Springer, 2000.",
+        "physical_page": 47
+      },
+      {
+        "title": "Fundamentals and Applications of Microfluidics",
+        "citation": "N.-T. Nguyen and S.T. Wereley, Fundamentals and Applications of Microfluidics, 2nd edition, Artech House, 2006.",
+        "edition": "2nd edition",
+        "physical_page": 47
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4302",
+    "title": "Advanced Thermodynamics",
+    "source_year": "2020",
+    "identity_excerpt": "MECE E4302: Advanced Thermodynamics (Spring 2020)",
+    "header_page": 49,
+    "end_page": 50,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 49–50; bibliography on physical page 49",
+    "books": [
+      {
+        "title": "Fundamentals of Thermodynamics",
+        "citation": "C. Borgnakke, R.E. Sonntag, Fundamentals of Thermodynamics, 8th Ed., 2013.1",
+        "edition": "8th Ed.",
+        "physical_page": 49
+      },
+      {
+        "title": "Fundamentals of Engineering Thermodynamics",
+        "citation": "M.J. Moran, H.N. Shapiro, Fundamentals of Engineering Thermodynamics, 6th Ed., 2008.1",
+        "edition": "6th Ed.",
+        "physical_page": 49
+      },
+      {
+        "title": "Thermal Physics",
+        "citation": "C. Kittel, H. Kroemer, Thermal Physics, 2nd Ed., 1980.1",
+        "edition": "2nd Ed.",
+        "physical_page": 49
+      },
+      {
+        "title": "Introduction to Combustion: Concepts and Applications",
+        "citation": "S.R. Turns, Introduction to Combustion: Concepts and Applications, 3rd Ed., 2011.1",
+        "edition": "3rd Ed.",
+        "physical_page": 49
+      },
+      {
+        "title": "Combustion Physics",
+        "citation": "C.K. Law, Combustion Physics, Cambridge University Press, 2006.2",
+        "physical_page": 49
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4304",
+    "title": "Turbomachinery",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4304: Turbomachinery",
+    "header_page": 51,
+    "end_page": 52,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 51–52; bibliography on physical page 51",
+    "books": [
+      {
+        "title": "Aircraft Engines and Gas Turbines",
+        "citation": "Aircraft Engines and Gas Turbines (2nd ed.), Jack Kerrebrock",
+        "edition": "2nd ed.",
+        "physical_page": 51
+      },
+      {
+        "title": "Internal Flow: Concepts and Applications",
+        "citation": "Internal Flow: Concepts and Applications, E. M. Greitzer, C. S. Tan, and M. B. Graf (available on GoogleBooks)",
+        "physical_page": 51
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4305",
+    "title": "Mechanics and Thermodynamics of Propulsion",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4305: Mechanics and Thermodynamics of Propulsion",
+    "header_page": 53,
+    "end_page": 54,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 53–54; bibliography on physical page 53",
+    "books": [
+      {
+        "title": "Aircraft Engines and Gas Turbines",
+        "citation": "“Aircraft Engines and Gas Turbines”, J. Kerrbrock, MIT Press, 1992.",
+        "physical_page": 53
+      },
+      {
+        "title": "Mechanics and Thermodynamics of Propulsion",
+        "citation": "“Mechanics and Thermodynamics of Propulsion”, P. Hill and C. Peterson, Addison-Wesley, 1992.",
+        "physical_page": 53
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4312",
+    "title": "Solar Thermal Engineering",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4312 Solar Thermal Engineering",
+    "header_page": 60,
+    "end_page": 60,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 60–60; bibliography on physical page 60",
+    "books": [
+      {
+        "title": "SOLAR ENGINEERING OF THERMAL PROCESSES",
+        "citation": "Recommended Reference: SOLAR ENGINEERING OF THERMAL PROCESSES - Fourth Edition, 2013, by Duffie and",
+        "physical_page": 60
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4314",
+    "title": "Energy Dynamics of Green Buildings",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4314 Energy Dynamics of Green Buildings",
+    "header_page": 61,
+    "end_page": 61,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 61–61; bibliography on physical page 61",
+    "books": [
+      {
+        "title": "Energy Dynamics of Green Buildings",
+        "citation": "“Energy Dynamics of Green Buildings,” Naraghi, 2009 M., Linus Learning, ISBN 13: 978-1-60797-780-3, ISBN 10: 1-60797-780",
+        "isbn": "978-1-60797-780-3",
+        "physical_page": 61
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4320",
+    "title": "Introduction to Combustion",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4320: Introduction to Combustion",
+    "header_page": 62,
+    "end_page": 64,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 62–64; bibliography on physical page 62",
+    "books": [
+      {
+        "title": "Combustion Physics",
+        "citation": "C.K. Law, Combustion Physics, Cambridge University Press, 2006.1 1on course reserve: e-reserve",
+        "physical_page": 62
+      },
+      {
+        "title": "Introduction to Combustion: Concepts and Applications",
+        "citation": "S.R. Turns, Introduction to Combustion: Concepts and Applications, 3rd Ed., 2011.2",
+        "edition": "3rd Ed.",
+        "physical_page": 62
+      },
+      {
+        "title": "Fundamentals of Thermodynamics",
+        "citation": "C. Borgnakke, R.E. Sonntag, Fundamentals of Thermodynamics, 8th Ed., 2013.2",
+        "edition": "8th Ed.",
+        "physical_page": 62
+      },
+      {
+        "title": "Fundamentals of Engineering Thermodynamics",
+        "citation": "M.J. Moran, H.N. Shapiro, Fundamentals of Engineering Thermodynamics, 6th Ed., 2008.2",
+        "edition": "6th Ed.",
+        "physical_page": 62
+      },
+      {
+        "title": "Reaction Kinetics",
+        "citation": "M.J. Pilling, P.W. Seakins, Oxford University Press, Reaction Kinetics, 1995.1",
+        "physical_page": 62
+      },
+      {
+        "title": "Internal Combustion Engine Fundamentals",
+        "citation": "J.B. Heywood, Internal Combustion Engine Fundamentals, 1988.2",
+        "physical_page": 62
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E6614",
+    "title": "Introduction to Robotics",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E6614: Introduction to Robotics",
+    "header_page": 76,
+    "end_page": 77,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 76–77; bibliography on physical page 76",
+    "books": [
+      {
+        "title": "Robot Dynamics & Control",
+        "citation": "Textbook: ​          Robot Dynamics & Control, M. W. Spong and M. Vidyasagar, Wiley 1989",
+        "physical_page": 76
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4604",
+    "title": "Product Design for Manufacturing",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4604 Product Design for Manufacturing",
+    "header_page": 80,
+    "end_page": 81,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 80–81; bibliography on physical page 80",
+    "books": [
+      {
+        "title": "Product Design for Manufacturing and Assembly",
+        "citation": "Textbook: ​      Boothroyd, G., Dewhurst, P. and Knight, W.A. (2011), Product Design for Manufacturing and Assembly, CRC Press. (Suggested0",
+        "physical_page": 80
+      },
+      {
+        "title": "Design for Manufacturing: A structured Approach",
+        "citation": "Poli, C. (2001), Design for Manufacturing: A structured Approach, Butterworth-Heinemann. (Suggested0",
+        "physical_page": 80
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4609",
+    "title": "Computer Aided Manufacturing",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4609 Computer Aided Manufacturing",
+    "header_page": 86,
+    "end_page": 87,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 86–87; bibliography on physical page 86",
+    "books": [
+      {
+        "title": "Automation, Production Systems, and Computer-Integrated Manufacturing",
+        "citation": "Textbook: ​         Groover, M.P. (2008), Automation, Production Systems, and Computer-Integrated Manufacturing, 3rd Ed., Prentice Hall (this is only suggested)",
+        "edition": "3rd Ed.",
+        "physical_page": 86
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4610",
+    "title": "Advanced Manufacturing Processes",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4610 Advanced Manufacturing Processes",
+    "header_page": 88,
+    "end_page": 89,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 88–89; bibliography on physical page 88",
+    "books": [
+      {
+        "title": "Manufacturing Engineering and Technology",
+        "citation": "Kalpakjian S and Schmid, SR, Manufacturing Engineering and Technology",
+        "physical_page": 88
+      },
+      {
+        "title": "Additive Manufacturing Technologies Rapid Prototyping to Direct Digital Manufacturing",
+        "citation": "Gibson, I, Rosen, DW and Stucker, B, Additive Manufacturing Technologies Rapid Prototyping to Direct Digital Manufacturing",
+        "physical_page": 88
+      },
+      {
+        "title": "Advanced Analysis of Nontraditional Machining",
+        "citation": "Hocheng, H and Tsai,H-Y Advanced Analysis of Nontraditional Machining, Springer,",
+        "physical_page": 88
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E4612",
+    "title": "Sustainable Manufacturing",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E4612: Sustainable Manufacturing",
+    "header_page": 91,
+    "end_page": 93,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 91–93; bibliography on physical page 91",
+    "books": [
+      {
+        "title": "Green Manufacturing: Fundamentals and Applications",
+        "citation": "Green Manufacturing: Fundamentals and Applications, David A. Dornfeld (Editor), Springer, 2013. pdf version is available free",
+        "physical_page": 91
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E6102",
+    "title": "Computational Heat Transfer and Fluid Flow",
+    "source_year": "2025",
+    "identity_excerpt": "MECE E6102 Computational Heat Transfer and Fluid Flow",
+    "header_page": 99,
+    "end_page": 100,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 99–100; bibliography on physical page 99",
+    "books": [
+      {
+        "title": "Computational Fluid Mechanics & Heat Transfer",
+        "citation": "Computational Fluid Mechanics & Heat Transfer (Tannehill, Anderson and Pletcher, CRC)",
+        "physical_page": 99
+      },
+      {
+        "title": "Computational Methods for Fluid Flow",
+        "citation": "Computational Methods for Fluid Flow (Peyret and Taylor, Springer)",
+        "physical_page": 99
+      },
+      {
+        "title": "Numerical Computation of Internal and External Flows",
+        "citation": "Numerical Computation of Internal and External Flows, vols. 1 and 2 (Hirsch, Wiley)",
+        "physical_page": 99
+      },
+      {
+        "title": "Fundamentals of Engineering Numerical Analysis",
+        "citation": "Fundamentals of Engineering Numerical Analysis (Moin, Cambridge)",
+        "physical_page": 99
+      },
+      {
+        "title": "High Accuracy Computing Methods: fluid flow and wave phenomena",
+        "citation": "High Accuracy Computing Methods: fluid flow and wave phenomena (Sengupta, Cambridge)",
+        "physical_page": 99
+      },
+      {
+        "title": "Computational Methods for Fluid Dynamics",
+        "citation": "Computational Methods for Fluid Dynamics (Ferziger, Peric and Street, Springer)",
+        "physical_page": 99
+      },
+      {
+        "title": "Computational Fluid Dynamics",
+        "citation": "Computational Fluid Dynamics (John Anderson Jr., McGraw-Hill)",
+        "physical_page": 99
+      },
+      {
+        "title": "PETSc for Partial Differential Equations",
+        "citation": "PETSc for Partial Differential Equations (Ed Bueler, SIAM)",
+        "physical_page": 99
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E6104",
+    "title": "CASE STUDIES IN COMPUTATIONAL FLUID DYNAMICS",
+    "source_year": "2020",
+    "identity_excerpt": "MECE E6104 CASE STUDIES IN COMPUTATIONAL FLUID DYNAMICS",
+    "header_page": 101,
+    "end_page": 104,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 101–104; bibliography on physical page 101",
+    "books": [
+      {
+        "title": "Computational Fluid Dynamics: A Practical Approach",
+        "citation": "Suggested reading: Computational Fluid Dynamics: A Practical Approach, Chapter 1, Chapter 2 – Section 2.1 ANSYS Fluent",
+        "physical_page": 101
+      },
+      {
+        "title": "Computational Methods for Fluid Dynamics",
+        "citation": "Computational Methods for Fluid Dynamics, Ferziger and Peric, 2001",
+        "physical_page": 101
+      },
+      {
+        "title": "Computational Fluid Dynamics in Building Design",
+        "citation": "Computational Fluid Dynamics in Building Design, Chitty, 2014",
+        "physical_page": 101
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E6106",
+    "title": "Finite Element Method for Fluid Flow and Fluid-Structure Interactions",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E6106 Finite Element Method for Fluid Flow and Fluid-Structure Interactions",
+    "header_page": 105,
+    "end_page": 106,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 105–106; bibliography on physical page 105",
+    "books": [
+      {
+        "title": "The Finite Element Method: linear static and dynamic finite element analysis",
+        "citation": "The Finite Element Method: linear static and dynamic finite element analysis (Hughes, Dover)",
+        "physical_page": 105
+      },
+      {
+        "title": "Nonlinear Finite Element Methods",
+        "citation": "Nonlinear Finite Element Methods (Peter Wriggers, Springer)",
+        "physical_page": 105
+      },
+      {
+        "title": "Computational Fluid-Structure Interaction",
+        "citation": "Computational Fluid-Structure Interaction (Bazilevs, Takizawa and Tezduyar, Springer)",
+        "physical_page": 105
+      },
+      {
+        "title": "The Finite Element Method for Fluid Dynamics",
+        "citation": "The Finite Element Method for Fluid Dynamics (Zinkiewicz, Taylor and Nithiarasu, BH)",
+        "physical_page": 105
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E6313",
+    "title": "Advanced Heat Transfer",
+    "source_year": "undated",
+    "identity_excerpt": "MECE E6313 Advanced Heat Transfer",
+    "header_page": 107,
+    "end_page": 107,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 107–107; bibliography on physical page 107",
+    "books": [
+      {
+        "title": "Heat and mass transfer",
+        "citation": "Textbooks: ​        Heat and mass transfer, by Alan F. Mills. A heat transfer textbook, by Lienhard and Lienhard (Dover Publications; pdf copy can be downloaded from Prof Lienhard’s website). Heat conduction by Kakac, Yener, and Navierra-Cotta.",
+        "physical_page": 107
+      },
+      {
+        "title": "A heat transfer textbook",
+        "citation": "Textbooks: ​        Heat and mass transfer, by Alan F. Mills. A heat transfer textbook, by Lienhard and Lienhard (Dover Publications; pdf copy can be downloaded from Prof Lienhard’s website). Heat conduction by Kakac, Yener, and Navierra-Cotta.",
+        "physical_page": 107
+      },
+      {
+        "title": "Heat conduction",
+        "citation": "Publications; pdf copy can be downloaded from Prof Lienhard’s website). Heat conduction by Kakac, Yener,",
+        "physical_page": 107
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECE E6400",
+    "title": "Advanced Machine Dynamics",
+    "source_year": "2020",
+    "identity_excerpt": "MECE E6400 – Advanced Machine Dynamics",
+    "header_page": 108,
+    "end_page": 108,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 108–108; bibliography on physical page 108",
+    "books": [
+      {
+        "title": "Methods of Analytical Dynamics",
+        "citation": "Meirovitch Methods of Analytical Dynamics (suggested – on reserve)",
+        "physical_page": 108
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECEE6422",
+    "title": "Intro-Theory of Elasticity I",
+    "source_year": "undated",
+    "identity_excerpt": "MECEE6422: Intro-Theory of Elasticity I",
+    "header_page": 109,
+    "end_page": 110,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 109–110; bibliography on physical page 109",
+    "books": [
+      {
+        "title": "Introduction to continuum mechanics",
+        "citation": "Introduction to continuum mechanics. W. Michael Lai, David Rubin, Erhard Krempl.",
+        "physical_page": 109
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MECS 6616",
+    "title": "ROBOT LEARNING",
+    "source_year": "undated",
+    "identity_excerpt": "MECS 6616 - ROBOT LEARNING",
+    "header_page": 119,
+    "end_page": 123,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 119–123; bibliography on physical page 119",
+    "books": [
+      {
+        "title": "Introduction to Machine Learning with Python",
+        "citation": "Muller and Guido, Introduction to Machine Learning with Python",
+        "physical_page": 119
+      },
+      {
+        "title": "The Elements of Statistical Learning",
+        "citation": "Hastie et al., The Elements of Statistical Learning",
+        "physical_page": 119
+      },
+      {
+        "title": "Deep Learning",
+        "citation": "Goodfellow, Bengio and Courville, Deep Learning",
+        "physical_page": 119
+      },
+      {
+        "title": "Reinforcement Learning: An Introduction",
+        "citation": "Sutton and Barto, Reinforcement Learning: An Introduction",
+        "physical_page": 119
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MEEE E4600",
+    "title": "Continuous Control Systems",
+    "source_year": "undated",
+    "identity_excerpt": "MEEE E4600 Continuous Control Systems",
+    "header_page": 124,
+    "end_page": 125,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 124–125; bibliography on physical page 124",
+    "books": [
+      {
+        "title": "Automatic Control Systems",
+        "citation": "Farid Golnaraghi and Benjamin C. Kuo, “Automatic Control Systems,” 10th Edition, McGraw Hill, New York, 2017.",
+        "edition": "10th Edition",
+        "physical_page": 124
+      },
+      {
+        "title": "Fundamentals of Speaker Recognition",
+        "citation": "Homayoon Beigi, “Fundamentals of Speaker Recognition”, Springer, New York, 2011.",
+        "physical_page": 124
+      },
+      {
+        "title": "An Introduction to Linear Control Systems",
+        "citation": "Thomas E. Fortman and Konard L. Hitz, “An Introduction to Linear Control Systems,” Control and Systems Theory Vol. 5,",
+        "physical_page": 124
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MEEE E6610",
+    "title": "Nonlinear and Adaptive Control",
+    "source_year": "undated",
+    "identity_excerpt": "MEEE E6610: Nonlinear and Adaptive Control",
+    "header_page": 126,
+    "end_page": 127,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 126–127; bibliography on physical page 126",
+    "books": [
+      {
+        "title": "Introduction to Nonlinear Control",
+        "citation": "C.M. Kellett and P. Braun, Introduction to Nonlinear Control, Princeton University Press, 2023",
+        "physical_page": 126
+      },
+      {
+        "title": "Fundamentals of Speaker Recognition",
+        "citation": "Homayoon Beigi, “Fundamentals of Speaker Recognition”, Springer, New York, 2011.",
+        "physical_page": 126
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+    "code": "MEEC E6600",
+    "title": "Mathematics of Machine Learning, Signals, and Control",
+    "source_year": "undated",
+    "identity_excerpt": "MEEC E6600: Mathematics of Machine Learning, Signals, and Control",
+    "header_page": 128,
+    "end_page": 133,
+    "location": "Mechanical Engineering syllabus compilation, physical pages 128–133; bibliography on physical page 128",
+    "books": [
+      {
+        "title": "Mathematics of Machine Learning, Signals, and Control",
+        "citation": "H. Beigi, “Mathematics of Machine Learning, Signals, and Control,” Springer-Verlag, New York, 2025.",
+        "physical_page": 128
+      },
+      {
+        "title": "Fundamentals of Speaker Recognition",
+        "citation": "H. Beigi, “Fundamentals of Speaker Recognition,” Springer-Verlag, New York, 2011.",
+        "physical_page": 128
+      },
+      {
+        "title": "Machine Learning, A Probabilistic Perspective",
+        "citation": "K.P. Murphy, “Machine Learning, A Probabilistic Perspective,” The MIT Press, Cambridge, MA, 2012.",
+        "physical_page": 128
+      },
+      {
+        "title": "Probability Theory",
+        "citation": "M. Loève, “Probability Theory,” Springer, New York, 4th Edition, 1977.",
+        "edition": "4th Edition",
+        "physical_page": 128
+      },
+      {
+        "title": "Measure Theory",
+        "citation": "P.R. Halmos, “Measure Theory,” Springer, New York, 1974.",
+        "physical_page": 128
+      },
+      {
+        "title": "Principal Component Analysis",
+        "citation": "I.T. Jolliffe, “Principal Component Analysis,” Springer, New York, 2nd Edition, 2002.",
+        "edition": "2nd Edition",
+        "physical_page": 128
+      },
+      {
+        "title": "Methods of Mathematical Physics",
+        "citation": "R. Courant and D. Hilbert, “Methods of Mathematical Physics,” John Wiley & Sons, New York, 1989.",
+        "physical_page": 128
+      },
+      {
+        "title": "Applied Numerical Analysis",
+        "citation": "C. F. Gerald and P. O. Wheatley, “Applied Numerical Analysis,” Pearson College Div., 7th Edition, New York, 2003.",
+        "edition": "7th Edition",
+        "physical_page": 128
+      },
+      {
+        "title": "The EM Algorithm and Extensions",
+        "citation": "G.J. McLachlen and T. Krishnan, “The EM Algorithm and Extensions,” John Wiley & Sons, 2nd Edition, New York, 2008.",
+        "edition": "2nd Edition",
+        "physical_page": 128
+      },
+      {
+        "title": "Elementary Differential Equations and Boundary Value Problems",
+        "citation": "W.E. Boyce and R.C. DiPrima, “Elementary Differential Equations and Boundary Value Problems,” John Wiley & Sons, ​",
+        "physical_page": 128
+      },
+      {
+        "title": "Elementary Partial Differential Equations",
+        "citation": "P.W. Berg and J.L. McGregor, “Elementary Partial Differential Equations,” Holden Day, San Francisco, 1966.",
+        "physical_page": 128
+      },
+      {
+        "title": "Practical Methods of Optimization",
+        "citation": "R. Fletcher, “Practical Methods of Optimization,” John Wiley & Sons, 2nd Edition, New York, 2000.",
+        "edition": "2nd Edition",
+        "physical_page": 128
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/anthropology/",
+    "code": "ANTH UN3921",
+    "title": "Anticolonialism",
+    "source_year": "2026",
+    "identity_excerpt": "ANTH UN3921 Anticolonialism. 4 points .",
+    "location": "2026–2027 Bulletin, ANTH UN3921 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Hind Swaraj",
+        "citation": "of five vivid anticolonial texts, Mahatma Gandhi's Hind Swaraj , C.L.R. James' The Black Jacobins , Aimé Césaire's Discourse"
+      },
+      {
+        "title": "The Black Jacobins",
+        "citation": "texts, Mahatma Gandhi's Hind Swaraj , C.L.R. James' The Black Jacobins , Aimé Césaire's Discourse on Colonialism , Albert Memmi's"
+      },
+      {
+        "title": "Discourse on Colonialism",
+        "citation": ", C.L.R. James' The Black Jacobins , Aimé Césaire's Discourse on Colonialism , Albert Memmi's Colonizer and Colonized , and Frantz Fanon's"
+      },
+      {
+        "title": "Colonizer and Colonized",
+        "citation": "Césaire's Discourse on Colonialism , Albert Memmi's Colonizer and Colonized , and Frantz Fanon's The Wretched of the Earth , this course"
+      },
+      {
+        "title": "The Wretched of the Earth",
+        "citation": "Colonizer and Colonized , and Frantz Fanon's The Wretched of the Earth , this course aims to inquire into the construction of the"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/middle-eastern-south-asian-african-studies/",
+    "code": "AHUM UN1399",
+    "title": "COLLOQUIUM ON MAJOR TEXTS: MIDDLE EAST/INDIA",
+    "source_year": "2026",
+    "identity_excerpt": "AHUM UN1399 COLLOQUIUM ON MAJOR TEXTS: MIDDLE EAST/INDIA. 4.00 points .",
+    "location": "2026–2027 Bulletin, AHUM UN1399 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Thousand and One Nights",
+        "citation": "in Arabic, Persian, Bangla, Sanskrit. From the Thousand and One Nights to an Arabic epic about a warrior princess to the Bhagavad"
+      },
+      {
+        "title": "Bhagavad Gita",
+        "citation": "to an Arabic epic about a warrior princess to the Bhagavad Gita, we will examine themes of storytelling, gender, politics, and"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+    "code": "BIOL GU4565",
+    "title": "Fundamentals of Human Genetics",
+    "source_year": "2026",
+    "identity_excerpt": "BIOL GU4565 Fundamentals of Human Genetics. 3.00 points .",
+    "location": "2026–2027 Bulletin, BIOL GU4565 course description; selected named readings only",
+    "books": [
+      {
+        "title": "An Owner’s Guide to the Human Genome",
+        "citation": "for the course is a new, freely available textbook, An Owner’s Guide to the Human Genome, by Jonathan Pritchard"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+    "code": "BIOL UN2300",
+    "title": "Interpreting Scientific Evidence",
+    "source_year": "2026",
+    "identity_excerpt": "BIOL UN2300 Interpreting Scientific Evidence. 3.00 points .",
+    "location": "2026–2027 Bulletin, BIOL UN2300 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Calling Bullshit",
+        "citation": "venues. It will draw primarily from the textbook “Calling Bullshit” and include discussions of timely examples from the news"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+    "code": "BIOT GU4161",
+    "title": "ETHICS IN BIOPHARM PAT/REG LAW",
+    "source_year": "2026",
+    "identity_excerpt": "BIOT GU4161 ETHICS IN BIOPHARM PAT/REG LAW. 3.00 points .",
+    "location": "2026–2027 Bulletin, BIOT GU4161 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Biotechnology Law: A Primer for Scientists",
+        "citation": "also gain it by reading the appropriate chapters of Biotechnology Law: A Primer for Scientists (the textbook for BIOT GU4160 published earlier this year)"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+    "code": "CLEN UN3720",
+    "title": "Plato the Rhetorician",
+    "source_year": "2026",
+    "identity_excerpt": "CLEN UN3720 Plato the Rhetorician. 4 points .",
+    "location": "2026–2027 Bulletin, CLEN UN3720 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Apology",
+        "citation": "will read a number of these dialogues, including Apology , Protagoras , Ion , Gorgias , Phaedrus , Menexenus and",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Protagoras",
+        "citation": "read a number of these dialogues, including Apology , Protagoras , Ion , Gorgias , Phaedrus , Menexenus and Republic , followed",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Ion",
+        "citation": "of these dialogues, including Apology , Protagoras , Ion , Gorgias , Phaedrus , Menexenus and Republic , followed by",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Gorgias",
+        "citation": "dialogues, including Apology , Protagoras , Ion , Gorgias , Phaedrus , Menexenus and Republic , followed by Aristole's",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Phaedrus",
+        "citation": "including Apology , Protagoras , Ion , Gorgias , Phaedrus , Menexenus and Republic , followed by Aristole's Rhetoric ,",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Menexenus",
+        "citation": "Apology , Protagoras , Ion , Gorgias , Phaedrus , Menexenus and Republic , followed by Aristole's Rhetoric , the rhetorical",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Republic",
+        "citation": "Protagoras , Ion , Gorgias , Phaedrus , Menexenus and Republic , followed by Aristole's Rhetoric , the rhetorical manual of",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Rhetoric",
+        "citation": ", Menexenus and Republic , followed by Aristole's Rhetoric , the rhetorical manual of Plato's student that provides our"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "CLEN UN3725",
+    "title": "Literary Guides to Living and Dying Well from Plato to Montaigne",
+    "source_year": "2026",
+    "identity_excerpt": "CLEN UN3725 Literary Guides to Living and Dying Well from Plato to Montaigne. 4.00 points .",
+    "location": "2026–2027 Bulletin, CLEN UN3725 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Phaedo",
+        "citation": "have returned to this proposition from Plato’s Phaedo to consider, in turn, what it means for living and dying well.",
+        "resource_type": "literary-work-reading-candidate"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+    "code": "CLRS GU4011",
+    "title": "DOSTOEVSKY,TOLSTOY ＆ ENG NOVEL",
+    "source_year": "2026",
+    "identity_excerpt": "CLRS GU4011 DOSTOEVSKY,TOLSTOY ＆ ENG NOVEL. 3.00 points .",
+    "location": "2026–2027 Bulletin, CLRS GU4011 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Netochka Nezvanova",
+        "citation": "A close reading of works by Dostoevsky (Netochka Nezvanova; The Idiot; A Gentle Creature) and Tolstoy (Childhood, Boyhood,"
+      },
+      {
+        "title": "The Idiot",
+        "citation": "reading of works by Dostoevsky (Netochka Nezvanova; The Idiot; A Gentle Creature) and Tolstoy (Childhood, Boyhood, Youth;"
+      },
+      {
+        "title": "Childhood, Boyhood, Youth",
+        "citation": "Nezvanova; The Idiot; A Gentle Creature) and Tolstoy (Childhood, Boyhood, Youth; Family Happiness; Anna Karenina; The Kreutzer Sonata) in"
+      },
+      {
+        "title": "Family Happiness",
+        "citation": "Creature) and Tolstoy (Childhood, Boyhood, Youth; Family Happiness; Anna Karenina; The Kreutzer Sonata) in conjunction with"
+      },
+      {
+        "title": "Anna Karenina",
+        "citation": "Tolstoy (Childhood, Boyhood, Youth; Family Happiness; Anna Karenina; The Kreutzer Sonata) in conjunction with related English"
+      },
+      {
+        "title": "The Kreutzer Sonata",
+        "citation": "Boyhood, Youth; Family Happiness; Anna Karenina; The Kreutzer Sonata) in conjunction with related English novels (Bronte's Jane"
+      },
+      {
+        "title": "Jane Eyre",
+        "citation": "in conjunction with related English novels (Bronte's Jane Eyre, Eliot's Middlemarch, Woolf's Mrs. Dalloway). No knowledge of"
+      },
+      {
+        "title": "Middlemarch",
+        "citation": "related English novels (Bronte's Jane Eyre, Eliot's Middlemarch, Woolf's Mrs. Dalloway). No knowledge of Russian is required"
+      },
+      {
+        "title": "Mrs. Dalloway",
+        "citation": "(Bronte's Jane Eyre, Eliot's Middlemarch, Woolf's Mrs. Dalloway). No knowledge of Russian is required"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+    "code": "CLRS GU4036",
+    "title": "Nabokov and Global Culture",
+    "source_year": "2026",
+    "identity_excerpt": "CLRS GU4036 Nabokov and Global Culture. 3 points .",
+    "location": "2026–2027 Bulletin, CLRS GU4036 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Lolita",
+        "citation": "scene.  That book, of course, was Vladimir Nabokov's Lolita ."
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+    "code": "CLRS GU4038",
+    "title": "DOSTOEVSKY,DEMONS,DICKENS",
+    "source_year": "2026",
+    "identity_excerpt": "CLRS GU4038 DOSTOEVSKY,DEMONS,DICKENS. 3.00 points .",
+    "location": "2026–2027 Bulletin, CLRS GU4038 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Demons",
+        "citation": "cluster in the 1870s and include two novels, Demons (1872) and The Adolescent (1876), and selections from his Diary"
+      },
+      {
+        "title": "The Adolescent",
+        "citation": "the 1870s and include two novels, Demons (1872) and The Adolescent (1876), and selections from his Diary of a Writer. Readings"
+      },
+      {
+        "title": "Diary of a Writer",
+        "citation": "and The Adolescent (1876), and selections from his Diary of a Writer. Readings from Dickens span his career and include, in addition"
+      },
+      {
+        "title": "David Copperfield",
+        "citation": "Dickens span his career and include, in addition to David Copperfield (1850), sketches and later essays."
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+    "code": "CLRS GU4039",
+    "title": "Chekhov and Others",
+    "source_year": "2026",
+    "identity_excerpt": "CLRS GU4039 Chekhov and Others. 3.00 points .",
+    "location": "2026–2027 Bulletin, CLRS GU4039 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Sakhalin Island",
+        "citation": "stories (short and long), his four major plays, and Sakhalin Island, his study of the Russian penal colony. There are no"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/comparative-literature-society/",
+    "code": "CPLS GU4201",
+    "title": "Advanced Freud Seminar",
+    "source_year": "2026",
+    "identity_excerpt": "CPLS GU4201 Advanced Freud Seminar. 3.00 points .",
+    "location": "2026–2027 Bulletin, CPLS GU4201 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Jokes and Their Relation to the Unconscious",
+        "citation": "will concentrate on close readings of four key texts: Jokes and Their Relation to the Unconscious; Mourning and Melancholia; Inhibitions, Symptoms and Anxiety;"
+      },
+      {
+        "title": "Inhibitions, Symptoms and Anxiety",
+        "citation": "to the Unconscious; Mourning and Melancholia; Inhibitions, Symptoms and Anxiety; and one additional text to be chosen by the class. These texts"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "CPLS GU4756",
+    "title": "Rereading Political Texts",
+    "source_year": "2026",
+    "identity_excerpt": "CPLS GU4756 Rereading Political Texts. 4.00 points .",
+    "location": "2026–2027 Bulletin, CPLS GU4756 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Phenomenology of the Mind",
+        "citation": "answering this question. We will read: Hegel, Phenomenology of the Mind, selections; Marx, 1844 Manuscripts and Primitive Accumulation;"
+      },
+      {
+        "title": "A Rule of Property for Bengal",
+        "citation": "Bois, Black Flame Trilogy, selections; Ranajit Guha, A Rule of Property for Bengal; Marguerite Duras, The Sea Wall; Alain Robbe-Grillet, Jealousy"
+      },
+      {
+        "title": "The Sea Wall",
+        "citation": "A Rule of Property for Bengal; Marguerite Duras, The Sea Wall; Alain Robbe-Grillet, Jealousy"
+      },
+      {
+        "title": "Jealousy",
+        "citation": "Marguerite Duras, The Sea Wall; Alain Robbe-Grillet, Jealousy"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/comparative-literature-society/",
+    "code": "CPLS UN3800",
+    "title": "Justice Now",
+    "source_year": "2026",
+    "identity_excerpt": "CPLS UN3800 Justice Now. 4.00 points .",
+    "location": "2026–2027 Bulletin, CPLS UN3800 course description; selected named readings only",
+    "books": [
+      {
+        "title": "A Theory of Justice",
+        "citation": "The course begins with John Rawls’s seminal work A Theory of Justice and a set of critiques from feminist and communitarian"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+    "code": "CLCV UN3220",
+    "title": "War, reality and truth in Thucydides",
+    "source_year": "2026",
+    "identity_excerpt": "CLCV UN3220 War, reality and truth in Thucydides. 4 points .",
+    "location": "2026–2027 Bulletin, CLCV UN3220 course description; selected named readings only",
+    "books": [
+      {
+        "title": "War of the Peloponnesians and Athenians",
+        "citation": "are painstakingly recorded in a monumental work, the War of the Peloponnesians and Athenians by the Athenian Thucydides, a participant in the conflict. This"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+    "code": "CLCV UN3321",
+    "title": "War, reality and truth in Thucydides - Discussion",
+    "source_year": "2026",
+    "identity_excerpt": "CLCV UN3321 War, reality and truth in Thucydides - Discussion. 0 points .",
+    "location": "2026–2027 Bulletin, CLCV UN3321 course description; selected named readings only",
+    "books": [
+      {
+        "title": "War of the Peloponnesians and Athenians",
+        "citation": "are painstakingly recorded in a monumental work, the War of the Peloponnesians and Athenians by the Athenian Thucydides, a participant in the conflict. This"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+    "code": "EESC GU4600",
+    "title": "EARTH RESOURCES ＆ SUSTAIN DEV",
+    "source_year": "2026",
+    "identity_excerpt": "EESC GU4600 EARTH RESOURCES ＆ SUSTAIN DEV. 3.00 points .",
+    "location": "2026–2027 Bulletin, EESC GU4600 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Earth Resources and the Environment",
+        "citation": "of their extraction and use, using the textbook Earth Resources and the Environment, by James Craig, David Vaughan and Brian Skinner. This course"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+    "code": "EESC UN1600",
+    "title": "EARTH RESOURCES ＆ SUSTAIN DEV",
+    "source_year": "2026",
+    "identity_excerpt": "EESC UN1600 EARTH RESOURCES ＆ SUSTAIN DEV. 3.00 points .",
+    "location": "2026–2027 Bulletin, EESC UN1600 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Earth Resources and the Environment",
+        "citation": "of their extraction and use, using the textbook Earth Resources and the Environment, by James Craig, David Vaughan and Brian Skinner. This course"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+    "code": "EESC UN3101",
+    "title": "Geochemistry for a Habitable Planet",
+    "source_year": "2026",
+    "identity_excerpt": "EESC UN3101 Geochemistry for a Habitable Planet. 3 points .",
+    "location": "2026–2027 Bulletin, EESC UN3101 course description; selected named readings only",
+    "books": [
+      {
+        "title": "How to Build a Habitable Planet",
+        "citation": "and future of our planet, based on the book How to Build a Habitable Planet by Wallace S. Broecker. This course will focus on the"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL GU4132",
+    "title": "Frankenstein and Its Vicissitudes",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL GU4132 Frankenstein and Its Vicissitudes. 3.00 points .",
+    "location": "2026–2027 Bulletin, ENGL GU4132 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Frankenstein",
+        "citation": "carefully and searchingly read Mary Shelley’s 1818 Frankenstein as well as her 1831 revision, using those two texts as the"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL GU4462",
+    "title": "Gender and Resistance in Early Modern Literature",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL GU4462 Gender and Resistance in Early Modern Literature. 4.00 points .",
+    "location": "2026–2027 Bulletin, ENGL GU4462 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Othello",
+        "citation": "Aemilia Lanyer and Lucy Hutchinson), drama (Othello, The Winter’s Tale, and Gallathea), and fiction (by Margaret",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "The Winter’s Tale",
+        "citation": "Aemilia Lanyer and Lucy Hutchinson), drama (Othello, The Winter’s Tale, and Gallathea), and fiction (by Margaret Cavendish). The class",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Gallathea",
+        "citation": "Hutchinson), drama (Othello, The Winter’s Tale, and Gallathea), and fiction (by Margaret Cavendish). The class will also",
+        "resource_type": "literary-work-reading-candidate"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/african-american-studies/",
+    "code": "ENGL GU4622",
+    "title": "AFRICAN AMERICAN LITERATURE II",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL GU4622 AFRICAN AMERICAN LITERATURE II. 3.00 points .",
+    "location": "2026–2027 Bulletin, ENGL GU4622 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Their Eyes Were Watching God",
+        "citation": "these questions, as we begin with Zora Neale Hurstons Their Eyes Were Watching God (1937) and Richard Wrights Native Son (1940) and end with"
+      },
+      {
+        "title": "Native Son",
+        "citation": "Eyes Were Watching God (1937) and Richard Wrights Native Son (1940) and end with Melvin Dixons Loves Instruments (1995) with"
+      },
+      {
+        "title": "Loves Instruments",
+        "citation": "Wrights Native Son (1940) and end with Melvin Dixons Loves Instruments (1995) with many stops along the way. We will discuss poetry,"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL GU4851",
+    "title": "Brave New World and Its Afterlife",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL GU4851 Brave New World and Its Afterlife. 4.00 points .",
+    "location": "2026–2027 Bulletin, ENGL GU4851 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Brave New World",
+        "citation": "intensive study of Aldous Huxley’s influential novel, Brave New World (1932). It aims to introduce students both to the context of"
+      },
+      {
+        "title": "We",
+        "citation": "includes adjacent works, such as Yevgeny Zamyatin’s We (1924), viewed as a direct predecessor to Brave New World,"
+      },
+      {
+        "title": "Nineteen Eighty-Four",
+        "citation": "predecessor to Brave New World, George Orwell’s Nineteen Eighty-Four (1949), and Anthony Burgess’s A Clockwork Orange (1962)."
+      },
+      {
+        "title": "A Clockwork Orange",
+        "citation": "Nineteen Eighty-Four (1949), and Anthony Burgess’s A Clockwork Orange (1962). Students will read Nineteen Eighty-Four to determine"
+      },
+      {
+        "title": "Brave New World Revisited",
+        "citation": "Other novels by Huxley included in the course are Brave New World Revisited, in which Huxley reflected on a changed world after the Second"
+      },
+      {
+        "title": "Island",
+        "citation": "Students will also read Huxley’s final novel, Island (1962), to assess the distance he traveled from the"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL UN2933",
+    "title": "Spenser",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL UN2933 Spenser. 3.00 points .",
+    "location": "2026–2027 Bulletin, ENGL UN2933 course description; selected named readings only",
+    "books": [
+      {
+        "title": "The Faerie Queene",
+        "citation": "poet. We will devote much of our attention to The Faerie Queene, a complex intertwining of romance and epic that is Spenser’s",
+        "resource_type": "literary-work-reading-candidate"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL UN3042",
+    "title": "Ulysses",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL UN3042 Ulysses. 4.00 points .",
+    "location": "2026–2027 Bulletin, ENGL UN3042 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Ulysses",
+        "citation": "of Irish texts that are relevant to the making of ‘Ulysses’, including Robert Emmett’s speech from the dock, Yeats’s ‘The"
+      },
+      {
+        "title": "The Odyssey",
+        "citation": "the novel, its plan, with special attention paid to ‘The Odyssey’, but also to the variations in tone in the book, the parodies",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "The Countess Cathleen",
+        "citation": "Robert Emmett’s speech from the dock, Yeats’s ‘The Countess Cathleen’ and Lady Gregory translations from Irish folk-tales",
+        "resource_type": "literary-work-reading-candidate"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL UN3343",
+    "title": "WOMEN IN RENAISSANCE DRAMA CULTRE",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL UN3343 WOMEN IN RENAISSANCE DRAMA CULTRE. 4.00 points .",
+    "location": "2026–2027 Bulletin, ENGL UN3343 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Cymbeline",
+        "citation": "generic contexts (such as William Shakespeare’s Cymbeline and Much Ado About Nothing), along with plays in which women",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Much Ado About Nothing",
+        "citation": "contexts (such as William Shakespeare’s Cymbeline and Much Ado About Nothing), along with plays in which women actually commit infidelity",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Arden of Faversham",
+        "citation": "actually commit infidelity (such as the anonymous Arden of Faversham and Thomas Middleton’s A Chaste Maid in Cheapside). Focusing on",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "A Chaste Maid in Cheapside",
+        "citation": "anonymous Arden of Faversham and Thomas Middleton’s A Chaste Maid in Cheapside). Focusing on a different play each week, we will ask: what",
+        "resource_type": "literary-work-reading-candidate"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL UN3726",
+    "title": "Virginia Woolf",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL UN3726 Virginia Woolf. 4 points .",
+    "location": "2026–2027 Bulletin, ENGL UN3726 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Jacob's Room",
+        "citation": "Six novels and some non-fictional prose: Jacob's Room, Mrs. Dalloway, To the Lighthouse, Orlando, The Waves, Between"
+      },
+      {
+        "title": "Mrs. Dalloway",
+        "citation": "Six novels and some non-fictional prose: Jacob's Room, Mrs. Dalloway, To the Lighthouse, Orlando, The Waves, Between the Acts; A"
+      },
+      {
+        "title": "To the Lighthouse",
+        "citation": "non-fictional prose: Jacob's Room, Mrs. Dalloway, To the Lighthouse, Orlando, The Waves, Between the Acts; A Room of One's Own,"
+      },
+      {
+        "title": "Orlando",
+        "citation": "Jacob's Room, Mrs. Dalloway, To the Lighthouse, Orlando, The Waves, Between the Acts; A Room of One's Own, Three"
+      },
+      {
+        "title": "The Waves",
+        "citation": "Room, Mrs. Dalloway, To the Lighthouse, Orlando, The Waves, Between the Acts; A Room of One's Own, Three Guineas."
+      },
+      {
+        "title": "Between the Acts",
+        "citation": "Mrs. Dalloway, To the Lighthouse, Orlando, The Waves, Between the Acts; A Room of One's Own, Three Guineas. Applications on paper only"
+      },
+      {
+        "title": "A Room of One's Own",
+        "citation": "the Lighthouse, Orlando, The Waves, Between the Acts; A Room of One's Own, Three Guineas. Applications on paper only (not e-mail) in"
+      },
+      {
+        "title": "Three Guineas",
+        "citation": "The Waves, Between the Acts; A Room of One's Own, Three Guineas. Applications on paper only (not e-mail) in Professor"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL UN3781",
+    "title": "Lab Lit, Weird Science, and Speculative Fiction",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL UN3781 Lab Lit, Weird Science, and Speculative Fiction. 4.00 points .",
+    "location": "2026–2027 Bulletin, ENGL UN3781 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Frankenstein",
+        "citation": "is related to content. We start with Mary Shelley’s Frankenstein, often considered the first work of science fiction, before"
+      },
+      {
+        "title": "The Island of Dr. Moreau",
+        "citation": "and twenty-first centuries including H.G. Welles’s The Island of Dr. Moreau, George Schulyer’s Black No More, Sinclair Lewis’s Arrowsmith,"
+      },
+      {
+        "title": "Black No More",
+        "citation": "Welles’s The Island of Dr. Moreau, George Schulyer’s Black No More, Sinclair Lewis’s Arrowsmith, Carl Sagan’s Contact, Richard"
+      },
+      {
+        "title": "Arrowsmith",
+        "citation": "George Schulyer’s Black No More, Sinclair Lewis’s Arrowsmith, Carl Sagan’s Contact, Richard Powers’s Overstory, and the"
+      },
+      {
+        "title": "Contact",
+        "citation": "No More, Sinclair Lewis’s Arrowsmith, Carl Sagan’s Contact, Richard Powers’s Overstory, and the short stories of Ted"
+      },
+      {
+        "title": "Overstory",
+        "citation": "Arrowsmith, Carl Sagan’s Contact, Richard Powers’s Overstory, and the short stories of Ted Chiang. We will also watch such"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL UN3805",
+    "title": "The Political Novel",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL UN3805 The Political Novel. 4.00 points .",
+    "location": "2026–2027 Bulletin, ENGL UN3805 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Invisible Man",
+        "citation": "value like Melville’s “Benito Cereno,” Ellison’s “Invisible Man,” and Camus’s “The Plague.”"
+      },
+      {
+        "title": "The Plague",
+        "citation": "Cereno,” Ellison’s “Invisible Man,” and Camus’s “The Plague.”"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL UN3888",
+    "title": "The Afro-Feminist Novel",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL UN3888 The Afro-Feminist Novel. 4.00 points .",
+    "location": "2026–2027 Bulletin, ENGL UN3888 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Their Eyes Were Watching God",
+        "citation": "success and critical acclaim: Zora Neale Hurston’s Their Eyes Were Watching God (1937); Ann Petry’s The Narrows (1953); Toni Cade Bambara’s The"
+      },
+      {
+        "title": "The Narrows",
+        "citation": "Their Eyes Were Watching God (1937); Ann Petry’s The Narrows (1953); Toni Cade Bambara’s The Salt Eaters (1980); Toni"
+      },
+      {
+        "title": "The Salt Eaters",
+        "citation": "Ann Petry’s The Narrows (1953); Toni Cade Bambara’s The Salt Eaters (1980); Toni Morrison’s Beloved (1987); and Zadie Smith’s White"
+      },
+      {
+        "title": "Beloved",
+        "citation": "Bambara’s The Salt Eaters (1980); Toni Morrison’s Beloved (1987); and Zadie Smith’s White Teeth (2000). We’ll also spend"
+      },
+      {
+        "title": "White Teeth",
+        "citation": "Toni Morrison’s Beloved (1987); and Zadie Smith’s White Teeth (2000). We’ll also spend some time with other feminist novel"
+      },
+      {
+        "title": "The Awakening",
+        "citation": "novel contemporaries, including Kate Chopin’s The Awakening (1899) and Sylvia Plath’s The Bell Jar (1953). A final project"
+      },
+      {
+        "title": "The Bell Jar",
+        "citation": "Kate Chopin’s The Awakening (1899) and Sylvia Plath’s The Bell Jar (1953). A final project will ask students to identify a 21st"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+    "code": "ENGL UN3920",
+    "title": "MEDIEVAL ENGLISH TEXTS",
+    "source_year": "2026",
+    "identity_excerpt": "ENGL UN3920 MEDIEVAL ENGLISH TEXTS. 4.00 points .",
+    "location": "2026–2027 Bulletin, ENGL UN3920 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Sir Gawain and the Green Knight",
+        "citation": "instructor's permission. The class will read the poem Sir Gawain and the Green Knight in the original Middle English language of its unique surviving",
+        "resource_type": "literary-work-reading-candidate"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/french-romance-philology/",
+    "code": "FREN W3666",
+    "title": "Moliere",
+    "source_year": "2026",
+    "identity_excerpt": "FREN W3666 Moliere. 3 points .",
+    "location": "2026–2027 Bulletin, FREN W3666 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Tartuffe",
+        "citation": "permission. Study of Molière's major plays, including Tartuffe , Dom Juan , and Le Misanthrope , focusing on key concepts such",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Dom Juan",
+        "citation": "Study of Molière's major plays, including Tartuffe , Dom Juan , and Le Misanthrope , focusing on key concepts such as",
+        "resource_type": "literary-work-reading-candidate"
+      },
+      {
+        "title": "Le Misanthrope",
+        "citation": "major plays, including Tartuffe , Dom Juan , and Le Misanthrope , focusing on key concepts such as naturalness and convention,",
+        "resource_type": "literary-work-reading-candidate"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/italian/",
+    "code": "ITAL GU4019",
+    "title": "TOPICS in MICROHISTORY",
+    "source_year": "2026",
+    "identity_excerpt": "ITAL GU4019 TOPICS in MICROHISTORY. 3 points .",
+    "location": "2026–2027 Bulletin, ITAL GU4019 course description; selected named readings only",
+    "books": [
+      {
+        "title": "The Cheese and the Worms",
+        "citation": "We will read masterpieces such as Carlo Ginzburg’s The Cheese and the Worms , as well as Nathalie Zemon Davis’s The Return of Martin"
+      },
+      {
+        "title": "The Return of Martin Guerrre",
+        "citation": "and the Worms , as well as Nathalie Zemon Davis’s The Return of Martin Guerrre. Also, we will analyze the current application of"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/italian/",
+    "code": "ITAL GU4089",
+    "title": "Petrarch's Canzoniere",
+    "source_year": "2026",
+    "identity_excerpt": "ITAL GU4089 Petrarch's Canzoniere. 3 points .",
+    "location": "2026–2027 Bulletin, ITAL GU4089 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Canzoniere",
+        "citation": "This course presents a reading of Petrach's Canzoniere and a theory of the lyric sequence as a genre. In this course"
+      },
+      {
+        "title": "Secretum",
+        "citation": "lyric sequence in detail as well as read Petrarch's Secretum and Trionfi . Lectures in English; text in Italian, although"
+      },
+      {
+        "title": "Trionfi",
+        "citation": "in detail as well as read Petrarch's Secretum and Trionfi . Lectures in English; text in Italian, although students from",
+        "resource_type": "literary-work-reading-candidate"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/political-science/",
+    "code": "POLS GU4720",
+    "title": "QUANT METH 1 APPL REG CAUS INF",
+    "source_year": "2026",
+    "identity_excerpt": "POLS GU4720 QUANT METH 1 APPL REG CAUS INF. 4.00 points .",
+    "location": "2026–2027 Bulletin, POLS GU4720 course description; selected named readings only",
+    "books": [
+      {
+        "title": "Regression and Other Stories",
+        "citation": "of quantitative studies. Computation in R. Textbook: Regression and Other Stories by Gelman, Hill, and Vehtari"
+      }
+    ]
+  },
+  {
+    "source_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+    "code": "RUSS UN3222",
+    "title": "TOLSTOY AND DOSTOEVSKY",
+    "source_year": "2026",
+    "identity_excerpt": "RUSS UN3222 TOLSTOY AND DOSTOEVSKY. 3.00 points .",
+    "location": "2026–2027 Bulletin, RUSS UN3222 course description; selected named readings only",
+    "books": [
+      {
+        "title": "War and Peace",
+        "citation": "Two epic novels, Tolstoys War and Peace and Dostoevskys The Brothers Karamazov, will be read along with"
+      },
+      {
+        "title": "The Brothers Karamazov",
+        "citation": "epic novels, Tolstoys War and Peace and Dostoevskys The Brothers Karamazov, will be read along with selected shorter works. Other works by"
+      },
+      {
+        "title": "Sebastopol Sketches",
+        "citation": "works. Other works by Tolstoy include his early Sebastopol Sketches, which changed the way war is represented in literature;"
+      },
+      {
+        "title": "Confession",
+        "citation": "changed the way war is represented in literature; Confession, which describes his spiritual crisis; the late stories"
+      },
+      {
+        "title": "Kreutzer Sonata",
+        "citation": "describes his spiritual crisis; the late stories Kreutzer Sonata and Hadji Murad; and essays on capital punishment and a visit"
+      },
+      {
+        "title": "Hadji Murad",
+        "citation": "crisis; the late stories Kreutzer Sonata and Hadji Murad; and essays on capital punishment and a visit to a"
+      },
+      {
+        "title": "The House of the Dead",
+        "citation": "account of life in Siberian prison camp, The House of the Dead; Notes from the Underground, his philosophical novella on free"
+      },
+      {
+        "title": "Notes from the Underground",
+        "citation": "life in Siberian prison camp, The House of the Dead; Notes from the Underground, his philosophical novella on free will, determinism, and love;"
+      },
+      {
+        "title": "Diary of a Writer",
+        "citation": "story on the same themes; and selected essays from Diary of a Writer. The focus will be on close reading of the texts. Our aim will"
+      }
+    ]
+  }
+]

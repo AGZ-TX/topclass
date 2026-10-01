@@ -1,0 +1,20 @@
+{
+  "institution": "Massachusetts Institute of Technology",
+  "checked_on": "2026-10-01",
+  "source_kind": "historical-official-course-archive",
+  "scope": "All dated academic OCW course versions exposed by the public sitemap. Historical source identities are separate from current catalog subjects; no term schedules or current-adoption claim.",
+  "catalog_name": "MIT OpenCourseWare historical academic course versions",
+  "catalog_url": "https://ocw.mit.edu/sitemap.xml",
+  "catalog_year": "mixed historical source years",
+  "not_a_term_schedule": true,
+  "files": [
+    {
+      "file": "courses.json.xz",
+      "collection": "courses",
+      "institution": "Massachusetts Institute of Technology",
+      "records": 1781,
+      "compressed_bytes": 111108,
+      "compressed_sha256": "3bc0856514ed80bf9bd2ff398afd4d5afe352d49e372434ca1d4af19beb07ab7"
+    }
+  ]
+}

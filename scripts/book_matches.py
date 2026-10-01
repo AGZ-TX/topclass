@@ -30,7 +30,7 @@ RESOLUTION_FILES = ("isbn-evidence-a.json", "isbn-evidence-b.json")
 FIELDS = ("university", "course_key", "course_code", "course_title", "book_title", "authors",
           "assigned_edition", "assigned_isbn", "assigned_isbn_raw", "matched_isbn", "candidate_isbn",
           "isbn_status", "isbn_origin", "library_edition", "format_name", "assignment_role", "course_source_url", "bibliographic_source_url",
-          "source_year", "evidence_id", "material_index", "resolution_material_index", "course_citation",
+          "source_year", "source_verification_status", "evidence_id", "material_index", "resolution_material_index", "course_citation",
           "publisher_title", "publisher_authors", "publisher_edition", "match_rationale", "title_match_rationale", "author_match_rationale",
           "bibliography_verified", "current_adoption_verified", "knowledge_processed")
 ORDINALS = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6,
@@ -225,6 +225,7 @@ def build_matches(source_rows, resolutions=None, *, university=None, course=None
                 "assignment_role": material_assignment_role(material),
                 "course_source_url": material.get("source_url") or source.get("source_url") or "",
                 "source_year": material.get("source_year") or source.get("source_year") or "",
+                "source_verification_status": material.get('source_verification_status') or '',
                 "evidence_id": eid, "material_index": index, "course_citation": citation,
                 "bibliography_verified": False, "current_adoption_verified": False, "knowledge_processed": False}
             origin = material.get("metadata_origin", {})

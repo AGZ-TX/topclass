@@ -41,7 +41,13 @@ The report finds **12 work groups mentioned in at least two reference records**.
 
 Two exact ISBN matches are good acquisition-deduplication candidates: `B041`/`B123` for *The C Programming Language* (both resolve to ISBN 9780131103627) and `B018`/`B136` for *Database System Concepts* (ISBN 9780078022159). The original rows, course links, assignment roles, terms, and editions remain separate in the report.
 
-## 2026-27 expansion findings
+## Current expanded ledger
+
+The targeted Stanford, MIT, and Columbia pass brings the ledger to 96,841 source course identities and 43,143 material records. All 95,023 previous identities and 26,562 previous material dictionaries remain intact. There are 33,356 named-book evidence rows. These include historical course versions and indexed-only sources; they do not establish current assignments.
+
+The ledger's diagnostic grouping finds 29,540 course-to-book candidates and 24,779 bibliography identity candidates across 4,598 grouped identities. It finds 3,061 book-candidate groups repeated across distinct course identities. These internal recurrence groups use a different identity scope from the [main university → courses → books map](reports/universe-review-2026-10-01.md). Use that map for displayed course and book-link totals. A repeated mention is not processed knowledge or a verified unique edition.
+
+## Before the targeted school expansion
 
 The consolidated material index contains **95,023** per-course status rows: 94,657 searchable map identities plus the separate 366-row v0.4 baseline. It stores **26,562** course-material evidence records; 3,565 course rows contain specific resource evidence, and 6,344 contain material mentions or status evidence that are not a single identified resource. Current statuses are 3,831 found, 38,637 searched with no named book evidence in the recorded scope, 2,440 checked public course-material sources with no named resource, 30,425 source-access-limited, 12,783 not researched, 6,652 ambiguous, 191 explicit no-textbook statements, and 64 v0.4 saved-reference rows. “Found” means a public source exposed a named item or materials statement; it does not mean the complete reading list was captured. Earlier source statuses remain separate evidence when a new source changes the current status.
 

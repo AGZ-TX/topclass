@@ -109,6 +109,26 @@ class ReadingEnrichmentTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "regular|link"):
             read_evidence(self.folder)
 
+    def test_indexed_only_evidence_is_not_live_source_inspection(self):
+        record = self.evidence['evidence'][0]
+        record['source_kind'] = 'official-indexed-course-reading-metadata'
+        record['source_verification_status'] = 'indexed-only; live page not verified'
+        self.write_evidence()
+        build(self.root, self.folder)
+        payload = json.loads(lzma.decompress((self.folder / 'reading-materials.json.xz').read_bytes()))
+        row = payload['materials'][0]
+        self.assertIs(row['reading_source_inspected'], False)
+        self.assertEqual(row['reading_source_scope'], 'official-indexed-reading-evidence')
+        self.assertEqual(row['materials'][0]['source_verification_status'], record['source_verification_status'])
+        self.assertIn('indexed-only', row['materials'][0]['evidence_scope'])
+
+    def test_indexed_only_evidence_requires_unverified_live_status(self):
+        self.evidence['evidence'][0]['source_kind'] = 'official-indexed-course-reading-metadata'
+        self.write_evidence()
+        with self.assertRaisesRegex(ValueError, 'Indexed-only'):
+            build(self.root, self.folder)
+        self.assertFalse((self.folder / 'reading-materials.json.xz').exists())
+
     def test_invalid_target_or_source_fails_without_derived_output(self):
         mutations = [("source_url", "https://mit.edu.evil.example/course"), ("source_url", "http://ocw.mit.edu/course"),
                      ("source_year", "current"), ("evidence_excerpt", "word " * 26)]

@@ -2,7 +2,15 @@
 
 This directory stores the **complete, byte-exact canonical JSON** from the completed release 0.4 dataset, compressed as XZ and split into numbered binary parts for transfer through the available GitHub connection. It is not a summary or a selection of rows.
 
-The separate `expansion/` folder stores 2026-27 course catalogs, selected term snapshots, classification indexes, and course-keyed materials evidence. See [the source-by-source scope and gaps](../docs/catalog-expansion.md). The expanded map can be filtered or exported with `python3 scripts/course_map.py`; the consolidated books/materials and recurrence evidence are written by `python3 scripts/materials_ledger.py`.
+The separate `expansion/` folder stores 2026-27 course catalogs, selected term snapshots, historical course-source inventories, classification indexes, and course-keyed materials evidence. The registered inventory contains 102,532 source rows across 27 dataset pairs and 28 course inventory files. Source rows can overlap across versions; they are not a count of unique courses or confirmed current offerings. See [the source-by-source scope and gaps](../docs/catalog-expansion.md). The expanded map can be filtered or exported with `python3 scripts/course_map.py`; the consolidated books/materials and recurrence evidence are written by `python3 scripts/materials_ledger.py`.
+
+The earlier 100,714-row catalog and offering snapshot remains separate in the coverage documentation. Three historical collections add 1,818 source identities:
+
+- `mit-ocw-course-archives-2026-10-01/`: 1,781 historical MIT OpenCourseWare identities. Printed course-header dates take precedence over URL dates. Historical readings do not prove current book adoption.
+- `stanford-public-course-archives-2026-10-01/`: 16 historical official Stanford identities supported by indexed excerpts only. The live source returned HTTP 403; live content and current adoption remain unverified.
+- `columbia-public-course-archives-2026-10-01/`: 21 literal public syllabus identities. Individual dates are explicitly stated or `undated`. The separate compilation year, 2025–2026, is not an inferred syllabus date or adoption year.
+
+Each collection has a separate classification index. Their collection date does not establish a 2026–27 offering. The original annual source-count table remains unchanged.
 
 The `expansion/reading-enrichment-2026-10-01/` supplement adds public university reading evidence to existing course keys. Its `evidence-*.json` files preserve exact citations, roles, source years, and course-matching rationale. Its manifest records hashes and counts. Run `python3 scripts/reading_enrichment.py verify` to check reproducibility without network access. See the [reading-enrichment guide](../docs/reading-enrichment.md). Historical sources do not establish current book adoption.
 
@@ -13,6 +21,8 @@ Separate `isbn-evidence-*.json` files resolve book metadata against primary publ
 The bulk collections keep discovery inputs and source outcomes separate from the validated reading supplement. `mit-ocw-readings-2026-10-01/` records the public MIT collection. `bulk-reading-sources-a-2026-10-01/` records Carnegie Mellon library reserves and access checks at other schools. `bulk-reading-sources-b-2026-10-01/` records Dartmouth field extraction and Harvard public reserve searches. See [bulk reading collection](../docs/bulk-readings.md) for scope and reproduction. Only supported course matches enter the consolidated map.
 
 Library-reserve metadata does not prove a required reading or an instructor-selected edition. Its ISBNs and edition labels remain library bibliography candidates. All raw identifiers remain available when an exact edition cannot be selected.
+
+The targeted collections are `stanford-public-readings-2026-10-01/`, `mit-public-readings-2026-10-01/`, and `columbia-public-readings-2026-10-01/`. They retain discovery inputs, exact reviewed citations, and source outcomes. Accepted evidence is copied into the canonical supplement as `evidence-j.json`, `evidence-k.json`, and `evidence-l.json`. Stanford live and indexed outcomes remain separate.
 
 ## Read or export it
 

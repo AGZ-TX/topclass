@@ -235,6 +235,7 @@ def checked_material(material, record, match):
         if not positive_role_evidence(role, role_evidence, [record["evidence_excerpt"], citation]):
             raise ValueError("Assignment role requires exact supporting role_evidence")
     temporal = "undated" if record["source_year"] == "undated" else "source-year " + record["source_year"]
+    indexed = record['source_kind'] == 'official-indexed-course-reading-metadata'
     reserve = record["source_kind"] == "official-library-course-reserve-metadata"
     result = {"resource_type": material.get("resource_type", "book"), "exact_source_title_or_citation": title,
               "authors": material.get("authors"), "edition": material.get("edition"), "isbn": isbn,
@@ -257,6 +258,9 @@ def checked_material(material, record, match):
                  if "official_source_authorization" in record else {}),
               "bibliography_verified": False, "knowledge_processed": False,
               "evidence_scope": temporal + " official course reading evidence; current adoption is not verified"}
+    if indexed:
+        result['source_verification_status'] = record['source_verification_status']
+        result['evidence_scope'] = temporal + ' indexed-only official reading metadata; live page and current adoption are not verified'
     if "reading_extent" in material:
         result["reading_extent"] = text(material["reading_extent"], "reading extent")
     if "additional_citations" in material:
@@ -283,6 +287,8 @@ def checked_record(record, *, quarantined=False):
         raise ValueError("source_year must be four digits or undated")
     for field in ("source_course_code", "source_course_identity_excerpt", "source_kind", "evidence_excerpt", "evidence_location"):
         text(record.get(field), field)
+    if record['source_kind'] == 'official-indexed-course-reading-metadata' and record.get('source_verification_status') != 'indexed-only; live page not verified':
+        raise ValueError('Indexed-only evidence requires explicit unverified live-page status')
     title = record.get("source_course_title")
     if title is not None or not quarantined:
         text(title, "source_course_title")
@@ -385,8 +391,8 @@ def compile_evidence(root, folder):
                          "identity_sources": match.get("identity_sources", []),
                          **({"official_source_authorization": record["official_source_authorization"]}
                             if "official_source_authorization" in record else {}),
-                         "reading_source_inspected": True,
-                         "reading_source_scope": "official-named-reading-evidence", "reading_list_complete": False,
+                         "reading_source_inspected": record['source_kind'] != 'official-indexed-course-reading-metadata',
+                         "reading_source_scope": 'official-indexed-reading-evidence' if record['source_kind'] == 'official-indexed-course-reading-metadata' else "official-named-reading-evidence", "reading_list_complete": False,
                          "current_adoption_verified": False, "gaps": gaps + ["Current adoption and exact course-version equivalence remain unverified."],
                          "materials": [checked_material(item, record, match) for item in materials]})
     rows.sort(key=lambda row: (row["course_key"], row["evidence_id"], row["inventory"]))

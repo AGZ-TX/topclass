@@ -35,6 +35,8 @@ Explicit edition placeholders such as `NA` do not become edition claims. A struc
 
 Assigned ISBNs, publisher-matched ISBNs, library candidates, and unresolved publisher candidates stay separate. A library holding does not establish an instructor-selected edition. Historical sources do not establish current adoption. Missing book evidence does not mean a course uses no books.
 
+Official historical course archives can add source identities not present in the current catalog. The map groups matching code, title, and school context but retains the dated source records. New indexed-only reading evidence shows `indexed-only; live page not verified` in the book metadata and HTML map. It does not count as live source inspection.
+
 ## Review the map
 
 The review reports coverage gaps, missing or invalid ISBNs, candidate-only bibliography evidence, unstated reading roles, and conflicting identities. Reused course codes and changed reading lists can be valid source-version differences; they are review candidates, not automatic errors. Conflicts are not repaired by deleting citations or inventing an ISBN.

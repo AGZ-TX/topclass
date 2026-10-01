@@ -1,0 +1,388 @@
+{
+  "checked_on": "2026-10-01",
+  "scope": "Public course metadata and explicit syllabus compilation only; no book files.",
+  "unique_cached_sources": 54,
+  "access_stopped": false,
+  "sources": [
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/astronomy/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/astronomy/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "57d1a45378110de567e1521025fadc67fdd718e95e8b8c40d81dae0e168200e9"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "d9cfd025ae87e789ce5b80b65b4b80567656406a897ff92590194566545227ca"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "936fdfa00733e364c8ec44b9e3647a63f53e6704374f60af05670d09ca677f1a"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/comparative-literature-society/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/comparative-literature-society/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "5c365c82eabd2aa4206f96c75ee443aaa6c29b455a49b62705cc407a75ea8ae0"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/jazz-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/jazz-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "f5871c404346feec56371e1c94d1e33b9eae86303a3ff51fe0594c7769a8a2f4"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/public-health/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/public-health/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "1e12eb35e926f4e247426a4530566395612dfd0c6183b3d0ffe030232c56b068"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/jewish-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/jewish-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "c8610aaac203f3d9ce1b536fd077c1df2546c8ebbeb25231fb56550b3c3d6ebc"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "9cbf2fdba1a34f50ea7c20eb0b0f878e6e727b94e3113148a081a207b59adc69"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/middle-eastern-south-asian-african-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/middle-eastern-south-asian-african-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "1b10f13422699a59a6cef5409d2497053b72f43ea1dbd39367a6854f42944307"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/french-romance-philology/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/french-romance-philology/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "a68b97e151146409387548875d077c052aa9229a6fc38a814192ea55afd4284e"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/film-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/film-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "e1b9911ea84800fd62c8344143d3de4a46be4c363ee4c02a7131ee8ad0546a45"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/womens-gender-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/womens-gender-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "1ec9f19c22e3c09b97ce0cb5fc45e011b63ec1da1b4f105116c7c59e7b631925"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/philosophy/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/philosophy/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "1a99ca6884a5e9fed876479be1fcbc20939e77fdab51c0876ca1ec6df18dd5bc"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/urban-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/urban-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "b6700e2a402e8363030d53735d3d6b9abc2220b1164177c0d78a8b83c8dad3f6"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/dance/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/dance/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "0c663e34b85706a50ca42ab33fdc033165692c3793499fe9520815488dbe5910"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/language-resource-center/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/language-resource-center/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "9b7c351838b7f13ff3918970328d3855714cc3f7615dcd628453de2758ed1930"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/business/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/business/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "fdc8ddc3a2b7a5dd68537c7d626eedd9ec0d93c7c08a21d48edaa9d91c607c83"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/architecture/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/architecture/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "71e4976a4b6b7bf7c06c617ea570423183d0fdaf5286d312603d597f992109b8"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/linguistics/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/linguistics/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "35dcef465646a5c1da1ad72fd06d777e0e50e2f7408b296f70ddef238177e9fc"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/religion/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/religion/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "cc15a552478bd0af378ed94c3f6571e3b26ccd624e9d916518a4ce0fc25f5361"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/east-asian-languages-cultures/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/east-asian-languages-cultures/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3932f8bfdd2873988178218a0c31e838920f07cc3b3fa61c9010be7f744a42dd"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/african-american-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/african-american-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "5a5a5746c90c0fecb1fd22f3e0a846558716d7dff54f4fc867e018900207545a"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/italian/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/italian/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "677738a658e3760173c91699925db9af4047dca0424644adffe601e5c7518fde"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/history/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/history/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "42b0d5dd74562aee9c34fd24ef02c586e05df7887491dc4e6b542a2ece613652"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/american-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/american-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "9b8ea72216f6b20a13d782d9c7c905628029f7137074bcfd5b66165ee7eef283"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/global-affairs-public-policy/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/global-affairs-public-policy/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "a807f8b7758c5c966605b1e33e4040335ff1fbcfef3ca0460ac0c371c892585d"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "13205cbb79b58176566ffa5ff32a7524df0af7af526f1bb18557cd7277328aa1"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/sustainable-development/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/sustainable-development/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "930bc989b287f09e9c5d95db2c82036f9f01b3c168d2caedbfb74c928c2dc66a"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/art-history-archaeology/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/art-history-archaeology/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "12c6b5574150999b254c7c97aa3d150617881e813f859ff42ba3d11984b95b9e"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/anthropology/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/anthropology/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "b7f3481756b0074afbbad35e0126ac595f664bd657ed7200084bdaa3f733971f"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/cognitive-science/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/cognitive-science/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "916f15f45d718de2e297ced93d087b20c17698eaaf1b1df9f28530674be703bd"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/ecology-evolution-environmental-biology/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/ecology-evolution-environmental-biology/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "06cb58d2e69625053e3031af3fe69255cbc16bd3e8282c8ff72ead93cc188644"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/germanic-languages/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/germanic-languages/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "6d5d8b597c01bea4ceaca62e11553c09a86bb45f9cb589c8c6f3270ed72c9f32"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/history-philosophy-science/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/history-philosophy-science/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "bda4db0cbdcd958ca44425db79451205b8c48459dba4234767afa3a6d0195564"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/statistics/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/statistics/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "cdd06f42db7936e6edc94e0f6b4381e692c346dd4dda11cde947d7b593c56a9d"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/drama-theatre-arts/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/drama-theatre-arts/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "074680518f1ab7127c41d227fa506d25537d66690588fa8316ed0d57e9e49abc"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/computer-science/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/computer-science/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "eed096b8c40189b2e21186cbdc2eb86f2dffb705ea55a631c6307119f83d5c5c"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/psychology/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/psychology/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "ad4f1f8d4718dcf67675411a65efd176a82af55504613a257ce5826667861071"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/creative-writing/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/creative-writing/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3743c2f2314221884975620f08cbf6243a415ddfe9a09a3ecf6e6984a4459c8f"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/visual-arts/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/visual-arts/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "809470afac220748d3ae42483e5a980cca99fa85a65b7533d827890a4e4b205e"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/mathematics/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/mathematics/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "8987b0df5ce6e29a214abf5d70fe807463b71c8f0ab2f1c7cf44351a53ed8bc1"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/physical-education-intercollegiate-athletics/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/physical-education-intercollegiate-athletics/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "c22a6f7eb3ee2cfc5ce2015c135de8b06ee0c61141edc8f1298fe3a918b206aa"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/physics/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/physics/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "335be23dc5ac6fd17b42e14407a0ec2bb4e24f2e1747b2e6f9c9e1b217340fc9"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/education/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/education/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "fde89284bd9d606d6055b07f6ee9048bd6058280f53fb48a4c4fee96c7cc7150"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/sociology/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/sociology/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "38128a18043fb0014fad8238ee48761c9d220841d1c1072750d3ca2bd594b176"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/latin-american-iberian-cultures/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/latin-american-iberian-cultures/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "189a3fe9263a532059f5829f003fc52d8c1b39c1b50e9a6760b01f3693b35be2"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/political-science/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/political-science/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "2eb8a66c9228c281b58cb271e59d7a732bf0e2eefe54dacbce33d1054091feb2"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/chemistry/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/chemistry/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "585bd2febcfe7907f26146debb2466bbaee3d8da1ac7642e63c75b9c293ddd46"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/economics/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/economics/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3a4fc0fb7d209fb35186a42f593e906ce0b11a6128c364ece3624bbba1062d8d"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/ethnicity-race-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/ethnicity-race-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3650a09af1fa2d79ea211d8649037469365d5fcd2e8efb276f8b6f6bb6a97951"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/music/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/music/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "f3806ca3fa8b19a3b4efdc93a4fe48a1f9358bfc2117dfd0292cd4eddcb332e2"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/human-rights/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/human-rights/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "bed982adb03796a34b34f02b4048ce86ed0d2d4a28cc1d36949495bf4876f141"
+    }
+  ]
+}

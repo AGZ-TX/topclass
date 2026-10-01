@@ -6,10 +6,12 @@ Topclass maps courses to documented book metadata. It does not store a book libr
 
 | Source | Collection method | Important limit |
 |---|---|---|
-| MIT OpenCourseWare | Inspect the syllabus and linked HTML reading lists for every selected catalog-code candidate. Use the official EECS numbering table for supported old-code matches. | Historical sources do not prove current adoption. Unsupported course identities remain unlinked. PDFs, papers, and unparsed entries are not claimed as covered. |
+| MIT OpenCourseWare | Inspect selected catalog-code candidates, then all dated academic course versions in the public sitemap. Use the official EECS numbering table for supported old-code matches. | Historical source identities remain separate when a current catalog join is unsupported. Printed course dates and URL-year differences remain explicit. PDFs, papers, resource-series pages, and unparsed entries are not claimed as covered books. |
 | Carnegie Mellon Libraries | Search public reserves for every registered two-digit course prefix and follow available result pages. | Reserves cover a library subset. They do not establish required readings or an instructor-selected edition. |
 | Dartmouth | Parse all 1,321 preserved public Required Materials fields, including supported citations without ISBNs. | Empty and unparsed fields remain gaps. The saved acquisition date is not a new live check. |
 | Harvard HOLLIS | Search public course reserves by the registered Harvard subject prefixes and save query outcomes. | Public result limits, participating courses, title conflicts, and unavailable searches remain explicit. |
+| Stanford | Inspect bounded public course HTML routes. After the access stop, transcribe literal indexed excerpts from official course and syllabus sources. | Live collection stopped at HTTP 403 after 55 pages. Indexed-only records do not establish live access or current adoption. Dated changed course identities use a separate archive inventory. |
+| Columbia | Review public course-description blocks and the official mechanical-engineering syllabus compilation. | Citations must belong to the identified course block or declared syllabus bibliography pages. Individual source dates are separate from the compilation year. Unqualified literary works do not count as books. |
 
 The collection manifests record query or page outcomes and counts. The validated supplement at `data/expansion/reading-enrichment-2026-10-01/` is the input to the consolidated map. A source record without a supported catalog match does not increase course coverage.
 
@@ -19,7 +21,11 @@ Harvard searched all 292 registered subject prefixes and saved 377 public respon
 
 Each source retains its course code, title, date, exact book citation, and reading role. Missing authors, editions, and ISBNs stay unresolved. Additional chapter citations and reading extent stay attached to a book; a chapter reference does not mean the whole book is assigned.
 
+The targeted Stanford pass retains 33 indexed official sources and 95 book mentions at 30 course keys. Its 16 dated archive identities are not current catalog additions. The targeted Columbia pass retains 72 reading sources: 210 book citations at 66 book-covered keys and 23 separately typed literary-work candidates. Twenty-one unmatched official syllabus identities use a separate archive inventory. These collection counts overlap earlier evidence; use the [main map](reports/universe-2026-10-01.html) for grouped course-to-book totals.
+
 The CMU vendor host is accepted only for CMU public library discovery records with saved authorization from the official library page. This is not a general vendor-domain allowlist. Harvard records use the university's own HOLLIS host.
+
+The additional MIT archive pass retains 2,077 linked reading sources, 16,253 book mentions at 1,502 source course keys, and 1,781 separately registered historical course identities. It covers 38 course-code prefixes and source years 1997–2026. Printed course dates take priority over URL dates; mismatches remain explicit. The final offline replay made no network requests. Two uncached reading-list URLs remain gaps. Old quarantined records remain unchanged even when new evidence supports a historical identity.
 
 ## Read the results
 
@@ -47,6 +53,42 @@ python3 scripts/mit_ocw_readings.py \
   --cache derived_private/mit-reading-cache \
   --out derived_private/mit-reading-collection
 ```
+
+To repeat the dated MIT archive pass, use fresh output folders and a separate cache:
+
+```sh
+python3 scripts/mit_ocw_readings.py --all-archives \
+  --sitemap data/expansion/mit-public-readings-2026-10-01/public-sitemap.xml \
+  --catalog data/expansion/mit-catalog-2026-27/mit.json.xz \
+  --eecs-mappings data/expansion/mit-ocw-readings-2026-10-01/eecs-renumbering.json \
+  --previous-evidence data/expansion/mit-ocw-readings-2026-10-01/evidence-f.json \
+  --cache derived_private/mit-reading-cache \
+  --out derived_private/mit-archive-readings \
+  --archive-out derived_private/mit-archive-courses
+```
+
+Use `--offline --reparse` only when every required public response is cached. Offline replay cannot fetch missing pages. Checkpoints bind parser and input hashes. The source manifest records legacy unhashed checkpoints separately; old checkpoints are not silently rewritten.
+
+Stanford's accepted indexed observations can be replayed without network access:
+
+```sh
+python3 scripts/stanford_public_readings.py \
+  --indexed-observations data/expansion/stanford-public-readings-2026-10-01/indexed-observations.json \
+  --output derived_private/stanford-indexed-readings \
+  --archive-output derived_private/stanford-archive-courses \
+  --cache derived_private/stanford-reading-cache --offline
+```
+
+Columbia can replay reviewed selections against its private public-metadata cache:
+
+```sh
+python3 scripts/columbia_public_readings.py \
+  --selections data/expansion/columbia-public-readings-2026-10-01/reviewed-selections.json \
+  --output derived_private/columbia-reading-collection \
+  --cache derived_private/columbia-reading-cache --offline
+```
+
+The Columbia syllabus collector needs `pdftotext`. It reads bounded official syllabus metadata, not textbook PDFs. Keep source-response caches private. Recheck literal source identity and bibliography sections before accepting a new snapshot. New archive inventories need registered classification pairs before their evidence can compile.
 
 The CMU collector requires a new or empty output folder:
 

@@ -1,0 +1,135 @@
+{
+  "format": "topclass-indexed-course-reading-observations-v1",
+  "checked_on": "2026-10-01",
+  "acquisition": "Visible indexed excerpts of official Stanford sources; no native live retries after the collector's 403 stop.",
+  "sources": [
+    {"code":"MATH113","title":"Linear Algebra and Matrix Theory","year":"2013","identity":"Math 113: Linear Algebra and Matrix Theory. In Winter 2013 I taught Math 113 at Stanford University.","url":"https://math.stanford.edu/~church/teaching/113/","books":[
+      {"title":"Linear Algebra Done Right","authors":"Sheldon Axler","edition":"2nd ed","role":"required","citation":"Textbook: Sheldon Axler, Linear Algebra Done Right (2nd ed), required."}]},
+    {"code":"MATH113","title":"Linear Algebra and Matrix Theory","year":"2015","identity":"Math 113: Linear Algebra and Matrix Theory. In Fall 2015 I taught Math 113 at Stanford University.","url":"https://math.stanford.edu/~church/teaching/113-F15/","books":[
+      {"title":"Linear Algebra Done Right","authors":"Sheldon Axler","edition":"3rd ed","role":"required","citation":"Textbook: Sheldon Axler, Linear Algebra Done Right (3rd ed), required."}]},
+    {"code":"MATH113","title":"Linear algebra and matrix theory","year":"2009","identity":"Math 113 Homepage, Winter 2009. Linear algebra and matrix theory","url":"https://math.stanford.edu/~ralph/math113/","books":[
+      {"title":"Linear Algebra Done Right","authors":"Axler","edition":"2nd edition","role":"required","citation":"Textbook: Axler: `Linear Algebra Done Right' (2nd edition) (required)."},
+      {"title":"Finite-Dimensional Vector Spaces","authors":"Halmos","role":"recommended","citation":"The text Halmos: `Finite-Dimensional Vector Spaces' covers somewhat different topics, from a different point of view, and is recommended for those who would like to do some further reading."}]},
+    {"code":"MATH120","title":"Modern Algebra","year":"2008","identity":"Math 120. Spring 2008. Modern Algebra","url":"https://math.stanford.edu/~ralph/math120/","books":[
+      {"title":"Abstract Algebra","authors":"Dummit and Foote","edition":"3rd edition","role":"required","citation":"Textbook: Dummit and Foote, \"Abstract Algebra\", 3rd edition (required)."}]},
+    {"code":"MATH122","title":"Modules and Group Representations","year":"2013","identity":"Math 122 - Modules and Group Representations - Spring 2013","url":"https://math.stanford.edu/~gunnar/122webpage.html","books":[
+      {"title":"Abstract Algebra","authors":"Dummitt and Foote","citation":"Textbook: Abstract Algebra, by Dummitt and Foote."}]},
+    {"code":"MATH152","title":"Number Theory","year":"2010","identity":"Math 152: Number Theory, Autumn 2010","url":"https://math.stanford.edu/~ksound/Math152A10/Math152.html","books":[
+      {"title":"An Introduction to the Theory of Numbers","authors":"Niven, Zuckerman, and Montgomery","citation":"One recommendation is Niven, Zuckerman, and Montgomery's An Introduction to the Theory of Numbers."},
+      {"title":"Fundamentals of Number Theory","authors":"LeVeque","citation":"Other useful books are LeVeque's Fundamentals of Number Theory, and Stark's An introduction to number theory."},
+      {"title":"An introduction to number theory","authors":"Stark","citation":"Other useful books are LeVeque's Fundamentals of Number Theory, and Stark's An introduction to number theory."}]},
+    {"code":"MATH155","title":"Introduction to analytic number theory","year":"2012","identity":"Math 155: Introduction to analytic number theory, Spring 2012","url":"https://math.stanford.edu/~ksound/Math155Spr12/Math155.html","books":[
+      {"title":"The prime number theorem","authors":"G.J.O. Jameson","citation":"G.J.O. Jameson, The prime number theorem. Cambridge 2003 LMS Student texts vol 53."},
+      {"title":"Introduction to analytic number theory","authors":"T. Apostol","citation":"T. Apostol, Introduction to analytic number theory, Undergraduate texts in Mathematics, Springer Verlag, 1976."},
+      {"title":"Multiplicative number theory, I. Classical theory","authors":"H.L. Montgomery and R.C. Vaughan","citation":"H.L. Montgomery and R.C. Vaughan, Multiplicative number theory, I. Classical theory. Cambridge university press, Cambridge studies in advanced math vol 97, 2007."},
+      {"title":"The prime numbers and their distribution","authors":"Mendes-France and Tenenbaum","citation":"Mendes-France and Tenenbaum, The prime numbers and their distribution, American Math. Soc. Student Math. Library 6, 2000."},
+      {"title":"A primer of analytic number theory","authors":"J. Stopple","citation":"J. Stopple, A primer of analytic number theory, Cambridge 2003."},
+      {"title":"An introduction to the Analytic theory of numbers","authors":"R. Ayoub","citation":"R. Ayoub, An introduction to the Analytic theory of numbers. AMS 1963."},
+      {"title":"Multiplicative number theory","authors":"H. Davenport","citation":"H. Davenport, Multiplicative number theory. Springer GTM."}]},
+    {"code":"MATH171","title":"Fundamental concepts of analysis","year":"2010","identity":"Math 171: Fundamental concepts of analysis, Spring 2010","url":"https://math.stanford.edu/~ksound/Math171S10/Math171.html","books":[
+      {"title":"Foundations of Mathematical Analysis","authors":"Johnsonbaugh and Pfaffenberger","citation":"The text for the course is Foundations of Mathematical Analysis by Johnsonbaugh and Pfaffenberger."}]},
+    {"code":"MATH115","title":"Analysis","year":"2025","identity":"Math 115 Analysis. Fall 2025","url":"https://web.stanford.edu/class/math115/","books":[
+      {"title":"Elementary Analysis: The Theory of Calculus","authors":"Kenneth A. Ross","edition":"2nd edition","citation":"Elementary Analysis: The Theory of Calculus by Kenneth A. Ross (2nd edition)"}]},
+    {"code":"MATH210A","title":"Modern Algebra","year":"2017","identity":"Math 210A: Modern Algebra (Fall 2017)","url":"https://math.stanford.edu/~church/teaching/210A-F17/math210A-F17-syllabus.pdf","books":[
+      {"title":"Algebra","authors":"Lang","edition":"3rd ed","citation":"Textbooks: The official textbook for the course is Algebra (3rd ed.) by Lang, but we will not follow it linearly or very closely."}]},
+    {"code":"MATH52","title":"CALCULUS","year":"2025","identity":"MATH 52, CALCULUS SPRING 2025","url":"https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=Sp25-MATH-52-01","books":[
+      {"title":"Calculus: Volume 3","authors":"Edwin Herman and Gilbert Strang","citation":"Textbook: Calculus: Volume 3 by Edwin Herman and Gilbert Strang, available for free online."}]},
+    {"code":"STATS116","title":"Introduction to Probability","year":"2022","identity":"Stats 116: Introduction to Probability. John Duchi, Stanford University, Spring 2022","url":"https://web.stanford.edu/class/stats116/texts.html","books":[
+      {"title":"A First Course in Probability","authors":"Sheldon Ross","edition":"10th Edition","citation":"A First Course in Probability, by Sheldon Ross, Pearson, 10th Edition."},
+      {"title":"Introduction to Probability","authors":"Joe Blitztein and Jessica Hwang","edition":"2nd edition","citation":"Introduction to Probability, Joe Blitztein and Jessica Hwang, CRC Press, 2nd edition."}]},
+    {"code":"STATS200","title":"Introduction to Statistical Inference","year":"2024","identity":"STATS 200: Introduction to Statistical Inference Summer 2024","url":"https://edit-summer.stanford.edu/sites/summer/files/media/file/csv/STATS%20200%20Syllabus%20Summer%202024.pdf","books":[
+      {"title":"Mathematical Statistics and Data Analysis","authors":"Rice","role":"optional","citation":"Textbook: Rice, Mathematical Statistics and Data Analysis. The textbook is completely optional."}]},
+    {"code":"STATS202","title":"Data Mining and Analysis","year":"2018","identity":"Stats 202: Data Mining and Analysis. Fall 2018","url":"https://web.stanford.edu/class/archive/stats/stats202/stats202.1192/","books":[
+      {"title":"An Introduction to Statistical Learning with Applications in R","authors":"Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani","edition":"1st ed","role":"required","citation":"The only textbook required is An Introduction to Statistical Learning with Applications in R by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani (Springer, 1st ed., 2013)."},
+      {"title":"The Elements of Statistical Learning","authors":"Hastie, Tibshirani, and Friedman","edition":"2nd ed","role":"optional","citation":"We may occasionally assign (optional) supplementary readings from the optional text The Elements of Statistical Learning by Hastie, Tibshirani, and Friedman (Springer, 2nd ed.)."}]},
+    {"code":"CS143","title":"Compilers","year":"2010","identity":"CS143 Fall 2010-11. Welcome to the home page for Computer Science 143 -- Compilers.","url":"https://web.stanford.edu/class/archive/cs/cs143/cs143.1112/announcements.html","books":[
+      {"title":"Compilers: Principles, Techniques, and Tools","authors":"Aho, Sethi, Lam, and Ullman","edition":"2nd Edition","citation":"The bookstore is stocking Compilers: Principles, Techniques, and Tools (2nd Edition) by Aho, Sethi, Lam, and Ullman (a.k.a. the \"purple dragon\" book)."}]},
+    {"code":"CS154","title":"Automata and Complexity Theory","year":"2012","identity":"CS 154 -- Automata and Complexity Theory -- Winter 2012","url":"https://cs.stanford.edu/people/trevisan/cs154-12/index.html","books":[
+      {"title":"Introduction to the theory of computation","authors":"Micheal Sipser","edition":"2nd Edition","citation":"Micheal Sipser Introduction to the theory of computation (2nd Edition), Thomson"}]},
+    {"code":"CS161","title":"Design and Analysis of Algorithms","year":"2017","identity":"CS 161: Design and Analysis of Algorithms (Spring 2017)","url":"https://web.stanford.edu/class/archive/cs/cs161/cs161.1176/","books":[
+      {"title":"Introduction to Algorithms","authors":"Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein","edition":"3rd Edition","citation":"Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein, Introduction to Algorithms, 3rd Edition, MIT Press"},
+      {"title":"Algorithm Design","authors":"Jon Kleinberg, Éva Tardos","citation":"Jon Kleinberg, Éva Tardos, Algorithm Design, Pearson/Addison-Wesley"},
+      {"title":"Algorithms","authors":"Sanjoy Dasgupta, Christos Papadimitriou, Umesh Vazirani","citation":"Sanjoy Dasgupta, Christos Papadimitriou, Umesh Vazirani, Algorithms, McGraw-Hill Education"}]},
+    {"code":"CS161","title":"Design and Analysis of Algorithms","year":"2025","identity":"CS 161: Design and Analysis of Algorithms. Summer 2025","url":"https://web.stanford.edu/class/cs161/tentative_syllabus.pdf","books":[
+      {"title":"Algorithms","authors":"Robert Sedgewick and Kevin Wayne","citation":"Robert Sedgewick and Kevin Wayne; Algorithms (SW)"},
+      {"title":"Algorithms","authors":"Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein","citation":"Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein; Algorithms (CLRS)"},
+      {"title":"The Art of Computer Programming","authors":"Donald E. Knuth","citation":"Donald E. Knuth; The Art of Computer Programming (TAOCP)"},
+      {"title":"Algorithms","authors":"Jeff Erickson","citation":"Jeff Erickson; Algorithms (JE)"}]},
+    {"code":"CS228","title":"Probabilistic Graphical Models","year":"2018","identity":"CS 228: Probabilistic Graphical Models. Stanford / Computer Science / Winter 2017-2018","url":"https://cs.stanford.edu/~ermon/cs228/index.html","books":[
+      {"title":"Probabilistic Graphical Models: Principles and Techniques","authors":"Daphne Koller and Nir Friedman","role":"required","citation":"Required Textbook: Probabilistic Graphical Models: Principles and Techniques by Daphne Koller and Nir Friedman. MIT Press."},
+      {"title":"Modeling and Reasoning with Bayesian networks","authors":"Adnan Darwiche","citation":"Modeling and Reasoning with Bayesian networks by Adnan Darwiche."},
+      {"title":"Pattern Recognition and Machine Learning","authors":"Chris Bishop","citation":"Pattern Recognition and Machine Learning by Chris Bishop."},
+      {"title":"Machine Learning: a Probabilistic Perspective","authors":"Kevin P. Murphy","citation":"Machine Learning: a Probabilistic Perspective by Kevin P. Murphy."},
+      {"title":"Information Theory, Inference, and Learning Algorithms","authors":"David J. C. Mackay","citation":"Information Theory, Inference, and Learning Algorithms by David J. C. Mackay. Available online."},
+      {"title":"Bayesian Reasoning and Machine Learning","authors":"David Barber","citation":"Bayesian Reasoning and Machine Learning by David Barber. Available online."}]},
+    {"code":"CS234","title":"Reinforcement Learning","year":"2026","identity":"CS234: Reinforcement Learning Winter 2026","url":"https://web.stanford.edu/class/cs234/","books":[
+      {"title":"Reinforcement Learning: An Introduction","authors":"Sutton and Barto","edition":"2nd Edition","citation":"Reinforcement Learning: An Introduction, Sutton and Barto, 2nd Edition."},
+      {"title":"Reinforcement Learning: State-of-the-Art","authors":"Marco Wiering and Martijn van Otterlo","citation":"Reinforcement Learning: State-of-the-Art, Marco Wiering and Martijn van Otterlo, Eds."},
+      {"title":"Artificial Intelligence: A Modern Approach","authors":"Stuart J. Russell and Peter Norvig","citation":"Artificial Intelligence: A Modern Approach, Stuart J. Russell and Peter Norvig."},
+      {"title":"Deep Learning","authors":"Ian Goodfellow, Yoshua Bengio, and Aaron Courville","citation":"Deep Learning, Ian Goodfellow, Yoshua Bengio, and Aaron Courville."}]},
+    {"code":"CS244","title":"Advanced Topics in Networking","year":"2024","identity":"CS244: Advanced Topics in Networking, Spring 2024","url":"https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=Sp24-CS-244-01","books":[
+      {"title":"Computer Networking: A Top-Down Approach","authors":"J. Kurose and K. Ross","citation":"For a refresher, you could look at the textbook “Computer Networking: A Top-Down Approach” by J. Kurose and K. Ross or “Computer Networks: A Systems Approach” by L. Peterson and B. Davie."},
+      {"title":"Computer Networks: A Systems Approach","authors":"L. Peterson and B. Davie","citation":"For a refresher, you could look at the textbook “Computer Networking: A Top-Down Approach” by J. Kurose and K. Ross or “Computer Networks: A Systems Approach” by L. Peterson and B. Davie."}]},
+    {"code":"CS255","title":"Introduction to Cryptography","year":"2026","identity":"CS 255: Introduction to Cryptography. Winter 2026","url":"https://cs255.stanford.edu/info.html","books":[
+      {"title":"A Graduate Course in Applied Cryptography","authors":"D. Boneh and V. Shoup","role":"optional","citation":"Optional: A Graduate Course in Applied Cryptography by D. Boneh and V. Shoup. (free)"},
+      {"title":"Introduction to Modern Cryptography","authors":"J. Katz and Y. Lindell","role":"optional","citation":"Optional: Introduction to Modern Cryptography by J. Katz and Y. Lindell."}]},
+    {"code":"CS124","title":"From Languages to Information","year":"2026","identity":"CS124 - From Languages to Information (Winter 2026)","url":"https://web.stanford.edu/class/cs124/","books":[
+      {"title":"Speech and Language Processing","authors":"Jurafsky and Martin","edition":"third edition August 2025 release","citation":"Online chapters from Jurafsky and Martin. third edition August 2025 release. Speech and Language Processing."}]},
+    {"code":"EE180","title":"Digital Systems Architecture","year":"2026","identity":"EE180 Digital Systems Architecture, Winter 2026","url":"https://web.stanford.edu/class/ee180/","books":[
+      {"title":"Computer Organization & Design: The Hardware/Software Interface","authors":"J. Hennessy & D. Patterson","edition":"6th edition","role":"required","citation":"Required Textbook. H&P: J. Hennessy & D. Patterson, Computer Organization & Design: The Hardware/Software Interface, 6th edition, Morgan-Kaufmann, 2020."}]},
+    {"code":"EE282","title":"Computer Systems Architecture","year":"2026","identity":"EE282 Computer Systems Architecture, Spring 2026","url":"https://web.stanford.edu/class/ee282/","books":[
+      {"title":"Computer Architecture: A Quantitative Approach","authors":"J. Hennessy & D. Patterson","edition":"7th edition","role":"required","citation":"Required Textbook: HP: J. Hennessy & D. Patterson, Computer Architecture: A Quantitative Approach, 7th edition."}]},
+    {"code":"EE104","title":"Introduction to Machine Learning","year":"2025","identity":"EE104/CME107: Introduction to Machine Learning. Stanford University, Spring Quarter, 2025","url":"https://ee104.stanford.edu/","books":[
+      {"title":"Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares","citation":"A useful reference will be the ENGR108 course textbook, Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares."}]},
+    {"code":"EE364A","title":"Convex Optimization I","year":"2026","identity":"EE364a: Convex Optimization I. Welcome to EE364a, Summer quarter 2025–2026.","url":"https://web.stanford.edu/class/ee364a/","books":[
+      {"title":"Convex Optimization","citation":"The textbook is Convex Optimization, available online, or in hard copy from your favorite book store."}]},
+    {"code":"PHYSICS130","title":"Quantum Mechanics","year":"2013","identity":"Physics 130 is a one-quarter course in Quantum Mechanics given by Michael Peskin during the Winter 2013 term at Stanford University.","url":"https://s3df.slac.stanford.edu/people/mpeskin/Physics130/","books":[
+      {"title":"Introduction to Quantum Mechanics","authors":"David Griffiths","edition":"2nd ed","citation":"The textbook for the course will be Introduction to Quantum Mechanics, 2nd ed., by David Griffiths."},
+      {"title":"Quantum Physics","authors":"Stephen Gasiorowicz","citation":"Quantum Physics, by Stephen Gasiorowicz."},
+      {"title":"Quantum Mechanics","authors":"Claude Cohen-Tannoudji, Barnard Diu, and Franck Laloe","citation":"Quantum Mechanics, by Claude Cohen-Tannoudji, Barnard Diu, and Franck Laloe."},
+      {"title":"Principles of Quantum Mechanics","authors":"Ramamurti Shankar","citation":"Principles of Quantum Mechanics, by Ramamurti Shankar."},
+      {"title":"The Feynman Lectures in Physics","authors":"Richard P. Feynman, Ralph Leighton, and Matthew Sands","citation":"The Feynman Lectures in Physics, vol. 3, by Richard P. Feynman, Ralph Leighton, and Matthew Sands."},
+      {"title":"A Modern Approach to Quantum Mechanics","authors":"John Townsend","citation":"A Modern Approach to Quantum Mechanics, by John Townsend."},
+      {"title":"Quantum Mechanics: Fundamentals","authors":"Kurt Gottfried and Tung-Mow Yan","citation":"Quantum Mechanics: Fundamentals, by Kurt Gottfried and Tung-Mow Yan."},
+      {"title":"Lectures on Quantum Mechanics","authors":"Gordon Baym","citation":"Lectures on Quantum Mechanics, by Gordon Baym."},
+      {"title":"Quantum Mechanics","authors":"Leonard Schiff","citation":"Quantum Mechanics, by Leonard Schiff."}]},
+    {"code":"PHYSICS212","title":"Statistical Mechanics","year":"2022","identity":"Physics 212 -- Statistical Mechanics. Physics 212 is a one-quarter graduate-level course in Statistical Mechanics that will be given by Michael Peskin in the Fall 2022 term at Stanford University.","url":"https://s3df.slac.stanford.edu/people/mpeskin/Physics212/","books":[
+      {"title":"Statistical Mechanics: Entropy, Order Parameters, and Complexity","authors":"J. Sethna","citation":"J. Sethna, Statistical Mechanics: Entropy, Order Parameters, and Complexity, (SearchWorks)."},
+      {"title":"Statistical Physics","authors":"L. D. Landau and E. M. Lifshitz","citation":"L. D. Landau and E. M. Lifshitz, Statistical Physics, (SearchWorks)."},
+      {"title":"Statistical Physics of Particles","authors":"M. Kardar","citation":"M. Kardar, Statistical Physics of Particles, (SearchWorks)."},
+      {"title":"Statistical Physics of Fields","authors":"M. Kardar","citation":"M. Kardar, Statistical Physics of Fields, (SearchWorks)."},
+      {"title":"The Theory of Magnetism Made Simple","authors":"D. Mattis","citation":"D. Mattis, The Theory of Magnetism Made Simple, (SearchWorks)."},
+      {"title":"Statistical Mechanics Made Simple","authors":"D. Mattis and R. Swendsen","edition":"2nd ed","citation":"D. Mattis and R. Swendsen, Statistical Mechanics Made Simple (2nd ed.), (SearchWorks)."},
+      {"title":"Lectures on Phase Transitions and the Renormalization Group","authors":"N. Goldenfeld","citation":"N. Goldenfeld, Lectures on Phase Transitions and the Renormalization Group, (SearchWorks)."},
+      {"title":"Quantum Phase Transitions","authors":"S. Sachdev","citation":"S. Sachdev, Quantum Phase Transitions, (SearchWorks)."},
+      {"title":"Introduction to Superconductivity","authors":"M. Tinkham","citation":"M. Tinkham, Introduction to Superconductivity, (SearchWorks)."},
+      {"title":"Equilibrium Statistical Mechanics","authors":"G. Mazenko","citation":"G. Mazenko, Equilibrium Statistical Mechanics, (SearchWorks)."},
+      {"title":"A Modern Course in Statistical Physics","authors":"L. E. Reichl","citation":"L. E. Reichl, A Modern Course in Statistical Physics (SearchWorks)."},
+      {"title":"Quantum Field Theory: An Integrated Approach","authors":"E. Fradkin","citation":"E. Fradkin, Quantum Field Theory: An Integrated Approach, (SearchWorks)."}]}
+    ,{"code":"ENGLISH274A","title":"MARY SHELLEY IN CONTEXT","year":"2002","url":"https://web.stanford.edu/class/english274a/pages/syllabus.htm","identity":"WINTER 2002 ENGLISH 274A: MARY SHELLEY IN CONTEXT","books":[
+      {"title":"Frankenstein; or, The Modern Prometheus","citation":"Frankenstein; or, The Modern Prometheus"},
+      {"title":"The Last Man","citation":"The Last Man"},
+      {"title":"Lodore","citation":"Lodore"},
+      {"title":"Valperga; or The Life and Adventures of Castruccio, Prince of Lucca","citation":"Valperga; or The Life and Adventures of Castruccio, Prince of Lucca"},
+      {"title":"Mary Wollstonecraft Shelley: An Introduction","authors":"Bennett","citation":"Bennett, Mary Wollstonecraft Shelley: An Introduction"},
+      {"title":"The Letters of Mary Wollstonecraft Shelley (1797-1851)","citation":"The Letters of Mary Wollstonecraft Shelley (1797-1851)"},
+      {"title":"The Journals of Mary Shelley (1814-1844)","citation":"The Journals of Mary Shelley (1814-1844)"},
+      {"title":"Collected Tales and Stories","authors":"Shelley","citation":"Shelley, Collected Tales and Stories"},
+      {"title":"A Philosophical Enquiry into the Origins of our Ideas of the Sublime and Beautiful","authors":"Burke","citation":"Burke, A Philosophical Enquiry into the Origins of our Ideas of the Sublime and Beautiful"},
+      {"title":"The Critique of Judgement","authors":"Kant","citation":"Kant, The Critique of Judgement"}]},
+    {"code":"HISTORY271A","title":"The Suburban West","year":"2004","url":"https://web.stanford.edu/class/history271a/coursework/syllabus.html","identity":"HISTORY 271A: The Suburban West. Winter 2004","books":[
+      {"title":"The Metropolitan Frontier: Cities in the Modern American West","authors":"Carl Abbott","citation":"Carl Abbott, The Metropolitan Frontier: Cities in the Modern American West"},
+      {"title":"Blue Sky Dream: A Memoir of America’s Fall From Grace","authors":"David Beers","citation":"David Beers, Blue Sky Dream: A Memoir of America’s Fall From Grace"},
+      {"title":"Magic Lands: Western Cityscapes and American Culture after 1940","authors":"John Findlay","citation":"John Findlay, Magic Lands: Western Cityscapes and American Culture after 1940"},
+      {"title":"Suburban Warriors: The Origins of the New American Right","authors":"Lisa McGirr","citation":"Lisa McGirr, Suburban Warriors: The Origins of the New American Right"},
+      {"title":"The Bulldozer in the Countryside: Suburban Sprawl and the Rise of American Environmentalism","authors":"Adam Rome","citation":"Adam Rome, The Bulldozer in the Countryside: Suburban Sprawl and the Rise of American Environmentalism"}]},
+    {"code":"ENGLISH366E","title":"Electronic Data, Literary Theory","year":"2004","url":"https://web.stanford.edu/class/english366e/coursework/syllabus.html","identity":"Stanford University ENGLISH 366E: Electronic Data, Literary Theory - Syllabus Winter 2004","books":[
+      {"title":"The Literary Text in the Digital Age","citation":"Finneran, Richard. Editor. The Literary Text in the Digital Age. Michigan: University of Michigan Press, 1996."},
+      {"title":"Electronic Texts in the Humanities","authors":"Hockey, Susan","citation":"Hockey, Susan. Electronic Texts in the Humanities. New York: Oxford UP, 2000."}]},
+    {"code":"ENGLISH397X","title":"Seminar on the Teaching of Literature: How We Teach & Why","year":"2009","url":"https://web.stanford.edu/~daveyh/jennifer_summit/jennifersummit-images/Syllabus%20for%20Seminar%20on%20the%20Teaching%20of%20Literature.pdf","identity":"Seminar on the Teaching of Literature: How We Teach & Why Education 405x English 397x Fall 2009","books":[
+      {"title":"Authorizing readers: Resistance and respect in the teaching of literature","citation":"Rabinowitz, P. J. & Smith, M. W. (1998). Authorizing readers: Resistance and respect in the teaching of literature. New York, NY: Teachers College Press."},
+      {"title":"The crafty reader","citation":"Scholes, R. (2001). The crafty reader. New Haven, CT: Yale University Press."},
+      {"title":"Teaching literature","citation":"Showalter, E. (2003). Teaching literature. Wiley Blackwell."},
+      {"title":"Reading reconsidered: Literature and literacy in high school","citation":"Wolf, D. P. (1998). Reading reconsidered: Literature and literacy in high school. New York, NY: The College Board."}]}
+  ]
+}

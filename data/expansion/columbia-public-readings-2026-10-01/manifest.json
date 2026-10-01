@@ -1,0 +1,695 @@
+{
+  "checked_on": "2026-10-01",
+  "network_requests_this_run": 0,
+  "access_stopped": false,
+  "source_outcomes": [
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "final_url": "https://www.me.columbia.edu/files/seas/content/MechanicalEngineering/2025-2026_mechanical_engineering_courses_syllabi.docx.pdf",
+      "status": "fetched",
+      "http_status": 200,
+      "content_sha256": "d72f9517cd18b087acc93923f9e3055b3e9db37acfeff0b14a42d671c4921f91",
+      "content_type": "application/pdf",
+      "sha256": "ecca97e756efa58e44607284612c9e9720d9d5a493fb9e324b885912a44a3c60",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/anthropology/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/anthropology/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "b7f3481756b0074afbbad35e0126ac595f664bd657ed7200084bdaa3f733971f",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/middle-eastern-south-asian-african-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/middle-eastern-south-asian-african-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "1b10f13422699a59a6cef5409d2497053b72f43ea1dbd39367a6854f42944307",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "9cbf2fdba1a34f50ea7c20eb0b0f878e6e727b94e3113148a081a207b59adc69",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "9cbf2fdba1a34f50ea7c20eb0b0f878e6e727b94e3113148a081a207b59adc69",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "9cbf2fdba1a34f50ea7c20eb0b0f878e6e727b94e3113148a081a207b59adc69",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "936fdfa00733e364c8ec44b9e3647a63f53e6704374f60af05670d09ca677f1a",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "d9cfd025ae87e789ce5b80b65b4b80567656406a897ff92590194566545227ca",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "d9cfd025ae87e789ce5b80b65b4b80567656406a897ff92590194566545227ca",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "d9cfd025ae87e789ce5b80b65b4b80567656406a897ff92590194566545227ca",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "d9cfd025ae87e789ce5b80b65b4b80567656406a897ff92590194566545227ca",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/comparative-literature-society/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/comparative-literature-society/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "5c365c82eabd2aa4206f96c75ee443aaa6c29b455a49b62705cc407a75ea8ae0",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/comparative-literature-society/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/comparative-literature-society/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "5c365c82eabd2aa4206f96c75ee443aaa6c29b455a49b62705cc407a75ea8ae0",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "936fdfa00733e364c8ec44b9e3647a63f53e6704374f60af05670d09ca677f1a",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/classics/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "936fdfa00733e364c8ec44b9e3647a63f53e6704374f60af05670d09ca677f1a",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "13205cbb79b58176566ffa5ff32a7524df0af7af526f1bb18557cd7277328aa1",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "13205cbb79b58176566ffa5ff32a7524df0af7af526f1bb18557cd7277328aa1",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/earth-environmental-sciences/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "13205cbb79b58176566ffa5ff32a7524df0af7af526f1bb18557cd7277328aa1",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/african-american-studies/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/african-american-studies/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "5a5a5746c90c0fecb1fd22f3e0a846558716d7dff54f4fc867e018900207545a",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/english-comparative-literature/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "3d533e9e2bfb379d61cfa8e5069a1369fd61c9b126641527c7d0843126d19c0e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/french-romance-philology/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/french-romance-philology/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "a68b97e151146409387548875d077c052aa9229a6fc38a814192ea55afd4284e",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/italian/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/italian/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "677738a658e3760173c91699925db9af4047dca0424644adffe601e5c7518fde",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/italian/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/italian/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "677738a658e3760173c91699925db9af4047dca0424644adffe601e5c7518fde",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/political-science/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/political-science/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "2eb8a66c9228c281b58cb271e59d7a732bf0e2eefe54dacbce33d1054091feb2",
+      "parse_status": "linked"
+    },
+    {
+      "url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "final_url": "https://bulletin.columbia.edu/columbia-college/departments-instruction/slavic-languages/",
+      "status": "fetched",
+      "http_status": 200,
+      "sha256": "d9cfd025ae87e789ce5b80b65b4b80567656406a897ff92590194566545227ca",
+      "parse_status": "linked"
+    }
+  ],
+  "summary": {
+    "linked_sources": 72,
+    "quarantined_sources": 0,
+    "linked_book_mentions": 210,
+    "linked_course_keys": 72,
+    "linked_reading_mentions": 233,
+    "book_covered_course_keys": 66
+  },
+  "files": [
+    {
+      "file": "candidates.json",
+      "collection": "metadata",
+      "sha256": "3d8abc9ee2661425c005679e22268d6382c28e353aa267eba8aa6b903f1f8281"
+    },
+    {
+      "file": "evidence.json",
+      "collection": "evidence",
+      "sha256": "658a246008513d93cfc2db2d7b591b8cc12bebabacd78be63ea502e9958ecdc5"
+    },
+    {
+      "file": "reviewed-registry.json",
+      "collection": "metadata",
+      "sha256": "f0c4184cd32050cc03fed82a5b8d5cd2b6db02011bc44f73b9ae9005c976021c"
+    },
+    {
+      "file": "reviewed-selections.json",
+      "collection": "metadata",
+      "sha256": "147a7f3308020acfe8a9d4ac306a34b941062e218684f07a4004da0a639ec263"
+    },
+    {
+      "file": "source-acquisition.json",
+      "collection": "metadata",
+      "sha256": "7aee7cc07fcb35758920f4aee106b6279e1632efab6d3020c7b341a621e6c375"
+    },
+    {
+      "file": "source-urls.json",
+      "collection": "metadata",
+      "sha256": "acd0628a193ce8886aa9c34ab9565b75e21e4fa2cb740d80ef95fbc415651e2b"
+    }
+  ]
+}

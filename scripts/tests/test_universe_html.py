@@ -55,6 +55,31 @@ class UniverseHtmlTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             render(self.payload(), "html", summary_only=True)
 
+    def test_indexed_only_status_is_visible_and_escaped(self):
+        payload = self.payload()
+        row = payload['universities'][0]['courses'][0]['books'][0]['evidence'][0]
+        row['source_verification_status'] = 'indexed-only; live page not verified <unsafe>'
+        html = render(payload, 'html')
+        self.assertIn('indexed-only; live page not verified &lt;unsafe&gt;', html)
+        self.assertNotIn('<unsafe>', html)
+
+    def test_historical_course_source_is_visible(self):
+        payload = self.payload()
+        payload['universities'][0]['courses'][0]['source_records'] = [
+            {'course_key': 'mit-ocw:archive', 'source_records': [
+                {'offering_status': 'historical-official-course-archive', 'catalog_year': '2008'}]}]
+        self.assertIn('Includes archived course-source identity', render(payload, 'html'))
+
+    def test_undated_syllabus_archive_does_not_imply_current_offering(self):
+        payload = self.payload()
+        payload['universities'][0]['courses'][0]['source_records'] = [
+            {'course_key': 'columbia:archive', 'source_records': [
+                {'inventory': 'columbia-public-course-archives-2026-10-01',
+                 'offering_status': 'not-established', 'catalog_year': 'undated'}]}]
+        html = render(payload, 'html')
+        self.assertIn('Includes archived course-source identity', html)
+        self.assertIn('current offering is not established by the archive', html)
+
     def test_invalid_stated_isbn_is_unresolved_not_absent(self):
         payload = self.payload()
         book = payload["universities"][0]["courses"][0]["books"][0]

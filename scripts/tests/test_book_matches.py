@@ -81,6 +81,13 @@ class BookMatchTests(unittest.TestCase):
         self.assertEqual(row["isbn_status"], "course-source-isbn")
         self.assertFalse(row["bibliography_verified"])
 
+    def test_indexed_only_source_status_survives_book_and_csv_exports(self):
+        status = 'indexed-only; live page not verified'
+        self.rows[0]['materials'][0]['source_verification_status'] = status
+        rows = build_matches(self.rows)
+        self.assertEqual(rows[0]['source_verification_status'], status)
+        self.assertIn(status, render(rows, 'csv'))
+
     def test_invalid_source_isbn_is_retained_without_match(self):
         self.rows[0]["materials"][0]["isbn"] = "9780262033849"
         row = build_matches(self.rows)[0]
@@ -217,7 +224,10 @@ class BookMatchTests(unittest.TestCase):
         manifest = json.loads((folder / "manifest.json").read_text())
         self.assertEqual(sum(len(source["materials"]) for source in source_rows), manifest["material_records"])
         self.assertEqual(len(rows), sum(is_book_material(material) for source in source_rows for material in source["materials"]))
-        self.assertEqual(len({row["course_key"] for row in rows}), len({row["course_key"] for row in source_rows}))
+        self.assertEqual(
+            {row["course_key"] for row in rows},
+            {row["course_key"] for row in source_rows
+             if any(is_book_material(material) for material in row["materials"])})
         original = set()
         for name in ("evidence-a.json", "evidence-b.json"):
             for evidence in json.loads((folder / name).read_text())["evidence"]:

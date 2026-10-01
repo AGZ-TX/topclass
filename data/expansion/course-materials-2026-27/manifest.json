@@ -1,16 +1,16 @@
 {
   "catalog_year": "2026-27",
   "checked_on": "2026-10-01",
-  "course_identity_entries": 95023,
+  "course_identity_entries": 96841,
   "status_counts": {
     "ambiguous": 6652,
     "explicit-no-textbook-stated": 191,
-    "found": 3831,
+    "found": 5386,
     "has-saved-reference-records": 64,
-    "not-researched": 12783,
-    "searched-no-book-evidence": 38637,
-    "searched-no-public-material": 2440,
-    "source-access-limited": 30425
+    "not-researched": 13143,
+    "searched-no-book-evidence": 38585,
+    "searched-no-public-material": 2425,
+    "source-access-limited": 30395
   },
   "institutions": {
     "Berkeley": {
@@ -80,16 +80,16 @@
       "entries_with_named_resource_evidence": 1
     },
     "Columbia University": {
-      "course_identity_entries": 3648,
+      "course_identity_entries": 3669,
       "status_counts": {
-        "found": 151,
+        "found": 212,
         "not-researched": 239,
-        "searched-no-book-evidence": 2314,
-        "searched-no-public-material": 941,
+        "searched-no-book-evidence": 2289,
+        "searched-no-public-material": 926,
         "source-access-limited": 3
       },
-      "entries_with_material_records": 188,
-      "entries_with_named_resource_evidence": 34
+      "entries_with_material_records": 249,
+      "entries_with_named_resource_evidence": 96
     },
     "Cornell": {
       "course_identity_entries": 17,
@@ -165,15 +165,16 @@
       "entries_with_named_resource_evidence": 27
     },
     "Massachusetts Institute of Technology": {
-      "course_identity_entries": 6004,
+      "course_identity_entries": 7785,
       "status_counts": {
         "explicit-no-textbook-stated": 1,
-        "found": 430,
-        "searched-no-book-evidence": 2622,
-        "source-access-limited": 2951
+        "found": 1896,
+        "not-researched": 360,
+        "searched-no-book-evidence": 2607,
+        "source-access-limited": 2921
       },
-      "entries_with_material_records": 1602,
-      "entries_with_named_resource_evidence": 430
+      "entries_with_material_records": 3053,
+      "entries_with_named_resource_evidence": 1896
     },
     "Penn": {
       "course_identity_entries": 16,
@@ -220,15 +221,15 @@
       "entries_with_named_resource_evidence": 2
     },
     "Stanford University": {
-      "course_identity_entries": 15911,
+      "course_identity_entries": 15927,
       "status_counts": {
         "ambiguous": 876,
-        "found": 47,
+        "found": 75,
         "not-researched": 158,
-        "searched-no-book-evidence": 14830
+        "searched-no-book-evidence": 14818
       },
-      "entries_with_material_records": 923,
-      "entries_with_named_resource_evidence": 47
+      "entries_with_material_records": 951,
+      "entries_with_named_resource_evidence": 75
     },
     "UC Berkeley": {
       "course_identity_entries": 10797,
@@ -284,35 +285,35 @@
       "entries_with_named_resource_evidence": 13
     }
   },
-  "entries_with_material_records": 9279,
-  "entries_with_specific_or_descriptive_resource_evidence": 3565,
+  "entries_with_material_records": 10819,
+  "entries_with_specific_or_descriptive_resource_evidence": 5121,
   "entries_with_unidentified_material_evidence": 6344,
-  "material_record_count": 26562,
-  "named_book_material_record_count": 16798,
-  "deduplicated_course_book_link_count": 15002,
-  "distinct_book_identity_candidate_count": 12441,
-  "courses_with_named_book_evidence": 3284,
-  "repeated_book_candidate_groups_across_distinct_courses": 1558,
-  "repeated_book_candidate_groups_within_same_course_identity": 20,
+  "material_record_count": 43143,
+  "named_book_material_record_count": 33356,
+  "deduplicated_course_book_link_count": 29540,
+  "distinct_book_identity_candidate_count": 24779,
+  "courses_with_named_book_evidence": 4598,
+  "repeated_book_candidate_groups_across_distinct_courses": 3061,
+  "repeated_book_candidate_groups_within_same_course_identity": 202,
   "book_candidate_identity_basis_counts": {
-    "checksum-valid ISBN": 7249,
-    "normalized exact title and edition": 126,
-    "normalized exact title/citation": 572,
-    "normalized title, author, and edition": 4494
+    "checksum-valid ISBN": 16987,
+    "normalized exact title and edition": 184,
+    "normalized exact title/citation": 1403,
+    "normalized title, author, and edition": 6205
   },
   "book_metrics_by_scope": {
     "2026-27_expansion": {
-      "named_book_material_record_count": 16611,
-      "deduplicated_course_book_link_count": 14835,
-      "distinct_book_identity_candidate_count": 12306,
-      "courses_with_named_book_evidence": 3238,
-      "repeated_book_candidate_groups_across_distinct_courses": 1528,
-      "repeated_book_candidate_groups_within_same_course_identity": 0,
+      "named_book_material_record_count": 33169,
+      "deduplicated_course_book_link_count": 29395,
+      "distinct_book_identity_candidate_count": 24676,
+      "courses_with_named_book_evidence": 4560,
+      "repeated_book_candidate_groups_across_distinct_courses": 3034,
+      "repeated_book_candidate_groups_within_same_course_identity": 160,
       "book_candidate_identity_basis_counts": {
-        "checksum-valid ISBN": 7207,
-        "normalized exact title and edition": 126,
-        "normalized exact title/citation": 572,
-        "normalized title, author, and edition": 4401
+        "checksum-valid ISBN": 16977,
+        "normalized exact title and edition": 184,
+        "normalized exact title/citation": 1403,
+        "normalized title, author, and edition": 6112
       }
     },
     "v0.4_baseline": {
@@ -328,9 +329,9 @@
       }
     }
   },
-  "recurrent_resource_candidate_groups": 1700,
-  "repeated_resource_groups_across_distinct_courses": 1682,
-  "same_course_identity_resource_groups": 18,
+  "recurrent_resource_candidate_groups": 3332,
+  "repeated_resource_groups_across_distinct_courses": 3195,
+  "same_course_identity_resource_groups": 137,
   "knowledge_corpus_processed": false,
   "knowledge_recurrence_count": 0,
   "scope_note": "Course materials are recorded only where an official source exposed an explicit citation or a course-keyed search status. Unresearched and access-limited rows remain visible; they do not mean a course has no materials.",
@@ -348,9 +349,9 @@
     {
       "file": "course-materials.json.xz",
       "collection": "entries",
-      "records": 95023,
-      "compressed_bytes": 18535680,
-      "compressed_sha256": "df265c15e74bd6a5f59b30b41fab29fed63118009d1b8c20869402621e6e8343"
+      "records": 96841,
+      "compressed_bytes": 20449524,
+      "compressed_sha256": "2fec15766c69787f06d64731e6dfc564a109373a073fdbbdd4517f5f3623cf6b"
     }
   ]
 }
