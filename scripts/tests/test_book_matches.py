@@ -4,6 +4,7 @@ import hashlib
 import io
 import json
 import lzma
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -18,6 +19,12 @@ SAVED_ROOT = Path(__file__).resolve().parents[2] / "data" / "expansion"
 
 
 class BookMatchTests(unittest.TestCase):
+    def test_package_import_does_not_require_scripts_on_python_path(self):
+        repository = Path(__file__).resolve().parents[2]
+        command = "import sys; sys.path.insert(0, " + repr(str(repository)) + "); from scripts.book_matches import build_matches; assert build_matches([]) == []"
+        result = subprocess.run([sys.executable, "-I", "-c", command], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)

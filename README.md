@@ -17,11 +17,13 @@ The current priority is university → catalog-listed course → documented read
 
 The [reading-enrichment guide](docs/reading-enrichment.md) explains how to add official course-linked book evidence and preserve older reading-list versions.
 
-To see a direct course → book title → ISBN list, use `python3 scripts/book_matches.py --format csv`. The default list covers the validated public-reading supplement. Add `--all-saved` to include all saved named-book evidence. Missing ISBNs stay blank. Publisher matches do not change the original course citations. Library-reserve ISBNs remain candidates; they do not establish an instructor-selected edition.
+The main view is **university → courses → books**. [Open the covered course map](docs/reports/universe-2026-10-01.html) or [read its gap review](docs/reports/universe-review-2026-10-01.md). It has 3,289 covered course groups and 15,470 course-to-book links across 12 universities. These are documented candidates, not complete current reading lists or unique book totals.
 
-Use `python3 scripts/reading_coverage.py --format json` to check reading evidence by university. The report separates named books, inspected reading sources, and unresolved source coverage. It does not claim complete reading lists.
+Use `python3 scripts/universe.py --summary` for counts or `python3 scripts/universe.py --with-books --format csv` for the covered course-to-book map. Add `--format html` for a searchable page. The full JSON view includes courses without documented books. Repeated citations stay under each book as evidence, not extra books. Editions and uncertain identities remain separate.
 
-Add `--by-code-prefix` to expose gaps within each university. These groups use saved course codes, not verified department boundaries. The [bulk-reading guide](docs/bulk-readings.md) describes public collectors, saved source outcomes, and access limits.
+The [universe guide](docs/universe.md) explains grouping, exports, and map review. Missing ISBNs stay blank. Library-reserve ISBNs remain candidates; they do not establish an instructor-selected edition. Users supply their own books.
+
+The older `book_matches.py` and `reading_coverage.py` commands are evidence diagnostics. Their source-row and course-key counts are not the main universe counts. The coverage diagnostic can use `--by-code-prefix` to expose source gaps; these groups are not verified departments. The [bulk-reading guide](docs/bulk-readings.md) describes public collectors and access limits.
 
 ## Quick start
 
@@ -32,6 +34,8 @@ python3 scripts/catalog.py verify
 python3 scripts/catalog.py status
 python3 scripts/catalog.py courses --school Stanford
 python3 scripts/catalog.py export --out exports/v0.4
+python3 scripts/universe.py --summary
+python3 scripts/universe.py --university MIT --with-books
 python3 scripts/course_map.py --help
 ```
 
@@ -95,6 +99,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/reading_enrichment.py verify
 .venv/bin/python scripts/book_matches.py --format json > /dev/null
 .venv/bin/python scripts/reading_coverage.py --format json > /dev/null
+.venv/bin/python scripts/universe.py --summary > /dev/null
 .venv/bin/python scripts/verify_expansion.py
 .venv/bin/python scripts/catalog_coverage.py --as-of 2026-10-01 --out derived_private/coverage.json
 ```

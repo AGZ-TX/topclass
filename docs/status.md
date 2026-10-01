@@ -1,5 +1,11 @@
 # Progress and limitations
 
+## Main universe view
+
+The main view is university → courses → books. The [covered map](reports/universe-2026-10-01.html) has 3,289 covered course groups and 15,470 course-to-book links at the same 12 universities. The full saved projection has 94,583 conservative course groups; 91,294 have no named-book evidence. These are grouped saved views, not verified distinct current courses or a complete university denominator.
+
+Repeated citations remain evidence under each book, not extra displayed books. Original source keys, citations, and snapshots remain unchanged. All 16,798 book evidence rows remain represented. Library candidates, source editions, invalid ISBNs, and source-version conflicts remain explicit. The [review](reports/universe-review-2026-10-01.md) records improvements and remaining gaps. Source-level counts below are diagnostic counts, not the main view's course or book-link totals.
+
 ## Preserved v0.4 baseline
 
 Release 0.4 remains the last completed historical dataset. It contains 366 course/offering records across 12 schools, 196 book/reference relationships, 36 teaching-material records, 169 source/lookup entries, 118 research actions, 33 instructor-guidance entries, 40 selected-reading mappings, and 14 proposed agent profiles. Source checks are dated 26 September 2026; this repository expansion is not a fresh re-verification of every historical entry.

@@ -11,10 +11,16 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 
-from catalog_identity import resolve_institution
-from course_map import csv_value, read_payload
-from materials_ledger import canonical_isbn, isbn_from_material, is_book_material, material_assignment_role, material_title
-from reading_enrichment import FOLDER, PUBLISHERS, ROOT, checked_url, child, plain, text
+try:
+    from .catalog_identity import resolve_institution
+    from .course_map import csv_value, read_payload
+    from .materials_ledger import canonical_isbn, isbn_from_material, is_book_material, material_assignment_role, material_title
+    from .reading_enrichment import FOLDER, PUBLISHERS, ROOT, checked_url, child, plain, text
+except ImportError:
+    from catalog_identity import resolve_institution
+    from course_map import csv_value, read_payload
+    from materials_ledger import canonical_isbn, isbn_from_material, is_book_material, material_assignment_role, material_title
+    from reading_enrichment import FOLDER, PUBLISHERS, ROOT, checked_url, child, plain, text
 
 
 FORMAT = "topclass-isbn-evidence-v1"
