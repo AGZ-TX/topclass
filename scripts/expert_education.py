@@ -137,10 +137,10 @@ def main(argv=None):
     parser.add_argument("--baseline-only", action="store_true")
     parser.add_argument("--include-nondegree", action="store_true")
     parser.add_argument("--research-gaps", action="store_true", help="Inspect bookless course leads for later enrichment; they remain unusable")
-    parser.add_argument("--internal-google-profile", "--profile", dest="profile", type=Path, help="Operator-owned Google matching profile; internal process key stays in GEMINI_API_KEY")
-    parser.add_argument("--internal-google-model", "--model", dest="model", help="Operator-selected Gemini model for internal brief and course review")
-    parser.add_argument("--internal-jev-profile", "--jev-profile", dest="jev_profile", type=Path, help="Optional operator-owned TypeSafe matching profile")
-    parser.add_argument("--internal-jev-model", "--jev-model", dest="jev_model", default="jev-1.13.0")
+    parser.add_argument("--development-google-profile", "--internal-google-profile", "--profile", dest="profile", type=Path, help="Optional maintainer development review profile; never shipped with user keys or credentials")
+    parser.add_argument("--development-google-model", "--internal-google-model", "--model", dest="model", help="Explicit model for optional maintainer development checks")
+    parser.add_argument("--development-jev-profile", "--internal-jev-profile", "--jev-profile", dest="jev_profile", type=Path, help="Optional maintainer TypeSafe development review profile")
+    parser.add_argument("--development-jev-model", "--internal-jev-model", "--jev-model", dest="jev_model", default="jev-1.13.0")
     parser.add_argument("--runtime-db", type=Path, default=Path("derived_private/providers.db"))
     parser.add_argument("--allow-model-calls", action="store_true")
     parser.add_argument("--review-limit", type=int, default=30)
@@ -154,7 +154,7 @@ def main(argv=None):
     if any(path.exists() or path.is_symlink() for path in targets):
         raise FileExistsError("Output path already exists; choose a new report path")
     if bool(args.profile) != bool(args.model):
-        raise ValueError("Internal Google matching requires both --internal-google-profile and --internal-google-model")
+        raise ValueError("Development Google review requires both --development-google-profile and --development-google-model")
     if (args.profile or args.jev_profile) and not args.allow_model_calls:
         raise ValueError("Pass --allow-model-calls to explicitly enable provider calls")
     if not 1 <= args.candidate_limit <= 20:
@@ -186,7 +186,11 @@ def main(argv=None):
     plan = education_plan(catalog, brief, per_specialty=args.per_capability, subject_strength=strengths)
     plan["provider_review"] = brief.get("provider_review", [])
     plan["provider_ownership"] = {
-        "course_matching": "topclass_internal", "book_processing": "user_google",
+        "course_matching": "user_device", "course_review": "local_host_agent",
+        "catalog_build": "maintainer_provider_tools", "book_processing": "user_google",
+        "execution_location": "user_device", "matching_server_required": False,
+        "maintainer_credentials_distributed": False,
+        "development_provider_review_enabled": bool(reader or jev),
         "user_key_required_for_course_selection": False, "user_jev_key_required": False,
         "book_processing_stage": "after_course_selection_and_source_supply"}
     plan = annotate_plan(plan, strengths)

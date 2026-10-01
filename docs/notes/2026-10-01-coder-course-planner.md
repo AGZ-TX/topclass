@@ -13,3 +13,7 @@ The local browser runtime listed no available browser. The explicitly requested 
 Concurrent database, taxonomy, classifier, source-lineage and bubble-map changes belong to the other agent. They remain preserved and excluded from this commit. Only the root’s subject-strength integration hunks are staged from education_selection.py.
 
 Final checks: the isolated release suite passed 808 tests in 104.406 seconds, using committed data plus owned files. Nine planner tests and seven ownership tests also passed independently after final updates. Independent review passed. A second cloud task at https://chatgpt.com/codex/tasks/task_e_6abedf43614c83308cf6b7c215710090 receives a compressed standalone HTML fixture containing a limited subset of actual public course/book evidence. It needs no Topclass repository access and is pending. No rendered check is claimed yet.
+
+## Local-review correction
+
+The user clarified that Google embedding/Jev use is for building Topclass, not hosted matching. Course matching and the existing agent’s source-anchored review run on the cloned repo on the user’s device. Updated plan metadata, canonical development CLI flags, README and current guides. Older flags remain aliases. No maintainer credentials or required matching server are distributed. The normal workflow constructs no provider runtime. All 34 focused tests passed (7 provider ownership, 18 expert flow, 9 planner including DOM).

@@ -21,10 +21,15 @@ class ProviderOwnershipTest(unittest.TestCase):
         return json.loads(path.read_text())
 
     def test_catalog_flow_requires_no_user_credentials_and_records_separate_ownership(self):
-        with tempfile.TemporaryDirectory() as folder, patch.dict('os.environ', {}, clear=True):
+        with tempfile.TemporaryDirectory() as folder, patch.dict('os.environ', {}, clear=True), patch('provider_runtime.ProviderRuntime') as runtime:
             plan = self.run_plan(folder)
-        self.assertEqual(plan['provider_ownership']['course_matching'], 'topclass_internal')
+        self.assertEqual(plan['provider_ownership']['course_matching'], 'user_device')
         self.assertEqual(plan['provider_ownership']['book_processing'], 'user_google')
+        runtime.assert_not_called()
+        self.assertEqual(plan['provider_ownership']['course_review'], 'local_host_agent')
+        self.assertFalse(plan['provider_ownership']['matching_server_required'])
+        self.assertFalse(plan['provider_ownership']['maintainer_credentials_distributed'])
+        self.assertFalse(plan['provider_ownership']['development_provider_review_enabled'])
         self.assertFalse(plan['provider_ownership']['user_key_required_for_course_selection'])
         self.assertNotIn('API_KEY', json.dumps(plan))
 
@@ -72,10 +77,10 @@ class ProviderOwnershipTest(unittest.TestCase):
             self.assertTrue(result['materials_to_supply'])
             self.assertEqual(result['courses'][0]['selection_role'], 'must-have')
 
-    def test_internal_profile_requires_model_and_call_opt_in(self):
+    def test_development_profile_requires_model_and_call_opt_in(self):
         with tempfile.TemporaryDirectory() as folder:
-            for arguments in [('--internal-google-profile', 'profile.json'),
-                              ('--internal-google-profile', 'profile.json', '--internal-google-model', 'chosen')]:
+            for arguments in [('--development-google-profile', 'profile.json'),
+                              ('--development-google-profile', 'profile.json', '--development-google-model', 'chosen')]:
                 with self.subTest(arguments=arguments), self.assertRaises(ValueError):
                     self.run_plan(folder, arguments)
 
@@ -84,24 +89,24 @@ class ProviderOwnershipTest(unittest.TestCase):
             strength = Path(folder) / 'invalid-strength.json'
             strength.write_text('{}')
             with self.assertRaises(ValueError):
-                self.run_plan(folder, ['--internal-google-profile', 'unused-profile.json', '--internal-google-model', 'chosen', '--allow-model-calls', '--subject-strength', str(strength)])
+                self.run_plan(folder, ['--development-google-profile', 'unused-profile.json', '--development-google-model', 'chosen', '--allow-model-calls', '--subject-strength', str(strength)])
             reader.assert_not_called()
             runtime.assert_not_called()
 
-    def test_old_google_flags_remain_operator_aliases(self):
+    def test_old_google_flags_remain_development_aliases(self):
         with tempfile.TemporaryDirectory() as folder, patch('gemini_reader.GeminiReader') as reader, patch('provider_runtime.ProviderRuntime') as runtime, patch('expert_education.interpret_description', return_value={'specialties': ['robotics control']}), patch('expert_education.review_courses', side_effect=lambda catalog, brief, *args, **kwargs: brief):
             profile = Path(folder) / 'internal.json'
             profile.write_text(json.dumps({'provider': 'google', 'project_id': 'internal-project'}))
             plan = self.run_plan(folder, ['--profile', str(profile), '--model', 'chosen', '--allow-model-calls'])
             self.assertEqual(reader.call_args.args[1], 'chosen')
             self.assertEqual(runtime.call_args.args[1]['project_id'], 'internal-project')
-            self.assertEqual(plan['provider_ownership']['course_matching'], 'topclass_internal')
+            self.assertEqual(plan['provider_ownership']['course_matching'], 'user_device')
 
-    def test_internal_jev_flags_are_operator_owned(self):
+    def test_development_jev_flags_use_explicit_local_configuration(self):
         with tempfile.TemporaryDirectory() as folder, patch('jev_education.JevEducation') as jev, patch('provider_runtime.ProviderRuntime'), patch('expert_education.review_courses', side_effect=lambda catalog, brief, *args, **kwargs: brief):
             profile = Path(folder) / 'internal.json'
             profile.write_text(json.dumps({'provider': 'typesafe', 'project_id': 'internal-project'}))
-            plan = self.run_plan(folder, ['--internal-jev-profile', str(profile), '--internal-jev-model', 'jev-test', '--allow-model-calls'])
+            plan = self.run_plan(folder, ['--development-jev-profile', str(profile), '--development-jev-model', 'jev-test', '--allow-model-calls'])
             self.assertEqual(jev.call_args.args[1], 'jev-test')
             self.assertFalse(plan['provider_ownership']['user_jev_key_required'])
 

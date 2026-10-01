@@ -6,11 +6,13 @@ Use the same runtime database and project ID for all workers that use one Google
 
 ## Provider ownership
 
-Course matching uses Topclass's internal Google and optional TypeSafe credentials. The operator CLI names these profiles with `--internal-google-profile` and `--internal-jev-profile`; older flags remain aliases. Course selection does not require a user key.
+Course discovery and source-anchored review run on the user’s device after cloning the repo. Their existing agent supplies reviewed briefs and course quotations using saved evidence. No Topclass matching server, provider runtime, or user API key is required for that path.
 
-Users supply a Google key only after choosing courses and supplying source books. That private source-processing process uses its own project profile, budget and runtime state. Embedding, reading and visual inspection use the user's Google project. Users do not need a TypeSafe key. Jev is an optional internally operated decision tool; its CLI profiles are operator configuration.
+Maintainers use Google embeddings and Jev while building and improving the repository’s saved data. Optional provider review adapters are development tools with `--development-google-profile` and `--development-jev-profile`; older internal/provider flags remain compatibility aliases. Their credentials are never included in the repository or HTML exports.
 
-Keep internal matching and user book-processing processes separate. Do not pass internal keys to HTML, plans or user-facing clients. Profiles are nonsecret. The runtime uses `GEMINI_API_KEY` and `TYPESAFE_API_KEY` from each process's environment; it does not guess ownership or select credentials from a plan. If multiple workers share the same provider project, coordinate that project's limits in one private runtime database even when they serve different tasks.
+Users supply a Google key for optional private source processing after choosing courses and supplying books. That local process uses their project profile, budget and runtime state. Embedding, reading and visual inspection use the user’s Google project. Users do not need a TypeSafe key for the normal workflow. No automatic hosted Jev service is involved.
+
+Development and user book-processing runs must keep separate credentials and private state. The runtime reads `GEMINI_API_KEY` and `TYPESAFE_API_KEY` only from an explicitly configured calling process. It does not select credentials from a plan. Coordinate workers using the same provider project through one private runtime database.
 
 ## Configuration
 

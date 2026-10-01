@@ -97,8 +97,14 @@ The user supplied Google and TypeSafe credentials for small live tests and autho
 
 ## Editable education plan and provider ownership, 1 October 2026
 
-The latest user instruction supersedes the earlier user-owned Jev requirement. Course matching and relevance review use Topclass internal Gemini and optional Jev credentials. Users supply Google credentials at the book-processing stage. Keep operator and user processes, profiles, budgets, and private databases separate. Never embed credentials in the planner or its exported selections.
+The latest user instruction supersedes the earlier user-owned Jev requirement. The later clarification below corrects the earlier hosted/internal matching interpretation. Course matching and source-anchored review run on the user’s device. Users supply Google credentials at the book-processing stage. Keep operator and user processes, profiles, budgets, and private databases separate. Never embed credentials in the planner or its exported selections.
 
 Subject-level university strength can help compare courses with equal grounded task fit. It cannot establish course quality, book quality, educational coverage, or professional competence. Record ranking provider, subject, edition year, rank interval, source and methodology. Missing evidence remains unknown. Compare only matching provider/year/subject cohorts; never average incompatible ranks. Courses without named reading books remain unusable enrichment leads.
 
 The editable HTML planner preserves original recommendations and authoritative course evidence. Users can keep, remove, add from eligible alternatives, and change selection priority. Selection exports bind the plan and candidate evidence. The final materials list must be regenerated from selected course assignments, preserving reading roles, uncertain editions, exact citations, and source links. Removed courses receive no coverage credit.
+
+## Local course review clarification, 1 October 2026
+
+The user clarified that internal Google embedding and Jev use means tools used by maintainers to build and improve Topclass’s saved data. It does not mean a hosted matching/review service. Users clone the repository and their existing agent reviews matches locally from the saved course evidence. No Topclass matching server or maintainer credentials are required or distributed. The default CLI does not construct a provider runtime or make provider calls.
+
+Provider review adapters remain explicit development tools for maintainers. Their development flags retain older internal/provider aliases for compatibility. Users supply their own Google key for optional private book reading/embedding after course selection and source supply. This correction supersedes the earlier provider ownership wording, without changing source evidence, reading roles, or course eligibility.

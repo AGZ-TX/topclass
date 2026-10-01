@@ -2,7 +2,7 @@
 
 Topclass now has one beginning-flow command. It selects only university courses with documented named books. It produces must-have courses, supplemental courses or alternatives, exact reading evidence, and a report that ends when the user supplies books.
 
-The default path runs offline. It extracts clauses from a plain description and searches saved source passages. These are candidate judgments. A host agent can submit a reviewed capability brief and exact course evidence. An internally configured Gemini model can interpret the description and review course relevance. Optional Jev checks also use Topclass operator credentials. Users do not supply keys to choose courses. In model mode, an unreviewed course/capability pair receives no selection or coverage credit.
+The default path runs offline. It extracts clauses from a plain description and searches saved source passages. These are candidate judgments. A host agent can submit a reviewed capability brief and exact course evidence. Users clone the repo and their existing agent reviews the saved course evidence on their device. Maintainer Google embedding and Jev tools help build and improve Topclass’s data. There is no required matching server or distributed maintainer key. Explicit development provider adapters remain available for maintainer experiments. Users do not supply keys to choose courses. In model mode, an unreviewed course/capability pair receives no selection or coverage credit.
 
 ## Start offline
 
@@ -54,15 +54,15 @@ Capabilities and paraphrases are open-ended. They are interpretations of the use
 
 Old `specialties` and `deliverables` briefs continue to work. A role-only or description-only brief is translated into an editable brief. Offline extraction preserves the user's clauses; it does not claim to have decomposed every profession into a complete curriculum.
 
-## Internal course review
+## Optional maintainer development checks
 
-Run course review in an operator-owned process. Keep its internal Google key in `GEMINI_API_KEY` and its optional internal TypeSafe key in `TYPESAFE_API_KEY`. Provide a nonsecret internal project profile with the actual free or paid account mode and observed project limits. This process must not load a user's book-processing credentials. The [provider guide](provider-runtime.md) describes configuration, shared pacing, controlled retries and usage records.
+Normal course review runs with the user’s existing agent on their device. Use source-anchored host reviews below to record its decisions. The following optional provider command is for maintainer development checks, not user setup or a hosted service. Maintain private profiles and credentials outside the repo. The [provider guide](provider-runtime.md) describes bounded requests and usage records.
 
 ```sh
 python3 scripts/expert_education.py \
   --description-file derived_private/expert-request.txt \
-  --internal-google-profile derived_private/internal-google-profile.json \
-  --internal-google-model OPERATOR_SELECTED_GEMINI_MODEL \
+  --development-google-profile derived_private/development-google-profile.json \
+  --development-google-model DEVELOPMENT_GEMINI_MODEL \
   --allow-model-calls \
   --review-limit 12 \
   --out derived_private/reviewed/education.md \
@@ -70,7 +70,7 @@ python3 scripts/expert_education.py \
   --brief-out derived_private/reviewed/brief.json
 ```
 
-No matching model is chosen silently. `--internal-google-profile` and `--internal-google-model` must be supplied together. The older `--profile` and `--model` flags remain compatible operator aliases. Provider calls require the explicit live flag. The command uses the shared runtime database under `derived_private`; use `--runtime-db` to choose another private path. Workers using the same provider project must use the same runtime database and compatible project profile to coordinate their limits.
+No matching model is chosen silently. `--development-google-profile` and `--development-google-model` must be supplied together. The older `--profile` and `--model` flags remain compatible development aliases. Provider calls require the explicit live flag. The command uses the shared runtime database under `derived_private`; use `--runtime-db` to choose another private path. Workers using the same provider project must use the same runtime database and compatible project profile to coordinate their limits.
 
 The model receives a bounded, balanced course shortlist from all capabilities, original course fields, and explicit task needs. Returned quotes must occur exactly in the named source fields. Unknown course IDs and fabricated quotes fail validation. Selected pairs must have accepted reviews. Review omission, a request budget, or an incomplete shortlist leaves a visible capability gap. Exact quote validation confirms the location; it does not prove that the model's relevance judgment is correct.
 
@@ -78,7 +78,7 @@ The report preserves the rationale and original quotation. It separates that jud
 
 ## Optional Jev checks
 
-Add `--internal-jev-profile derived_private/internal-typesafe-profile.json` to enable TypeSafe Jev with the operator's `TYPESAFE_API_KEY`. Jev can also screen an offline brief without Gemini. Its selected model is configurable through `--internal-jev-model`. The older `--jev-profile` and `--jev-model` flags remain operator aliases. Users do not need a Jev key.
+Add `--development-jev-profile derived_private/development-typesafe-profile.json` to enable TypeSafe Jev for a maintainer experiment with their private `TYPESAFE_API_KEY`. Jev can also screen an offline brief without Gemini. Its selected model is configurable through `--development-jev-model`. The older `--jev-profile` and `--jev-model` flags remain development aliases. Users do not need a Jev key.
 
 Jev receives a task, an original textual course passage and an anchor. It checks a bounded set of task matches. Irrelevant, conflicting, unknown or low-confidence decisions hold the pair for review and give no coverage credit. The decision distribution, confidence, resolved model and question version remain in the plan. Confidence is a model statistic, not a correctness guarantee. The same review limit bounds Jev calls; unchecked pairs after that limit are held, not silently accepted.
 

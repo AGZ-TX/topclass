@@ -2,7 +2,7 @@
 
 ## Editable course selection, 1 October 2026
 
-The course planner adds editable must-have and optional choices, source reasons, eligible alternatives, and a book list regenerated from selected assignments. Internal matching uses Topclass Google/Jev credentials; user Google keys belong to private book processing. The subject-strength seed contains 29 verified institution/subject records and only breaks equal-fit comparisons with comparable evidence. Missing school evidence is unknown.
+The course planner adds editable must-have and optional choices, source reasons, eligible alternatives, and a book list regenerated from selected assignments. Users clone the repo and review course matches with their agent on their own device. Maintainer Google/Jev tools help build the saved data; they are not a hosted matching service. User Google keys belong to private book processing. The subject-strength seed contains 29 verified institution/subject records and only breaks equal-fit comparisons with comparable evidence. Missing school evidence is unknown.
 
 The shared checkout passed 896 tests before final refinements. The final isolated release check passed 808 tests using the committed catalog and this implementation; nine planner tests include DOM checks, and seven ownership tests include repeated HTML editing. Full saved-catalog selection retained one of four recommendations and exactly its three book candidates. The local browser was unavailable. The first cloud review task failed; a second self-contained HTML visual review is queued at https://chatgpt.com/codex/tasks/task_e_6abedf43614c83308cf6b7c215710090. Rendered visual verification is pending.
 
