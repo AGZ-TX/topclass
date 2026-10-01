@@ -147,6 +147,22 @@ def counts(courses):
             "course_book_links": sum(len(course["books"]) for course in courses)}
 
 
+def explicitly_nondegree(row):
+    records = [row] + [record for record in row.get("source_records") or [] if isinstance(record, dict)]
+    for evidence in row.get("source_evidence_rows") or []:
+        if isinstance(evidence, dict) and isinstance(evidence.get("source_record"), dict):
+            records.append(evidence["source_record"])
+    institution = resolve_institution(row.get("institution"))
+    for record in records:
+        if normalized(record.get("degree_status")) == "nondegree":
+            return True
+        if institution["institution_id"] == "stanford" and any(
+                normalized(record.get(field)) == "stanford continuing studies"
+                for field in ("school", "college", "school_name", "college_name")):
+            return True
+    return False
+
+
 def build_universe(source_rows, resolutions=None, *, university=None, course=None, with_books=False):
     selected = resolve_institution(university) if university else None
     if selected and not selected["in_scope"]:
@@ -226,7 +242,10 @@ def main(argv=None):
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--university", help="Exact university name or known alias.")
     parser.add_argument("--course", help="Exact saved course code, case-insensitive.")
-    parser.add_argument("--with-books", action="store_true", help="Only show courses with documented named books.")
+    coverage = parser.add_mutually_exclusive_group()
+    coverage.add_argument("--with-books", action="store_true", help="Only show courses with documented named books (the default).")
+    coverage.add_argument("--include-unmatched", action="store_true", help="Include unmatched catalog entries for gap research, not usable coverage.")
+    parser.add_argument("--include-nondegree", action="store_true", help="Also include explicitly nondegree courses such as Stanford Continuing Studies.")
     parser.add_argument("--summary", action="store_true", help="Show map counts without course and book details; JSON only.")
     parser.add_argument("--format", choices=("json", "csv", "html"), default="json")
     parser.add_argument("--out", type=Path, help="Write a new file without overwriting an existing path.")
@@ -238,8 +257,12 @@ def main(argv=None):
     bounded = load_readings(args.root)
     resolutions = load_resolutions(child(args.root, FOLDER), bounded)
     readings = load_readings(args.root, all_saved=True)
-    output = render(build_universe(readings, resolutions, university=args.university, course=args.course,
-                                  with_books=args.with_books), args.format, summary_only=args.summary)
+    if not args.include_nondegree:
+        readings = [row for row in readings if not explicitly_nondegree(row)]
+    payload = build_universe(readings, resolutions, university=args.university, course=args.course,
+                             with_books=not args.include_unmatched)
+    payload["scope"]["degree_scope"] = "all-saved-scopes" if args.include_nondegree else "excludes-explicit-nondegree; unknown scope retained"
+    output = render(payload, args.format, summary_only=args.summary)
     if args.out:
         with args.out.open("x", encoding="utf-8", newline="") as handle:
             handle.write(output)

@@ -17,11 +17,11 @@ The current priority is university → catalog-listed course → documented read
 
 The [reading-enrichment guide](docs/reading-enrichment.md) explains how to add official course-linked book evidence and preserve older reading-list versions.
 
-The main view is **university → courses → books**. [Open the covered course map](docs/reports/universe-2026-10-01.html) or [read its gap review](docs/reports/universe-review-2026-10-01.md). It has 4,971 covered course groups and 31,647 course-to-book links across 12 universities. These are documented candidates, not complete current reading lists or unique book totals.
+The main view is **university → courses → books**. [Open the covered course map](docs/reports/universe-2026-10-01.html) or [read its gap review](docs/reports/universe-review-2026-10-01.md). It has 4,940 usable course groups and 31,598 course-to-book links across 12 universities. Courses without books and explicitly nondegree courses are excluded by default. These are documented candidates, not complete current reading lists or unique book totals.
 
-Stanford now has 165 academic course groups with 391 book links, up from 42 groups and 142 links. A separate Continuing Studies scope adds 60 covered nondegree courses and 142 links. Law, STEM, humanities, and philosophy evidence retains its source dates and indexed-only labels. No source establishes current book adoption. Public-source coverage remains incomplete.
+Stanford now has 194 academic-scope course groups with 484 book links, up from 165 groups and 391 links. They have 189 exact course codes; conflicting titles and possible Law sections remain review candidates, not verified distinct current courses. A separate opt-in Continuing Studies scope has 60 covered nondegree groups and 142 links. Source dates and indexed-only labels remain visible. No source establishes current book adoption. Public-source coverage remains incomplete.
 
-Use `python3 scripts/universe.py --summary` for counts or `python3 scripts/universe.py --with-books --format csv` for the covered course-to-book map. Add `--format html` for a searchable page. The full JSON view includes courses without documented books. Repeated citations stay under each book as evidence, not extra books. Editions and uncertain identities remain separate.
+Use `python3 scripts/universe.py --summary` for usable counts or `python3 scripts/universe.py --format csv` for the covered course-to-book map. Add `--format html` for a searchable page. Use `--include-unmatched` for catalog-gap research and `--include-nondegree` for a separate nondegree audit. Repeated citations stay under each book as evidence, not extra books. Editions and uncertain identities remain separate.
 
 The [universe guide](docs/universe.md) explains grouping, exports, and map review. Missing ISBNs stay blank. Library-reserve ISBNs remain candidates; they do not establish an instructor-selected edition. Users supply their own books.
 

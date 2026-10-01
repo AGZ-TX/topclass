@@ -13,11 +13,12 @@ python3 scripts/universe.py --summary
 python3 scripts/universe.py --university MIT --with-books
 python3 scripts/universe.py --with-books --format html --out /tmp/covered-course-map.html
 python3 scripts/universe.py --with-books --format csv --out /tmp/covered-course-books.csv
-python3 scripts/universe.py --out /tmp/universe.json
-python3 scripts/universe_review.py --input /tmp/universe.json --out /tmp/universe-review.json
+python3 scripts/universe.py --out /tmp/usable-universe.json
+python3 scripts/universe.py --include-unmatched --include-nondegree --out /tmp/research-universe.json
+python3 scripts/universe_review.py --input /tmp/research-universe.json --out /tmp/universe-review.json
 ```
 
-The default JSON view includes courses with no documented books. `--with-books` exports only covered courses; it cannot establish the missing-course denominator. `--summary` returns counts without the course lists. `--university` accepts known aliases, and `--course` selects an exact course code.
+The default view includes only courses with documented books. A usable course has a course identity and at least one named book. `--with-books` is a compatible explicit form of this default. `--include-unmatched` adds catalog entries that still need reading evidence. They are research gaps, not usable coverage. `--include-nondegree` adds explicitly nondegree sources. Unknown degree scope remains visible and does not establish degree status. `--summary` returns counts without the course lists. `--university` accepts known aliases, and `--course` selects an exact course code.
 
 HTML provides a local searchable page. It needs no server or external libraries. Search accepts known university aliases, course codes, book titles, authors, and ISBNs. Invalid stated ISBNs show as unresolved, not missing.
 
@@ -37,7 +38,7 @@ Assigned ISBNs, publisher-matched ISBNs, library candidates, and unresolved publ
 
 Official historical course archives can add source identities not present in the current catalog. The map groups matching code, title, and school context but retains the dated source records. New indexed-only reading evidence shows `indexed-only; live page not verified` in the book metadata and HTML map. It does not count as live source inspection.
 
-Stanford Continuing Studies is a separate nondegree school context. Its course headings show `Nondegree`; its courses do not merge with undergraduate or graduate courses. Its source-year prefix is identifier provenance, not a class schedule. Report its coverage separately when measuring academic-course coverage.
+Stanford Continuing Studies is a separate nondegree school context. It is excluded by default and retained in the source data. Use `--include-nondegree` to see it. Its course headings show `Nondegree`; its courses do not merge with undergraduate or graduate courses. Its source-year prefix is identifier provenance, not a class schedule. Report its coverage separately when measuring academic-course coverage.
 
 ## Review the map
 

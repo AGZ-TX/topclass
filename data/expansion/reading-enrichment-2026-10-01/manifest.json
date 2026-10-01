@@ -1,10 +1,10 @@
 {
   "format": "topclass-reading-supplement-v1",
   "checked_on": "2026-10-01",
-  "evidence_records": 7888,
+  "evidence_records": 7917,
   "quarantined_evidence_records": 561,
-  "materials_rows": 7888,
-  "material_records": 25860,
+  "materials_rows": 7917,
+  "material_records": 25953,
   "current_adoption_verified": false,
   "knowledge_processed": false,
   "files": [
@@ -137,11 +137,27 @@
       "sha256": "fe2703f02cd91cfafa81980cea3365788fd455d410a8ff85d908409e57689baf"
     },
     {
+      "file": "evidence-q.json",
+      "collection": "evidence",
+      "records": 6,
+      "linked_evidence_records": 6,
+      "quarantined_evidence_records": 0,
+      "sha256": "7d001b6fc818ad8ffe132b164dd4d4b17903855ddb8185dc8f85a5bb1f4879a5"
+    },
+    {
+      "file": "evidence-r.json",
+      "collection": "evidence",
+      "records": 23,
+      "linked_evidence_records": 23,
+      "quarantined_evidence_records": 0,
+      "sha256": "6725e10237731fb8b9d390f0209fc5b8cf207ec53dfe8ea4d7cdba816883d4ae"
+    },
+    {
       "file": "reading-materials.json.xz",
       "collection": "materials",
-      "records": 7888,
-      "compressed_sha256": "63fed97317bb0ef7f9c74779d841a3a702cf148d50dc36df03cfdd7681df019b",
-      "compressed_bytes": 2669800
+      "records": 7917,
+      "compressed_sha256": "11d3c52afd7ca497be940b39c0b5739bd58b05e86eae6c8b311d8a2da8f97aa8",
+      "compressed_bytes": 2677824
     }
   ]
 }

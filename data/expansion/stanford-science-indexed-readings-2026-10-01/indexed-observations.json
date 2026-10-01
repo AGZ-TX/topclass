@@ -1,0 +1,589 @@
+{
+  "checked_on": "2026-10-01",
+  "scope": "Literal public-search-indexed official Stanford academic course identities and bibliography metadata. Native blocked sources were not retried. Printed course dates are provenance; missing dates remain undated. Cross-listed codes are not replicated as additional courses. No current adoption or complete reading-list claim.",
+  "sources": [
+    {
+      "code": "PHYSICS120",
+      "title": "Intermediate Electricity and Magnetism",
+      "year": "undated",
+      "identity": "Physics 120 – Intermediate Electricity and Magnetism | mpeskin@slac.stanford.edu",
+      "url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics120/course-infoW02.pdf",
+      "books": [
+        {
+          "title": "Introduction to Electrodynamics",
+          "authors": "Griffiths",
+          "citation": "Textbook: Griffiths, Introduction to Electrodynamics"
+        },
+        {
+          "title": "Foundations of Electromagnetic Theory",
+          "authors": "Reitz and Milford",
+          "citation": "Useful references: Reitz and Milford, Foundations of Electromagnetic Theory"
+        },
+        {
+          "title": "The Feynman Lectures on Physics",
+          "authors": "Feynman, Leighton, and Sands",
+          "citation": "Feynman, Leighton, and Sands, The Feynman Lectures on Physics, vol. 2"
+        },
+        {
+          "title": "Classical Electrodynamics",
+          "authors": "Jackson",
+          "citation": "Jackson, Classical Electrodynamics"
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS121",
+      "title": "Intermediate Electricity and Magnetism",
+      "year": "undated",
+      "identity": "Physics 121 – Intermediate Electricity and Magnetism | mpeskin@slac.stanford.edu",
+      "url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics121/course-infoS02.pdf",
+      "books": [
+        {
+          "title": "Introduction to Electrodynamics",
+          "authors": "Griffiths",
+          "citation": "Textbook: Griffiths, Introduction to Electrodynamics"
+        },
+        {
+          "title": "Classical Electromagnetic Radiation",
+          "authors": "Heald and Marion",
+          "citation": "Useful references: Heald and Marion, Classical Electromagnetic Radiation"
+        },
+        {
+          "title": "The Feynman Lectures on Physics",
+          "authors": "Feynman, Leighton, and Sands",
+          "citation": "Feynman, Leighton, and Sands, The Feynman Lectures on Physics, vol. 2"
+        },
+        {
+          "title": "Classical Electrodynamics",
+          "authors": "Jackson",
+          "citation": "Jackson, Classical Electrodynamics"
+        },
+        {
+          "title": "Spacetime Physics",
+          "authors": "Taylor and Wheeler",
+          "citation": "Taylor and Wheeler, Spacetime Physics"
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS124",
+      "title": "Intermediate Electricity and Magnetism",
+      "year": "undated",
+      "identity": "Physics 124 – Intermediate Electricity and Magnetism | mpeskin@slac.stanford.edu",
+      "url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics124/course-infoF02.pdf",
+      "books": [
+        {
+          "title": "Classical Electrodynamics",
+          "authors": "Griffiths",
+          "citation": "Textbook: Griffiths, Classical Electrodynamics"
+        },
+        {
+          "title": "Classical Electromagnetic Radiation",
+          "authors": "Heald and Marion",
+          "citation": "Useful references: Heald and Marion, Classical Electromagnetic Radiation"
+        },
+        {
+          "title": "The Feynman Lectures on Physics",
+          "authors": "Feynman, Leighton, and Sands",
+          "citation": "Feynman, Leighton, and Sands, The Feynman Lectures on Physics, vol. 2"
+        },
+        {
+          "title": "Classical Electrodynamics",
+          "authors": "Jackson",
+          "citation": "Jackson, Classical Electrodynamics"
+        },
+        {
+          "title": "Spacetime Physics",
+          "authors": "Taylor and Wheeler",
+          "citation": "Taylor and Wheeler, Spacetime Physics"
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS134",
+      "title": "Advanced Topics in Quantum Mechanics",
+      "year": "undated",
+      "identity": "Physics 134 – Advanced Topics in Quantum Mechanics | mpeskin@slac.stanford.edu",
+      "url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics134/course-infoS12.pdf",
+      "books": [
+        {
+          "title": "Introduction to Quantum Mechanics",
+          "authors": "D. J. Griffiths",
+          "citation": "Textbook: D. J. Griffiths, Introduction to Quantum Mechanics"
+        },
+        {
+          "title": "Quantum Physics",
+          "authors": "S. Gasiorowicz",
+          "citation": "Useful references: S. Gasiorowicz, Quantum Physics"
+        },
+        {
+          "title": "Quantum Mechanics",
+          "authors": "C. Cohen-Tannoudji, B. Diu, and F. Laloë",
+          "citation": "C. Cohen-Tannoudji, B. Diu, and F. Laloë, Quantum Mechanics (2 vols.)"
+        },
+        {
+          "title": "Quantum Mechanics: Fundamentals",
+          "authors": "K. Gottfried and T. M. Yan",
+          "citation": "K. Gottfried and T. M. Yan, Quantum Mechanics: Fundamentals"
+        },
+        {
+          "title": "Lectures on Quantum Mechanics",
+          "authors": "G. Baym",
+          "citation": "G. Baym, Lectures on Quantum Mechanics"
+        },
+        {
+          "title": "Quantum Mechanics",
+          "authors": "L. Schiff",
+          "citation": "L. Schiff, Quantum Mechanics"
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS152",
+      "title": "Introduction to Elementary Particle Physics",
+      "year": "2016",
+      "identity": "Physics 152/252 - Introduction to Elementary Particle Physics | Physics 152/252 is a one-quarter course in Elementary Particle Physics given by Michael Peskin during the Spring 2016 term at Stanford University.",
+      "url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics152/",
+      "books": [
+        {
+          "title": "Modern Particle Physics",
+          "authors": "Mark Thomson",
+          "citation": "The textbook for the course will be Modern Particle Physics, by Mark Thomson."
+        },
+        {
+          "title": "Introduction to Elementary Particles",
+          "authors": "David J. Griffiths",
+          "edition": "2nd ed.",
+          "citation": "Introduction to Elementary Particles, 2nd ed., by David J. Griffiths."
+        },
+        {
+          "title": "Particle Physics: a Comprehensive Introduction",
+          "authors": "Abraham Seiden",
+          "citation": "Particle Physics: a Comprehensive Introduction, by Abraham Seiden."
+        },
+        {
+          "title": "Quarks and Leptons: an Introductory Course in Modern Particle Physics",
+          "authors": "Francis Halzen and Alan D. Martin",
+          "citation": "Quarks and Leptons: an Introductory Course in Modern Particle Physics, by Francis Halzen and Alan D. Martin."
+        },
+        {
+          "title": "Modern Elementary Particle Physics: the Fundamental Particles and Forces?",
+          "authors": "Gordon Kane",
+          "citation": "Modern Elementary Particle Physics: the Fundamental Particles and Forces?, by Gordon Kane."
+        },
+        {
+          "title": "Weak Interactions of Leptons and Quarks",
+          "authors": "Eugene Commins and Philip H. Bucksbaum",
+          "citation": "Weak Interactions of Leptons and Quarks, by Eugene Commins and Philip H. Bucksbaum"
+        },
+        {
+          "title": "The Experimental Foundations of Particle Physics",
+          "authors": "Robert N. Cahn and Gerson Goldhaber",
+          "citation": "The Experimental Foundations of Particle Physics, by Robert N. Cahn and Gerson Goldhaber."
+        },
+        {
+          "title": "Gauge Theories of the Strong, Weak, and Electromagnetic Interactions",
+          "authors": "Chris Quigg",
+          "citation": "Gauge Theories of the Strong, Weak, and Electromagnetic Interactions, by Chris Quigg."
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS170",
+      "title": "Statistical Mechanics and Thermodynamics",
+      "year": "2017",
+      "identity": "Department of Physics Physics 170 Autumn, 2017 Stanford University | Physics 170: Statistical Mechanics and Thermodynamics",
+      "url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=F17-PHYSICS-170-01",
+      "books": [
+        {
+          "title": "Thermal Physics",
+          "authors": "Kittel & Kroemer",
+          "citation": "Primary: Kittel & Kroemer, Thermal Physics"
+        },
+        {
+          "title": "Fundamentals of Statistical and Thermal Physics",
+          "authors": "Reif",
+          "citation": "Supplementary (required for 171): Reif, Fundamentals of Statistical and Thermal Physics"
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS210",
+      "title": "Classical Particle Mechanics",
+      "year": "undated",
+      "identity": "Physics 210 – Classical Particle Mechanics | mpeskin@slac.stanford.edu",
+      "url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics210/course-infoF10.pdf",
+      "books": [
+        {
+          "title": "Theoretical Mechanics of Particles and Continua",
+          "authors": "A. Fetter and J. D. Walecka",
+          "citation": "Textbook: A. Fetter and J. D. Walecka, Theoretical Mechanics of Particles and Continua"
+        },
+        {
+          "title": "Nonlinear Mechanics",
+          "authors": "A. Fetter and J. D. Walecka",
+          "citation": "A. Fetter and J. D. Walecka, Nonlinear Mechanics"
+        },
+        {
+          "title": "Mechanics",
+          "authors": "L D. Landau and E. M. Lifshitz",
+          "citation": "Useful references: L D. Landau and E. M. Lifshitz, Mechanics"
+        },
+        {
+          "title": "Mathematical Methods of Classical Mechanics",
+          "authors": "V. Arnold",
+          "citation": "V. Arnold, Mathematical Methods of Classical Mechanics"
+        },
+        {
+          "title": "Classical Mechanics",
+          "authors": "H. Goldstein",
+          "edition": "1st edition",
+          "citation": "H. Goldstein, Classical Mechanics (the 1st edition is the best)"
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS211",
+      "title": "Continuum Mechanics",
+      "year": "undated",
+      "identity": "PHYSICS 211: Continuum Mechanics - Syllabus",
+      "url": "https://web.stanford.edu/class/physics211/coursework/syllabus.html",
+      "books": [
+        {
+          "title": "Elasticity",
+          "authors": "Landau & Lifshitz",
+          "citation": "Landau & Lifshitz: Elasticity"
+        },
+        {
+          "title": "Fluid Dynamics",
+          "authors": "Landau & Lifshitz",
+          "citation": "Landau & Lifshitz: Fluid Dynamics"
+        },
+        {
+          "title": "Physical Fluid Dynamics",
+          "authors": "Tritton",
+          "citation": "Tritton: Physical Fluid Dynamics"
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS330",
+      "title": "Quantum Field Theory I",
+      "year": "2024",
+      "identity": "Physics 330 – Quantum Field Theory I – Fall 2024",
+      "url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=F24-PHYSICS-330-01",
+      "books": [
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Peskin and Schroeder",
+          "citation": "The lectures will closely follow the textbook “An Introduction to Quantum Field Theory” by Peskin and Schroeder."
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS331",
+      "title": "Quantum Field Theory",
+      "year": "2020",
+      "identity": "Physics 331 -- Quantum Field Theory | Physics 331 is the second course of Stanford's 3-quarter sequence on Quantum Field Theory. In the Winter Quarter 2020, this course is being given by Michael Peskin.",
+      "url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics331/",
+      "books": [
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Michael E. Peskin and Daniel V. Schroeder",
+          "citation": "An Introduction to Quantum Field Theory, by Michael E. Peskin and Daniel V. Schroeder."
+        },
+        {
+          "title": "Quantum Field Theory and the Standard Model",
+          "authors": "Matthew Schwartz",
+          "citation": "Quantum Field Theory and the Standard Model, by Matthew Schwartz."
+        },
+        {
+          "title": "Quantum Field Theory",
+          "authors": "Mark Srednicki",
+          "citation": "Quantum Field Theory, by Mark Srednicki."
+        },
+        {
+          "title": "Modern Quantum Field Theory",
+          "authors": "Tom Banks",
+          "citation": "Modern Quantum Field Theory, by Tom Banks."
+        },
+        {
+          "title": "QED: the Strange Theory of Light and Matter",
+          "authors": "Richard Feynman",
+          "citation": "QED: the Strange Theory of Light and Matter, by Richard Feynman."
+        },
+        {
+          "title": "Concepts of Elementary Particle Physics",
+          "authors": "Michael E. Peskin",
+          "citation": "Concepts of Elementary Particle Physics, by Michael E. Peskin."
+        },
+        {
+          "title": "QCD and Collider Physics",
+          "authors": "Keith Ellis, James Stirling, and Bryan Webber",
+          "citation": "QCD and Collider Physics, by Keith Ellis, James Stirling, and Bryan Webber."
+        },
+        {
+          "title": "Gauge Theories of the Strong, Weak, and Electromagnetic Interactions",
+          "authors": "Chris Quigg",
+          "citation": "Gauge Theories of the Strong, Weak, and Electromagnetic Interactions, by Chris Quigg."
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS332",
+      "title": "Quantum Field Theory",
+      "year": "undated",
+      "identity": "Physics 332 -- Quantum Field Theory | Michael Peskin gave this sequence of courses at Stanford during the 04-05 and 05-06 academic years.",
+      "url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics332-archive/",
+      "books": [
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Peskin and Schroeder",
+          "citation": "The textbook for the course was An Introduction to Quantum Field Theory, by Peskin and Schroeder."
+        }
+      ]
+    },
+    {
+      "code": "PHYSICS450",
+      "title": "Theoretical Physics of Particles and Fields",
+      "year": "2008",
+      "identity": "Physics 450 -- Theoretical Physics of Particles and Fields | It was given by Michael Peskin in the Fall 2006 and 2008 terms at Stanford University.",
+      "url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics450/",
+      "books": [
+        {
+          "title": "QCD and Collider Physics",
+          "authors": "Keith Ellis, James Stirling, and Bryan Webber",
+          "citation": "QCD and Collider Physics, by Keith Ellis, James Stirling, and Bryan Webber."
+        },
+        {
+          "title": "Collider Physics",
+          "authors": "Barger and Phillips",
+          "citation": "Barger and Phillips, Collider Physics, Addison-Wesley, 1987 (updated 1997)."
+        },
+        {
+          "title": "Applications of Perturbative QCD",
+          "authors": "Field",
+          "citation": "Field, Applications of Perturbative QCD, Addison-Wesley, 1989."
+        },
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Sterman",
+          "citation": "Sterman, An Introduction to Quantum Field Theory, Cambridge University Press, 1993."
+        },
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Peskin and Schroeder",
+          "citation": "Peskin and Schroeder, An Introduction to Quantum Field Theory, Perseus, 1995."
+        }
+      ]
+    },
+    {
+      "code": "PSYCH45",
+      "title": "Introduction to Learning and Memory",
+      "year": "2020",
+      "identity": "Syllabus : Introduction to Learning and Memory (PSYCH 45) — Psych 45 Spring 2020 documentation",
+      "url": "https://web.stanford.edu/class/psych45/syllabus/index.html",
+      "books": [
+        {
+          "title": "Learning and Memory: From Brain to Behavior",
+          "authors": "Gluck, M., Mercado, E., & Myers, C.",
+          "edition": "4th Edition",
+          "citation": "Gluck, M., Mercado, E., & Myers, C. (4th Edition) Learning and Memory: From Brain to Behavior. NY: Worth Publishers."
+        }
+      ]
+    },
+    {
+      "code": "PSYCH201S",
+      "title": "Bayesian Statistics for Psychologists",
+      "year": "2016",
+      "identity": "Bayesian Statistics for Psychologists (Psych 201S) Summer 2016",
+      "url": "https://web.stanford.edu/class/psych201s/",
+      "books": [
+        {
+          "title": "Bayesian Cognitive Modeling: A Practice Course",
+          "authors": "Lee & Wagenmakers",
+          "citation": "Textbook: Bayesian Cognitive Modeling: A Practice Course, Lee & Wagenmakers (2014)"
+        },
+        {
+          "title": "Introduction to Applied Bayesian Statistics and Estimation for Social Scientists",
+          "authors": "Scott M. Lynch",
+          "citation": "Introduction to Applied Bayesian Statistics and Estimation for Social Scientists by Scott M. Lynch (2007)"
+        }
+      ]
+    },
+    {
+      "code": "PSYCH202",
+      "title": "Cognitive Neuroscience",
+      "year": "2001",
+      "identity": "Psych 202: Cognitive Neuroscience Spring, 2001 | Copyright © 2001, Department of Psychology, Stanford University",
+      "url": "https://web.stanford.edu/~wine/202-01-S.html",
+      "books": [
+        {
+          "title": "Cognitive Neuroscience: The Biology of the Mind",
+          "authors": "M. S. Gazzaniga, R. B. Ivry, & G. R. Mangun",
+          "role": "recommended",
+          "citation": "Text book (recommended): Cognitive Neuroscience: The Biology of the Mind, M. S. Gazzaniga, R. B. Ivry, & G. R. Mangun"
+        }
+      ]
+    },
+    {
+      "code": "PSYCH203",
+      "title": "Foundations of Vision",
+      "year": "2003",
+      "identity": "Stanford University PSYCH 203: Foundations of Vision Spring 2003",
+      "url": "https://web.stanford.edu/class/psych203/",
+      "books": [
+        {
+          "title": "Foundations of Vision",
+          "citation": "The course textbook will be Foundations of Vision."
+        }
+      ]
+    },
+    {
+      "code": "PSYCH204A",
+      "title": "Computational Neuroimaging",
+      "year": "2004",
+      "identity": "Stanford University PSYCH 204A / NBIO 204 : Computational Neuroimaging - Syllabus Fall 2004",
+      "url": "https://web.stanford.edu/class/archive/psych/psych204a/psych204a.1052/coursework/syllabus.html",
+      "books": [
+        {
+          "title": "Functional Magnetic Resonance Imaging",
+          "authors": "Huettel, Song and McCarthy",
+          "citation": "I recommend the book Functional Magnetic Resonance Imaging (Huettel, Song and McCarthy) as an excellent textbook for all neuroimaging students."
+        },
+        {
+          "title": "The Basics of MRI",
+          "authors": "Hornak",
+          "citation": "Hornak online book:The Basics of MRI."
+        }
+      ]
+    },
+    {
+      "code": "HUMBIO10",
+      "title": "Human Sexuality",
+      "year": "2003",
+      "identity": "Stanford University HUMBIO 10: Human Sexuality - Syllabus Winter 2003",
+      "url": "https://web.stanford.edu/class/humbio10/coursework/syllabus.html",
+      "books": [
+        {
+          "title": "Human Sexuality",
+          "authors": "Simon LeVay and Sharon Valente",
+          "citation": "Textbook: Human Sexuality, by Simon LeVay and Sharon Valente, Sinauer Associates, 2002."
+        }
+      ]
+    },
+    {
+      "code": "ECON52",
+      "title": "Macroeconomics",
+      "year": "2024",
+      "identity": "Stanford University, Department of Economics ECON 52 Macroeconomics Fall 2024 -Syllabus",
+      "url": "https://rboul.people.stanford.edu/sites/g/files/sbiybj32476/files/media/file/fall_24_econ_52_syllabus_.pdf",
+      "books": [
+        {
+          "title": "Macroeconomics",
+          "authors": "Charles I. Jones",
+          "edition": "6th Edition",
+          "role": "required",
+          "citation": "Required: Charles I. Jones, Macroeconomics, 2024 (6th Edition), W.W. Norton."
+        },
+        {
+          "title": "Macroeconomics",
+          "authors": "Abel, Bernanke and Croushore",
+          "edition": "11th edition",
+          "role": "recommended",
+          "citation": "Recommended: Abel, Bernanke and Croushore, Macroeconomics, 2024 (11th edition), Pearson."
+        }
+      ]
+    },
+    {
+      "code": "ECON102A",
+      "title": "Introduction to Statistical Methods for Social Scientists",
+      "year": "2016",
+      "identity": "Stanford University Winter 2016 – 17 Econ 102A: Introduction to Statistical Methods for Social Scientists",
+      "url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=W17-ECON-102A-01",
+      "books": [
+        {
+          "title": "The Practice of Statistics for Business and Economics",
+          "authors": "Moore David S., McCabe George P., Alwan Layth C. and Craig Bruce A.",
+          "edition": "4th Edition",
+          "citation": "Moore David S., McCabe George P., Alwan Layth C. and Craig Bruce A., The Practice of Statistics for Business and Economics, 4th Edition"
+        },
+        {
+          "title": "A First Course in Probability",
+          "authors": "Ross, Sheldon",
+          "edition": "8th Edition",
+          "citation": "Ross, Sheldon, A First Course in Probability, 8th Edition, Pearson Prentice Hall, 2009."
+        }
+      ]
+    },
+    {
+      "code": "ECON102B",
+      "title": "Applied Econometrics",
+      "year": "2016",
+      "identity": "Stanford University Winter 2016 - 17 Econ 102B: Applied Econometrics",
+      "url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=W17-ECON-102B-01",
+      "books": [
+        {
+          "title": "Principles of Econometrics",
+          "authors": "Hill, R. Carter, Griffiths, William E., Lim, Guay C.",
+          "edition": "4th Edition",
+          "citation": "Hill, R. Carter, Griffiths, William E., Lim, Guay C., Principles of Econometrics, 4th Edition, John Wiley & Sons, 2011."
+        }
+      ]
+    },
+    {
+      "code": "HRP259",
+      "title": "Introduction to Probability and Statistics for Epidemiology",
+      "year": "2007",
+      "identity": "HRP 259 Introduction to Probability and Statistics for Epidemiology - 2007/2008 Edition",
+      "url": "https://web.stanford.edu/class/hrp259/",
+      "books": [
+        {
+          "title": "Biostatistics: A Methodology for the Health Sciences",
+          "authors": "Gerald van Belle, Lloyd Fisher, Patrick J. Heagerty, Thomas Lumley",
+          "edition": "2nd Edition",
+          "citation": "Biostatistics: A Methodology for the Health Sciences (2nd Edition) by Gerald van Belle, Lloyd Fisher, Patrick J. Heagerty, Thomas Lumley"
+        },
+        {
+          "title": "The Little SAS Book for Enterprise Guide 4.1",
+          "citation": "The Little SAS Book for Enterprise Guide 4.1 at SAS"
+        },
+        {
+          "title": "SAS for Dummies",
+          "citation": "SAS for Dummies"
+        }
+      ]
+    },
+    {
+      "code": "GES206",
+      "title": "Antarctic Marine Geology & Geophysics",
+      "year": "2007",
+      "identity": "Antarctic Marine Geology & Geophysics - 2007 | GES 206 ES 106 3 units Winter Quarter, 2007",
+      "url": "https://pangea.stanford.edu/research/Oceans/GES206/",
+      "books": [
+        {
+          "title": "Antarctic Marine Geology",
+          "authors": "John B. Anderson",
+          "isbn": "0521593174",
+          "role": "optional",
+          "citation": "Antarctic Marine Geology, by John B. Anderson Price: $125.00 (optional) Published in October, 1999, by Cambridge University Press; ISBN: 0521593174"
+        },
+        {
+          "title": "Marine Geology",
+          "authors": "Kennett, J.",
+          "citation": "Kennett, J., 1981, Marine Geology, Prentice Hall."
+        },
+        {
+          "title": "The Geology of Antarctica",
+          "authors": "Tingey, R. J.",
+          "citation": "Tingey, R. J., 1991, The Geology of Antarctica, Oxford Monograph on Geology and Geophysics, Oxford Science Publications, Oxford, 680p."
+        },
+        {
+          "title": "Antarctica - Great Stories from the Frozen Continent",
+          "authors": "Reader's Digest",
+          "citation": "Reader's Digest, 1985, Antarctica - Great Stories from the Frozen Continent, Readers Digest, New York, ~350 pp."
+        }
+      ]
+    }
+  ]
+}

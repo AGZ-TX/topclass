@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-10-01",
+  "scope": "Manually transcribed explicit indexed official course bibliography metadata; native live collection remains stopped.",
+  "source_records": 6,
+  "book_mentions": 20,
+  "course_keys": 6,
+  "historical_archive_course_rows": 3,
+  "indexed_only": true,
+  "files": [
+    {
+      "file": "evidence.json",
+      "sha256": "7d001b6fc818ad8ffe132b164dd4d4b17903855ddb8185dc8f85a5bb1f4879a5"
+    }
+  ],
+  "observations_sha256": "6d0ac6f5baf6f455f90d2f6d53710ec780482892c816c188e80cebe1b62c932f",
+  "archive_inventory": "stanford-humanities-next-course-archives-2026-10-01",
+  "undated_registered_course_rows": 2,
+  "registered_archive_course_rows": 5
+}

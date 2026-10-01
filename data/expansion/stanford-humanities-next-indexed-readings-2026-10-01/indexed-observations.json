@@ -1,0 +1,38 @@
+{
+  "checked_on": "2026-10-01",
+  "scope": "Public indexed official Stanford bibliography excerpts; not live verification or current adoption.",
+  "sources": [
+    {"code":"HISTORY250","title":"The United States from the Great Crash to Pearl Harbor","year":"2003","identity":"Stanford University HISTORY 250: The United States from the Great Crash to Pearl Harbor - Syllabus Winter 2003","url":"https://web.stanford.edu/class/history250/coursework/syllabus.html","books":[
+      {"title":"The Great Depression: America, 1929-1941","authors":"Robert S. McElvaine","role":"required","citation":"Robert S. McElvaine, The Great Depression: America, 1929-1941. Required."},
+      {"title":"From Isolation to War, 1931-1941","authors":"Justus D. Doenecke and John E. Wilz","edition":"3rd ed.","role":"required","citation":"Justus D. Doenecke and John E. Wilz, From Isolation to War, 1931-1941. 3rd ed. Required."},
+      {"title":"Making a New Deal: Industrial Workers in Chicago, 1919-1939","authors":"Lizabeth Cohen","role":"optional","citation":"Lizabeth Cohen, Making a New Deal: Industrial Workers in Chicago, 1919-1939. Optional."}
+    ]},
+    {"code":"ENGLISH139E","title":"Irish-American Literature","year":"2005","identity":"Stanford University ENGLISH 139E: Irish-American Literature - Syllabus Fall 2005","url":"https://web.stanford.edu/class/english139e/coursework/syllabus.html","books":[
+      {"title":"The Exiles of Erin: Nineteenth-Century Irish-American Fiction","authors":"Fanning, Charles","role":"required","citation":"Required: Fanning, Charles. The Exiles of Erin: Nineteenth-Century Irish-American Fiction."},
+      {"title":"Chicago Stories","authors":"Farrell, James T.","role":"required","citation":"Required: Farrell, James T. Chicago Stories. Ed. Charles Fanning."},
+      {"title":"Ironweed","authors":"Kennedy, William","role":"required","citation":"Required: Kennedy, William. Ironweed."},
+      {"title":"Charming Billy","authors":"McDermott, Alice","role":"required","citation":"Required: McDermott, Alice. Charming Billy"},
+      {"title":"Songdogs","authors":"McCann, Colum","role":"required","citation":"Required: McCann, Colum. Songdogs."}
+    ]},
+    {"code":"EDUC263G","title":"Quantitative Reasoning in Mathematics III","year":"2020","identity":"EDUC 263G: Quantitative Reasoning in Mathematics III Stanford University Winter 2020","url":"https://ed.stanford.edu/sites/default/files/step/page/educ263g_2020.pdf","books":[
+      {"title":"Elementary and Middle School Mathematics: A Developmental Approach","authors":"Van de Walle","edition":"10th Edition","role":"required","citation":"Required: Van de Walle et al. Elementary and Middle School Mathematics: A Developmental Approach, 10th Edition."},
+      {"title":"5 Practices for Orchestrating Productive Mathematical Discussions","authors":"Stein & Smith","edition":"Second Edition","role":"required","citation":"Required: Stein & Smith. 5 Practices for Orchestrating Productive Mathematical Discussions. Second Edition."}
+    ]},
+    {"code":"EDUC263F","title":"Quantitative Reasoning and Mathematics II","year":"undated","identity":"EDUC 263F: Quantitative Reasoning and Mathematics II","url":"https://ed.stanford.edu/sites/default/files/step/page/educ263f_2020.pdf","books":[
+      {"title":"In the Moment: Conferring in the Elementary Math Classroom","authors":"Munson, J.","role":"required","citation":"Required: Munson, J. (2018). In the Moment: Conferring in the Elementary Math Classroom. Heinemann."},
+      {"title":"Elementary and Middle School Mathematics: A Developmental Approach","authors":"Van de Walle","edition":"10th Edition","role":"required","citation":"Required: Van de Walle, Elementary and Middle School Mathematics: A Developmental Approach, 10th Edition."}
+    ]},
+    {"code":"HISTORY13","title":"The Emergence of Medicine: Middle Ages and the Renaissance","year":"2001","identity":"THE EMERGENCE OF MEDICINE: Middle Ages and the Renaissance History 13 /HPS 115 Spring 2001","url":"https://web.stanford.edu/class/history13/Hist13Syllabus.htm","books":[
+      {"title":"Journal of the Plague Year","authors":"Daniel Defoe","citation":"Daniel Defoe, Journal of the Plague Year"},
+      {"title":"The Woman Beneath the Skin","authors":"Barbara Duden","citation":"Barbara Duden, The Woman Beneath the Skin"},
+      {"title":"Women's Secrets","citation":"Helen Rodnite Lemay, ed., Women's Secrets"},
+      {"title":"Medieval and Early Renaissance Medicine","authors":"Nancy Siraisi","citation":"Nancy Siraisi, Medieval and Early Renaissance Medicine"},
+      {"title":"The Illustrations from the Works of Andreas Vesalius","authors":"Andreas Vesalius","citation":"Andreas Vesalius, The Illustrations from the Works of Andreas Vesalius"}
+    ]},
+    {"code":"RELIGST249","title":"Religion and Violence","year":"undated","identity":"RELIGST 249: Religion and Violence - Syllabus","url":"https://web.stanford.edu/class/religst249/coursework/syllabus.html","books":[
+      {"title":"Amusing Ourselves to Death: Public Discourse in the Age of Show Business","authors":"Neil Postman","citation":"Neil Postman, Amusing Ourselves to Death: Public Discourse in the Age of Show Business."},
+      {"title":"Terror in the Mind of God: The Global Rise of Religious Violence","authors":"Mark Juergensmeyer","citation":"Mark Juergensmeyer, Terror in the Mind of God: The Global Rise of Religious Violence."},
+      {"title":"In the Name of Idenity: Violence and the Need to Belong","authors":"Amin Maalouf","citation":"Amin Maalouf, In the Name of Idenity: Violence and the Need to Belong."}
+    ]}
+  ]
+}

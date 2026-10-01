@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-10-01",
+  "scope": "Manually transcribed explicit indexed official course bibliography metadata; native live collection remains stopped.",
+  "source_records": 23,
+  "book_mentions": 73,
+  "course_keys": 23,
+  "historical_archive_course_rows": 12,
+  "indexed_only": true,
+  "files": [
+    {
+      "file": "evidence.json",
+      "sha256": "6725e10237731fb8b9d390f0209fc5b8cf207ec53dfe8ea4d7cdba816883d4ae"
+    }
+  ],
+  "observations_sha256": "7d5df20f30a7a8d363e6f6821cb38d09f8b6e498f43aba037c34939f960bc224",
+  "archive_inventory": "stanford-science-course-archives-2026-10-01",
+  "undated_registered_course_rows": 6,
+  "registered_archive_course_rows": 18
+}

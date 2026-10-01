@@ -156,6 +156,16 @@
       "inventory": "stanford-stem-course-archives-2026-10-01",
       "classification_index": "classified-stanford-stem-course-archives-2026-10-01",
       "scope": "Literal Stanford STEM identities from indexed official sources; printed dates or undated status retained, live access and current adoption unverified"
+    },
+    {
+      "inventory": "stanford-humanities-next-course-archives-2026-10-01",
+      "classification_index": "classified-stanford-humanities-next-course-archives-2026-10-01",
+      "scope": "Additional literal Stanford humanities identities from indexed official sources; printed dates or undated status retained, live access and current adoption unverified"
+    },
+    {
+      "inventory": "stanford-science-course-archives-2026-10-01",
+      "classification_index": "classified-stanford-science-course-archives-2026-10-01",
+      "scope": "Additional literal Stanford science and engineering identities from indexed official sources; printed dates or undated status retained, live access and current adoption unverified"
     }
   ]
 }

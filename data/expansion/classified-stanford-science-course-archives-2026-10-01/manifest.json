@@ -1,0 +1,48 @@
+{
+  "checked_on": "2026-10-01",
+  "institution": "Stanford University",
+  "scope": "Dated historical and undated official indexed course identities; undated identities establish no offering date. Not current offerings or adoptions.",
+  "source_years": [
+    "2003",
+    "2004",
+    "2007",
+    "2008",
+    "2016",
+    "2017",
+    "2020",
+    "2024",
+    "undated"
+  ],
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "courses.json.xz",
+      "institution": "Stanford University",
+      "records": 18,
+      "primary_area_counts": {
+        "mathematics-statistics": 1,
+        "natural-physical-sciences": 10,
+        "other-academic-subject": 7
+      },
+      "expertise_tag_counts": {
+        "earth-climate-environment": 1,
+        "math-foundations": 1,
+        "mechanical-manufacturing": 1,
+        "physics-astronomy": 10,
+        "public-health": 1,
+        "statistics-research-methods": 4
+      },
+      "classification_status_counts": {
+        "candidate": 11,
+        "needs-review": 7
+      },
+      "review_needed": 7,
+      "unmapped_area_count": 7,
+      "compressed_bytes": 3876,
+      "compressed_sha256": "bbd266f8f6c6f8344b45ad07c9e6d10df6f50b20e92503b622cbaeb1995960dc"
+    }
+  ]
+}

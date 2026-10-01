@@ -2,7 +2,7 @@
 
 This directory stores the **complete, byte-exact canonical JSON** from the completed release 0.4 dataset, compressed as XZ and split into numbered binary parts for transfer through the available GitHub connection. It is not a summary or a selection of rows.
 
-The separate `expansion/` folder stores 2026-27 course catalogs, selected term snapshots, historical course-source inventories, classification indexes, and course-keyed materials evidence. The registered inventory contains 102,811 source rows across 31 dataset pairs and 32 course inventory files. Source rows can overlap across versions; they are not a count of unique courses or confirmed current offerings. See [the source-by-source scope and gaps](../docs/catalog-expansion.md). The expanded map can be filtered or exported with `python3 scripts/course_map.py`; the consolidated books/materials and recurrence evidence are written by `python3 scripts/materials_ledger.py`.
+The separate `expansion/` folder stores 2026-27 course catalogs, selected term snapshots, historical course-source inventories, classification indexes, and course-keyed materials evidence. The registered inventory contains 102,834 source rows across 33 dataset pairs and 34 course inventory files. Source rows can overlap across versions; they are not a count of unique courses or confirmed current offerings. See [the source-by-source scope and gaps](../docs/catalog-expansion.md). The expanded map can be filtered or exported with `python3 scripts/course_map.py`; the consolidated books/materials and recurrence evidence are written by `python3 scripts/materials_ledger.py`.
 
 The earlier 100,714-row catalog and offering snapshot remains separate in the coverage documentation. Three historical collections add 1,818 source identities:
 

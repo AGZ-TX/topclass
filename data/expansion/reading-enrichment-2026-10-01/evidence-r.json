@@ -1,0 +1,1514 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "evidence": [
+    {
+      "evidence_id": "stanford-indexed-8798eeb6bf988f0d2a7c",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics120/course-infoW02.pdf",
+      "source_title": "PHYSICS120: Intermediate Electricity and Magnetism",
+      "source_course_code": "PHYSICS120",
+      "source_course_title": "Intermediate Electricity and Magnetism",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "Physics 120 – Intermediate Electricity and Magnetism | mpeskin@slac.stanford.edu",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Griffiths, Introduction to Electrodynamics",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:6750a0f8b22511ef67e3",
+          "code": "PHYSICS120",
+          "title": "Intermediate Electricity and Magnetism",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Electrodynamics",
+          "authors": "Griffiths",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbook: Griffiths, Introduction to Electrodynamics",
+          "role_evidence": null
+        },
+        {
+          "title": "Foundations of Electromagnetic Theory",
+          "authors": "Reitz and Milford",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Useful references: Reitz and Milford, Foundations of Electromagnetic Theory",
+          "role_evidence": null
+        },
+        {
+          "title": "The Feynman Lectures on Physics",
+          "authors": "Feynman, Leighton, and Sands",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Feynman, Leighton, and Sands, The Feynman Lectures on Physics, vol. 2",
+          "role_evidence": null
+        },
+        {
+          "title": "Classical Electrodynamics",
+          "authors": "Jackson",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Jackson, Classical Electrodynamics",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "1d6454a621ed58706a5cd03d067dccc666f84c9d72bc5806b0e388ee9f0ed4c8"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-b339c14d1498c5609121",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics121/course-infoS02.pdf",
+      "source_title": "PHYSICS121: Intermediate Electricity and Magnetism",
+      "source_course_code": "PHYSICS121",
+      "source_course_title": "Intermediate Electricity and Magnetism",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "Physics 121 – Intermediate Electricity and Magnetism | mpeskin@slac.stanford.edu",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Griffiths, Introduction to Electrodynamics",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:2fd58f1e6b904dda4214",
+          "code": "PHYSICS121",
+          "title": "Intermediate Electricity and Magnetism",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Electrodynamics",
+          "authors": "Griffiths",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbook: Griffiths, Introduction to Electrodynamics",
+          "role_evidence": null
+        },
+        {
+          "title": "Classical Electromagnetic Radiation",
+          "authors": "Heald and Marion",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Useful references: Heald and Marion, Classical Electromagnetic Radiation",
+          "role_evidence": null
+        },
+        {
+          "title": "The Feynman Lectures on Physics",
+          "authors": "Feynman, Leighton, and Sands",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Feynman, Leighton, and Sands, The Feynman Lectures on Physics, vol. 2",
+          "role_evidence": null
+        },
+        {
+          "title": "Classical Electrodynamics",
+          "authors": "Jackson",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Jackson, Classical Electrodynamics",
+          "role_evidence": null
+        },
+        {
+          "title": "Spacetime Physics",
+          "authors": "Taylor and Wheeler",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Taylor and Wheeler, Spacetime Physics",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "8a33c7448d10dab8d9490eb725ce453e9fade5ae4aafc1e993b7d93810e84d0c"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-32b11a4f2ea957ee5a7e",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics124/course-infoF02.pdf",
+      "source_title": "PHYSICS124: Intermediate Electricity and Magnetism",
+      "source_course_code": "PHYSICS124",
+      "source_course_title": "Intermediate Electricity and Magnetism",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "Physics 124 – Intermediate Electricity and Magnetism | mpeskin@slac.stanford.edu",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Griffiths, Classical Electrodynamics",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:6d07d540921eca95f166",
+          "code": "PHYSICS124",
+          "title": "Intermediate Electricity and Magnetism",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Classical Electrodynamics",
+          "authors": "Griffiths",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbook: Griffiths, Classical Electrodynamics",
+          "role_evidence": null
+        },
+        {
+          "title": "Classical Electromagnetic Radiation",
+          "authors": "Heald and Marion",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Useful references: Heald and Marion, Classical Electromagnetic Radiation",
+          "role_evidence": null
+        },
+        {
+          "title": "The Feynman Lectures on Physics",
+          "authors": "Feynman, Leighton, and Sands",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Feynman, Leighton, and Sands, The Feynman Lectures on Physics, vol. 2",
+          "role_evidence": null
+        },
+        {
+          "title": "Classical Electrodynamics",
+          "authors": "Jackson",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Jackson, Classical Electrodynamics",
+          "role_evidence": null
+        },
+        {
+          "title": "Spacetime Physics",
+          "authors": "Taylor and Wheeler",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Taylor and Wheeler, Spacetime Physics",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "dd9c822585aee532ab1bbc40dfc0565e00442fa4f46846f00a2c2ed7b4834fa1"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-77a3a3c5ab51142df074",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics134/course-infoS12.pdf",
+      "source_title": "PHYSICS134: Advanced Topics in Quantum Mechanics",
+      "source_course_code": "PHYSICS134",
+      "source_course_title": "Advanced Topics in Quantum Mechanics",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "Physics 134 – Advanced Topics in Quantum Mechanics | mpeskin@slac.stanford.edu",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: D. J. Griffiths, Introduction to Quantum Mechanics",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2002641-2026-08-01:78a839c4",
+          "code": "PHYSICS134",
+          "title": "Advanced Topics in Quantum Mechanics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Introduction to Quantum Mechanics",
+          "authors": "D. J. Griffiths",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbook: D. J. Griffiths, Introduction to Quantum Mechanics",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Physics",
+          "authors": "S. Gasiorowicz",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Useful references: S. Gasiorowicz, Quantum Physics",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Mechanics",
+          "authors": "C. Cohen-Tannoudji, B. Diu, and F. Laloë",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "C. Cohen-Tannoudji, B. Diu, and F. Laloë, Quantum Mechanics (2 vols.)",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Mechanics: Fundamentals",
+          "authors": "K. Gottfried and T. M. Yan",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "K. Gottfried and T. M. Yan, Quantum Mechanics: Fundamentals",
+          "role_evidence": null
+        },
+        {
+          "title": "Lectures on Quantum Mechanics",
+          "authors": "G. Baym",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "G. Baym, Lectures on Quantum Mechanics",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Mechanics",
+          "authors": "L. Schiff",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "L. Schiff, Quantum Mechanics",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "b89455bee8bb5cd795b98061b813f008653051f1d37c9497faec187d2549bfa1"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-3a45af34a1331f845d1b",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics152/",
+      "source_title": "PHYSICS152: Introduction to Elementary Particle Physics",
+      "source_course_code": "PHYSICS152",
+      "source_course_title": "Introduction to Elementary Particle Physics",
+      "source_year": "2016",
+      "source_course_identity_excerpt": "Physics 152/252 - Introduction to Elementary Particle Physics | Physics 152/252 is a one-quarter course in Elementary Particle Physics given by Michael Peskin during the Spring 2016 term at Stanford University.",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "The textbook for the course will be Modern Particle Physics, by Mark Thomson.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:6bf06b31c097143ab4f9",
+          "code": "PHYSICS152",
+          "title": "Introduction to Elementary Particle Physics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Modern Particle Physics",
+          "authors": "Mark Thomson",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The textbook for the course will be Modern Particle Physics, by Mark Thomson.",
+          "role_evidence": null
+        },
+        {
+          "title": "Introduction to Elementary Particles",
+          "authors": "David J. Griffiths",
+          "edition": "2nd ed.",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Introduction to Elementary Particles, 2nd ed., by David J. Griffiths.",
+          "role_evidence": null
+        },
+        {
+          "title": "Particle Physics: a Comprehensive Introduction",
+          "authors": "Abraham Seiden",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Particle Physics: a Comprehensive Introduction, by Abraham Seiden.",
+          "role_evidence": null
+        },
+        {
+          "title": "Quarks and Leptons: an Introductory Course in Modern Particle Physics",
+          "authors": "Francis Halzen and Alan D. Martin",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Quarks and Leptons: an Introductory Course in Modern Particle Physics, by Francis Halzen and Alan D. Martin.",
+          "role_evidence": null
+        },
+        {
+          "title": "Modern Elementary Particle Physics: the Fundamental Particles and Forces?",
+          "authors": "Gordon Kane",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Modern Elementary Particle Physics: the Fundamental Particles and Forces?, by Gordon Kane.",
+          "role_evidence": null
+        },
+        {
+          "title": "Weak Interactions of Leptons and Quarks",
+          "authors": "Eugene Commins and Philip H. Bucksbaum",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Weak Interactions of Leptons and Quarks, by Eugene Commins and Philip H. Bucksbaum",
+          "role_evidence": null
+        },
+        {
+          "title": "The Experimental Foundations of Particle Physics",
+          "authors": "Robert N. Cahn and Gerson Goldhaber",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The Experimental Foundations of Particle Physics, by Robert N. Cahn and Gerson Goldhaber.",
+          "role_evidence": null
+        },
+        {
+          "title": "Gauge Theories of the Strong, Weak, and Electromagnetic Interactions",
+          "authors": "Chris Quigg",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Gauge Theories of the Strong, Weak, and Electromagnetic Interactions, by Chris Quigg.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "9f194b95ae0770895ed777003f014aee893b315efca6c527f5fcd86531161735"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-f0ef1af3b52212fad981",
+      "institution": "Stanford University",
+      "source_url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=F17-PHYSICS-170-01",
+      "source_title": "PHYSICS170: Statistical Mechanics and Thermodynamics",
+      "source_course_code": "PHYSICS170",
+      "source_course_title": "Statistical Mechanics and Thermodynamics",
+      "source_year": "2017",
+      "source_course_identity_excerpt": "Department of Physics Physics 170 Autumn, 2017 Stanford University | Physics 170: Statistical Mechanics and Thermodynamics",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Primary: Kittel & Kroemer, Thermal Physics",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:c95fbab3b9ae7d71443f",
+          "code": "PHYSICS170",
+          "title": "Statistical Mechanics and Thermodynamics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Thermal Physics",
+          "authors": "Kittel & Kroemer",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Primary: Kittel & Kroemer, Thermal Physics",
+          "role_evidence": null
+        },
+        {
+          "title": "Fundamentals of Statistical and Thermal Physics",
+          "authors": "Reif",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Supplementary (required for 171): Reif, Fundamentals of Statistical and Thermal Physics",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "89fdfbcd443be23d3c56aa19ea32211995299726bafa370eb263700b01ddf6bf"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-c1741394b52177ed0d0e",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics210/course-infoF10.pdf",
+      "source_title": "PHYSICS210: Classical Particle Mechanics",
+      "source_course_code": "PHYSICS210",
+      "source_course_title": "Classical Particle Mechanics",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "Physics 210 – Classical Particle Mechanics | mpeskin@slac.stanford.edu",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: A. Fetter and J. D. Walecka, Theoretical Mechanics of Particles and Continua",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:a85334bd76df73e0894d",
+          "code": "PHYSICS210",
+          "title": "Classical Particle Mechanics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Theoretical Mechanics of Particles and Continua",
+          "authors": "A. Fetter and J. D. Walecka",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbook: A. Fetter and J. D. Walecka, Theoretical Mechanics of Particles and Continua",
+          "role_evidence": null
+        },
+        {
+          "title": "Nonlinear Mechanics",
+          "authors": "A. Fetter and J. D. Walecka",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "A. Fetter and J. D. Walecka, Nonlinear Mechanics",
+          "role_evidence": null
+        },
+        {
+          "title": "Mechanics",
+          "authors": "L D. Landau and E. M. Lifshitz",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Useful references: L D. Landau and E. M. Lifshitz, Mechanics",
+          "role_evidence": null
+        },
+        {
+          "title": "Mathematical Methods of Classical Mechanics",
+          "authors": "V. Arnold",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "V. Arnold, Mathematical Methods of Classical Mechanics",
+          "role_evidence": null
+        },
+        {
+          "title": "Classical Mechanics",
+          "authors": "H. Goldstein",
+          "edition": "1st edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "H. Goldstein, Classical Mechanics (the 1st edition is the best)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "71245ea09675a2f50ca6693f46378926e824e0dcff37326c9e075c7f16bd60d4"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-94bb46e0d4c6f548a2c9",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/physics211/coursework/syllabus.html",
+      "source_title": "PHYSICS211: Continuum Mechanics",
+      "source_course_code": "PHYSICS211",
+      "source_course_title": "Continuum Mechanics",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "PHYSICS 211: Continuum Mechanics - Syllabus",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Landau & Lifshitz: Elasticity",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:17168827aecb33c7f3ed",
+          "code": "PHYSICS211",
+          "title": "Continuum Mechanics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elasticity",
+          "authors": "Landau & Lifshitz",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Landau & Lifshitz: Elasticity",
+          "role_evidence": null
+        },
+        {
+          "title": "Fluid Dynamics",
+          "authors": "Landau & Lifshitz",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Landau & Lifshitz: Fluid Dynamics",
+          "role_evidence": null
+        },
+        {
+          "title": "Physical Fluid Dynamics",
+          "authors": "Tritton",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Tritton: Physical Fluid Dynamics",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "edb9860d6f8adfa5102e0e4e00d0ccb05d97ea35da3e0d3b6536cec0171e1b45"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-714ee7b7f4e791055e8e",
+      "institution": "Stanford University",
+      "source_url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=F24-PHYSICS-330-01",
+      "source_title": "PHYSICS330: Quantum Field Theory I",
+      "source_course_code": "PHYSICS330",
+      "source_course_title": "Quantum Field Theory I",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "Physics 330 – Quantum Field Theory I – Fall 2024",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "The lectures will closely follow the textbook “An Introduction to Quantum Field Theory” by Peskin and Schroeder.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1227471-2026-08-01:04f679b2",
+          "code": "PHYSICS330",
+          "title": "Quantum Field Theory I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Peskin and Schroeder",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The lectures will closely follow the textbook “An Introduction to Quantum Field Theory” by Peskin and Schroeder.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "9c3457c634e3751e96ccebc8ea44b1be8a362c3c47b004fd66ac5ffb864d3f5f"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-6569cef473101cba4839",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics331/",
+      "source_title": "PHYSICS331: Quantum Field Theory",
+      "source_course_code": "PHYSICS331",
+      "source_course_title": "Quantum Field Theory",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "Physics 331 -- Quantum Field Theory | Physics 331 is the second course of Stanford's 3-quarter sequence on Quantum Field Theory. In the Winter Quarter 2020, this course is being given by Michael Peskin.",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "An Introduction to Quantum Field Theory, by Michael E. Peskin and Daniel V. Schroeder.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:2c04ee42beedbc74d718",
+          "code": "PHYSICS331",
+          "title": "Quantum Field Theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Michael E. Peskin and Daniel V. Schroeder",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "An Introduction to Quantum Field Theory, by Michael E. Peskin and Daniel V. Schroeder.",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Field Theory and the Standard Model",
+          "authors": "Matthew Schwartz",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Quantum Field Theory and the Standard Model, by Matthew Schwartz.",
+          "role_evidence": null
+        },
+        {
+          "title": "Quantum Field Theory",
+          "authors": "Mark Srednicki",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Quantum Field Theory, by Mark Srednicki.",
+          "role_evidence": null
+        },
+        {
+          "title": "Modern Quantum Field Theory",
+          "authors": "Tom Banks",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Modern Quantum Field Theory, by Tom Banks.",
+          "role_evidence": null
+        },
+        {
+          "title": "QED: the Strange Theory of Light and Matter",
+          "authors": "Richard Feynman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "QED: the Strange Theory of Light and Matter, by Richard Feynman.",
+          "role_evidence": null
+        },
+        {
+          "title": "Concepts of Elementary Particle Physics",
+          "authors": "Michael E. Peskin",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Concepts of Elementary Particle Physics, by Michael E. Peskin.",
+          "role_evidence": null
+        },
+        {
+          "title": "QCD and Collider Physics",
+          "authors": "Keith Ellis, James Stirling, and Bryan Webber",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "QCD and Collider Physics, by Keith Ellis, James Stirling, and Bryan Webber.",
+          "role_evidence": null
+        },
+        {
+          "title": "Gauge Theories of the Strong, Weak, and Electromagnetic Interactions",
+          "authors": "Chris Quigg",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Gauge Theories of the Strong, Weak, and Electromagnetic Interactions, by Chris Quigg.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "4c65c191186268530a75f0dff466c8c3c8c537247f09de7862b72475ccd9524c"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-b17c3bea4963048577d2",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics332-archive/",
+      "source_title": "PHYSICS332: Quantum Field Theory",
+      "source_course_code": "PHYSICS332",
+      "source_course_title": "Quantum Field Theory",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "Physics 332 -- Quantum Field Theory | Michael Peskin gave this sequence of courses at Stanford during the 04-05 and 05-06 academic years.",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "The textbook for the course was An Introduction to Quantum Field Theory, by Peskin and Schroeder.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:08b7bc0db3946b83775a",
+          "code": "PHYSICS332",
+          "title": "Quantum Field Theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Peskin and Schroeder",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The textbook for the course was An Introduction to Quantum Field Theory, by Peskin and Schroeder.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "9a86f795e0867113d38b6e6a14842aacde5ec6d331d477d0706326b55f4269ee"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-d64dd56ba3a49c507b57",
+      "institution": "Stanford University",
+      "source_url": "https://s3df.slac.stanford.edu/people/mpeskin/Physics450/",
+      "source_title": "PHYSICS450: Theoretical Physics of Particles and Fields",
+      "source_course_code": "PHYSICS450",
+      "source_course_title": "Theoretical Physics of Particles and Fields",
+      "source_year": "2008",
+      "source_course_identity_excerpt": "Physics 450 -- Theoretical Physics of Particles and Fields | It was given by Michael Peskin in the Fall 2006 and 2008 terms at Stanford University.",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "QCD and Collider Physics, by Keith Ellis, James Stirling, and Bryan Webber.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:f3d591d7abe23a6f174a",
+          "code": "PHYSICS450",
+          "title": "Theoretical Physics of Particles and Fields",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "QCD and Collider Physics",
+          "authors": "Keith Ellis, James Stirling, and Bryan Webber",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "QCD and Collider Physics, by Keith Ellis, James Stirling, and Bryan Webber.",
+          "role_evidence": null
+        },
+        {
+          "title": "Collider Physics",
+          "authors": "Barger and Phillips",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Barger and Phillips, Collider Physics, Addison-Wesley, 1987 (updated 1997).",
+          "role_evidence": null
+        },
+        {
+          "title": "Applications of Perturbative QCD",
+          "authors": "Field",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Field, Applications of Perturbative QCD, Addison-Wesley, 1989.",
+          "role_evidence": null
+        },
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Sterman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Sterman, An Introduction to Quantum Field Theory, Cambridge University Press, 1993.",
+          "role_evidence": null
+        },
+        {
+          "title": "An Introduction to Quantum Field Theory",
+          "authors": "Peskin and Schroeder",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Peskin and Schroeder, An Introduction to Quantum Field Theory, Perseus, 1995.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "86c52a00913560f9d478c81c82ad73065f9ffc0b77170e32075cc34d1f45c892"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-09392e63d0373a78d079",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/psych45/syllabus/index.html",
+      "source_title": "PSYCH45: Introduction to Learning and Memory",
+      "source_course_code": "PSYCH45",
+      "source_course_title": "Introduction to Learning and Memory",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "Syllabus : Introduction to Learning and Memory (PSYCH 45) — Psych 45 Spring 2020 documentation",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Gluck, M., Mercado, E., & Myers, C. (4th Edition) Learning and Memory: From Brain to Behavior. NY: Worth Publishers.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2045911-2021-08-01:d22f5b27",
+          "code": "PSYCH45",
+          "title": "Introduction to Learning and Memory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Learning and Memory: From Brain to Behavior",
+          "authors": "Gluck, M., Mercado, E., & Myers, C.",
+          "edition": "4th Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Gluck, M., Mercado, E., & Myers, C. (4th Edition) Learning and Memory: From Brain to Behavior. NY: Worth Publishers.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "93c6a72d4f77a86381fae8b16bc43cefd00acff555779df78af16e167d64d025"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-b264afe94f480782b3ae",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/psych201s/",
+      "source_title": "PSYCH201S: Bayesian Statistics for Psychologists",
+      "source_course_code": "PSYCH201S",
+      "source_course_title": "Bayesian Statistics for Psychologists",
+      "source_year": "2016",
+      "source_course_identity_excerpt": "Bayesian Statistics for Psychologists (Psych 201S) Summer 2016",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Bayesian Cognitive Modeling: A Practice Course, Lee & Wagenmakers (2014)",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:aec6aa0cb3ecb6e1c0b4",
+          "code": "PSYCH201S",
+          "title": "Bayesian Statistics for Psychologists",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Bayesian Cognitive Modeling: A Practice Course",
+          "authors": "Lee & Wagenmakers",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbook: Bayesian Cognitive Modeling: A Practice Course, Lee & Wagenmakers (2014)",
+          "role_evidence": null
+        },
+        {
+          "title": "Introduction to Applied Bayesian Statistics and Estimation for Social Scientists",
+          "authors": "Scott M. Lynch",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Introduction to Applied Bayesian Statistics and Estimation for Social Scientists by Scott M. Lynch (2007)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "1c419a6b8d4f8e617b7ccce8aa33d3844220b3d6bf2cede08bae511c7b38718f"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-002ec707e525acecf2d0",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/~wine/202-01-S.html",
+      "source_title": "PSYCH202: Cognitive Neuroscience",
+      "source_course_code": "PSYCH202",
+      "source_course_title": "Cognitive Neuroscience",
+      "source_year": "2001",
+      "source_course_identity_excerpt": "Psych 202: Cognitive Neuroscience Spring, 2001 | Copyright © 2001, Department of Psychology, Stanford University",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Text book (recommended): Cognitive Neuroscience: The Biology of the Mind, M. S. Gazzaniga, R. B. Ivry, & G. R. Mangun",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1240421-2025-08-01:8aaf4174",
+          "code": "PSYCH202",
+          "title": "Cognitive Neuroscience",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Cognitive Neuroscience: The Biology of the Mind",
+          "authors": "M. S. Gazzaniga, R. B. Ivry, & G. R. Mangun",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Text book (recommended): Cognitive Neuroscience: The Biology of the Mind, M. S. Gazzaniga, R. B. Ivry, & G. R. Mangun",
+          "role_evidence": "recommended"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "ed5b7541c26d6483aefbb5fff0eb8dd988b48ae5cbbb6cd6ef41a26c1a322e33"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-9556bac6c3411a262d59",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/psych203/",
+      "source_title": "PSYCH203: Foundations of Vision",
+      "source_course_code": "PSYCH203",
+      "source_course_title": "Foundations of Vision",
+      "source_year": "2003",
+      "source_course_identity_excerpt": "Stanford University PSYCH 203: Foundations of Vision Spring 2003",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "The course textbook will be Foundations of Vision.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:d5f7872c4a06f6af675e",
+          "code": "PSYCH203",
+          "title": "Foundations of Vision",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Foundations of Vision",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The course textbook will be Foundations of Vision.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "461c483b97e1ea9c0413aaaf4faa437ea0f8fed1ecc01fde823ce3a1953ba79e"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-07cccba6b8dd154fa725",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/archive/psych/psych204a/psych204a.1052/coursework/syllabus.html",
+      "source_title": "PSYCH204A: Computational Neuroimaging",
+      "source_course_code": "PSYCH204A",
+      "source_course_title": "Computational Neuroimaging",
+      "source_year": "2004",
+      "source_course_identity_excerpt": "Stanford University PSYCH 204A / NBIO 204 : Computational Neuroimaging - Syllabus Fall 2004",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "I recommend the book Functional Magnetic Resonance Imaging (Huettel, Song and McCarthy) as an excellent textbook for all neuroimaging students.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:9107eed52ee4c1806e82",
+          "code": "PSYCH204A",
+          "title": "Computational Neuroimaging",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Functional Magnetic Resonance Imaging",
+          "authors": "Huettel, Song and McCarthy",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "I recommend the book Functional Magnetic Resonance Imaging (Huettel, Song and McCarthy) as an excellent textbook for all neuroimaging students.",
+          "role_evidence": null
+        },
+        {
+          "title": "The Basics of MRI",
+          "authors": "Hornak",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Hornak online book:The Basics of MRI.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "d76f9b71300bb2c0f2bb1d395400b0a71a8ecbf33acaa4cd7781dc5b4db1fe25"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-e896024f92678e11ac2b",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/humbio10/coursework/syllabus.html",
+      "source_title": "HUMBIO10: Human Sexuality",
+      "source_course_code": "HUMBIO10",
+      "source_course_title": "Human Sexuality",
+      "source_year": "2003",
+      "source_course_identity_excerpt": "Stanford University HUMBIO 10: Human Sexuality - Syllabus Winter 2003",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Textbook: Human Sexuality, by Simon LeVay and Sharon Valente, Sinauer Associates, 2002.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:f8e66c362960b0f13417",
+          "code": "HUMBIO10",
+          "title": "Human Sexuality",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Human Sexuality",
+          "authors": "Simon LeVay and Sharon Valente",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Textbook: Human Sexuality, by Simon LeVay and Sharon Valente, Sinauer Associates, 2002.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "c028707b8a8324c92fc7893608debad444286ff272b3cdebce889422a306fa8d"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-5daac15f1b0696fc5fcb",
+      "institution": "Stanford University",
+      "source_url": "https://rboul.people.stanford.edu/sites/g/files/sbiybj32476/files/media/file/fall_24_econ_52_syllabus_.pdf",
+      "source_title": "ECON52: Macroeconomics",
+      "source_course_code": "ECON52",
+      "source_course_title": "Macroeconomics",
+      "source_year": "2024",
+      "source_course_identity_excerpt": "Stanford University, Department of Economics ECON 52 Macroeconomics Fall 2024 -Syllabus",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Required: Charles I. Jones, Macroeconomics, 2024 (6th Edition), W.W. Norton.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:3dbbe7874d00f913ebeb",
+          "code": "ECON52",
+          "title": "Macroeconomics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Macroeconomics",
+          "authors": "Charles I. Jones",
+          "edition": "6th Edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required: Charles I. Jones, Macroeconomics, 2024 (6th Edition), W.W. Norton.",
+          "role_evidence": "required"
+        },
+        {
+          "title": "Macroeconomics",
+          "authors": "Abel, Bernanke and Croushore",
+          "edition": "11th edition",
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "Recommended: Abel, Bernanke and Croushore, Macroeconomics, 2024 (11th edition), Pearson.",
+          "role_evidence": "recommended"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "8f011287e06c8f808578ca21a3f89e24a1be7c5d7a668c3eb707fab0431234fc"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-df10a857a5a6a91756a0",
+      "institution": "Stanford University",
+      "source_url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=W17-ECON-102A-01",
+      "source_title": "ECON102A: Introduction to Statistical Methods for Social Scientists",
+      "source_course_code": "ECON102A",
+      "source_course_title": "Introduction to Statistical Methods for Social Scientists",
+      "source_year": "2016",
+      "source_course_identity_excerpt": "Stanford University Winter 2016 – 17 Econ 102A: Introduction to Statistical Methods for Social Scientists",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Moore David S., McCabe George P., Alwan Layth C. and Craig Bruce A., The Practice of Statistics for Business and Economics, 4th Edition",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:6436b5766dc3b3e9c597",
+          "code": "ECON102A",
+          "title": "Introduction to Statistical Methods for Social Scientists",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Practice of Statistics for Business and Economics",
+          "authors": "Moore David S., McCabe George P., Alwan Layth C. and Craig Bruce A.",
+          "edition": "4th Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Moore David S., McCabe George P., Alwan Layth C. and Craig Bruce A., The Practice of Statistics for Business and Economics, 4th Edition",
+          "role_evidence": null
+        },
+        {
+          "title": "A First Course in Probability",
+          "authors": "Ross, Sheldon",
+          "edition": "8th Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Ross, Sheldon, A First Course in Probability, 8th Edition, Pearson Prentice Hall, 2009.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "11c689274e8ceb5078442a1dc103fcf6ce8d314f5f266799ea93a0db81144e00"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-b0d3e1acc2a60743f597",
+      "institution": "Stanford University",
+      "source_url": "https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=W17-ECON-102B-01",
+      "source_title": "ECON102B: Applied Econometrics",
+      "source_course_code": "ECON102B",
+      "source_course_title": "Applied Econometrics",
+      "source_year": "2016",
+      "source_course_identity_excerpt": "Stanford University Winter 2016 - 17 Econ 102B: Applied Econometrics",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Hill, R. Carter, Griffiths, William E., Lim, Guay C., Principles of Econometrics, 4th Edition, John Wiley & Sons, 2011.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:1132811-2026-08-01:42b710da",
+          "code": "ECON102B",
+          "title": "Applied Econometrics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Principles of Econometrics",
+          "authors": "Hill, R. Carter, Griffiths, William E., Lim, Guay C.",
+          "edition": "4th Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Hill, R. Carter, Griffiths, William E., Lim, Guay C., Principles of Econometrics, 4th Edition, John Wiley & Sons, 2011.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "18286bbbe35e4d9af7115448bf682908f26dd869ac6213eab467439da66f4ddf"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-204cfb9e5a1f8883b2b5",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/hrp259/",
+      "source_title": "HRP259: Introduction to Probability and Statistics for Epidemiology",
+      "source_course_code": "HRP259",
+      "source_course_title": "Introduction to Probability and Statistics for Epidemiology",
+      "source_year": "2007",
+      "source_course_identity_excerpt": "HRP 259 Introduction to Probability and Statistics for Epidemiology - 2007/2008 Edition",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Biostatistics: A Methodology for the Health Sciences (2nd Edition) by Gerald van Belle, Lloyd Fisher, Patrick J. Heagerty, Thomas Lumley",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:0439d724e2957537a858",
+          "code": "HRP259",
+          "title": "Introduction to Probability and Statistics for Epidemiology",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Biostatistics: A Methodology for the Health Sciences",
+          "authors": "Gerald van Belle, Lloyd Fisher, Patrick J. Heagerty, Thomas Lumley",
+          "edition": "2nd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Biostatistics: A Methodology for the Health Sciences (2nd Edition) by Gerald van Belle, Lloyd Fisher, Patrick J. Heagerty, Thomas Lumley",
+          "role_evidence": null
+        },
+        {
+          "title": "The Little SAS Book for Enterprise Guide 4.1",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The Little SAS Book for Enterprise Guide 4.1 at SAS",
+          "role_evidence": null
+        },
+        {
+          "title": "SAS for Dummies",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "SAS for Dummies",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "91d3edf8b1d7eb30c6b4aac608b9bd3c7a8cbf8998398a873d30964652de646a"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-fe58985f7a1ceac1423c",
+      "institution": "Stanford University",
+      "source_url": "https://pangea.stanford.edu/research/Oceans/GES206/",
+      "source_title": "GES206: Antarctic Marine Geology & Geophysics",
+      "source_course_code": "GES206",
+      "source_course_title": "Antarctic Marine Geology & Geophysics",
+      "source_year": "2007",
+      "source_course_identity_excerpt": "Antarctic Marine Geology & Geophysics - 2007 | GES 206 ES 106 3 units Winter Quarter, 2007",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Antarctic Marine Geology, by John B. Anderson Price: $125.00 (optional) Published in October, 1999, by Cambridge University Press; ISBN: 0521593174",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-science-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:0d62f47884cf03e9f2fe",
+          "code": "GES206",
+          "title": "Antarctic Marine Geology & Geophysics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Antarctic Marine Geology",
+          "authors": "John B. Anderson",
+          "edition": null,
+          "isbn": "0521593174",
+          "assignment_role": "optional",
+          "citation": "Antarctic Marine Geology, by John B. Anderson Price: $125.00 (optional) Published in October, 1999, by Cambridge University Press; ISBN: 0521593174",
+          "role_evidence": "optional"
+        },
+        {
+          "title": "Marine Geology",
+          "authors": "Kennett, J.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Kennett, J., 1981, Marine Geology, Prentice Hall.",
+          "role_evidence": null
+        },
+        {
+          "title": "The Geology of Antarctica",
+          "authors": "Tingey, R. J.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Tingey, R. J., 1991, The Geology of Antarctica, Oxford Monograph on Geology and Geophysics, Oxford Science Publications, Oxford, 680p.",
+          "role_evidence": null
+        },
+        {
+          "title": "Antarctica - Great Stories from the Frozen Continent",
+          "authors": "Reader's Digest",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Reader's Digest, 1985, Antarctica - Great Stories from the Frozen Continent, Readers Digest, New York, ~350 pp.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "dd65fc868fba37ca17a66ba82beae963bdc7b681b6c45900166532ecad632ff9"
+      },
+      "source_identity_basis": "source-header"
+    }
+  ]
+}

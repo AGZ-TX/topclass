@@ -1,0 +1,408 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "evidence": [
+    {
+      "evidence_id": "stanford-indexed-81685e08db27518ab6c9",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/history250/coursework/syllabus.html",
+      "source_title": "HISTORY250: The United States from the Great Crash to Pearl Harbor",
+      "source_course_code": "HISTORY250",
+      "source_course_title": "The United States from the Great Crash to Pearl Harbor",
+      "source_year": "2003",
+      "source_course_identity_excerpt": "Stanford University HISTORY 250: The United States from the Great Crash to Pearl Harbor - Syllabus Winter 2003",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Robert S. McElvaine, The Great Depression: America, 1929-1941. Required.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-next-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:acbcd40a648182a53900",
+          "code": "HISTORY250",
+          "title": "The United States from the Great Crash to Pearl Harbor",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Great Depression: America, 1929-1941",
+          "authors": "Robert S. McElvaine",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Robert S. McElvaine, The Great Depression: America, 1929-1941. Required.",
+          "role_evidence": "required"
+        },
+        {
+          "title": "From Isolation to War, 1931-1941",
+          "authors": "Justus D. Doenecke and John E. Wilz",
+          "edition": "3rd ed.",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Justus D. Doenecke and John E. Wilz, From Isolation to War, 1931-1941. 3rd ed. Required.",
+          "role_evidence": "required"
+        },
+        {
+          "title": "Making a New Deal: Industrial Workers in Chicago, 1919-1939",
+          "authors": "Lizabeth Cohen",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "optional",
+          "citation": "Lizabeth Cohen, Making a New Deal: Industrial Workers in Chicago, 1919-1939. Optional.",
+          "role_evidence": "optional"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "28b8c4e14c2a37225cf611e7f7a79c2afcad440b2e76303d80ea307e5ddac6b3"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-1f75046ce7d771a681b4",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/english139e/coursework/syllabus.html",
+      "source_title": "ENGLISH139E: Irish-American Literature",
+      "source_course_code": "ENGLISH139E",
+      "source_course_title": "Irish-American Literature",
+      "source_year": "2005",
+      "source_course_identity_excerpt": "Stanford University ENGLISH 139E: Irish-American Literature - Syllabus Fall 2005",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Required: Fanning, Charles. The Exiles of Erin: Nineteenth-Century Irish-American Fiction.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-next-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:2c8eb798639749684b17",
+          "code": "ENGLISH139E",
+          "title": "Irish-American Literature",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Exiles of Erin: Nineteenth-Century Irish-American Fiction",
+          "authors": "Fanning, Charles",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required: Fanning, Charles. The Exiles of Erin: Nineteenth-Century Irish-American Fiction.",
+          "role_evidence": "required"
+        },
+        {
+          "title": "Chicago Stories",
+          "authors": "Farrell, James T.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required: Farrell, James T. Chicago Stories. Ed. Charles Fanning.",
+          "role_evidence": "required"
+        },
+        {
+          "title": "Ironweed",
+          "authors": "Kennedy, William",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required: Kennedy, William. Ironweed.",
+          "role_evidence": "required"
+        },
+        {
+          "title": "Charming Billy",
+          "authors": "McDermott, Alice",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required: McDermott, Alice. Charming Billy",
+          "role_evidence": "required"
+        },
+        {
+          "title": "Songdogs",
+          "authors": "McCann, Colum",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required: McCann, Colum. Songdogs.",
+          "role_evidence": "required"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "282b6243fa90ff3c63c8ccf17dd281baaf0272aa5b888ca439d40d6bc04e9ffb"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-b460a3f65b6da31b8688",
+      "institution": "Stanford University",
+      "source_url": "https://ed.stanford.edu/sites/default/files/step/page/educ263g_2020.pdf",
+      "source_title": "EDUC263G: Quantitative Reasoning in Mathematics III",
+      "source_course_code": "EDUC263G",
+      "source_course_title": "Quantitative Reasoning in Mathematics III",
+      "source_year": "2020",
+      "source_course_identity_excerpt": "EDUC 263G: Quantitative Reasoning in Mathematics III Stanford University Winter 2020",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Required: Van de Walle et al. Elementary and Middle School Mathematics: A Developmental Approach, 10th Edition.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "course-inventory-2026-27",
+          "course_key": "stanford:2051721-2023-08-01:56ebcb8a",
+          "code": "EDUC263G",
+          "title": "Quantitative Reasoning in Mathematics III",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Elementary and Middle School Mathematics: A Developmental Approach",
+          "authors": "Van de Walle",
+          "edition": "10th Edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required: Van de Walle et al. Elementary and Middle School Mathematics: A Developmental Approach, 10th Edition.",
+          "role_evidence": "required"
+        },
+        {
+          "title": "5 Practices for Orchestrating Productive Mathematical Discussions",
+          "authors": "Stein & Smith",
+          "edition": "Second Edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required: Stein & Smith. 5 Practices for Orchestrating Productive Mathematical Discussions. Second Edition.",
+          "role_evidence": "required"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "bbe55fe98e783d8c8dffafdb0b86cde0ab009bf434890afc048bcb085846e5e9"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-a038c79bfbe247dd15e8",
+      "institution": "Stanford University",
+      "source_url": "https://ed.stanford.edu/sites/default/files/step/page/educ263f_2020.pdf",
+      "source_title": "EDUC263F: Quantitative Reasoning and Mathematics II",
+      "source_course_code": "EDUC263F",
+      "source_course_title": "Quantitative Reasoning and Mathematics II",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "EDUC 263F: Quantitative Reasoning and Mathematics II",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Required: Munson, J. (2018). In the Moment: Conferring in the Elementary Math Classroom. Heinemann.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-next-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:b03033b97f5c43fcd018",
+          "code": "EDUC263F",
+          "title": "Quantitative Reasoning and Mathematics II",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "In the Moment: Conferring in the Elementary Math Classroom",
+          "authors": "Munson, J.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required: Munson, J. (2018). In the Moment: Conferring in the Elementary Math Classroom. Heinemann.",
+          "role_evidence": "required"
+        },
+        {
+          "title": "Elementary and Middle School Mathematics: A Developmental Approach",
+          "authors": "Van de Walle",
+          "edition": "10th Edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "Required: Van de Walle, Elementary and Middle School Mathematics: A Developmental Approach, 10th Edition.",
+          "role_evidence": "required"
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "1926376d2d38503437f4f4ffcf11195702d987f501ee4e82408111590c6cc445"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-3cf7615224c1de3d6f47",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/history13/Hist13Syllabus.htm",
+      "source_title": "HISTORY13: The Emergence of Medicine: Middle Ages and the Renaissance",
+      "source_course_code": "HISTORY13",
+      "source_course_title": "The Emergence of Medicine: Middle Ages and the Renaissance",
+      "source_year": "2001",
+      "source_course_identity_excerpt": "THE EMERGENCE OF MEDICINE: Middle Ages and the Renaissance History 13 /HPS 115 Spring 2001",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Daniel Defoe, Journal of the Plague Year",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-next-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:0e5180bd23c994ea5be9",
+          "code": "HISTORY13",
+          "title": "The Emergence of Medicine: Middle Ages and the Renaissance",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Journal of the Plague Year",
+          "authors": "Daniel Defoe",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Daniel Defoe, Journal of the Plague Year",
+          "role_evidence": null
+        },
+        {
+          "title": "The Woman Beneath the Skin",
+          "authors": "Barbara Duden",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Barbara Duden, The Woman Beneath the Skin",
+          "role_evidence": null
+        },
+        {
+          "title": "Women's Secrets",
+          "authors": null,
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Helen Rodnite Lemay, ed., Women's Secrets",
+          "role_evidence": null
+        },
+        {
+          "title": "Medieval and Early Renaissance Medicine",
+          "authors": "Nancy Siraisi",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Nancy Siraisi, Medieval and Early Renaissance Medicine",
+          "role_evidence": null
+        },
+        {
+          "title": "The Illustrations from the Works of Andreas Vesalius",
+          "authors": "Andreas Vesalius",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Andreas Vesalius, The Illustrations from the Works of Andreas Vesalius",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "3ae894d3263c6e1fb0d6421155886fddd3e7418d923f0f3ac8de777c2bb9ba89"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-a4d6b3627270ffba352c",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/religst249/coursework/syllabus.html",
+      "source_title": "RELIGST249: Religion and Violence",
+      "source_course_code": "RELIGST249",
+      "source_course_title": "Religion and Violence",
+      "source_year": "undated",
+      "source_course_identity_excerpt": "RELIGST 249: Religion and Violence - Syllabus",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Neil Postman, Amusing Ourselves to Death: Public Discourse in the Age of Show Business.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-next-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:a9a44f2fa94c3213572d",
+          "code": "RELIGST249",
+          "title": "Religion and Violence",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Amusing Ourselves to Death: Public Discourse in the Age of Show Business",
+          "authors": "Neil Postman",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Neil Postman, Amusing Ourselves to Death: Public Discourse in the Age of Show Business.",
+          "role_evidence": null
+        },
+        {
+          "title": "Terror in the Mind of God: The Global Rise of Religious Violence",
+          "authors": "Mark Juergensmeyer",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Mark Juergensmeyer, Terror in the Mind of God: The Global Rise of Religious Violence.",
+          "role_evidence": null
+        },
+        {
+          "title": "In the Name of Idenity: Violence and the Need to Belong",
+          "authors": "Amin Maalouf",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Amin Maalouf, In the Name of Idenity: Violence and the Need to Belong.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "8f7e5fb2870a7ca3502cf51dc1d5221bc6b9bff0290082f32a4a7c8bf314aa68"
+      },
+      "source_identity_basis": "source-header"
+    }
+  ]
+}

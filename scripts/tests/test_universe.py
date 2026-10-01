@@ -304,12 +304,78 @@ class UniverseTests(unittest.TestCase):
                 main(["--summary", "--format", "csv"])
             load.assert_not_called()
 
-    def test_cli_loads_full_map_by_default(self):
+    def cli_payload(self, rows, arguments=()):
+        with patch("universe.load_readings", side_effect=[[], rows]), \
+                patch("universe.load_resolutions", return_value={}), patch("universe.sys.stdout", new=io.StringIO()) as out:
+            self.assertEqual(main(list(arguments)), 0)
+            return json.loads(out.getvalue())
+
+    def test_cli_loads_all_saved_sources_but_only_displays_covered_courses_by_default(self):
         with patch("universe.load_readings", side_effect=[[], [source()]]) as load, \
                 patch("universe.load_resolutions", return_value={}), patch("universe.sys.stdout", new=io.StringIO()) as out:
             self.assertEqual(main(["--summary"]), 0)
             self.assertTrue(load.call_args_list[1].kwargs["all_saved"])
-            self.assertEqual(json.loads(out.getvalue())["summary"]["courses"], 1)
+            self.assertEqual(json.loads(out.getvalue())["summary"]["courses"], 0)
+
+    def test_cli_default_and_legacy_with_books_only_show_usable_courses(self):
+        rows = [source(materials=[book()]), source("empty", "2.001", "Mechanics")]
+        payload = self.cli_payload(rows)
+        self.assertEqual(payload["summary"]["courses"], 1)
+        self.assertEqual(payload["summary"]["courses"], payload["summary"]["courses_with_books"])
+        self.assertEqual(payload, self.cli_payload(rows, ["--with-books"]))
+        diagnostic = self.cli_payload(rows, ["--include-unmatched"])
+        self.assertEqual(diagnostic["summary"]["courses"], 2)
+        self.assertEqual(diagnostic["summary"]["courses_with_books"], 1)
+
+    def test_cli_nondegree_requires_opt_in_and_preserves_stable_identity(self):
+        academic = source(materials=[book()])
+        continuing = source("continuing", "CS-1", "Continuing Computing", materials=[book()])
+        continuing["institution"] = "Stanford University"
+        continuing["source_records"][0]["degree_status"] = "nondegree"
+        rows = [academic, continuing]
+        before = copy.deepcopy(rows)
+        self.assertEqual(self.cli_payload(rows)["summary"]["courses"], 1)
+        included = self.cli_payload(rows, ["--include-nondegree"])
+        self.assertEqual(included["summary"]["courses"], 2)
+        self.assertEqual(included["universities"], build_universe(rows, with_books=True)["universities"])
+        self.assertEqual(rows, before)
+
+    def test_cli_explicit_continuing_school_is_excluded_but_unknown_scope_is_kept(self):
+        unknown = source(materials=[book()])
+        continuing = source("continuing", "CS-1", "Continuing Computing", school="Stanford Continuing Studies", materials=[book()])
+        continuing["institution"] = "Stanford University"
+        payload = self.cli_payload([unknown, continuing])
+        self.assertEqual(payload["summary"]["courses"], 1)
+        self.assertEqual(payload["universities"][0]["id"], "mit")
+        self.assertIn("unknown", payload["scope"]["degree_scope"])
+
+    def test_cli_rejects_contradictory_coverage_options_before_loading(self):
+        with patch("universe.load_readings") as load:
+            with self.assertRaises(SystemExit), patch("universe.sys.stderr", new=io.StringIO()):
+                main(["--with-books", "--include-unmatched"])
+            load.assert_not_called()
+
+    def test_cli_nondegree_filter_uses_literal_metadata_not_titles_or_scope_prose(self):
+        nested = source("nested", "CS-2", "Computing", materials=[book()])
+        nested["institution"] = "Stanford University"
+        nested["source_records"][0]["school"] = "Stanford Continuing Studies"
+        declared = source("declared", "CS-3", "Computing", materials=[book()])
+        declared["degree_status"] = "nondegree"
+        uncertain = source("uncertain", "CS-4", "Continuing Studies history", materials=[book()])
+        uncertain["source_records"][0]["source_scope"] = "Mentions nondegree programs without classifying this course"
+        self.assertEqual(self.cli_payload([nested, declared, uncertain])["summary"]["courses"], 1)
+        self.assertEqual(self.cli_payload([nested, declared, uncertain], ["--include-nondegree"])["summary"]["courses"], 3)
+
+    def test_cli_nondegree_filter_reads_wrapped_source_evidence(self):
+        rows = []
+        for identifier, metadata in (("degree", {"degree_status": "nondegree"}),
+                                     ("school", {"school": "Stanford Continuing Studies"})):
+            row = source(identifier, "CS-" + identifier, "Computing", materials=[book()])
+            row["institution"] = "Stanford University"
+            row["source_evidence_rows"] = [None, {}, {"source_record": None}, {"source_record": metadata}]
+            rows.append(row)
+        self.assertEqual(self.cli_payload(rows)["summary"]["courses"], 0)
+        self.assertEqual(self.cli_payload(rows, ["--include-nondegree"])["summary"]["courses"], 2)
 
 
 if __name__ == "__main__":
