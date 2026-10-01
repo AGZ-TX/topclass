@@ -26,6 +26,11 @@ Implementation and independent review pass. All 374 tests, original preservation
 - Incoming parser review warnings and conflicting area lists were lost during merging. They now propagate with evidence.
 - Initial concurrent full checks caused heavy swapping. Duplicate materials-ledger loads and catalog-sized temporary fingerprint strings were removed; bounded hashing preserves exact hashes.
 - A historical Cornell classification-version assertion still expected 1.2. It now validates the current taxonomy without changing historical course/hash checks.
+- Follow-up review found that a punctuation-only exclusion matched an empty token sequence and removed every candidate. Empty tokenized phrases now match nothing. The regression preserves normal text exclusions.
+
+## Published verification
+
+The original catalog hardening commit passed [GitHub CI](https://github.com/AGZ-TX/topclass/actions/runs/36843785170), including all tests, preserved snapshots, the complete graph build, cross-domain discovery, and the candidate plan. This confirms the saved workflow, not current university completeness or agent performance.
 
 ## Next work
 

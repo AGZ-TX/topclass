@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from education_graph import Graph, import_curriculum
-from education_selection import education_plan
+from education_selection import contains_phrase, education_plan
 
 
 class EducationSelectionTest(unittest.TestCase):
@@ -63,6 +63,12 @@ class EducationSelectionTest(unittest.TestCase):
         plan = education_plan(self.graph, {"specialties": ["robotics"], "institutions": ["MIT"]})
         self.assertEqual(len(plan["courses"]), 1)
         self.assertFalse(education_plan(self.graph, {"specialties": ["robotics"], "exclude": ["robot control"]})["courses"])
+
+    def test_punctuation_only_exclusion_does_not_filter_all_courses(self):
+        self.course("robot", "Robot Control")
+        self.assertFalse(contains_phrase("Robot Control", "..."))
+        plan = education_plan(self.graph, {"specialties": ["robotics"], "exclude": ["..."]})
+        self.assertEqual([item["course"]["id"] for item in plan["courses"]], ["course:robot"])
 
     def test_school_filter_does_not_include_other_parent_university_courses(self):
         self.course("cornell", "Clinical Medicine", institution="Cornell University")

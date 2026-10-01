@@ -118,6 +118,8 @@ def expanded_query(requirement):
 def contains_phrase(text, phrase):
     haystack = tokens(text)
     needle = tokens(phrase)
+    if not needle:
+        return False
     return any(haystack[index:index + len(needle)] == needle for index in range(len(haystack) - len(needle) + 1))
 
 
