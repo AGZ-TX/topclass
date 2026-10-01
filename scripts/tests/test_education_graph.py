@@ -190,6 +190,31 @@ class EducationTest(unittest.TestCase):
         with self.g.db:self.g.node(cid,"course","Changed",{"title":"Changed"})
         self.assertFalse(self.g.semantic([1,0],"model-A"))
 
+    def test_new_nodes_fit_bounded_database_work(self):
+        steps = [0]
+
+        def enforce_budget():
+            steps[0] += 1000
+            return steps[0] > 1000000
+
+        with self.g.db:
+            self.g.db.set_progress_handler(enforce_budget, 1000)
+            try:
+                for index in range(1500):
+                    self.g.node(f"course:test:{index}", "course", f"Course {index}", {"index": index})
+            finally:
+                self.g.db.set_progress_handler(None, 0)
+        self.assertEqual(self.g.stats()["nodes"]["course"], 1500)
+
+    def test_updated_nodes_replace_search_content(self):
+        with self.g.db:
+            self.g.node("course:test", "course", "Calibration", {"topic": "calibration"})
+        self.assertEqual(len(self.g.search("calibration", ("course",))), 1)
+        with self.g.db:
+            self.g.node("course:test", "course", "Robotics", {"topic": "robotics"})
+        self.assertFalse(self.g.search("calibration", ("course",)))
+        self.assertEqual(len(self.g.search("robotics", ("course",))), 1)
+
     def test_vector_shape_and_nonfinite_rejected(self):
         self.curriculum();cid="course:school:robotics"
         with self.assertRaises(ValueError):self.g.put_vector(cid,"space",[float("nan")])

@@ -68,7 +68,8 @@ class Graph:
         self.db.execute("INSERT INTO nodes VALUES (?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET "
                         "kind=excluded.kind,label=excluded.label,payload=excluded.payload,"
                         "fingerprint=excluded.fingerprint", (node_id, kind, label, packed, fingerprint))
-        self.db.execute("DELETE FROM search WHERE id=?", (node_id,))
+        if old:
+            self.db.execute("DELETE FROM search WHERE id=?", (node_id,))
         self.db.execute("INSERT INTO search VALUES (?,?)", (node_id, label + " " + packed))
         return node_id
 
