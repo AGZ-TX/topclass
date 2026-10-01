@@ -23,9 +23,10 @@ def register(graph, path, private_dir, title, edition, origin="", resource_id=No
     if existing:
         return sid
     folder = Path(private_dir)/sid.split(":")[1]
-    folder.mkdir(parents=True,exist_ok=False)
+    folder.mkdir(parents=True,exist_ok=False,mode=0o700)
     original = folder/("original"+path.suffix.casefold())
     shutil.copyfile(path,original)
+    original.chmod(0o600)
     regions = []
     try:
         if path.suffix.casefold()==".pdf":
@@ -41,8 +42,11 @@ def register(graph, path, private_dir, title, edition, origin="", resource_id=No
                     text = page.get_text("text",sort=True)
                     image = folder/f"page-{page.number+1:05d}.png"
                     page.get_pixmap(matrix=fitz.Matrix(1.25,1.25)).save(image)
+                    image.chmod(0o600)
                     blocks = page.get_text("blocks",sort=True)
                     regions.append({"physical_page":page.number+1,"printed_label":page.get_label(),
+                        "page_width":page.rect.width,"page_height":page.rect.height,
+                        "image_hash":hashlib.sha256(image.read_bytes()).hexdigest(),
                         "page_label_rules":labels,"text":text,"image_path":str(image.resolve()),
                         "blocks":[{"bbox":list(b[:4]),"text":b[4]} for b in blocks if len(b)>4],
                         "visual_review_required":True,"extraction_status":"native-text" if text.strip() else "needs-OCR"})
@@ -89,6 +93,63 @@ def records(graph, source_id):
             if json.loads(row["payload"])["source_id"]==source_id]
 
 
+def checked_source(graph, source_id):
+    source = graph.get(source_id)
+    if source["kind"] != "source":
+        raise ValueError("Expected a registered source")
+    payload = source["payload"]
+    original = Path(payload.get("original_path", ""))
+    if not original.is_file():
+        raise ValueError("Retained original source is unavailable")
+    digest = hashlib.sha256()
+    with original.open("rb") as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(block)
+    if digest.hexdigest() != payload.get("content_hash"):
+        raise ValueError("Retained original source hash changed; register a new source version")
+    return source
+
+
+def checked_region(graph, region_id, source=None):
+    region = graph.get(region_id)
+    if region["kind"] != "region":
+        raise ValueError("Expected an original source region")
+    payload = region["payload"]
+    source = source or checked_source(graph, payload["source_id"])
+    if source["id"] != payload["source_id"] or source["payload"]["content_hash"] != payload.get("source_version"):
+        raise ValueError("Region source version is stale")
+    if not isinstance(payload.get("text"), str):
+        raise ValueError("Original region text is unavailable")
+    image = payload.get("image_path")
+    if image:
+        path = Path(image)
+        if not path.is_file():
+            raise ValueError("Original page image is unavailable")
+        if payload.get("image_hash") and hashlib.sha256(path.read_bytes()).hexdigest() != payload["image_hash"]:
+            raise ValueError("Original page image hash changed")
+    return region
+
+
+def checked_box(graph, region, bbox):
+    payload = region["payload"]
+    if not (payload.get("image_path") and isinstance(bbox, list) and len(bbox) == 4 and
+            all(not isinstance(x, bool) and isinstance(x, (int, float)) and math.isfinite(x) for x in bbox) and
+            bbox[0] < bbox[2] and bbox[1] < bbox[3]):
+        raise ValueError("Visual anchor needs an inspected image and a finite bounding box")
+    width, height = payload.get("page_width"), payload.get("page_height")
+    if width is None or height is None:
+        import fitz
+        source = checked_source(graph, payload["source_id"])
+        with fitz.open(source["payload"]["original_path"]) as document:
+            page = payload.get("physical_page")
+            if isinstance(page, bool) or not isinstance(page, int) or not 1 <= page <= len(document):
+                raise ValueError("Visual anchor page is outside original source bounds")
+            width, height = document[page - 1].rect.width, document[page - 1].rect.height
+    if not (0 <= bbox[0] < bbox[2] <= width and 0 <= bbox[1] < bbox[3] <= height):
+        raise ValueError("Visual bounding box is outside original page bounds")
+    return bbox
+
+
 def export_jobs(graph, source_id, phase, out):
     if phase not in {"map","refine"}:
         raise ValueError("Unknown pass")
@@ -122,10 +183,12 @@ def export_jobs(graph, source_id, phase, out):
 
 
 def apply_result(graph, result):
+    if not isinstance(result, dict):
+        raise ValueError("Reading result must be an object")
     phase = result["phase"]
     if phase not in {"map","refine"}:
         raise ValueError("Invalid phase")
-    region = graph.get(result["region_id"])
+    region = checked_region(graph, result["region_id"])
     if region["kind"]!="region" or result["region_fingerprint"]!=region["fingerprint"]:
         raise ValueError("Result is stale or names a non-region node")
     p = region["payload"]
@@ -146,36 +209,64 @@ def apply_result(graph, result):
         raise ValueError("Give a reason for blocked or no-candidate regions")
     validated = []
     for record in candidates:
+        if not isinstance(record, dict):
+            raise ValueError("Knowledge records must be objects")
         if not all(isinstance(record.get(k),str) and record[k].strip() for k in ("title","kind","content")):
             raise ValueError("Knowledge title, kind, and content required")
         if record.get("claim_type","source-claim")!="source-claim":
             raise ValueError("This reader imports source claims; synthesis requires separate review")
         anchors = record.get("anchors",[])
-        if not anchors:
+        if not isinstance(anchors, list) or not anchors:
             raise ValueError("Every knowledge record needs an inspected source anchor")
         for anchor in anchors:
+            if not isinstance(anchor, dict):
+                raise ValueError("Anchors must be objects")
             if anchor.get("region_id")!=region["id"]:
                 raise ValueError("Jobs may only anchor to the inspected region")
             quote = anchor.get("quote")
             bbox = anchor.get("bbox")
+            if bbox is not None:
+                checked_box(graph, region, bbox)
+                if result.get("visual_inspected") is not True:
+                    raise ValueError("A visual bounding box requires explicit visual inspection")
+            if "physical_page" in anchor and anchor["physical_page"] != p.get("physical_page"):
+                raise ValueError("Anchor physical page does not match the inspected region")
             if quote:
                 if not isinstance(quote,str) or quote not in p["text"]:
                     raise ValueError("Anchor quote not present in original region")
-            elif not (result.get("visual_inspected") is True and p.get("image_path") and
-                       isinstance(bbox,list) and len(bbox)==4 and
-                       all(isinstance(x,(int,float)) and math.isfinite(x) for x in bbox) and bbox[0]<bbox[2] and bbox[1]<bbox[3]):
+            elif bbox is None:
                 raise ValueError("Anchor needs an exact quote or inspected visual bounding box")
+        for field in ("conditions", "exceptions", "warnings", "topics"):
+            values = record.get(field, [])
+            if not isinstance(values, list) or any(not isinstance(value, str) or not value.strip() for value in values):
+                raise ValueError(field + " must be a list of nonempty source-bound strings")
+        if not isinstance(record.get("uncertainty", ""), str):
+            raise ValueError("Record uncertainty must be a string")
         payload = record | {"source_id":p["source_id"],"claim_type":"source-claim",
             "phase":phase,"review_state":"candidate","region_id":region["id"],
             "extraction_version":EXTRACTOR,"job_id":job_id,"source_version":p["source_version"]}
+        for key in ("reader_model", "reader_version", "reader_identity"):
+            if key in result:
+                payload[key] = result[key]
         validated.append(payload)
+    relations = result.get("relationships", [])
+    if not isinstance(relations, list):
+        raise ValueError("Relationships must be a list")
+    for relation in relations:
+        if not isinstance(relation, dict) or any(isinstance(relation.get(key), bool) or not isinstance(relation.get(key), int) or
+                not 0 <= relation[key] < len(validated) for key in ("from_index", "to_index")):
+            raise ValueError("Relationship endpoints must reference records from this inspected region")
+        if any(not isinstance(relation.get(key), str) or not relation[key].strip() for key in ("kind", "rationale")):
+            raise ValueError("Relationship kind and evidence rationale are required")
     with graph.db:
         if phase=="refine":
             for old in records(graph,p["source_id"]):
                 if old["payload"].get("region_id")==region["id"]:
                     graph.node(old["id"],"knowledge",old["label"],old["payload"] | {"review_state":"superseded"})
+        knowledge_ids = []
         for payload in validated:
             kid = identity("knowledge",[job_id,payload])
+            knowledge_ids.append(kid)
             graph.node(kid,"knowledge",payload["title"],payload)
             graph.edge(kid,"supported-by",region["id"],"candidate",{"anchors":payload["anchors"],"job_id":job_id})
             for topic in payload.get("topics",[]):
@@ -184,9 +275,14 @@ def apply_result(graph, result):
                 tid = identity("topic",topic.casefold())
                 graph.node(tid,"topic",topic,{"label":topic})
                 graph.edge(kid,"topic-candidate",tid,"candidate",{"job_id":job_id})
+        for relation in relations:
+            graph.edge(knowledge_ids[relation["from_index"]], "semantic-candidate", knowledge_ids[relation["to_index"]],
+                "candidate", relation | {"job_id": job_id, "source_version": p["source_version"],
+                    "anchors": validated[relation["from_index"]]["anchors"] + validated[relation["to_index"]]["anchors"]})
         graph.node(region["id"],"region",region["label"],p | {
             phase+"_state":inspection,phase+"_notes":result.get("notes",""),
-            phase+"_visual_inspected":result.get("visual_inspected",False)})
+            phase+"_visual_inspected":result.get("visual_inspected",False),
+            **({phase+"_reader_identity": result["reader_identity"]} if "reader_identity" in result else {})})
     return {"records":len(validated),"inspection":inspection}
 
 
@@ -199,7 +295,9 @@ def review(graph, knowledge_ids, reviewer):
             p = record["payload"]
             if record["kind"]!="knowledge" or p.get("phase")!="refine" or p.get("review_state")!="candidate":
                 raise ValueError("Only current refined candidates may be approved")
-            region = graph.get(p["region_id"])
+            region = checked_region(graph, p["region_id"])
+            if p.get("source_version") != region["payload"]["source_version"]:
+                raise ValueError("Knowledge source version is stale")
             if region["payload"]["refine_state"]!="inspected":
                 raise ValueError("Region has not been inspected in refinement")
             graph.node(kid,"knowledge",record["label"],p | {"review_state":"reviewed","reviewer":reviewer})
@@ -236,11 +334,16 @@ def link_knowledge(graph, src, relation, dst, reviewer, rationale):
 def forget_source(graph, source_id):
     source=graph.get(source_id)
     if source["kind"]!="source":raise ValueError("Expected a supplied source")
-    trees=[row["id"] for row in graph.db.execute("SELECT id,payload FROM nodes WHERE kind='document-tree'")
-           if json.loads(row["payload"]).get("source_id")==source_id]
-    ids=[n["id"] for n in records(graph,source_id)+regions(graph,source_id)]+trees+[source_id]
+    ids=[row["id"] for row in graph.db.execute(
+        "WITH RECURSIVE owned(id) AS ("
+        "SELECT id FROM nodes WHERE id=? OR json_extract(payload,'$.source_id')=? "
+        "UNION SELECT n.id FROM nodes n JOIN owned p ON json_extract(n.payload,'$.parent_id')=p.id "
+        "WHERE n.kind='retrieval-unit') SELECT id FROM owned", (source_id,source_id))]
+    has_coverage = graph.db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='embedding_coverage'").fetchone()
     with graph.db:
         for nid in ids:
+            if has_coverage:
+                graph.db.execute("DELETE FROM embedding_coverage WHERE parent_id=?",(nid,))
             graph.db.execute("DELETE FROM search WHERE id=?",(nid,))
             graph.db.execute("DELETE FROM nodes WHERE id=?",(nid,))
     return {"removed_nodes":len(ids),"original_retained":source["payload"]["original_path"],

@@ -132,7 +132,7 @@ class Graph:
         self.db.execute("INSERT OR REPLACE INTO vectors VALUES (?,?,?,?)",
                         (node_id, space, node["fingerprint"], encode([x/norm for x in vector])))
 
-    def semantic(self, vector, space, kinds=("course",), limit=20):
+    def semantic(self, vector, space, kinds=("course",), limit=20, source_ids=None):
         if not vector or any(not math.isfinite(x) for x in vector):
             raise ValueError("Invalid query embedding")
         norm = math.sqrt(sum(x*x for x in vector))
@@ -142,11 +142,18 @@ class Graph:
         import heapq
         best = []
         placeholders = ",".join("?" for _ in kinds)
+        scope_clause = ""
+        scope_values = []
+        if source_ids is not None:
+            if not source_ids:
+                return []
+            scope_values = list(source_ids)
+            scope_clause = " AND json_extract(n.payload,'$.source_id') IN (" + ",".join("?" for _ in scope_values) + ")"
         for row in self.db.execute(
             "SELECT v.node_id,v.vector FROM vectors v JOIN nodes n ON n.id=v.node_id "
             f"WHERE space=? AND n.kind IN ({placeholders}) AND v.fingerprint=n.fingerprint "
-            "AND NOT EXISTS(SELECT 1 FROM catalog_courses c WHERE c.node_id=n.id AND c.active=0)",
-            [space, *kinds]):
+            "AND NOT EXISTS(SELECT 1 FROM catalog_courses c WHERE c.node_id=n.id AND c.active=0)" + scope_clause,
+            [space, *kinds, *scope_values]):
             data = json.loads(row["vector"])
             if len(data) != len(query):
                 raise ValueError("Query embedding space/dimension mismatch")
