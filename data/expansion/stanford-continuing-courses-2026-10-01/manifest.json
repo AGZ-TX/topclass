@@ -1,0 +1,16 @@
+{
+  "institution": "Stanford University",
+  "checked_on": "2026-10-01",
+  "scope": "Public Stanford Continuing Studies nondegree course identities, not the degree-program catalog.",
+  "files": [
+    {
+      "file": "courses.json.xz",
+      "institution": "Stanford University",
+      "collection": "courses",
+      "records": 163,
+      "sha256": "0560ea5c66fbf37d803a3d832f0bf1d7e00e824afdd4c71814194e574926fda6",
+      "compressed_sha256": "0560ea5c66fbf37d803a3d832f0bf1d7e00e824afdd4c71814194e574926fda6",
+      "compressed_bytes": 11848
+    }
+  ]
+}

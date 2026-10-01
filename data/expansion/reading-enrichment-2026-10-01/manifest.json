@@ -1,10 +1,10 @@
 {
   "format": "topclass-reading-supplement-v1",
   "checked_on": "2026-10-01",
-  "evidence_records": 7700,
+  "evidence_records": 7888,
   "quarantined_evidence_records": 561,
-  "materials_rows": 7700,
-  "material_records": 25469,
+  "materials_rows": 7888,
+  "material_records": 25860,
   "current_adoption_verified": false,
   "knowledge_processed": false,
   "files": [
@@ -105,11 +105,43 @@
       "sha256": "f4b6891fb2d9e4c7cff0c2f3f866aa61b1262332f88b52b8c739be9bee27aa89"
     },
     {
+      "file": "evidence-m.json",
+      "collection": "evidence",
+      "records": 8,
+      "linked_evidence_records": 8,
+      "quarantined_evidence_records": 0,
+      "sha256": "d1ad95f517da628abc280534cf6a7f9bfb74cccec81fc328fef02a806584acad"
+    },
+    {
+      "file": "evidence-n.json",
+      "collection": "evidence",
+      "records": 87,
+      "linked_evidence_records": 87,
+      "quarantined_evidence_records": 0,
+      "sha256": "7efd1615dfedd0170febd9ab39f686af5a1c74d8e0a937c04b9895bd20b8fb23"
+    },
+    {
+      "file": "evidence-o.json",
+      "collection": "evidence",
+      "records": 60,
+      "linked_evidence_records": 60,
+      "quarantined_evidence_records": 0,
+      "sha256": "b4c1cf7202743bdd2f56130c93e76cf5bafeeccb0349406bbb9ae03b344c53b5"
+    },
+    {
+      "file": "evidence-p.json",
+      "collection": "evidence",
+      "records": 33,
+      "linked_evidence_records": 33,
+      "quarantined_evidence_records": 0,
+      "sha256": "fe2703f02cd91cfafa81980cea3365788fd455d410a8ff85d908409e57689baf"
+    },
+    {
       "file": "reading-materials.json.xz",
       "collection": "materials",
-      "records": 7700,
-      "compressed_sha256": "6f53c82f8241ffe1218cf320dd514c6a0b96dc875d095d8994932ce24be1ff3c",
-      "compressed_bytes": 2626048
+      "records": 7888,
+      "compressed_sha256": "63fed97317bb0ef7f9c74779d841a3a702cf148d50dc36df03cfdd7681df019b",
+      "compressed_bytes": 2669800
     }
   ]
 }

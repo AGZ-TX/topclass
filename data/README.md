@@ -2,7 +2,7 @@
 
 This directory stores the **complete, byte-exact canonical JSON** from the completed release 0.4 dataset, compressed as XZ and split into numbered binary parts for transfer through the available GitHub connection. It is not a summary or a selection of rows.
 
-The separate `expansion/` folder stores 2026-27 course catalogs, selected term snapshots, historical course-source inventories, classification indexes, and course-keyed materials evidence. The registered inventory contains 102,532 source rows across 27 dataset pairs and 28 course inventory files. Source rows can overlap across versions; they are not a count of unique courses or confirmed current offerings. See [the source-by-source scope and gaps](../docs/catalog-expansion.md). The expanded map can be filtered or exported with `python3 scripts/course_map.py`; the consolidated books/materials and recurrence evidence are written by `python3 scripts/materials_ledger.py`.
+The separate `expansion/` folder stores 2026-27 course catalogs, selected term snapshots, historical course-source inventories, classification indexes, and course-keyed materials evidence. The registered inventory contains 102,811 source rows across 31 dataset pairs and 32 course inventory files. Source rows can overlap across versions; they are not a count of unique courses or confirmed current offerings. See [the source-by-source scope and gaps](../docs/catalog-expansion.md). The expanded map can be filtered or exported with `python3 scripts/course_map.py`; the consolidated books/materials and recurrence evidence are written by `python3 scripts/materials_ledger.py`.
 
 The earlier 100,714-row catalog and offering snapshot remains separate in the coverage documentation. Three historical collections add 1,818 source identities:
 
@@ -23,6 +23,8 @@ The bulk collections keep discovery inputs and source outcomes separate from the
 Library-reserve metadata does not prove a required reading or an instructor-selected edition. Its ISBNs and edition labels remain library bibliography candidates. All raw identifiers remain available when an exact edition cannot be selected.
 
 The targeted collections are `stanford-public-readings-2026-10-01/`, `mit-public-readings-2026-10-01/`, and `columbia-public-readings-2026-10-01/`. They retain discovery inputs, exact reviewed citations, and source outcomes. Accepted evidence is copied into the canonical supplement as `evidence-j.json`, `evidence-k.json`, and `evidence-l.json`. Stanford live and indexed outcomes remain separate.
+
+The broader Stanford collections retain humanities, Law, and STEM indexed observations with their compiled evidence and separate course-identity inventories. Accepted evidence is `evidence-m.json`, `evidence-n.json`, and `evidence-p.json`. Historical and undated identities do not establish current offerings. `stanford-continuing-courses-2026-10-01/` and `stanford-continuing-readings-2026-10-01/` hold a separate nondegree scope; its native textbook evidence is `evidence-o.json`. Every inventory has a registered classification index. No book files are included.
 
 ## Read or export it
 

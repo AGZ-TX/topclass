@@ -90,6 +90,28 @@ class UniverseHtmlTests(unittest.TestCase):
         self.assertIn("9780262033849", html)
         self.assertNotIn("Assigned ISBN not stated", html)
 
+    def test_continuing_studies_has_visible_nondegree_label(self):
+        for school in ('Stanford Continuing Studies', ' stanford continuing STUDIES '):
+            with self.subTest(school=school):
+                payload = self.payload()
+                course = payload['universities'][0]['courses'][0]
+                course['school'] = school
+                course['source_records'] = [{'source_records': [
+                    {'offering_status': 'historical-official-course-archive'}]}]
+                html = render(payload, 'html')
+                self.assertIn('Nondegree', html)
+                self.assertIn(school, html)
+                self.assertIn('Includes archived course-source identity', html)
+
+    def test_other_schools_do_not_get_nondegree_label(self):
+        for school in ('Stanford Law School', '', 'Continuing Studies', 'Stanford Continuing Studies <unsafe>'):
+            with self.subTest(school=school):
+                payload = self.payload()
+                payload['universities'][0]['courses'][0]['school'] = school
+                html = render(payload, 'html')
+                self.assertNotIn('Nondegree', html)
+                self.assertNotIn('<unsafe>', html)
+
     def test_search_metadata_includes_known_university_aliases(self):
         payload = self.payload()
         university = payload["universities"][0]

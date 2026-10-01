@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-10-01",
+  "scope": "Manually transcribed explicit indexed official course bibliography metadata; native live collection remains stopped.",
+  "source_records": 87,
+  "book_mentions": 122,
+  "course_keys": 87,
+  "historical_archive_course_rows": 87,
+  "indexed_only": true,
+  "files": [
+    {
+      "file": "evidence.json",
+      "sha256": "7efd1615dfedd0170febd9ab39f686af5a1c74d8e0a937c04b9895bd20b8fb23"
+    }
+  ],
+  "observations_sha256": "692a92a2701064553f7cc36b82ffba7a23240963d403d9cd1d9efe7b827e11cf",
+  "archive_inventory": "stanford-law-course-archives-2026-10-01",
+  "undated_registered_course_rows": 0,
+  "registered_archive_course_rows": 87
+}

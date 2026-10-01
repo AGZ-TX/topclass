@@ -1,0 +1,52 @@
+{
+  "checked_on": "2026-10-01",
+  "institution": "Stanford University",
+  "scope": "Dated historical and undated official indexed course identities; undated identities establish no offering date. Not current offerings or adoptions.",
+  "source_years": [
+    "2002",
+    "2005",
+    "2006",
+    "2013",
+    "2015",
+    "2016",
+    "2019",
+    "2021",
+    "2025",
+    "2026",
+    "undated"
+  ],
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "courses.json.xz",
+      "institution": "Stanford University",
+      "records": 21,
+      "primary_area_counts": {
+        "arts-design-media": 1,
+        "business-economics-management": 1,
+        "computing-data-information": 1,
+        "humanities-history-languages": 1,
+        "mathematics-statistics": 3,
+        "other-academic-subject": 14
+      },
+      "expertise_tag_counts": {
+        "ai-data": 3,
+        "business-strategy": 1,
+        "languages-translation": 1,
+        "math-foundations": 3,
+        "software-systems": 1
+      },
+      "classification_status_counts": {
+        "candidate": 7,
+        "needs-review": 14
+      },
+      "review_needed": 14,
+      "unmapped_area_count": 14,
+      "compressed_bytes": 4288,
+      "compressed_sha256": "acdd95cecedc7719114fcc7360ade3583b1eb3370a47f2d0be916094a532b4bb"
+    }
+  ]
+}

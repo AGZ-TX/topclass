@@ -1,0 +1,1579 @@
+{
+  "format": "topclass-indexed-course-reading-observations-v1",
+  "checked_on": "2026-10-01",
+  "acquisition": "Visible public search-indexed excerpts of official Stanford Law School textbook-list metadata PDFs. Native index and historical pages returned access denials; no native PDF requests or denial bypass. Indexed only; live source and current adoption not verified.",
+  "sources": [
+    {
+      "code": "7001",
+      "title": "Administrative Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 7001 Administrative Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Administrative Law and Regulatory Policy: Problems, Text, and Cases",
+          "authors": "Breyer, Stewart, Sunstein, Vermeule, and Herz",
+          "edition": "9th Ed.",
+          "citation": "Breyer, Stewart, Sunstein, Vermeule, and Herz, Administrative Law and Regulatory Policy: Problems, Text, and Cases, 9th Ed., 2022, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7827",
+      "title": "Advanced Legal Writing for American Practice",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 7827 Advanced Legal Writing for American Practice",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "The Bluebook: A Uniform System of Citation",
+          "authors": "Harvard Law Review Assn",
+          "edition": "21st Ed.",
+          "citation": "Harvard Law Review Assn, The Bluebook: A Uniform System of Citation, 21st Ed., 2020, Harvard"
+        },
+        {
+          "title": "Making Your Case: The Art of Persuading Judges",
+          "authors": "Scalia and Garner",
+          "citation": "Scalia and Garner, Making Your Case: The Art of Persuading Judges, 2008, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7850",
+      "title": "Advanced Legal Writing: High-Tech Transactions",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 7850 Advanced Legal Writing: High-Tech Transactions",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Intellectual Property Licensing and Transactions",
+          "authors": "Contreras",
+          "citation": "Contreras, Intellectual Property Licensing and Transactions, 2022, Cambridge University"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7803",
+      "title": "Contemporary Dispute Resolution and the Vanishing Trial",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 7803 Contemporary Dispute Resolution and the Vanishing Trial",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Resolving Disputes: Theory, Practice and Law",
+          "authors": "Folberg, Golann, Stipanowich, Reynolds, and Schmitz",
+          "edition": "4th Ed.",
+          "citation": "Folberg, Golann, Stipanowich, Reynolds, and Schmitz, Resolving Disputes: Theory, Practice and Law, 4th Ed., 2022, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1009",
+      "title": "Corporate Finance I",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 1009 Corporate Finance I",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Corporate Finance",
+          "authors": "Berk and DeMarzo",
+          "edition": "6th Ed.",
+          "citation": "Berk and DeMarzo, Corporate Finance, 6th Ed., 2023, Pearson"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1013",
+      "title": "Corporations",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 1013 Corporations",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Business Associations Cases and Materials on Agency, Partnerships, LLCs and Corporations",
+          "authors": "Bainbridge",
+          "edition": "11th Ed.",
+          "citation": "Bainbridge, Business Associations Cases and Materials on Agency, Partnerships, LLCs and Corporations, 11th Ed., 2021, Foundation"
+        },
+        {
+          "title": "Business Associations: 2023 Statutes and Rules",
+          "authors": "Bainbridge",
+          "citation": "Bainbridge, Business Associations: 2023 Statutes and Rules, Foundation"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7502",
+      "title": "Economic Analysis of Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 7502 Economic Analysis of Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Foundations of Economic Analysis of Law",
+          "authors": "Shavell",
+          "citation": "Shavell, Foundations of Economic Analysis of Law, 2004, Harvard University"
+        },
+        {
+          "title": "An Introduction to Law and Economics",
+          "authors": "Polinsky",
+          "edition": "5th Ed.",
+          "citation": "Polinsky, An Introduction to Law and Economics, 5th Ed., 2019, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7025",
+      "title": "Employment Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 7025 Employment Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Employment Law: Cases and Materials",
+          "authors": "Willborn, Schwab, and Lester",
+          "edition": "7th Ed.",
+          "citation": "Willborn, Schwab, and Lester, Employment Law: Cases and Materials, 7th Ed., 2022, Carolina Press"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "908",
+      "title": "Environmental Law Clinic",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 908 Environmental Law Clinic",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Writing to Win: The Legal Writer",
+          "authors": "Stark",
+          "edition": "Revised Edition",
+          "citation": "Stark, Writing to Win: The Legal Writer, 2012, Revised Edition, Crown"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1021",
+      "title": "Estate Planning",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 1021 Estate Planning",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Estate Planning and Drafting",
+          "authors": "Pennell",
+          "edition": "3rd Ed.",
+          "citation": "Pennell, Estate Planning and Drafting, 3rd Ed., 2021, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "5005",
+      "title": "European Union Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 5005 European Union Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Understanding European Union Law",
+          "authors": "Davies, Munster, and Düsterhöft",
+          "edition": "8th Ed.",
+          "citation": "Davies, Munster, and Düsterhöft, Understanding European Union Law, 8th Ed., 2022, Routledge"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "2402",
+      "title": "Evidence",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 2402 Evidence",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Evidence",
+          "authors": "Fisher",
+          "edition": "4th Ed.",
+          "citation": "Fisher, Evidence, 4th Ed., 2023, Foundation"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "2403",
+      "title": "Federal Courts",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 2403 Federal Courts",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Federal Courts in Context",
+          "authors": "Chemerinsky, Davis, Smith, Spaulding",
+          "edition": "1st Ed.",
+          "citation": "Chemerinsky, Davis, Smith, Spaulding, Federal Courts in Context, 1st Ed., 2023, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7013",
+      "title": "Gender, Law, and Public Policy",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 7013 Gender, Law, and Public Policy",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Gender and Law: Theory, Doctrine, Commentary",
+          "authors": "Bartlett, Rhode, Grossman, Brake and Cooper",
+          "edition": "9th Ed.",
+          "citation": "Bartlett, Rhode, Grossman, Brake and Cooper, Gender and Law: Theory, Doctrine, Commentary, 9th Ed., 2023, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7026",
+      "title": "Immigration Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST. 7026 Immigration Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/12/2023-2024-Winter-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Immigration and Citizenship: Process and Policy",
+          "authors": "Aleinikoff, Martin, Motomura, Fullerton, Stumpf, and Gulasekaram",
+          "edition": "9th Ed.",
+          "citation": "Aleinikoff, Martin, Motomura, Fullerton, Stumpf, and Gulasekaram, Immigration and Citizenship: Process and Policy, 9th Ed., 2021, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "5002",
+      "title": "Comparative Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 5002 Comparative Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Adversarial Legalism: The American Way of Law",
+          "authors": "Kagan",
+          "edition": "2nd Ed.",
+          "citation": "Kagan, Adversarial Legalism: The American Way of Law, 2nd Ed., 2019, Harvard University"
+        },
+        {
+          "title": "The Civil Law Tradition: An Introduction to the Legal Systems of Europe and Latin America",
+          "authors": "Merryman and Perez-Perdomo",
+          "edition": "4th Ed.",
+          "citation": "Merryman and Perez-Perdomo, The Civil Law Tradition: An Introduction to the Legal Systems of Europe and Latin America, 4th Ed., 2018, Stanford University"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "203.02",
+      "title": "Constitutional Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 203.02 Constitutional Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Processes of Constitutional Decisionmaking: Cases and Materials",
+          "authors": "Amar, Balkin, Levinson, Siegel, and Rodriguez",
+          "edition": "8th Ed.",
+          "citation": "Amar, Balkin, Levinson, Siegel, and Rodriguez, Processes of Constitutional Decisionmaking: Cases and Materials, 8th Ed., 2022. Aspen"
+        },
+        {
+          "title": "Processes of Constitutional Decisionmaking, Cases and Materials, 2023 Supplement",
+          "authors": "Amar, Balkin, Levinson, Siegel, and Rodriguez",
+          "citation": "Amar, Balkin, Levinson, Siegel, and Rodriguez, Processes of Constitutional Decisionmaking, Cases and Materials, 2023 Supplement, 2023, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "203.03",
+      "title": "Constitutional Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 203.03 Constitutional Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Constitutional Law: An Integrated Approach",
+          "authors": "Friedman and Mortenson",
+          "edition": "1st Ed.",
+          "citation": "Friedman and Mortenson, Constitutional Law: An Integrated Approach, 1st Ed., 2021, Foundation"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "207.01",
+      "title": "Criminal Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 207.01 Criminal Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Criminal Law and Its Processes: Cases and Materials",
+          "authors": "Kadish, Schulhofer and Barkow",
+          "edition": "11th Ed.",
+          "citation": "Kadish, Schulhofer and Barkow, Criminal Law and Its Processes: Cases and Materials, 11th Ed., 2022, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "207.03",
+      "title": "Criminal Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 207.03 Criminal Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Criminal Law and Its Processes: Cases and Materials",
+          "authors": "Kadish, Schulhofer and Barkow",
+          "edition": "11th Ed.",
+          "citation": "Kadish, Schulhofer and Barkow, Criminal Law and Its Processes: Cases and Materials, 11th Ed., 2022, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7802",
+      "title": "Accounting",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7802 Accounting",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Financial Accounting for MBAs",
+          "authors": "Easton, Wild, Halsey, and McAnally",
+          "edition": "8th Ed.",
+          "role": "optional",
+          "citation": "Easton, Wild, Halsey, and McAnally, Financial Accounting for MBAs, 8th Ed., 2021, Cambridge Business Publishers (optional)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1043",
+      "title": "Blockchain and Cryptocurrencies: Law, Economies, Business, and Policy",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 1043 Blockchain and Cryptocurrencies: Law, Economies, Business, and Policy",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Bitcoin and Cryptocurrency Technologies: A Comprehensive Introduction",
+          "authors": "Narayanan, Bonneau, Felton, Miller, and Golder",
+          "citation": "Narayanan, Bonneau, Felton, Miller, and Golder, Bitcoin and Cryptocurrency Technologies: A Comprehensive Introduction, 2016, Princeton University"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7011",
+      "title": "Civil Rights Litigation",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7011 Civil Rights Litigation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Civil Rights Enforcement",
+          "authors": "Michelman",
+          "edition": "2nd Ed.",
+          "citation": "Michelman, Civil Rights Enforcement, 2nd Ed., 2023, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7007",
+      "title": "Constitutional Law: Religion and the First Amendment",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7007 Constitutional Law: Religion and the First Amendment",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Religion and the Constitution",
+          "authors": "McConnell, Berg, and Lund",
+          "edition": "5th Ed.",
+          "citation": "McConnell, Berg, and Lund, Religion and the Constitution, 5th Ed., 2022, Aspen"
+        },
+        {
+          "title": "Agreeing to Disagree: How the Establishment Clause Protects Religious Diversity and Freedom of Conscience",
+          "authors": "McConnell and Chapman",
+          "edition": "1st Ed.",
+          "role": "optional",
+          "citation": "McConnell and Chapman, Agreeing to Disagree: How the Establishment Clause Protects Religious Diversity and Freedom of Conscience, 1st Ed., 2023, Oxford University (optional)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7010",
+      "title": "Constitutional Law: The 14th Amendment",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7010 Constitutional Law: The 14th Amendment",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "The Reconstruction Amendments",
+          "authors": "Nicolas",
+          "edition": "1st Ed.",
+          "citation": "Nicolas, The Reconstruction Amendments, 1st Ed., 2020, Carolina Press"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "8001",
+      "title": "Corporate Governance and Practice Seminar",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 8001 Corporate Governance and Practice Seminar",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Foundations of Corporate Law",
+          "authors": "Romano",
+          "edition": "2nd Ed.",
+          "citation": "Romano, Foundations of Corporate Law, 2nd Ed., 2012, Carolina Press"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1012",
+      "title": "Corporate Reorganization",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 1012 Corporate Reorganization",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Bankruptcy and Corporate Reorganization, Legal and Financial Materials",
+          "authors": "Roe and Tung",
+          "edition": "4th Ed.",
+          "citation": "Roe and Tung, Bankruptcy and Corporate Reorganization, Legal and Financial Materials, 4th Ed., 2016, Foundation"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1013",
+      "title": "Corporations",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 1013 Corporations",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Corporations and Other Business Associations",
+          "authors": "O'Kelley, Thompson, and Lund",
+          "edition": "9th Ed.",
+          "citation": "O'Kelley, Thompson, and Lund, Corporations and Other Business Associations, 9th Ed., 2022, Aspen"
+        },
+        {
+          "title": "Corporations and Other Business Associations: Selected Statutes Rules and Forms",
+          "authors": "O'Kelley, Thompson, and Lund",
+          "citation": "O'Kelley, Thompson, and Lund, Corporations and Other Business Associations: Selected Statutes Rules and Forms, 2023, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "2002",
+      "title": "Criminal Procedure: Investigation",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 2002 Criminal Procedure: Investigation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Criminal Procedure: Investigation",
+          "authors": "Chemerinsky and Levenson",
+          "edition": "4th Ed.",
+          "citation": "Chemerinsky and Levenson, Criminal Procedure: Investigation, 4th Ed., 2022, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7806",
+      "title": "Dispute System Design",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7806 Dispute System Design",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Dispute System Design: Preventing, Managing and Resolving Conflict",
+          "authors": "Amsler, Martinez and Smith",
+          "edition": "1st Ed.",
+          "citation": "Amsler, Martinez and Smith, Dispute System Design: Preventing, Managing and Resolving Conflict, 1st Ed., 2020, Stanford University"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7510",
+      "title": "Empirical Legal Studies: Research Design",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7510 Empirical Legal Studies: Research Design",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Empirical Methods in Law",
+          "authors": "Lawless, Robbennolt, and Ulen",
+          "edition": "2nd Ed.",
+          "citation": "Lawless, Robbennolt, and Ulen, Empirical Methods in Law, 2nd Ed., Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "908",
+      "title": "Environmental Law Clinic",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 908 Environmental Law Clinic",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Writing to Win",
+          "authors": "Stark",
+          "edition": "2023 (revised)",
+          "citation": "Stark, Writing to Win, 2023 (revised), Crown"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "2403",
+      "title": "Federal Courts",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 2403 Federal Courts",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Federal Courts in Context",
+          "authors": "Chemerinsky, Davis, Smith, and Spaulding",
+          "edition": "1st Ed.",
+          "citation": "Chemerinsky, Davis, Smith, and Spaulding, Federal Courts in Context, 1st Ed., 2023, Aspen"
+        },
+        {
+          "title": "Federal Jurisdiction (Treatise)",
+          "authors": "Chemerinsky",
+          "edition": "8th Ed.",
+          "role": "recommended",
+          "citation": "Chemerinsky, Federal Jurisdiction (Treatise), 8th Ed., 2020, Aspen (recommended)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7120",
+      "title": "Immigration, Citizenship, and Rights",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7120 Immigration, Citizenship, and Rights",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Protect, Serve, and Deport: The Rise of Policing as Immigration Enforcement",
+          "authors": "Armenta",
+          "citation": "Armenta, Protect, Serve, and Deport: The Rise of Policing as Immigration Enforcement, 2017, UC Press"
+        },
+        {
+          "title": "Borderland Circuitry: Immigration Surveillance in the United States and Beyond",
+          "authors": "Muniz",
+          "citation": "Muniz, Borderland Circuitry: Immigration Surveillance in the United States and Beyond, 2022, UC Press"
+        },
+        {
+          "title": "You Are Not American: Citizenship Stripping from Dred Scott to the Dreamers",
+          "authors": "Frost",
+          "citation": "Frost, You Are Not American: Citizenship Stripping from Dred Scott to the Dreamers, 2022, Beacon Press"
+        },
+        {
+          "title": "Immigration and Nationality Laws of the United States: Selected Statutes, Regulations and Forms",
+          "authors": "Aleinikoff, Martin, Motomura, Fullerton, Stumpf, and Gulasekaram",
+          "role": "recommended",
+          "citation": "Aleinikoff, Martin, Motomura, Fullerton, Stumpf, and Gulasekaram, Immigration and Nationality Laws of the United States: Selected Statutes, Regulations and Forms, West (recommended)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "4007",
+      "title": "Intellectual Property: Copyright",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 4007 Intellectual Property: Copyright",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Copyright Law: Cases and Materials (Volume 5)",
+          "authors": "Fromer and Sprigman",
+          "citation": "Fromer and Sprigman. Copyright Law: Cases and Materials (Volume 5), 2023"
+        },
+        {
+          "title": "Selected Statutes and International Agreements: Patent, Copyright, Trademark and Unfair Competition",
+          "authors": "Goldstein and Reese",
+          "role": "optional",
+          "citation": "Goldstein and Reese, Selected Statutes and International Agreements: Patent, Copyright, Trademark and Unfair Competition, 2023, Foundation (optional)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "5007",
+      "title": "International Business Negotiation",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 5007 International Business Negotiation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Negotiating Business Transactions – An Extended Simulation Course",
+          "authors": "Bradlow and Finkelstein",
+          "edition": "3rd Ed.",
+          "citation": "Bradlow and Finkelstein, Negotiating Business Transactions – An Extended Simulation Course, 3rd Ed., 2022, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7821.02",
+      "title": "Negotiation",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7821.02 Negotiation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Bargaining for Advantage: Negotiation Strategies for Reasonable People",
+          "authors": "Shell",
+          "edition": "3rd Ed.",
+          "citation": "Shell, Bargaining for Advantage: Negotiation Strategies for Reasonable People, 3rd Ed., 2019, Penguin"
+        },
+        {
+          "title": "Difficult Conversations: How to Discuss What Matters Most",
+          "authors": "Stone, Patton and Heen",
+          "citation": "Stone, Patton and Heen, Difficult Conversations: How to Discuss What Matters Most, 2010, Penguin"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7821.03",
+      "title": "Negotiation",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7821.03 Negotiation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Bargaining for Advantage: Negotiation Strategies for Reasonable People",
+          "authors": "Shell",
+          "edition": "3rd Ed.",
+          "citation": "Shell, Bargaining for Advantage: Negotiation Strategies for Reasonable People, 3rd Ed., 2019, Penguin"
+        },
+        {
+          "title": "Difficult Conversations: How to Discuss What Matters Most",
+          "authors": "Stone, Patton and Heen",
+          "citation": "Stone, Patton and Heen, Difficult Conversations: How to Discuss What Matters Most, 2010, Penguin"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "8022",
+      "title": "Professional Responsibility",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 8022 Professional Responsibility",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Ethical Problems in the Practice of Law",
+          "authors": "Lerman, Schrag, and Rubinson",
+          "edition": "6th Ed.",
+          "citation": "Lerman, Schrag, and Rubinson, Ethical Problems in the Practice of Law, 6th Ed., Aspen"
+        },
+        {
+          "title": "Model Rules of Professional Conduct and Other Selected Standards",
+          "authors": "Morgan",
+          "citation": "Morgan, Model Rules of Professional Conduct and Other Selected Standards, 2023, Foundation"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "8011",
+      "title": "SPILS Law and Society Seminar",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 8011 SPILS Law and Society Seminar",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Law in Many Societies",
+          "authors": "Friedman, Pérez-Perdomo, and Gomez (editors)",
+          "citation": "Friedman, Pérez-Perdomo, and Gomez (editors), Law in Many Societies, 2011, Stanford University"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7108",
+      "title": "State Constitutional Law",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7108 State Constitutional Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "State Constitutional Law: The Modern Experience",
+          "authors": "Sutton, Holland, McAllister and Shaman",
+          "edition": "4th Ed.",
+          "citation": "Sutton, Holland, McAllister and Shaman, State Constitutional Law: The Modern Experience, 4th Ed., 2023, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1029",
+      "title": "Taxation I",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 1029 Taxation I",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Federal Income Taxation: Principles and Policies",
+          "authors": "Graetz and Alstott",
+          "edition": "9th Ed.",
+          "citation": "Graetz and Alstott, Federal Income Taxation: Principles and Policies, 9th Ed., 2022, West"
+        },
+        {
+          "title": "Selected Federal Taxation Statutes and Regulations",
+          "authors": "Lathrope",
+          "role": "recommended",
+          "citation": "Lathrope, Selected Federal Taxation Statutes and Regulations, 2023, West (recommended)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7045",
+      "title": "The Role of the Article III Judge",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 7045 The Role of the Article III Judge",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "A Matter of Interpretation: Federal Courts and the Law",
+          "authors": "Scalia",
+          "edition": "2nd Ed.",
+          "citation": "Scalia, A Matter of Interpretation: Federal Courts and the Law, 2nd Ed., 2018, Princeton University"
+        },
+        {
+          "title": "A Man for All Seasons",
+          "authors": "Bolt",
+          "citation": "Bolt, A Man for All Seasons, 1966, Bloomsbury Methuen Drama"
+        },
+        {
+          "title": "Active Liberty: Interpreting Our Democratic Constitution",
+          "authors": "Breyer",
+          "citation": "Breyer, Active Liberty: Interpreting Our Democratic Constitution, 2005, Vintage Books"
+        },
+        {
+          "title": "Cosmic Constitutional Theory",
+          "authors": "Wilkinson",
+          "citation": "Wilkinson, Cosmic Constitutional Theory, 2012, Oxford University Press"
+        },
+        {
+          "title": "Keeping Faith with the Constitution",
+          "authors": "Liu, Karlan and Schroeder",
+          "citation": "Liu, Karlan and Schroeder, Keeping Faith with the Constitution, 2009, American Constitution Society"
+        },
+        {
+          "title": "Restoring the Lost Constitution: The Presumption of Liberty",
+          "authors": "Barnett",
+          "citation": "Barnett, Restoring the Lost Constitution: The Presumption of Liberty, 2005, Princeton University"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1033",
+      "title": "Trusts and Estates",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 1033 Trusts and Estates",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Estates and Trusts: Cases and Materials",
+          "authors": "Sterk and Leslie",
+          "edition": "6th Ed.",
+          "citation": "Sterk and Leslie, Estates and Trusts: Cases and Materials, 6th Ed., 2019, Foundation"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1040",
+      "title": "Venture Capital",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2023 TEXTBOOK LIST. 1040 Venture Capital",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/08/2023-2024-Autumn-Textbook-List-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Venture Deals: Be Smarter Than Your Lawyer and Venture Capitalist",
+          "authors": "Feld and Mendelson",
+          "edition": "4th Ed.",
+          "citation": "Feld and Mendelson, Venture Deals: Be Smarter Than Your Lawyer and Venture Capitalist. 4th Ed., 2019, Wiley"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "2401",
+      "title": "Advanced Civil Procedure",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 2401 Advanced Civil Procedure",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Complex Litigation and Its Alternatives",
+          "authors": "Tidmarsh and Trangsrud",
+          "citation": "Tidmarsh and Trangsrud, Complex Litigation and Its Alternatives, 2018, Foundation"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "4010",
+      "title": "Intellectual Property: Patents",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 4010 Intellectual Property: Patents",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Patent Law: Cases, Problems, and Materials",
+          "authors": "Masur and Ouellette",
+          "edition": "3rd Ed.",
+          "citation": "Masur and Ouellette, Patent Law: Cases, Problems, and Materials, 3rd Ed., 2023, Independently published"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "5008",
+      "title": "International Commercial Arbitration",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 5008 International Commercial Arbitration",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "International Commercial Arbitration: A Transnational Perspective",
+          "authors": "Várady, Barceló and von Mehren",
+          "edition": "7th Ed.",
+          "citation": "Várady, Barceló and von Mehren, International Commercial Arbitration: A Transnational Perspective, 7th Ed., 2018, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "5010",
+      "title": "International Human Rights",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 5010 International Human Rights",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "International Human Rights: Law, Policy and Process",
+          "authors": "Weissbrodt and Martin",
+          "edition": "5th Ed.",
+          "citation": "Weissbrodt and Martin, International Human Rights: Law, Policy and Process, 5th Ed., 2021, Carolina"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "5013",
+      "title": "International Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 5013 International Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "International Law",
+          "authors": "Weiner, Hollis, and Keitner",
+          "edition": "8th Ed.",
+          "citation": "Weiner, Hollis, and Keitner, International Law, 8th Ed., 2023, Aspen"
+        },
+        {
+          "title": "International Law: Selected Documents",
+          "authors": "Carter, Weiner and Hollis",
+          "edition": "7th Ed.",
+          "role": "optional",
+          "citation": "Carter, Weiner and Hollis, International Law: Selected Documents, 7th Ed., (optional)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1079",
+      "title": "Introduction to Transactional Practice",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 1079 Introduction to Transactional Practice",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Picturing Corporate Practice",
+          "authors": "Mitchell",
+          "edition": "1st Ed.",
+          "citation": "Mitchell, Picturing Corporate Practice, 1st Ed., 2016, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "217.01",
+      "title": "Property",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 217.01 Property",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Property Law: Rules, Policies, and Practices",
+          "authors": "Singer, Berger, Davidson, and Penalver",
+          "edition": "8th Ed.",
+          "citation": "Singer, Berger, Davidson, and Penalver, Property Law: Rules, Policies, and Practices, 8th Ed., 2022, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "217.02",
+      "title": "Property",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 217.02 Property",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Property: Principles and Policies",
+          "authors": "Merrill, Smith, and Brady",
+          "edition": "4th Ed.",
+          "citation": "Merrill, Smith, and Brady, Property: Principles and Policies, 4th Ed., 2022, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "217.03",
+      "title": "Property",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 217.03 Property",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Property Law: Ownership, Use, and Conservation",
+          "authors": "Thompson and Goldstein",
+          "edition": "2nd Ed.",
+          "citation": "Thompson and Goldstein, Property Law: Ownership, Use, and Conservation, 2nd Ed., 2014, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1027",
+      "title": "Securities Regulation",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 1027 Securities Regulation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Securities Regulation: Cases and Analysis",
+          "authors": "Choi and Pritchard",
+          "edition": "5th Ed.",
+          "citation": "Choi and Pritchard, Securities Regulation: Cases and Analysis, 5th Ed., 2019, West"
+        },
+        {
+          "title": "Securities Regulation Statutory Supplement",
+          "authors": "Choi and Pritchard",
+          "citation": "Choi and Pritchard, Securities Regulation Statutory Supplement, 2023, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1047",
+      "title": "Business, Social Responsibility, and Human Rights",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL SPRING 2023 TEXTBOOK LIST. 1047 Business, Social Responsibility, and Human Rights",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/03/2022-2023-Spring-Textbook-List-1L-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "King Leopold's Ghost",
+          "authors": "Hochschild",
+          "citation": "Hochschild, King Leopold's Ghost, 1999, Mariner Books"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "2504",
+      "title": "Environmental Law and Policy",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL SPRING 2023 TEXTBOOK LIST. 2504 Environmental Law and Policy",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/03/2022-2023-Spring-Textbook-List-1L-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Environmental Law and Policy",
+          "authors": "Salzman and Thompson",
+          "edition": "5th Ed.",
+          "citation": "Salzman and Thompson, Environmental Law and Policy, 5th Ed., 2019, Foundation"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1035",
+      "title": "Mergers and Acquisitions",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL SPRING 2023 TEXTBOOK LIST. 1035 Mergers and Acquisitions",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/03/2022-2023-Spring-Textbook-List-1L-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Mergers and Acquisitions; Law, Theory and Practice",
+          "authors": "Hill, Quinn, and Solomon",
+          "edition": "2nd Ed.",
+          "citation": "Hill, Quinn, and Solomon, Mergers and Acquisitions; Law, Theory and Practice, 2nd Ed., 2019, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "916",
+      "title": "Organizations and Transactions Clinic",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL SPRING 2023 TEXTBOOK LIST. 916 Organizations and Transactions Clinic",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/03/2022-2023-Spring-Textbook-List-1L-2L-3L-Advanced-Degree-1.pdf",
+      "books": [
+        {
+          "title": "Picturing Corporate Practice",
+          "authors": "Mitchell",
+          "citation": "Mitchell, Picturing Corporate Practice, 2016, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1074",
+      "title": "State and Local Taxation",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL AUTUMN QUARTER 2022 TEXTBOOK LIST. 1074 State and Local Taxation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/09/2022-2023-Autumn-Textbook-List-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "State and Local Taxation",
+          "authors": "Hellerstein, Stark, Swain, and Youngerman",
+          "edition": "11th Ed.",
+          "citation": "Hellerstein, Stark, Swain, and Youngerman State and Local Taxation, 11th Ed., 2020, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "4017",
+      "title": "Protection of Personality: Defamation, Privacy, and Emotional Distress",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL WINTER 2023 TEXTBOOK LIST. 4017 Protection of Personality: Defamation, Privacy, and Emotional Distress",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/12/2022-2023-Winter-Textbook-List-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Tort Law and Alternatives: Cases and Materials",
+          "authors": "Franklin, Rabin, Green, Geistfeld and Engstrom",
+          "edition": "11th Ed.",
+          "citation": "Franklin, Rabin, Green, Geistfeld and Engstrom, Tort Law and Alternatives: Cases and Materials, 11th Ed., 2021, Foundation"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7038",
+      "title": "Remedies",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL WINTER 2023 TEXTBOOK LIST. 7038 Remedies",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/12/2022-2023-Winter-Textbook-List-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Modern American Remedies: Cases and Materials",
+          "authors": "Laycock and Hasen",
+          "edition": "5th Ed.",
+          "citation": "Laycock and Hasen, Modern American Remedies: Cases and Materials, 5th Ed., 2019, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7512",
+      "title": "Statistical Inference in Law",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL WINTER 2023 TEXTBOOK LIST. 7512 Statistical Inference in Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/12/2022-2023-Winter-Textbook-List-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Naked Statistics: Stripping the Dread from the Data",
+          "authors": "Wheelan",
+          "citation": "Wheelan, Naked Statistics: Stripping the Dread from the Data, 2014, W.W. Norton and Company"
+        },
+        {
+          "title": "Statistics Workbook for Dummies with Online Practice",
+          "authors": "Rumsey",
+          "edition": "2nd Ed.",
+          "citation": "Rumsey, Statistics Workbook for Dummies with Online Practice, 2nd Ed., 2019, Wiley"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7065",
+      "title": "One in Five: The Law, Politics, and Policy of Campus Sexual Assault",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL WINTER 2023 TEXTBOOK LIST. 7065 One in Five: The Law, Politics, and Policy of Campus Sexual Assault",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/12/2022-2023-Winter-Textbook-List-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Missoula: Rape and the Justice System in a College Town",
+          "authors": "Krakauer",
+          "citation": "Krakauer, Missoula: Rape and the Justice System in a College Town, 2015, Doubleday"
+        },
+        {
+          "title": "Feminism Unmodified: Discourses on Life and Law",
+          "authors": "MacKinnon",
+          "citation": "MacKinnon, Feminism Unmodified: Discourses on Life and Law, 1988, Harvard University Press"
+        },
+        {
+          "title": "Know My Name",
+          "authors": "Miller",
+          "citation": "Miller, Know My Name, 2019, Viking"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7099",
+      "title": "Optimal Size and Scope of Government",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL WINTER 2023 TEXTBOOK LIST. 7099 Optimal Size and Scope of Government",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/12/2022-2023-Winter-Textbook-List-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "The Fifth Risk",
+          "authors": "Lewis",
+          "citation": "Lewis, The Fifth Risk, 2019, Penguin"
+        },
+        {
+          "title": "They Myth of American Inequality: How Government Biases Policy Debate",
+          "authors": "Gramm, Ekelund, and Early",
+          "citation": "Gramm, Ekelund, and Early, They Myth of American Inequality: How Government Biases Policy Debate, 2022, Rowan and Littlefield"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "1073",
+      "title": "Land and Real Property Taxation",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL SPRING 2022 TEXTBOOK LIST. 1073 Land and Real Property Taxation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/03/2021-2022-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "A Primer on Property Tax: Administration and Policy",
+          "authors": "McCluskey, Cornia, and Walters",
+          "citation": "McCluskey, Cornia, and Walters, A Primer on Property Tax: Administration and Policy, 2013, Wiley-Blackwell"
+        },
+        {
+          "title": "Land Value Taxation: Theory, Evidence, and Practice",
+          "authors": "Dye and England",
+          "citation": "Dye and England, Land Value Taxation: Theory, Evidence, and Practice, 2009, Lincoln Institute of Land Policy"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7819",
+      "title": "Mediation",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL SPRING 2022 TEXTBOOK LIST. 7819 Mediation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/03/2021-2022-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Mediation: The Roles of Advocate and Neutral",
+          "authors": "Folberg and Golann",
+          "edition": "4th Ed.",
+          "citation": "Folberg and Golann, Mediation: The Roles of Advocate and Neutral, 4th Ed., 2021, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "201.01",
+      "title": "Civil Procedure",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL AUTUMN TERM 2022 TEXTBOOK LIST FIRST YEAR. 201.01 Civil Procedure",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/08/2022-2023-Autumn-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Civil Procedure: Theory & Practice",
+          "authors": "Silberman, Stein, Wolff and Simowitz",
+          "edition": "6th Ed.",
+          "citation": "Silberman, Stein, Wolff and Simowitz, Civil Procedure: Theory & Practice, 6th Ed., 2022, Aspen"
+        },
+        {
+          "title": "Civil Procedure: Examples and Explanations",
+          "authors": "Glannon",
+          "edition": "8th Ed.",
+          "role": "optional",
+          "citation": "Glannon, Civil Procedure: Examples and Explanations, 8th Ed., 2018, Aspen (optional)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "201.02",
+      "title": "Civil Procedure",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL AUTUMN TERM 2022 TEXTBOOK LIST FIRST YEAR. 201.02 Civil Procedure",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/08/2022-2023-Autumn-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Civil Procedure",
+          "authors": "Babcock, Massaro, Spaulding, and Gilles",
+          "edition": "7th Ed.",
+          "citation": "Babcock, Massaro, Spaulding, and Gilles, Civil Procedure, 7th Ed., 2021, Aspen"
+        },
+        {
+          "title": "Civil Procedure: Examples and Explanations",
+          "authors": "Glannon",
+          "edition": "8th Ed.",
+          "role": "recommended",
+          "citation": "Glannon, Civil Procedure: Examples and Explanations, 8th Ed., 2018, Aspen (recommended)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "205.01",
+      "title": "Contracts",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL AUTUMN TERM 2022 TEXTBOOK LIST FIRST YEAR. 205.01 Contracts",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/08/2022-2023-Autumn-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Contracts: Cases, Discussions and Problems",
+          "authors": "Blum and Bushaw",
+          "edition": "5th Ed.",
+          "citation": "Blum and Bushaw, Contracts: Cases, Discussions and Problems, 5th Ed., 2022, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "205.02",
+      "title": "Contracts",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL AUTUMN TERM 2022 TEXTBOOK LIST FIRST YEAR. 205.02 Contracts",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/08/2022-2023-Autumn-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "K: A Common Law Approach to Contracts",
+          "authors": "George and Korobkin",
+          "edition": "3rd Ed.",
+          "citation": "George and Korobkin, K: A Common Law Approach to Contracts, 3rd Ed., 2021, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "205.03",
+      "title": "Contracts",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL AUTUMN TERM 2022 TEXTBOOK LIST FIRST YEAR. 205.03 Contracts",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/08/2022-2023-Autumn-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Studies in Contract Law",
+          "authors": "Ayres and Klass",
+          "edition": "9th Ed.",
+          "citation": "Ayres and Klass, Studies in Contract Law, 9th Ed., 2019, West"
+        },
+        {
+          "title": "Contract Law: Selected Source Materials Annotated",
+          "authors": "Burton and Eisenberg",
+          "citation": "Burton and Eisenberg, Contract Law: Selected Source Materials Annotated, 2022, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "205.04",
+      "title": "Contracts",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL AUTUMN TERM 2022 TEXTBOOK LIST FIRST YEAR. 205.04 Contracts",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/08/2022-2023-Autumn-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "The Modern Law of Contracts",
+          "authors": "Frier and White",
+          "edition": "4th Ed.",
+          "citation": "Frier and White, The Modern Law of Contracts, 4th Ed., 2019, West"
+        },
+        {
+          "title": "Contract Law: Selected Source Materials Annotated",
+          "authors": "Burton and Eisenberg",
+          "citation": "Burton and Eisenberg, Contract Law: Selected Source Materials Annotated, 2022, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "219",
+      "title": "Legal Research and Writing",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL AUTUMN TERM 2022 TEXTBOOK LIST FIRST YEAR. 219 Legal Research and Writing",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/08/2022-2023-Autumn-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Legal Research and Writing Program",
+          "role": "recommended",
+          "isbn": "9781543849363",
+          "citation": "Legal Research and Writing Program, 2021, Aspen (recommended) ISBN: 9781543849363"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "223.01",
+      "title": "Torts",
+      "year": "2022",
+      "identity": "STANFORD LAW SCHOOL AUTUMN TERM 2022 TEXTBOOK LIST FIRST YEAR. 223.01 Torts",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/08/2022-2023-Autumn-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Tort Law and Alternatives: Cases and Materials",
+          "authors": "Franklin, Rabin, Green, Geistfeld, and Engstrom",
+          "edition": "11th Ed.",
+          "citation": "Franklin, Rabin, Green, Geistfeld, and Engstrom, Tort Law and Alternatives: Cases and Materials, 11th Ed., 2021, Foundation"
+        },
+        {
+          "title": "The Forms and Functions of Tort Law",
+          "authors": "Abraham",
+          "edition": "6th Ed.",
+          "role": "optional",
+          "citation": "Abraham, The Forms and Functions of Tort Law, 6th Ed., 2022, Foundation (optional)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "224",
+      "title": "Federal Litigation",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 224 Federal Litigation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "The Bluebook: A Uniform System of Citation",
+          "authors": "Harvard Law Review Assn",
+          "edition": "21st Ed.",
+          "role": "recommended",
+          "citation": "Harvard Law Review Assn, The Bluebook: A Uniform System of Citation, 21st Ed., 2020, Harvard (recommended)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "4018",
+      "title": "Intellectual Property: International and Comparative Copyright",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 4018 Intellectual Property: International and Comparative Copyright",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "International and Comparative Copyright Law: Cases and Materials",
+          "authors": "Goldstein and Trimble",
+          "edition": "1st Ed.",
+          "citation": "Goldstein and Trimble, International and Comparative Copyright Law: Cases and Materials, 1st Ed., 2023, Foundation"
+        },
+        {
+          "title": "International Legal Materials on Intellectual Property",
+          "authors": "Goldstein and Trimble",
+          "citation": "Goldstein and Trimble, International Legal Materials on Intellectual Property, 2021, Foundation"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "5014",
+      "title": "International Trade Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 5014 International Trade Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "International Economic Relations",
+          "authors": "Jackson, Davey, Sykes",
+          "edition": "7th Ed.",
+          "citation": "Jackson, Davey, Sykes, International Economic Relations, 7th Ed., 2021, West"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "4005",
+      "title": "Introduction to Intellectual Property",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 4005 Introduction to Intellectual Property",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "Intellectual Property in the New Technological Age 2023 Vol. II Copyrights, Trademarks and State IP Protections",
+          "authors": "Menell, Lemley, Merges, and Balganesh",
+          "citation": "Menell, Lemley, Merges, and Balganesh, Intellectual Property in the New Technological Age 2023 Vol. II Copyrights, Trademarks and State IP Protections, 2023, Clause 8 Publishing"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7503",
+      "title": "Introduction to Law and Economics",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 7503 Introduction to Law and Economics",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "An Introduction to Law and Economics",
+          "authors": "Polinsky",
+          "edition": "5th Ed.",
+          "citation": "Polinsky, An Introduction to Law and Economics, 5th Ed., 2019, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "2505",
+      "title": "Land Use Law",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL WINTER 2024 TEXTBOOK LIST FIRST YEAR. 2505 Land Use Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2023/11/2023-2024-Winter-Textbook-List-1L.pdf",
+      "books": [
+        {
+          "title": "California Land Use and Planning Law",
+          "authors": "Barclay and Gray",
+          "edition": "38th Ed.",
+          "citation": "Barclay and Gray, California Land Use and Planning Law, 38th Ed., 2022, Solano Press Books"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "914",
+      "title": "Juelsgaard Intellectual Property and Innovation Clinic",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 914 Juelsgaard Intellectual Property and Innovation Clinic",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "More Than a Glitch: Confronting Race, Gender, and Ability Bias in Tech",
+          "authors": "Broussard",
+          "citation": "Broussard, More Than a Glitch: Confronting Race, Gender, and Ability Bias in Tech, 2023, MIT"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7849",
+      "title": "Mediation Bootcamp",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 7849 Mediation Bootcamp",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "How Mediation Works: Theory, Research, and Practice",
+          "authors": "Goldberg, Brett, and Blohorn-Brenneur",
+          "citation": "Goldberg, Brett, and Blohorn-Brenneur, How Mediation Works: Theory, Research, and Practice, 2017, Emerald"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7821.01",
+      "title": "Negotiation",
+      "year": "2024",
+      "identity": "STANFORD LAW SCHOOL SPRING 2024 TEXTBOOK LIST. 7821.01 Negotiation",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/02/2023-2024-Spring-Textbook-List-1L-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Bargaining for Advantage: Negotiation Strategies for Reasonable People",
+          "authors": "Shell",
+          "edition": "3rd Ed.",
+          "citation": "Shell, Bargaining for Advantage: Negotiation Strategies for Reasonable People, 3rd Ed., 2019, Penguin"
+        },
+        {
+          "title": "Difficult Conversations: How to Discuss What Matters Most",
+          "authors": "Stone, Patton and Heen",
+          "edition": "Revised Edition",
+          "citation": "Stone, Patton and Heen, Difficult Conversations: How to Discuss What Matters Most, 2023, Revised Edition, Penguin"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "4058",
+      "title": "False Advertising",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL WINTER 2023 TEXTBOOK LIST. 4058 False Advertising",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/12/2022-2023-Winter-Textbook-List-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Advertising and Marketing Law: Cases and Materials",
+          "authors": "Goldman and Tushnet",
+          "edition": "5th Ed.",
+          "citation": "Goldman and Tushnet, Advertising and Marketing Law: Cases and Materials, 5th Ed., 2020 (independently published)"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7021",
+      "title": "Family Law",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL WINTER 2023 TEXTBOOK LIST. 7021 Family Law",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/12/2022-2023-Winter-Textbook-List-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Family Law in a Changing America",
+          "authors": "NeJaime, Banks, Grossman and Kim",
+          "citation": "NeJaime, Banks, Grossman and Kim, Family Law in a Changing America, 2020, Aspen"
+        }
+      ],
+      "school": "Stanford Law School"
+    },
+    {
+      "code": "7013",
+      "title": "Gender, Law, and Public Policy",
+      "year": "2023",
+      "identity": "STANFORD LAW SCHOOL WINTER 2023 TEXTBOOK LIST. 7013 Gender, Law, and Public Policy",
+      "url": "https://law.stanford.edu/wp-content/uploads/2022/12/2022-2023-Winter-Textbook-List-2L-3L-Advanced-Degree.pdf",
+      "books": [
+        {
+          "title": "Gender and Law: Theory, Doctrine, Commentary",
+          "authors": "Bartlett, Rhode, Grossman, Brake and Cooper",
+          "edition": "9th Ed.",
+          "isbn": "9798886143478",
+          "citation": "Bartlett, Rhode, Grossman, Brake and Cooper, Gender and Law: Theory, Doctrine, Commentary, 9th Ed., 2023, Aspen (Only available by eBook; order directly from VitalSource eBooks using this information: eISBN: 9798886143478, 9th Ed.)"
+        }
+      ],
+      "school": "Stanford Law School"
+    }
+  ]
+}

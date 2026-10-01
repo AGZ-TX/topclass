@@ -1,0 +1,716 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "evidence": [
+    {
+      "evidence_id": "stanford-indexed-c4889b9919e74f25a2fa",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/archive/history/history271b/history271b.1052/coursework/syllabus.html",
+      "source_title": "HISTORY271B: California & the West in National Politics",
+      "source_course_code": "HISTORY271B",
+      "source_course_title": "California & the West in National Politics",
+      "source_year": "2004",
+      "source_course_identity_excerpt": "HISTORY 271B: California & the West in National Politics - Syllabus. Fall 2004",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "California Progressivism Revisited, edited by William Deverell and Tom Sitton (Berkeley, 1994)",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:abdfdcb1c4dee5be09b0",
+          "code": "HISTORY271B",
+          "title": "California & the West in National Politics",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "California Progressivism Revisited",
+          "authors": "William Deverell and Tom Sitton",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "California Progressivism Revisited, edited by William Deverell and Tom Sitton (Berkeley, 1994)",
+          "role_evidence": null
+        },
+        {
+          "title": "I, Candidate for Governor, and How I Got Licked",
+          "authors": "Upton Sinclair",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Upton Sinclair, I, Candidate for Governor, and How I Got Licked, with introduction by James Gregory (California, 1994 ed.)",
+          "role_evidence": null
+        },
+        {
+          "title": "The Right Moment: Ronald Reagan’s First Victory and the Decisive Turning Point in American Politics",
+          "authors": "Matthew Dallek",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Matthew Dallek, The Right Moment: Ronald Reagan’s First Victory and the Decisive Turning Point in American Politics (New York, 2000)",
+          "role_evidence": null
+        },
+        {
+          "title": "Before the Storm: Barry Goldwater and the Unmaking of the American Consensus",
+          "authors": "Rick Perlstein",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Rick Perlstein, Before the Storm: Barry Goldwater and the Unmaking of the American Consensus (New York, 2001)",
+          "role_evidence": null
+        },
+        {
+          "title": "American Babylon: Race and the Struggle for Postwar Oakland",
+          "authors": "Robert Self",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Robert Self, American Babylon: Race and the Struggle for Postwar Oakland (Princeton, 2003)",
+          "role_evidence": null
+        },
+        {
+          "title": "Race and Politics: Asian Americans, Latinos, and Whites in a Los Angeles Suburb",
+          "authors": "Leland Saito",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Leland Saito, Race and Politics: Asian Americans, Latinos, and Whites in a Los Angeles Suburb (Champaign-Urbana, Ill., 1998)",
+          "role_evidence": null
+        },
+        {
+          "title": "Paradise Lost: California’s Experience, America’s Future",
+          "authors": "Peter Schrag",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Peter Schrag, Paradise Lost: California’s Experience, America’s Future (New York, 1998)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "a71b2f15b559fbfec766c455122cac8064c6caa8c928619686c03df0765936e9"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-c4282b62d2af3b2cadf2",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/archive/history/history351d/history351d.1054/coursework/syllabus.html",
+      "source_title": "HISTORY351D: American Core in History, Part IV",
+      "source_course_code": "HISTORY351D",
+      "source_course_title": "American Core in History, Part IV",
+      "source_year": "2005",
+      "source_course_identity_excerpt": "HISTORY 351D / FEMST 351D : American Core in History, Part IV - Syllabus. Winter 2005",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Elizabeth Blackmar, Manhattan for Rent, 1785-1850 (1989)",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:38b8313049111e91ade7",
+          "code": "HISTORY351D",
+          "title": "American Core in History, Part IV",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Manhattan for Rent, 1785-1850",
+          "authors": "Elizabeth Blackmar",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Elizabeth Blackmar, Manhattan for Rent, 1785-1850 (1989)",
+          "role_evidence": null
+        },
+        {
+          "title": "The Monied Metropolis, New York City and the Consolidation of the American Bourgeoisie, 1850-1896",
+          "authors": "Sven Beckert",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Sven Beckert, The Monied Metropolis, New York City and the Consolidation of the American Bourgeoisie, 1850-1896 (2001)",
+          "role_evidence": null
+        },
+        {
+          "title": "The Decline of Popular Politics: The American North, 1865-1928",
+          "authors": "Michael McGerr",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Michael McGerr, The Decline of Popular Politics: The American North, 1865-1928 (1986)",
+          "role_evidence": null
+        },
+        {
+          "title": "A Nation Under Our Feet: Black Political Struggles in the Rural South, from Slavery to the Great Migration",
+          "authors": "Steven Hahn",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Steven Hahn, A Nation Under Our Feet: Black Political Struggles in the Rural South, from Slavery to the Great Migration (2003)",
+          "role_evidence": null
+        },
+        {
+          "title": "The Search for Order, 1877-1920",
+          "authors": "Robert Wiebe",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Robert Wiebe, The Search for Order, 1877-1920 (1967)",
+          "role_evidence": null
+        },
+        {
+          "title": "Atlantic Crossings: Social Politics in a Progressive Age",
+          "authors": "Daniel Rodgers",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Daniel Rodgers, Atlantic Crossings: Social Politics in a Progressive Age (1998)",
+          "role_evidence": null
+        },
+        {
+          "title": "Protecting Soldiers and Mothers: The Political Origins of Social Policy in the United States",
+          "authors": "Theda Skocpol",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Theda Skocpol, Protecting Soldiers and Mothers: The Political Origins of Social Policy in the United States (1992)",
+          "role_evidence": null
+        },
+        {
+          "title": "Pricing the Priceless Child: The Changing Social Value of Children",
+          "authors": "Viviana Zelizer",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Viviana Zelizer, Pricing the Priceless Child: The Changing Social Value of Children (1994)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "3fd7cee63dadd6060c2eacc7b9f208038716d0d5e65f71eb1cbd04fcc7173526"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-7034595894d363de637b",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/history18n/html/beininsyllabus.html",
+      "source_title": "HISTORY18N: Confronting Islam: The United States and the Middle East Since 1967",
+      "source_course_code": "HISTORY18N",
+      "source_course_title": "Confronting Islam: The United States and the Middle East Since 1967",
+      "source_year": "2003",
+      "source_course_identity_excerpt": "CONFRONTING ISLAM: THE UNITED STATES AND THE MIDDLE EAST SINCE 1967. HISTORY 18N. Fall 2003",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "John Esposito, The Islamic Threat: Myth or Reality? (3rd ed.)",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:a7aecfdda6ecde482c8a",
+          "code": "HISTORY18N",
+          "title": "Confronting Islam: The United States and the Middle East Since 1967",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Islamic Threat: Myth or Reality?",
+          "authors": "John Esposito",
+          "edition": "3rd ed.",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "John Esposito, The Islamic Threat: Myth or Reality? (3rd ed.)",
+          "role_evidence": null
+        },
+        {
+          "title": "Covering Islam",
+          "authors": "Edward Said",
+          "edition": "revised edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Edward Said, Covering Islam (revised edition, 1997)",
+          "role_evidence": null
+        },
+        {
+          "title": "Before and After: US Foreign Policy and the September 11th Crisis",
+          "authors": "Phyllis Bennis",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Phyllis Bennis, Before and After: US Foreign Policy and the September 11th Crisis",
+          "role_evidence": null
+        },
+        {
+          "title": "Roots of Revolution: An Interpretive History of Modern Iran",
+          "authors": "Nikki Keddie",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Nikki Keddie, Roots of Revolution: An Interpretive History of Modern Iran",
+          "role_evidence": null
+        },
+        {
+          "title": "Mobilizing Islam: Religion, Activism and Political Change in Egypt",
+          "authors": "Carrie Rossefsky Wickham",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Carrie Rossefsky Wickham, Mobilizing Islam: Religion, Activism and Political Change in Egypt",
+          "role_evidence": null
+        },
+        {
+          "title": "The Palestinian Hamas",
+          "authors": "Shaul Mishal and Avraham Sela",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Shaul Mishal and Avraham Sela, The Palestinian Hamas",
+          "role_evidence": null
+        },
+        {
+          "title": "Unholy Wars: Afghanistan, America, and International Terrorism",
+          "authors": "John Cooley",
+          "edition": "2nd edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "John Cooley, Unholy Wars: Afghanistan, America, and International Terrorism (2nd edition 2000)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "581b80673a4f9d987f5021f8ecf93c84043cb09adff3b31d968c9be4ed754c8b"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-8419013eac79600ae13d",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/complit221/resources/Complit-221-Syllabus-2012.pdf",
+      "source_title": "COMPLIT221: Memory, History, and the Contemporary Novel",
+      "source_course_code": "COMPLIT221",
+      "source_course_title": "Memory, History, and the Contemporary Novel",
+      "source_year": "2012",
+      "source_course_identity_excerpt": "Memory, History, and the Contemporary Novel. COMPLIT 221/GERLIT 246/JEWISHST 241. Spring 2012 Course Syllabus",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Beloved, Toni Morrison",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:01f707a37e62f8f320c9",
+          "code": "COMPLIT221",
+          "title": "Memory, History, and the Contemporary Novel",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Beloved",
+          "authors": "Toni Morrison",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Beloved, Toni Morrison",
+          "role_evidence": null
+        },
+        {
+          "title": "Black Dogs",
+          "authors": "Ian McEwan",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Black Dogs, Ian McEwan",
+          "role_evidence": null
+        },
+        {
+          "title": "Man in the Dark",
+          "authors": "Paul Auster",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Man in the Dark, Paul Auster",
+          "role_evidence": null
+        },
+        {
+          "title": "Extremely Loud and Incredibly Close",
+          "authors": "Jonathan Safran Foer",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Extremely Loud and Incredibly Close, Jonathan Safran Foer",
+          "role_evidence": null
+        },
+        {
+          "title": "The Revisionists",
+          "authors": "Thomas Mullen",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The Revisionists, Thomas Mullen",
+          "role_evidence": null
+        },
+        {
+          "title": "The Road",
+          "authors": "Cormac McCarthy",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "The Road, Cormac McCarthy",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "d7cab055524e83f72c1c098226fea39f635eb12d708cd5a9875a7f33c33dba3f"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-df3e33f5f192c593300f",
+      "institution": "Stanford University",
+      "source_url": "https://ai.stanford.edu/~epacuit/classes/modelfall08.html",
+      "source_title": "PHIL350A: Model Theory",
+      "source_course_code": "PHIL350A",
+      "source_course_title": "Model Theory",
+      "source_year": "2008",
+      "source_course_identity_excerpt": "Phil 350A: Model Theory. Fall 2008",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "W. Hodges, A Shorter Model Theory, Cambridge University Press, 1997",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:a32aca9285b98ba013b4",
+          "code": "PHIL350A",
+          "title": "Model Theory",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Shorter Model Theory",
+          "authors": "W. Hodges",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "W. Hodges, A Shorter Model Theory, Cambridge University Press, 1997",
+          "role_evidence": null
+        },
+        {
+          "title": "Model Theory: An Introduction",
+          "authors": "D. Marker",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "D. Marker, Model Theory: An Introduction, Springer, 2002",
+          "role_evidence": null
+        },
+        {
+          "title": "Basic Model Theory",
+          "authors": "K. Doets",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "K. Doets, Basic Model Theory, CSLI Lecture Notes, 1996",
+          "role_evidence": null
+        },
+        {
+          "title": "Model Theory",
+          "authors": "C. C. Chang and H. J. Keisler",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "C. C. Chang and H. J. Keisler, Model Theory, Elsevier, 1973",
+          "role_evidence": null
+        },
+        {
+          "title": "Models and Ultraproducts: An Introduction",
+          "authors": "J. Bell and A. Slomson",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "J. Bell and A. Slomson, Models and Ultraproducts: An Introduction, Dover Publications, 1974",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "25a82e1eeff646e4f35b7224d63aec6bf17a9e3e085a2297bfda27c9673ac0f6"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-f30ab90277ccce4eb497",
+      "institution": "Stanford University",
+      "source_url": "https://cs.stanford.edu/~epacuit/classes/phil151winter09.html",
+      "source_title": "PHIL151: First Order Logic",
+      "source_course_code": "PHIL151",
+      "source_course_title": "First Order Logic",
+      "source_year": "2009",
+      "source_course_identity_excerpt": "Phil 151: First Order Logic. Winter 2009",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "H. Enderton, A Mathematical Introduction to Logic, Academic Press, 2nd Edition, 2001",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:bd05220870d16d5664f5",
+          "code": "PHIL151",
+          "title": "First Order Logic",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Mathematical Introduction to Logic",
+          "authors": "H. Enderton",
+          "edition": "2nd Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "H. Enderton, A Mathematical Introduction to Logic, Academic Press, 2nd Edition, 2001",
+          "role_evidence": null
+        },
+        {
+          "title": "First-Order Logic",
+          "authors": "R. Smullyan",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "R. Smullyan, First-Order Logic, Dover, 1995 (first edition: 1968)",
+          "role_evidence": null
+        },
+        {
+          "title": "Mathematical Logic",
+          "authors": "H.-D. Ebbinghaus, J. Flum, and W. Thomas",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "H.-D. Ebbinghaus, J. Flum, and W. Thomas, Mathematical Logic, Springer, 1995",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "e56d42c249cc04110d929c30666694c137fb15bc748bc95e03205067fd94454b"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-629a5ad854c29ac91e57",
+      "institution": "Stanford University",
+      "source_url": "https://cs.stanford.edu/~epacuit/classes/phil152spr09.html",
+      "source_title": "PHIL152: Computability & Logic",
+      "source_course_code": "PHIL152",
+      "source_course_title": "Computability & Logic",
+      "source_year": "2009",
+      "source_course_identity_excerpt": "Phil 152/252: Computability & Logic. Spring 2009",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "(Required) H. Enderton, A Mathematical Introduction to Logic, Academic Press, 2nd Edition, 2001",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:77bd53954d08de33a694",
+          "code": "PHIL152",
+          "title": "Computability & Logic",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Mathematical Introduction to Logic",
+          "authors": "H. Enderton",
+          "edition": "2nd Edition",
+          "isbn": null,
+          "assignment_role": "required",
+          "citation": "(Required) H. Enderton, A Mathematical Introduction to Logic, Academic Press, 2nd Edition, 2001",
+          "role_evidence": "required"
+        },
+        {
+          "title": "Godel's Theorem: An Incomplete Guide to its Use and Abuse",
+          "authors": "T. Franzen",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "recommended",
+          "citation": "(Recommended) T. Franzen, Godel's Theorem: An Incomplete Guide to its Use and Abuse, A K Peters, 2005",
+          "role_evidence": "recommended"
+        },
+        {
+          "title": "Computability and Logic",
+          "authors": "G. Boolos, J. Burgess, and R. Jeffrey",
+          "edition": "5th Edition",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "G. Boolos, J. Burgess, and R. Jeffrey, Computability and Logic, Cambridge, 5th Edition, 2007",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "d5ebbd998c9a8e35a396c89efba3960f1fc08e8809b628b85891253d5621bfdf"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-indexed-d2384cf94464745ce80c",
+      "institution": "Stanford University",
+      "source_url": "https://web.stanford.edu/class/archive/ihum/ihum23b/ihum23b.1066/coursework/syllabus.html",
+      "source_title": "IHUM23B: The Fate of Reason",
+      "source_course_code": "IHUM23B",
+      "source_course_title": "The Fate of Reason",
+      "source_year": "2006",
+      "source_course_identity_excerpt": "IHUM 23B: The Fate of Reason - Syllabus. Spring 2006",
+      "source_kind": "official-indexed-course-reading-metadata",
+      "source_verification_status": "indexed-only; live page not verified",
+      "evidence_excerpt": "Ibn Tufayl, Muhammad ibn Abd al-Malik. Hayy Ibn Yaqzan. Translated by Lenn Evan Goodman. Los Angeles: Gee Tee Bee, 1996.",
+      "evidence_location": "Indexed official course source > explicit textbook or reference citation",
+      "matches": [
+        {
+          "inventory": "stanford-humanities-course-archives-2026-10-01",
+          "course_key": "stanford:public-archive:b98804cfbe52048bfc9c",
+          "code": "IHUM23B",
+          "title": "The Fate of Reason",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Hayy Ibn Yaqzan",
+          "authors": "Ibn Tufayl, Muhammad ibn Abd al-Malik",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Ibn Tufayl, Muhammad ibn Abd al-Malik. Hayy Ibn Yaqzan. Translated by Lenn Evan Goodman. Los Angeles: Gee Tee Bee, 1996.",
+          "role_evidence": null
+        },
+        {
+          "title": "Meditations on First Philosophy, with selections from the Objections and Replies",
+          "authors": "Descartes, René",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Descartes, René. Meditations on First Philosophy, with selections from the Objections and Replies. Translated by John Cottingham. Cambridge: Cambridge University Press, 1986.",
+          "role_evidence": null
+        },
+        {
+          "title": "A Treatise of Human Nature",
+          "authors": "Hume, David",
+          "edition": "2 ed.",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Hume, David. A Treatise of Human Nature. Edited by L. A. Selby-Bigge and P. H. Nidditch. 2 ed. New York: Oxford University Press, 1978.",
+          "role_evidence": null
+        },
+        {
+          "title": "Emile: or, On Education",
+          "authors": "Rousseau, Jean-Jacques",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Rousseau, Jean-Jacques. Emile: or, On Education. Translated by Allan Bloom. New York: Basic Books, 1979.",
+          "role_evidence": null
+        },
+        {
+          "title": "Pride and Prejudice: an authoritative text, backgrounds and sources, criticism",
+          "authors": "Austen, Jane, and Donald J. Gray",
+          "edition": "4th ed.",
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Austen, Jane, and Donald J. Gray. Pride and Prejudice: an authoritative text, backgrounds and sources, criticism. 4th ed. ed. New York: Norton, 2001.",
+          "role_evidence": null
+        },
+        {
+          "title": "The Portable Nietzsche",
+          "authors": "Nietzsche, Friedrich Wilhelm",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "Nietzsche, Friedrich Wilhelm. The Portable Nietzsche. Translated by Walter Kaufmann. The Viking Portable Library. New York: Penguin Books, 1982.",
+          "role_evidence": null
+        },
+        {
+          "title": "The Souls of Black Folk",
+          "authors": "DuBois, W. E. B.",
+          "edition": null,
+          "isbn": null,
+          "assignment_role": "not-stated",
+          "citation": "DuBois, W. E. B. The Souls of Black Folk. Bantam classic ed. ed. New York: Bantam Books, 1989.",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Indexed-only official source excerpts; the native live page was not verified.",
+        "Native Stanford collection stopped on an access denial; no login or alternate access route was used.",
+        "Historical source years identify reading-list versions, not current adoption; complete reading lists are not established."
+      ],
+      "acquisition_provenance": {
+        "method": "public-search-indexed-official-source-excerpt",
+        "checked_on": "2026-10-01",
+        "live_content_verified": false,
+        "observation_sha256": "be323858ca076269d66718761b30ea09504daa837adee1bb24537ccaf935e4ec"
+      },
+      "source_identity_basis": "source-header"
+    }
+  ]
+}

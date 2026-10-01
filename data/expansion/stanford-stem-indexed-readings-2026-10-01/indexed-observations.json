@@ -1,0 +1,288 @@
+{
+  "checked_on": "2026-10-01",
+  "scope": "Literal public-search-indexed official Stanford course identities and bibliography excerpts. Native live course pages were not retried after the saved access denial. Dates are printed source provenance, not inferred from URL years; undated remains undated. No current adoption or complete reading-list claim.",
+  "sources": [
+    {
+      "code": "CS103", "title": "Mathematical Foundations of Computing", "year": "2020",
+      "identity": "CS103: Mathematical Foundations of Computing | Summer 2020",
+      "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1208/",
+      "books": [{"title": "How to Read & Do Proofs", "citation": "TEXTBOOKS Course Reader How to Read & Do Proofs"}]
+    },
+    {
+      "code": "CS106A", "title": "Programming Methodology (Java)", "year": "2016",
+      "identity": "CS 106A: Programming Methodology (Java), Summer 2016",
+      "url": "https://web.stanford.edu/class/archive/cs/cs106a/cs106a.1168/textbook.shtml",
+      "books": [{"title": "The Art & Science of Java", "authors": "Roberts, Eric S.", "isbn": "978-0321486127", "citation": "Roberts, Eric S. The Art & Science of Java. ISBN 978-0321486127."}]
+    },
+    {
+      "code": "CS106B", "title": "Programming Abstractions (C++)", "year": "2015",
+      "identity": "CS 106B: Programming Abstractions (C++) | Summer 2015",
+      "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1158/textbook.shtml",
+      "books": [{"title": "Programming Abstractions in C++", "authors": "Roberts, Eric S.", "isbn": "978-0133454840", "citation": "Roberts, Eric S. Programming Abstractions in C++. ISBN 978-0133454840."}]
+    },
+    {
+      "code": "CS109", "title": "Probability for Computer Scientists", "year": "2021",
+      "identity": "CS 109: Probability for Computer Scientists Summer 2021",
+      "url": "https://web.stanford.edu/class/archive/cs/cs109/cs109.1218/files/syllabus_cs109_sum21.pdf",
+      "books": [
+        {"title": "A First Course in Probability", "authors": "Sheldon Ross", "edition": "10th Ed.", "role": "optional", "citation": "(Optional) Sheldon Ross, A First Course in Probability (10th Ed.), Pearson Prentice Hall, 2018."},
+        {"title": "An Introduction to Mathematical Statistics", "authors": "Larsen and Marx", "edition": "5th edition", "role": "optional", "citation": "(Optional) Larsen and Marx, An Introduction to Mathematical Statistics (5th edition). Prentice-Hall."},
+        {"title": "Introduction to Probability", "authors": "Dimitri P. Bertsekas and John N. Tsitsiklis", "edition": "First Edition", "role": "optional", "citation": "(Optional) Dimitri P. Bertsekas and John N. Tsitsiklis, Introduction to Probability, First Edition, Athena Scientific, 2000."}
+      ]
+    },
+    {
+      "code": "CS111", "title": "operating systems", "year": "undated",
+      "identity": "CS111 is Stanford's introductory operating systems course.",
+      "url": "https://web.stanford.edu/class/cs111/syllabus",
+      "books": [{"title": "Operating Systems: Principles and Practice", "authors": "Thomas Anderson and Michael Dahlin", "edition": "2nd Edition", "citation": "Operating Systems: Principles and Practice (2nd Edition), by Thomas Anderson and Michael Dahlin."}]
+    },
+    {
+      "code": "CS121", "title": "Introduction to Artificial Intelligence", "year": "undated",
+      "identity": "CS121 - Introduction to Artificial Intelligence",
+      "url": "https://ai.stanford.edu/~latombe/cs121/2011/description.htm",
+      "books": [{"title": "Artificial Intelligence: A Modern Approach", "authors": "S. Russell and P. Norvig", "citation": "S. Russell and P. Norvig. Artificial Intelligence: A Modern Approach. 3rd Ed., Prentice Hall, 2010."}]
+    },
+    {
+      "code": "CS145", "title": "Introduction to Databases", "year": "2002",
+      "identity": "CS145 - Spring 2002 Introduction to Databases",
+      "url": "https://i.stanford.edu/~ullman/fcdb/spr02/info.html",
+      "books": [
+        {"title": "A First Course in Database Systems", "authors": "J.D. Ullman and J. Widom", "edition": "Second Edition", "citation": "A First Course in Database Systems, Second Edition J.D. Ullman and J. Widom; Prentice Hall, 2002"},
+        {"title": "Database Systems: The Complete Book", "authors": "H. Garcia-Molina, J.D. Ullman, and J. Widom", "citation": "Database Systems: The Complete Book H. Garcia-Molina, J.D. Ullman, and J. Widom; Prentice Hall, 2002"}
+      ]
+    },
+    {
+      "code": "CS221", "title": "Artificial Intelligence: Principles and Techniques", "year": "2018",
+      "identity": "CS221: Artificial Intelligence: Principles and Techniques | Stanford / Autumn 2018-2019",
+      "url": "https://web.stanford.edu/class/archive/cs/cs221/cs221.1192/",
+      "books": [
+        {"title": "Artificial Intelligence: A Modern Approach", "authors": "Russell and Norvig", "citation": "Russell and Norvig. Artificial Intelligence: A Modern Approach. A comprehensive reference for all the AI topics that we will cover."},
+        {"title": "Probabilistic Graphical Models", "authors": "Koller and Friedman", "citation": "Koller and Friedman. Probabilistic Graphical Models. Covers factor graphs and Bayesian networks (this is the textbook for CS228)."},
+        {"title": "Reinforcement Learning: An Introduction", "authors": "Sutton and Barto", "citation": "Sutton and Barto. Reinforcement Learning: An Introduction. Covers Markov decision processes and reinforcement learning. Available free online."},
+        {"title": "The elements of statistical learning", "authors": "Hastie, Tibshirani, and Friedman", "citation": "Hastie, Tibshirani, and Friedman. The elements of statistical learning. Covers machine learning. Available free online."},
+        {"title": "Foundations of constraint satisfaction", "authors": "Tsang", "citation": "Tsang. Foundations of constraint satisfaction. Covers constraint satisfaction problems. Available free online."}
+      ]
+    },
+    {
+      "code": "CS224N", "title": "Natural Language Processing", "year": "undated",
+      "identity": "CS 224N / Ling 237 -- Natural Language Processing",
+      "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1026/",
+      "books": [
+        {"title": "Foundations of Statistical Natural Language Processing", "authors": "Christopher Manning and Hinrich Schütze", "citation": "Christopher Manning and Hinrich Schütze, Foundations of Statistical Natural Language Processing. MIT Press, 1999."},
+        {"title": "Speech and Language Processing", "authors": "Jurafsky and Martin", "citation": "Jurafsky and Martin, Speech and Language Processing. Prentice Hall 2000. ($61.)"}
+      ]
+    },
+    {
+      "code": "CS224W", "title": "Machine Learning with Graphs", "year": "2026",
+      "identity": "CS224W: Machine Learning with Graphs | Stanford / Fall 2026",
+      "url": "https://web.stanford.edu/class/cs224w/index.html",
+      "books": [
+        {"title": "Graph Representation Learning", "authors": "William L. Hamilton", "citation": "Graph Representation Learning by William L. Hamilton"},
+        {"title": "Networks, Crowds, and Markets: Reasoning About a Highly Connected World", "authors": "David Easley and Jon Kleinberg", "citation": "Networks, Crowds, and Markets: Reasoning About a Highly Connected World by David Easley and Jon Kleinberg"},
+        {"title": "Network Science", "authors": "Albert-László Barabási", "citation": "Network Science by Albert-László Barabási"}
+      ]
+    },
+    {
+      "code": "CS231A", "title": "Computer Vision, From 3D Perception to 3D Reconstruction and beyond", "year": "2025",
+      "identity": "CS231A: Computer Vision, From 3D Perception to 3D Reconstruction and beyond | Spring 2025",
+      "url": "https://web.stanford.edu/class/cs231a/",
+      "books": [
+        {"title": "Computer Vision: A Modern Approach", "authors": "D. A. Forsyth and J. Ponce", "edition": "2nd Edition", "citation": "D. A. Forsyth and J. Ponce. Computer Vision: A Modern Approach (2nd Edition). Prentice Hall, 2011."},
+        {"title": "Multiple View Geometry in Computer Vision", "authors": "R. Hartley and A. Zisserman", "citation": "R. Hartley and A. Zisserman. Multiple View Geometry in Computer Vision. Cambridge University Press, 2003."},
+        {"title": "Probabilistic robotics", "authors": "Sebastian Thrun, Wolfram Burgard, Dieter Fox", "citation": "Sebastian Thrun, Wolfram Burgard, Dieter Fox. Probabilistic robotics. The MIT Press, 2005."}
+      ]
+    },
+    {
+      "code": "CS231n", "title": "Convolutional Neural Network for Visual Recognition", "year": "2019",
+      "identity": "CS231n: Convolutional Neural Network for Visual Recognition | Fei-Fei Li & Justin Johnson & Serena Yeung Lecture 1 4/2/2019",
+      "url": "https://cs231n.stanford.edu/slides/2019/cs231n_2019_lecture01.pdf",
+      "books": [{"title": "Deep Learning", "authors": "Goodfellow, Bengio, and Courville", "role": "optional", "citation": "Optional Textbook Deep Learning by Goodfellow, Bengio, and Courville"}]
+    },
+    {
+      "code": "CS246", "title": "Mining Massive Datasets", "year": "2025",
+      "identity": "1/7/2025 Jure Leskovec, Stanford CS246: Mining Massive Datasets, http://cs246.stanford.edu",
+      "url": "https://web.stanford.edu/class/cs246/slides/01-intro.pdf",
+      "books": [{"title": "Mining of Massive Datasets", "authors": "A. Rajaraman, J. Ullman, and J. Leskovec", "citation": "Class textbook: Mining of Massive Datasets by A. Rajaraman, J. Ullman, and J. Leskovec"}]
+    },
+    {
+      "code": "CS276", "title": "Information Retrieval and Web Search", "year": "2019",
+      "identity": "CS 276 / LING 286: Information Retrieval and Web Search | Spring quarter 2019",
+      "url": "https://web.stanford.edu/class/cs276/",
+      "books": [
+        {"title": "Introduction to Information Retrieval", "authors": "C. Manning, P. Raghavan, and H. Schütze", "citation": "Introduction to Information Retrieval, by C. Manning, P. Raghavan, and H. Schütze (Cambridge University Press, 2008)."},
+        {"title": "Machine Learning", "authors": "Tom Mitchell", "citation": "Tom Mitchell. Machine Learning. McGraw-Hill, 1997."},
+        {"title": "Elements of Statistical Learning: Data Mining, Inference, and Prediction", "authors": "Trevor Hastie, Robert Tibshirani, Jerome Friedman", "citation": "Trevor Hastie, Robert Tibshirani, Jerome Friedman. Elements of Statistical Learning: Data Mining, Inference, and Prediction. Springer-Verlag, New York, 2001."}
+      ]
+    },
+    {
+      "code": "CS341", "title": "Project in Mining Massive Data Sets", "year": "2013",
+      "identity": "CS341 Project in Mining Massive Data Sets Spring 2013",
+      "url": "https://snap.stanford.edu/class/cs341-2013/info.html",
+      "books": [{"title": "Mining of Massive Datasets", "authors": "Anand Rajaraman and Jeff Ullman", "citation": "The book Mining of Massive Datasets by Anand Rajaraman and Jeff Ullman serves as a comprehensive reference for the background required for this course."}]
+    },
+    {
+      "code": "EE263", "title": "Matrix Methods: Singular Value Decomposition", "year": "2026",
+      "identity": "EE263: Matrix Methods: Singular Value Decomposition | Stanford University, Summer Quarter 2026",
+      "url": "https://ee263.stanford.edu/",
+      "books": [{"title": "Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares", "authors": "Stephen Boyd and Lieven Vandenberghe", "citation": "A good reference for an introductory treatment of some parts of the course is the book Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares by Stephen Boyd and Lieven Vandenberghe."}]
+    },
+    {
+      "code": "EE264", "title": "Digital Signal Processing", "year": "undated",
+      "identity": "EE 264 Digital Signal Processing",
+      "url": "https://web.stanford.edu/class/ee264/",
+      "books": [{"title": "Discrete-Time Signal Processing", "authors": "Alan V. Oppenheim and Ronald W. Schafer", "edition": "3/E", "citation": "Discrete-Time Signal Processing, 3/E, Alan V. Oppenheim and Ronald W. Schafer, Pearson, 2010"}]
+    },
+    {
+      "code": "EE364B", "title": "Convex Optimization II", "year": "undated",
+      "identity": "EE364B - Convex Optimization II",
+      "url": "https://see.stanford.edu/Course/EE364B",
+      "books": [{"title": "Convex Optimization", "citation": "The Convex Optimization book. You’re expected to know pretty well the material in this book."}]
+    },
+    {
+      "code": "ENGR108", "title": "Introduction to Matrix Methods", "year": "2026",
+      "identity": "ENGR108: Introduction to Matrix Methods | John Duchi Stanford University, Fall 2026",
+      "url": "https://web.stanford.edu/class/engr108/",
+      "books": [{"title": "Introduction to Applied Linear Algebra", "authors": "Stephen Boyd and Lieven Vandenberghe", "citation": "The class is based on the book Introduction to Applied Linear Algebra by Stephen Boyd and Lieven Vandenberghe, which is available on-line."}]
+    },
+    {
+      "code": "MATH106", "title": "Function of a Complex Variable", "year": "undated",
+      "identity": "Function of a Complex Variable MATH 106 (Spring 17)",
+      "url": "https://math.stanford.edu/~jli/Math106.html",
+      "books": [{"title": "ComplexVariables", "authors": "Stephen Fisher", "edition": "second edition", "citation": "Stephen Fisher: ComplexVariables, second edition"}]
+    },
+    {
+      "code": "MATH116", "title": "Complex Analysis", "year": "2011",
+      "identity": "Math 116 Winter 2011 | Math 116: Complex Analysis",
+      "url": "https://math.stanford.edu/~ryzhik/STANFORD/STANF116-11/math116-11.html",
+      "books": [{"title": "Complex Analysis", "authors": "L. Ahlfors", "citation": "Textbook: L. Ahlfors “Complex Analysis”"}]
+    },
+    {
+      "code": "MATH121", "title": "Galois theory", "year": "undated",
+      "identity": "Math 121. Galois theory",
+      "url": "https://math.stanford.edu/~conrad/121Page/syllabus.pdf",
+      "books": [{"title": "Abstract Algebra", "authors": "Dummit and Foote", "citation": "Textbook: Abstract Algebra by Dummit and Foote."}]
+    },
+    {
+      "code": "MATH161", "title": "Set Theory", "year": "2008",
+      "identity": "Set Theory Math 161 – Winter Quarter 2007-2008 Syllabus (01/09/08)",
+      "url": "https://math.stanford.edu/~feferman/settheory.pdf",
+      "books": [
+        {"title": "Introduction to Set Theory", "authors": "K. Hrbacek and T. Jech", "edition": "3d edn.", "citation": "K. Hrbacek and T. Jech, Introduction to Set Theory, 3d edn."},
+        {"title": "Naïve Set Theory", "authors": "P. Halmos", "citation": "P. Halmos, Naïve Set Theory"},
+        {"title": "Set Theory", "authors": "K. Kuratowski and A. Mostowski", "citation": "K. Kuratowski and A. Mostowski, Set Theory"},
+        {"title": "Set Theory: An introduction", "authors": "R. L. Vaught", "edition": "2nd edn.", "citation": "R. L. Vaught, Set Theory: An introduction, 2nd edn."}
+      ]
+    },
+    {
+      "code": "MATH172", "title": "Lebesgue integration and Fourier analysis", "year": "2015",
+      "identity": "Math 172 Homepage, Winter 2014-2015 | Lebesgue integration and Fourier analysis",
+      "url": "https://math.stanford.edu/~andras/172.html",
+      "books": [
+        {"title": "Real Analysis", "authors": "Stein and Shakarchi", "role": "required", "citation": "Required textbook: Stein and Shakarchi: Real Analysis."},
+        {"title": "Fourier Analysis", "authors": "Stein and Shakarchi", "role": "recommended", "citation": "Recommended textbook: Stein and Shakarchi: Fourier Analysis"}
+      ]
+    },
+    {
+      "code": "MATH193", "title": "Polya seminar", "year": "2013",
+      "identity": "The William Lowell Putnam Mathematical Competition and the Polya Problem-Solving Seminars 2013 | The Polya seminar is also being offered as a 1 credit course Math 193",
+      "url": "https://math.stanford.edu/~ksound/Polya.html",
+      "books": [
+        {"title": "Problem solving through problems", "authors": "Loren C. Larson", "citation": "Loren C. Larson, Problem solving through problems."},
+        {"title": "The William Lowell Putnam Mathematical Competition, 1985--2000", "authors": "Kedlaya, Poonen and Vakil", "citation": "Kedlaya, Poonen and Vakil: The William Lowell Putnam Mathematical Competition, 1985--2000."}
+      ]
+    },
+    {
+      "code": "MATH205", "title": "Graduate Analysis I", "year": "undated",
+      "identity": "Math 205: Graduate Analysis I",
+      "url": "https://math.stanford.edu/~ryzhik/STANFORD/205-STANF/math205-08.html",
+      "books": [
+        {"title": "Measure Theory", "authors": "D. Cohn", "citation": "Textbooks: D. Cohn, “Measure Theory”"},
+        {"title": "Real Analysis", "authors": "H. Royden", "citation": "H. Royden, “Real Analysis”"},
+        {"title": "Measure Theory and Fine properties of Functions", "authors": "L. Evans and R. Gariepy", "citation": "L. Evans and R. Gariepy, “Measure Theory and Fine properties of Functions”"},
+        {"title": "Introduction to Fourier Analysis and Wavelets", "authors": "M. Pinsky", "citation": "M. Pinsky “Introduction to Fourier Analysis and Wavelets”"},
+        {"title": "Fourier Analysis", "authors": "J. Duoandikoetxea", "citation": "J. Duoandikoetxea, “Fourier Analysis”."}
+      ]
+    },
+    {
+      "code": "MATH205B", "title": "Real Analysis", "year": "2021",
+      "identity": "Math 205B Homepage, Winter 2020-2021 | Real Analysis",
+      "url": "https://math.stanford.edu/~andras/205B.html",
+      "books": [
+        {"title": "Functional Analysis", "authors": "Reed and Simon", "citation": "Textbook: Reed and Simon: Functional Analysis (volume 1 of ‘Methods of Mathematical Physics’)"},
+        {"title": "Functional Analysis", "authors": "Peter Lax", "citation": "On reserve at the library: Peter Lax: Functional Analysis."}
+      ]
+    },
+    {
+      "code": "MATH220", "title": "Partial Differential Equations of Applied Mathematics", "year": "2021",
+      "identity": "Math 220/CME 303 Homepage, Autumn 2021 | Partial Differential Equations of Applied Mathematics",
+      "url": "https://math.stanford.edu/~andras/220.html",
+      "books": [
+        {"title": "Partial Differential Equations: An accessible route through theory and applications", "citation": "The instructor's ‘Partial Differential Equations: An accessible route through theory and applications’ is a slightly updated and somewhat expanded version of the earlier manuscript chapters, listed below."},
+        {"title": "Partial Differential Equations: An introduction", "authors": "Strauss", "citation": "Strauss' ‘Partial Differential Equations: An introduction’ covers most topics"},
+        {"title": "Partial Differential Equations", "authors": "Evans", "citation": "Evans' ‘Partial Differential Equations’ is a more advanced text"},
+        {"title": "An introduction to partial differential equations", "authors": "Pinchover and Rubinstein", "citation": "Pinchover and Rubinstein's ‘An introduction to partial differential equations’."},
+        {"title": "Partial Differential Equations", "authors": "John", "citation": "All of these, as well as John's ‘Partial Differential Equations’ will be on reserve at the Engineering (Terman) library."}
+      ]
+    },
+    {
+      "code": "MATH291A", "title": "Recursion Theory", "year": "2006",
+      "identity": "Recursion Theory Math 291A/Phil 351A – Winter Quarter 2005-2006 (Enroll in Phil 351A)",
+      "url": "https://math.stanford.edu/~feferman/rec.pdf",
+      "books": [
+        {"title": "Computability", "authors": "N. Cutland", "role": "required", "citation": "Text for the course (required): N. Cutland, Computability"},
+        {"title": "Lectures on Metamathematics", "authors": "S. Feferman", "citation": "S. Feferman, Lectures on Metamathematics"},
+        {"title": "Introduction to Metamathematics", "authors": "S. C. Kleene", "citation": "S. C. Kleene, Introduction to Metamathematics"},
+        {"title": "Classical Recursion Theory", "authors": "P. Odifreddi", "citation": "P. Odifreddi, Classical Recursion Theory, Vols. 1 and 2"},
+        {"title": "Theory of recursive functions and effective computability", "authors": "H. Rogers", "citation": "H. Rogers, Theory of recursive functions and effective computability"},
+        {"title": "Lectures on Recursion Theory", "authors": "J. R. Shoenfield", "citation": "J. R. Shoenfield, Lectures on Recursion Theory"}
+      ]
+    },
+    {
+      "code": "MATH293A", "title": "Proof Theory", "year": "2005",
+      "identity": "Mathematics 293A: Proof Theory | Philosophy 353A--Enroll in Math 293A | Winter 2004-2005",
+      "url": "https://math.stanford.edu/~feferman/ProofTheory.htm",
+      "books": [
+        {"title": "Basic Proof Theory", "authors": "A.S. Troelstra and H. Schwichtenberg", "edition": "Second Edition", "role": "required", "citation": "Text: A.S. Troelstra and H. Schwichtenberg, Basic Proof Theory, Second Edition (Cambridge, 2000), paperback. Required."},
+        {"title": "The Collected Papers of Gerhard Gentzen", "authors": "M.E. Szabo", "citation": "M.E. Szabo (ed.), The Collected Papers of Gerhard Gentzen"},
+        {"title": "Proof Theory", "authors": "G. Takeuti", "edition": "2nd Edition", "citation": "G. Takeuti, Proof Theory, 2nd Edition"},
+        {"title": "Proof Theory", "authors": "K. Schütte", "citation": "K. Schütte, Proof Theory"},
+        {"title": "Handbook of Proof Theory", "authors": "S. Buss", "citation": "S. Buss (ed.), Handbook of Proof Theory"},
+        {"title": "Proof Theory. An introduction", "authors": "W. Pohlers", "citation": "W. Pohlers, Proof Theory. An introduction. Lecture Notes in Mathematics 1407"},
+        {"title": "Lectures on Metamathematics", "authors": "S. Feferman", "citation": "S. Feferman, Lectures on Metamathematics"}
+      ]
+    },
+    {
+      "code": "STATS117", "title": "Introduction to Probability", "year": "2026",
+      "identity": "Stats 117: Introduction to Probability | John Duchi, Stanford University, Autumn 2026",
+      "url": "https://web.stanford.edu/class/stats117/texts.html",
+      "books": [
+        {"title": "The Art of Chance", "authors": "Dennis Sun, Gene Kim, Anav Sood", "citation": "The Art of Chance, Dennis Sun, Gene Kim, Anav Sood."},
+        {"title": "Introduction to Probability", "authors": "Joe Blitztein and Jessica Hwang", "edition": "2nd edition", "citation": "Introduction to Probability, Joe Blitztein and Jessica Hwang, CRC Press, 2nd edition."},
+        {"title": "A First Course in Probability", "authors": "Sheldon Ross", "edition": "10th Edition", "citation": "A First Course in Probability, by Sheldon Ross, Pearson, 10th Edition."}
+      ]
+    },
+    {
+      "code": "STATS253", "title": "Analysis of Spatial and Temporal Data", "year": "2015",
+      "identity": "Stats 253: Analysis of Spatial and Temporal Data | Dennis Sun, Stanford University, Summer 2015",
+      "url": "https://web.stanford.edu/class/stats253/",
+      "books": [
+        {"title": "Foundations of Linear and Generalized Linear Models", "authors": "A. Agresti", "citation": "A. Agresti. Foundations of Linear and Generalized Linear Models. Wiley 2015."},
+        {"title": "Applied Spatial Data Analysis with R", "authors": "R. S. Bivand et al.", "edition": "2nd edition", "citation": "R. S. Bivand et al. Applied Spatial Data Analysis with R. [access online] 2nd edition. Springer 2013."},
+        {"title": "Statistics for Spatial Data", "authors": "N. Cressie", "edition": "Revised edition", "citation": "N. Cressie. Statistics for Spatial Data. Revised edition. Wiley 1993."},
+        {"title": "Hierarchical Modeling and Analysis for Spatial Data", "authors": "S. Banerjee, B. P. Carlin, and A. E. Gelfand", "citation": "S. Banerjee, B. P. Carlin, and A. E. Gelfand. Hierarchical Modeling and Analysis for Spatial Data. [access online] Chapman and Hall 2003."}
+      ]
+    },
+    {
+      "code": "ECON211b", "title": "Business Cycles", "year": "2025",
+      "identity": "Econ 211b: Business Cycles Winter 2025",
+      "url": "https://web.stanford.edu/~aauclert/econ212_syllabus.pdf",
+      "books": [
+        {"title": "Lectures on Macroeconomics", "authors": "Blanchard, O. and S. Fisher", "citation": "Blanchard, O. and S. Fisher (1989). Lectures on Macroeconomics. MIT Press."},
+        {"title": "Advanced Macroeconomics", "authors": "Romer, D.", "edition": "4th edition", "citation": "Romer, D. (2011). Advanced Macroeconomics. McGraw-Hill, 4th edition."},
+        {"title": "Monetary, Inflation, and the Business Cycle", "authors": "Gali, J.", "citation": "Gali, J. (2008). Monetary, Inflation, and the Business Cycle. Princeton University Press."},
+        {"title": "Recursive Macroeconomic Theory", "authors": "Ljungqvist, L. and Sargent, T.", "edition": "3rd edition", "citation": "Ljungqvist, L. and Sargent, T. Recursive Macroeconomic Theory. MIT Press, 3rd edition"},
+        {"title": "Time Series Analysis", "authors": "Hamilton, J. D.", "citation": "Hamilton, J. D. (1994). Time Series Analysis. Princeton University Press (ch 1, 2, 3; 10 and 11)"}
+      ]
+    }
+  ]
+}

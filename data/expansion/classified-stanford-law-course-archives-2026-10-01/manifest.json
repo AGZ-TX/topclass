@@ -1,0 +1,40 @@
+{
+  "checked_on": "2026-10-01",
+  "institution": "Stanford University",
+  "scope": "Dated historical and undated official indexed course identities; undated identities establish no offering date. Not current offerings or adoptions.",
+  "source_years": [
+    "2022",
+    "2023",
+    "2024"
+  ],
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "courses.json.xz",
+      "institution": "Stanford University",
+      "records": 87,
+      "primary_area_counts": {
+        "law-policy-governance": 87
+      },
+      "expertise_tag_counts": {
+        "business-strategy": 3,
+        "finance-accounting": 2,
+        "law-compliance": 37,
+        "marketing-product": 1,
+        "philosophy-ethics-religion": 1,
+        "public-policy-governance": 6,
+        "statistics-research-methods": 1
+      },
+      "classification_status_counts": {
+        "candidate": 87
+      },
+      "review_needed": 0,
+      "unmapped_area_count": 0,
+      "compressed_bytes": 11936,
+      "compressed_sha256": "c67ac4bb1bcb51b78f651ae37e7fe7dcab8580848dd8003026615e89bbfcd830"
+    }
+  ]
+}

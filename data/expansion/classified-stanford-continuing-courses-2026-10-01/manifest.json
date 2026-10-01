@@ -1,0 +1,57 @@
+{
+  "institution": "Stanford University",
+  "checked_on": "2026-10-01",
+  "scope": "Public Stanford Continuing Studies nondegree course identities, not the degree-program catalog.",
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "courses.json.xz",
+      "institution": "Stanford University",
+      "records": 163,
+      "primary_area_counts": {
+        "arts-design-media": 21,
+        "business-economics-management": 9,
+        "communication-journalism": 2,
+        "computing-data-information": 5,
+        "education-learning": 1,
+        "engineering-applied-technology": 1,
+        "health-medicine": 1,
+        "humanities-history-languages": 31,
+        "natural-physical-sciences": 3,
+        "other-academic-subject": 86,
+        "psychology-cognitive-science": 1,
+        "sports-wellness": 2
+      },
+      "expertise_tag_counts": {
+        "ai-data": 4,
+        "architecture-urban-planning": 1,
+        "arts-performance-creation": 7,
+        "business-strategy": 10,
+        "clinical-health": 2,
+        "communication-journalism": 3,
+        "education-teaching": 1,
+        "history-archaeology": 3,
+        "languages-translation": 6,
+        "law-compliance": 1,
+        "literature-cultural-studies": 3,
+        "marketing-product": 1,
+        "operations-management": 1,
+        "psychology-behavior": 2,
+        "robotics-controls": 1,
+        "security-privacy": 1,
+        "sports-wellness": 4
+      },
+      "classification_status_counts": {
+        "candidate": 77,
+        "needs-review": 86
+      },
+      "review_needed": 86,
+      "unmapped_area_count": 86,
+      "compressed_bytes": 25428,
+      "compressed_sha256": "56bddcf1036e64b26afe0a8565ebcda30fed0a9c5987a859b52caa311a5d674f"
+    }
+  ]
+}

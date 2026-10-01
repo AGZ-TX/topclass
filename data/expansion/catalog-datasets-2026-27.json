@@ -136,6 +136,26 @@
       "inventory": "mit-ocw-course-archives-2026-10-01",
       "classification_index": "classified-mit-ocw-course-archives-2026-10-01",
       "scope": "Dated historical MIT OpenCourseWare identities; printed source dates take priority over URL dates, and current offerings and book adoption remain unverified"
+    },
+    {
+      "inventory": "stanford-humanities-course-archives-2026-10-01",
+      "classification_index": "classified-stanford-humanities-course-archives-2026-10-01",
+      "scope": "Literal indexed official humanities and philosophy course bibliographies; historical source identities, live access and current adoption unverified"
+    },
+    {
+      "inventory": "stanford-law-course-archives-2026-10-01",
+      "classification_index": "classified-stanford-law-course-archives-2026-10-01",
+      "scope": "Literal Stanford Law School course identities and textbook rows from indexed official historical PDFs; live access and current adoption unverified"
+    },
+    {
+      "inventory": "stanford-continuing-courses-2026-10-01",
+      "classification_index": "classified-stanford-continuing-courses-2026-10-01",
+      "scope": "Public Stanford Continuing Studies listings; nondegree identities kept separate from degree courses, with literal native textbook metadata only"
+    },
+    {
+      "inventory": "stanford-stem-course-archives-2026-10-01",
+      "classification_index": "classified-stanford-stem-course-archives-2026-10-01",
+      "scope": "Literal Stanford STEM identities from indexed official sources; printed dates or undated status retained, live access and current adoption unverified"
     }
   ]
 }

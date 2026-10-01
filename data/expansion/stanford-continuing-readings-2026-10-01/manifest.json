@@ -1,0 +1,29 @@
+{
+  "institution": "Stanford University",
+  "checked_on": "2026-10-01",
+  "scope": "Public Continuing Studies course-linked textbook metadata; nondegree scope, no book files or term schedules.",
+  "source_records": 60,
+  "book_mentions": 142,
+  "courses": 163,
+  "network_requests_this_run": 0,
+  "stop": null,
+  "parser_sha256": "13559cb7b0f480aa7593b74c61eb30f103d8e1f7a88414b2d102f934cfc680f7",
+  "files": [
+    {
+      "file": "evidence.json",
+      "sha256": "b4c1cf7202743bdd2f56130c93e76cf5bafeeccb0349406bbb9ae03b344c53b5"
+    },
+    {
+      "file": "source-outcomes.json",
+      "sha256": "30c02e837128edda9a7fc9a889c3becc502814fff2549d23dc5ef6d3a0af4d81"
+    },
+    {
+      "file": "candidates.json",
+      "sha256": "239ce1f8917439cbcd9353d0e8c1ce839827dca872314e8d0412c43043f0c1b5"
+    },
+    {
+      "file": "discovery.json",
+      "sha256": "3c2261bf257a0ea381f5dc5357156889a6f261657b9d885311aae45d8e494e54"
+    }
+  ]
+}

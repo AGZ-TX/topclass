@@ -37,6 +37,8 @@ Assigned ISBNs, publisher-matched ISBNs, library candidates, and unresolved publ
 
 Official historical course archives can add source identities not present in the current catalog. The map groups matching code, title, and school context but retains the dated source records. New indexed-only reading evidence shows `indexed-only; live page not verified` in the book metadata and HTML map. It does not count as live source inspection.
 
+Stanford Continuing Studies is a separate nondegree school context. Its course headings show `Nondegree`; its courses do not merge with undergraduate or graduate courses. Its source-year prefix is identifier provenance, not a class schedule. Report its coverage separately when measuring academic-course coverage.
+
 ## Review the map
 
 The review reports coverage gaps, missing or invalid ISBNs, candidate-only bibliography evidence, unstated reading roles, and conflicting identities. Reused course codes and changed reading lists can be valid source-version differences; they are review candidates, not automatic errors. Conflicts are not repaired by deleting citations or inventing an ISBN.

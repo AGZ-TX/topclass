@@ -122,6 +122,8 @@ def render_course(course):
     heading = text(course["code"]) + " · " + text(course["title"])
     if course.get("school"):
         heading += " · " + text(course["school"])
+    if str(course.get('school') or '').strip().casefold() == 'stanford continuing studies':
+        heading += ' · <span class="muted">Nondegree</span>'
     if books:
         content = '<ol class="books">' + "".join(render_book(book) for book in books) + "</ol>"
     else:

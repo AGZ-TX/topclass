@@ -1,3 +1,5 @@
+import json
+import lzma
 import tempfile
 import unittest
 from pathlib import Path
@@ -26,6 +28,64 @@ class StanfordReadingsTests(unittest.TestCase):
 
     def test_undated_title_drift_not_counted(self):
         self.assertEqual(([], []), build_indexed(self.indexed_source(year='undated'), []))
+
+    def test_independent_archive_inventory_is_used(self):
+        records, archives = build_indexed(self.indexed_source(), [], archive_inventory='stanford-law-indexed-2026-10-01')
+        self.assertEqual('stanford-law-indexed-2026-10-01', records[0]['matches'][0]['inventory'])
+        self.assertEqual('2008', archives[0]['source_year'])
+
+    def test_independent_inventory_retains_undated_identity_without_offering_claim(self):
+        records, archives = build_indexed(self.indexed_source(year='undated'), [], archive_inventory='stanford-law-indexed-2026-10-01')
+        self.assertEqual('undated', records[0]['source_year'])
+        self.assertEqual('not-established', archives[0]['offering_status'])
+        self.assertIn('undated', archives[0]['source_scope'].lower())
+
+    def test_numeric_law_identity_preserves_explicit_school_and_college(self):
+        observations = self.indexed_source(code='101', title='Contracts', identity='Stanford Law School 101 Contracts 2008', school='Stanford Law School', college='Stanford Law School')
+        records, archives = build_indexed(observations, [], archive_inventory='stanford-law-indexed-2026-10-01')
+        self.assertEqual('101', archives[0]['code'])
+        self.assertEqual('Stanford Law School', archives[0]['school'])
+        self.assertEqual('Stanford Law School', archives[0]['college'])
+        self.assertEqual('101', records[0]['source_course_code'])
+
+    def test_school_metadata_requires_literal_identity_support(self):
+        with self.assertRaises(ValueError):
+            build_indexed(self.indexed_source(school='Stanford Law School'), [], archive_inventory='stanford-law-indexed-2026-10-01')
+
+    def test_same_numeric_code_title_does_not_join_other_school(self):
+        observations = self.indexed_source(code='101', title='Contracts', identity='Stanford Law School 101 Contracts 2008', school='Stanford Law School')
+        records, archives = build_indexed(observations, [{'code': '101', 'title': 'Contracts', 'course_key': 'other-school', 'school': 'Stanford Business School'}], archive_inventory='stanford-law-indexed-2026-10-01')
+        self.assertEqual(1, len(archives))
+        self.assertNotEqual('other-school', records[0]['matches'][0]['course_key'])
+
+    def test_numeric_code_must_occur_in_identity_not_url(self):
+        with self.assertRaises(ValueError):
+            build_indexed(self.indexed_source(code='101', title='Contracts', identity='Stanford Law School Contracts 2008', url='https://law.stanford.edu/101'), [], archive_inventory='stanford-law-indexed-2026-10-01')
+
+    def test_cli_independent_inventory_exports_undated_identity_without_historical_claim(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            base = Path(temporary)
+            observations = base / 'observations.json'
+            with observations.open('x') as handle:
+                json.dump(self.indexed_source(year='undated'), handle)
+            output, archive = base / 'readings', base / 'archives'
+            with patch('sys.argv', ['collector', '--output', str(output), '--cache', str(base / 'cache'), '--archive-output', str(archive), '--indexed-observations', str(observations), '--archive-inventory', 'stanford-test-indexed-2026-10-01']), patch('builtins.print'):
+                main()
+            evidence = json.loads((output / 'evidence.json').read_text())['evidence']
+            self.assertEqual('stanford-test-indexed-2026-10-01', evidence[0]['matches'][0]['inventory'])
+            archive_manifest = json.loads((archive / 'manifest.json').read_text())
+            self.assertEqual(['undated'], archive_manifest['source_years'])
+            self.assertIn('undated', archive_manifest['scope'])
+            saved = json.loads(lzma.decompress((archive / 'courses.json.xz').read_bytes()))['courses']
+            self.assertEqual('not-established', saved[0]['offering_status'])
+            reading_manifest = json.loads((output / 'manifest.json').read_text())
+            self.assertEqual(0, reading_manifest['historical_archive_course_rows'])
+            self.assertEqual(1, reading_manifest['undated_registered_course_rows'])
+
+    def test_archive_inventory_requires_safe_directory_identifier(self):
+        for inventory in ['', '../law', '/tmp/law', 'law/materials', 'law\\materials']:
+            with self.subTest(inventory=inventory), self.assertRaises(ValueError):
+                build_indexed(self.indexed_source(), [], archive_inventory=inventory)
 
     def test_identity_requires_literal_code_title_and_year(self):
         for changes in [{'identity': 'MATH 121 Modern Algebra 2008'}, {'identity': 'MATH120 Other Course 2008'}, {'year': '2009'}]:

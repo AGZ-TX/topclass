@@ -1,0 +1,29 @@
+{
+  "checked_on": "2026-10-01",
+  "institution": "Stanford University",
+  "scope": "Dated historical and undated official indexed course identities; undated identities establish no offering date. Not current offerings or adoptions.",
+  "source_years": [
+    "2002",
+    "2005",
+    "2006",
+    "2013",
+    "2015",
+    "2016",
+    "2019",
+    "2021",
+    "2025",
+    "2026",
+    "undated"
+  ],
+  "files": [
+    {
+      "file": "courses.json.xz",
+      "institution": "Stanford University",
+      "collection": "courses",
+      "records": 21,
+      "sha256": "b95bc0baa99b1ad27c6fcc57d3c53fdb28bdcb475a6298c0b992250b5c513891",
+      "compressed_sha256": "b95bc0baa99b1ad27c6fcc57d3c53fdb28bdcb475a6298c0b992250b5c513891",
+      "compressed_bytes": 2636
+    }
+  ]
+}

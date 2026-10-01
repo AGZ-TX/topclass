@@ -1,0 +1,3266 @@
+{
+  "format": "topclass-reading-evidence-v1",
+  "checked_on": "2026-10-01",
+  "evidence": [
+    {
+      "evidence_id": "stanford-continuing-2aed2b2bf37757cdf965",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/art-and-archaeology-of-persia/20261_ARC-118",
+      "source_title": "ARC 118 — Art and Archaeology of Persia",
+      "source_course_code": "ARC118",
+      "source_course_title": "Art and Archaeology of Persia",
+      "source_course_identity_excerpt": "ARC 118 — Art and Archaeology of Persia",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Michael Axworthy, A History of Iran: Empire of the Mind (ISBN 978-0465098767)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_ARC-118",
+          "code": "ARC118",
+          "title": "Art and Archaeology of Persia",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A History of Iran: Empire of the Mind",
+          "authors": "Michael Axworthy",
+          "edition": null,
+          "isbn": "978-0465098767",
+          "assignment_role": "required",
+          "citation": "(Required) Michael Axworthy, A History of Iran: Empire of the Mind (ISBN 978-0465098767)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "1ed36209920da5abfde884f55e9bd502d81ba5fac1863e76a92d7be9db7072fc"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-36ed83d38399755f8ec2",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/drawing-the-realistic-portrait/20261_ART-132",
+      "source_title": "ART 132 — Drawing the Realistic Portrait",
+      "source_course_code": "ART132",
+      "source_course_title": "Drawing the Realistic Portrait",
+      "source_course_identity_excerpt": "ART 132 — Drawing the Realistic Portrait",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) John Singer Sargent, Sargent Portrait Drawings: 42 Works (ISBN 978-0486245249)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_ART-132",
+          "code": "ART132",
+          "title": "Drawing the Realistic Portrait",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Sargent Portrait Drawings: 42 Works",
+          "authors": "John Singer Sargent",
+          "edition": null,
+          "isbn": "978-0486245249",
+          "assignment_role": "required",
+          "citation": "(Required) John Singer Sargent, Sargent Portrait Drawings: 42 Works (ISBN 978-0486245249)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "09e372c6ef82995891fad28de94d6a9469104fa8212aee31d4f1a3aed584e497"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-bde0166235eabf7ff732",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/farm-to-palette-watercolor-painting-for-beginners/20261_ART-34",
+      "source_title": "ART 34 — Farm to Palette: Watercolor Painting for Beginners",
+      "source_course_code": "ART34",
+      "source_course_title": "Farm to Palette: Watercolor Painting for Beginners",
+      "source_course_identity_excerpt": "ART 34 — Farm to Palette: Watercolor Painting for Beginners",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Erin Gleeson, The Watercolor Feast: Learn to Paint Simple Fruits, Vegetables, and Flowers (ISBN 978-1419776793)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_ART-34",
+          "code": "ART34",
+          "title": "Farm to Palette: Watercolor Painting for Beginners",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Watercolor Feast: Learn to Paint Simple Fruits, Vegetables, and Flowers",
+          "authors": "Erin Gleeson",
+          "edition": null,
+          "isbn": "978-1419776793",
+          "assignment_role": "required",
+          "citation": "(Required) Erin Gleeson, The Watercolor Feast: Learn to Paint Simple Fruits, Vegetables, and Flowers (ISBN 978-1419776793)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "2859b57d832453d7495b5c52f29a743af198991a0dc954dac72e1b1b028a5d30"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-4dbb50c0e787cba21164",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/drawing-and-painting-birds-a-naturalist-s-approach-to-art-and-observation/20261_ART-45",
+      "source_title": "ART 45 — Drawing and Painting Birds: A Naturalist’s Approach to Art and Observation",
+      "source_course_code": "ART45",
+      "source_course_title": "Drawing and Painting Birds: A Naturalist’s Approach to Art and Observation",
+      "source_course_identity_excerpt": "ART 45 — Drawing and Painting Birds: A Naturalist’s Approach to Art and Observation",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) John Muir Laws, The Laws Guide to Drawing Birds (ISBN 978-1597141956)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_ART-45",
+          "code": "ART45",
+          "title": "Drawing and Painting Birds: A Naturalist’s Approach to Art and Observation",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Laws Guide to Drawing Birds",
+          "authors": "John Muir Laws",
+          "edition": null,
+          "isbn": "978-1597141956",
+          "assignment_role": "optional",
+          "citation": "(Optional) John Muir Laws, The Laws Guide to Drawing Birds (ISBN 978-1597141956)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "d0593b7439b99aaadf6c5589336ee3da4318216893c3eea9a6c2dbd910f76f0c"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-38dba90f0958af946ac9",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-driven-product-development-workshop/20261_BUS-146",
+      "source_title": "BUS 146 — AI-Driven Product Development Workshop",
+      "source_course_code": "BUS146",
+      "source_course_title": "AI-Driven Product Development Workshop",
+      "source_course_identity_excerpt": "BUS 146 — AI-Driven Product Development Workshop",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Marily Nika, Building AI-Powered Products: The Essential Guide to AI and GenAI Product Management (ISBN 978-1098152703 )",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_BUS-146",
+          "code": "BUS146",
+          "title": "AI-Driven Product Development Workshop",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Building AI-Powered Products: The Essential Guide to AI and GenAI Product Management",
+          "authors": "Marily Nika",
+          "edition": null,
+          "isbn": "978-1098152703",
+          "assignment_role": "required",
+          "citation": "(Required) Marily Nika, Building AI-Powered Products: The Essential Guide to AI and GenAI Product Management (ISBN 978-1098152703 )",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "34aaa69c6335e0f1102b1aae6c69cf31c91c6a6d0c83d0ee3e53252e314f6f38"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-a29f0fcd3f195e7dc4ed",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/introduction-to-project-management-tools-for-achieving-success/20261_BUS-259",
+      "source_title": "BUS 259 — Introduction to Project Management: Tools for Achieving Success",
+      "source_course_code": "BUS259",
+      "source_course_title": "Introduction to Project Management: Tools for Achieving Success",
+      "source_course_identity_excerpt": "BUS 259 — Introduction to Project Management: Tools for Achieving Success",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Trevor Gamba, A Simplified Guide to Project Management: The Straightforward Approach in Moving from Concept to Success (ISBN 979-8992317817)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_BUS-259",
+          "code": "BUS259",
+          "title": "Introduction to Project Management: Tools for Achieving Success",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Simplified Guide to Project Management: The Straightforward Approach in Moving from Concept to Success",
+          "authors": "Trevor Gamba",
+          "edition": null,
+          "isbn": "979-8992317817",
+          "assignment_role": "optional",
+          "citation": "(Optional) Trevor Gamba, A Simplified Guide to Project Management: The Straightforward Approach in Moving from Concept to Success (ISBN 979-8992317817)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "e4ab89cafdf26a8305a344a8d3c6ab752b57eb89e3d5f8cd1f4ce1d88f5f2bf2"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-691c48728f4e8cc089d1",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/why-stocks-move-a-framework-for-understanding-market-behavior/20261_BUS-304",
+      "source_title": "BUS 304 — Why Stocks Move: A Framework for Understanding Market Behavior",
+      "source_course_code": "BUS304",
+      "source_course_title": "Why Stocks Move: A Framework for Understanding Market Behavior",
+      "source_course_identity_excerpt": "BUS 304 — Why Stocks Move: A Framework for Understanding Market Behavior",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Jack Schwager, Market Wizards: Interviews With Top Traders (ISBN 978-0887306105)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_BUS-304",
+          "code": "BUS304",
+          "title": "Why Stocks Move: A Framework for Understanding Market Behavior",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Market Wizards: Interviews With Top Traders",
+          "authors": "Jack Schwager",
+          "edition": null,
+          "isbn": "978-0887306105",
+          "assignment_role": "optional",
+          "citation": "(Optional) Jack Schwager, Market Wizards: Interviews With Top Traders (ISBN 978-0887306105)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "ea4a4fb89ec448ce3724f7aa1add9c34fc7b25add769568ce7089c2c61ed20b6"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-f4125fa7e74438dcf809",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-driven-product-strategy-from-technical-excellence-to-market-resonance/20261_BUS-311",
+      "source_title": "BUS 311 — AI-Driven Product Strategy: From Technical Excellence to Market Resonance",
+      "source_course_code": "BUS311",
+      "source_course_title": "AI-Driven Product Strategy: From Technical Excellence to Market Resonance",
+      "source_course_identity_excerpt": "BUS 311 — AI-Driven Product Strategy: From Technical Excellence to Market Resonance",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Clayton M. Christensen, Karen Dillon, Taddy Hall & David S. Duncan, Competing Against Luck: The Story of Innovation and Customer Choice – Christensen's Jobs",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_BUS-311",
+          "code": "BUS311",
+          "title": "AI-Driven Product Strategy: From Technical Excellence to Market Resonance",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Competing Against Luck: The Story of Innovation and Customer Choice – Christensen's Jobs Theory for Startups and Business Growth",
+          "authors": "Clayton M. Christensen, Karen Dillon, Taddy Hall & David S. Duncan",
+          "edition": null,
+          "isbn": "978-0062565235",
+          "assignment_role": "optional",
+          "citation": "(Optional) Clayton M. Christensen, Karen Dillon, Taddy Hall & David S. Duncan, Competing Against Luck: The Story of Innovation and Customer Choice – Christensen's Jobs Theory for Startups and Business Growth (ISBN 978-0062565235)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Crossing the Chasm, 3rd Edition: The Updated Version of the Insightful Guide on Bringing Cutting-Edge Products to the Mainstream",
+          "authors": "Geoffrey A. Moore",
+          "edition": "3rd Edition",
+          "isbn": "978-0062292988",
+          "assignment_role": "optional",
+          "citation": "(Optional) Geoffrey A. Moore, Crossing the Chasm, 3rd Edition: The Updated Version of the Insightful Guide on Bringing Cutting-Edge Products to the Mainstream (ISBN 978-0062292988)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It",
+          "authors": "April Dunford",
+          "edition": null,
+          "isbn": "978-1999023003",
+          "assignment_role": "optional",
+          "citation": "(Optional) April Dunford , Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It (ISBN 978-1999023003)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "fc2b5350bcc62ec79f9a859202354fc3e2bac88b5cb30c27b0e0d41b7205220b"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-9153819dd511a731d632",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/euripidean-tragedy-power-passion-and-punishment/20261_CLA-48",
+      "source_title": "CLA 48 — Euripidean Tragedy: Power, Passion, and Punishment",
+      "source_course_code": "CLA48",
+      "source_course_title": "Euripidean Tragedy: Power, Passion, and Punishment",
+      "source_course_identity_excerpt": "CLA 48 — Euripidean Tragedy: Power, Passion, and Punishment",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Euripides, David Grene(Ed), & Richmond Lattimore(ED) , Euripides, Vol. 1, Alcestis, Medea, Children of Heracles, Hippolytus, 3rd Edition(is required) (ISBN 978-0226308807)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_CLA-48",
+          "code": "CLA48",
+          "title": "Euripidean Tragedy: Power, Passion, and Punishment",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Euripides, Vol. 1, Alcestis, Medea, Children of Heracles, Hippolytus, 3rd Edition(is required)",
+          "authors": "Euripides, David Grene(Ed), & Richmond Lattimore(ED)",
+          "edition": "3rd Edition",
+          "isbn": "978-0226308807",
+          "assignment_role": "required",
+          "citation": "(Required) Euripides, David Grene(Ed), & Richmond Lattimore(ED) , Euripides, Vol. 1, Alcestis, Medea, Children of Heracles, Hippolytus, 3rd Edition(is required) (ISBN 978-0226308807)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Euripides Vol 5, Bacchae, Iphigenia in Aulis, The Cyclops, Rhesus, 3rd Edition(is required)",
+          "authors": "Euripides, David Grene(Ed), & Richmond Lattimore(Ed)",
+          "edition": "3rd Edition",
+          "isbn": "978-0226308982",
+          "assignment_role": "required",
+          "citation": "(Required) Euripides, David Grene(Ed), & Richmond Lattimore(Ed), Euripides Vol 5, Bacchae, Iphigenia in Aulis, The Cyclops, Rhesus, 3rd Edition(is required) (ISBN 978-0226308982)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "6abb8ee94579766762c4abccb936a2b5745f736176f79c707d5542db7ffb2dad"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-61f8261d19db2ec47a7d",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/ancient-rome-and-its-legacies/20261_CLA-85",
+      "source_title": "CLA 85 — Ancient Rome and Its Legacies",
+      "source_course_code": "CLA85",
+      "source_course_title": "Ancient Rome and Its Legacies",
+      "source_course_identity_excerpt": "CLA 85 — Ancient Rome and Its Legacies",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Virgil & Frederick Ahl(trans), Aeneid (Oxford World's Classics) (ISBN 978-0199231959 )",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_CLA-85",
+          "code": "CLA85",
+          "title": "Ancient Rome and Its Legacies",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Aeneid (Oxford World's Classics)",
+          "authors": "Virgil & Frederick Ahl(trans)",
+          "edition": null,
+          "isbn": "978-0199231959",
+          "assignment_role": "required",
+          "citation": "(Required) Virgil & Frederick Ahl(trans), Aeneid (Oxford World's Classics) (ISBN 978-0199231959 )",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Catiline’s Conspiracy, The Jugurthine War, Histories",
+          "authors": "Sallust & William W. Batstone (trans)",
+          "edition": null,
+          "isbn": "978-0192823458",
+          "assignment_role": "required",
+          "citation": "(Required) Sallust & William W. Batstone (trans), Catiline’s Conspiracy, The Jugurthine War, Histories (ISBN 978-0192823458)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Gorgias (Oxford World's Classics)",
+          "authors": "Plato & Robin Waterfield (trans)",
+          "edition": null,
+          "isbn": "978-0199540327",
+          "assignment_role": "required",
+          "citation": "(Required) Plato & Robin Waterfield (trans), Gorgias (Oxford World's Classics) (ISBN 978-0199540327)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "A Most Dangerous Book: Tacitus’ Germania from the Roman Empire to the Third Reich",
+          "authors": "Christopher Krebs",
+          "edition": null,
+          "isbn": "978-0393342925",
+          "assignment_role": "required",
+          "citation": "(Required) Christopher Krebs, A Most Dangerous Book: Tacitus’ Germania from the Roman Empire to the Third Reich (ISBN 978-0393342925)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "56f78a6627556ef9ada0f902df90d558ea0790c6d219202b260e27d223491ed5"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-34847ce89b6e7a4b614c",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/cities-of-intrigue-london-paris-berlin-and-vienna/20261_CLS-135",
+      "source_title": "CLS 135 — Cities of Intrigue: London, Paris, Berlin, and Vienna",
+      "source_course_code": "CLS135",
+      "source_course_title": "Cities of Intrigue: London, Paris, Berlin, and Vienna",
+      "source_course_identity_excerpt": "CLS 135 — Cities of Intrigue: London, Paris, Berlin, and Vienna",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Brian Ladd, The Streets of Europe: The Sights, Sounds, and Smells That Shaped Its Great Cities (ISBN 978-0226840147)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_CLS-135",
+          "code": "CLS135",
+          "title": "Cities of Intrigue: London, Paris, Berlin, and Vienna",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Streets of Europe: The Sights, Sounds, and Smells That Shaped Its Great Cities",
+          "authors": "Brian Ladd",
+          "edition": null,
+          "isbn": "978-0226840147",
+          "assignment_role": "required",
+          "citation": "(Required) Brian Ladd, The Streets of Europe: The Sights, Sounds, and Smells That Shaped Its Great Cities (ISBN 978-0226840147)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "40af818af7c51dedb3ad3863e783e3dc60984fcfeb4082b9aee16c95630ac5e4"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-b2d64382229a84c1f0c1",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/medicine-the-uncertain-art/20261_CLS-138",
+      "source_title": "CLS 138 — Medicine: The Uncertain Art",
+      "source_course_code": "CLS138",
+      "source_course_title": "Medicine: The Uncertain Art",
+      "source_course_identity_excerpt": "CLS 138 — Medicine: The Uncertain Art",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Henry Marsh, Do No Harm (ISBN 978-1250090133)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_CLS-138",
+          "code": "CLS138",
+          "title": "Medicine: The Uncertain Art",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Do No Harm",
+          "authors": "Henry Marsh",
+          "edition": null,
+          "isbn": "978-1250090133",
+          "assignment_role": "required",
+          "citation": "(Required) Henry Marsh, Do No Harm (ISBN 978-1250090133)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Death of Ivan Ilyich",
+          "authors": "Leo Tolstoy, Louise Maude(trans) and Aylmer Maude (trans)",
+          "edition": null,
+          "isbn": "979-8285981121",
+          "assignment_role": "required",
+          "citation": "(Required) Leo Tolstoy, Louise Maude(trans) and Aylmer Maude (trans), The Death of Ivan Ilyich (ISBN 979-8285981121)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Every Patient Tells a Story: Medical Mysteries and the Art of Diagnosis",
+          "authors": "Lisa Sanders",
+          "edition": null,
+          "isbn": "978-0767922470",
+          "assignment_role": "required",
+          "citation": "(Required) Lisa Sanders, Every Patient Tells a Story: Medical Mysteries and the Art of Diagnosis (ISBN 978-0767922470)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "How Doctors Think",
+          "authors": "Jerome Groopman",
+          "edition": null,
+          "isbn": "978-0547053646",
+          "assignment_role": "required",
+          "citation": "(Required) Jerome Groopman, How Doctors Think (ISBN 978-0547053646)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "A Young Doctor’s Notebook/A Country Doctor's Notebook",
+          "authors": "Mikhail Bulgakov & Michael Glenny(trans)",
+          "edition": null,
+          "isbn": "978-0099529569",
+          "assignment_role": "required",
+          "citation": "(Required) Mikhail Bulgakov & Michael Glenny(trans), A Young Doctor’s Notebook/A Country Doctor's Notebook (ISBN 978-0099529569)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "8e44cfe5114497b5e67b123b706cdd086ca83eb009ec1d762e287935abae916d"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-f96d5269bc2a9176f5e7",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/american-wilderness-and-its-discontents-an-mla-style-course/20261_CLS-141",
+      "source_title": "CLS 141 — American Wilderness and Its Discontents (An MLA-Style Course)",
+      "source_course_code": "CLS141",
+      "source_course_title": "American Wilderness and Its Discontents (An MLA-Style Course)",
+      "source_course_identity_excerpt": "CLS 141 — American Wilderness and Its Discontents (An MLA-Style Course)",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Robin Wall Kimmerer, Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants. (ISBN 978-1571313560)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_CLS-141",
+          "code": "CLS141",
+          "title": "American Wilderness and Its Discontents (An MLA-Style Course)",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants.",
+          "authors": "Robin Wall Kimmerer",
+          "edition": null,
+          "isbn": "978-1571313560",
+          "assignment_role": "required",
+          "citation": "(Required) Robin Wall Kimmerer, Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants. (ISBN 978-1571313560)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Annihilation",
+          "authors": "Jeff VanderMeer",
+          "edition": null,
+          "isbn": "978-1250824042",
+          "assignment_role": "required",
+          "citation": "(Required) Jeff VanderMeer, Annihilation (ISBN 978-1250824042)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Unparsed textbook entry retained: (Required) Course Reader, See syllabus for link to purchase.",
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "cf4fafbd7b2cdbcd369b9328dde8903ff9bc60e46389a3c1787877dc7c3fea53"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-645157f886021d71f67a",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/modern-odysseys-homer-in-the-20th-century-an-mla-style-course/20261_CLS-202",
+      "source_title": "CLS 202 — Modern Odysseys: Homer in the 20th Century (An MLA-Style Course)",
+      "source_course_code": "CLS202",
+      "source_course_title": "Modern Odysseys: Homer in the 20th Century (An MLA-Style Course)",
+      "source_course_identity_excerpt": "CLS 202 — Modern Odysseys: Homer in the 20th Century (An MLA-Style Course)",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Homer, Stanley Lombardo(trans) , Odyssey (ISBN 978-0872204843)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_CLS-202",
+          "code": "CLS202",
+          "title": "Modern Odysseys: Homer in the 20th Century (An MLA-Style Course)",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Odyssey",
+          "authors": "Homer, Stanley Lombardo(trans)",
+          "edition": null,
+          "isbn": "978-0872204843",
+          "assignment_role": "required",
+          "citation": "(Required) Homer, Stanley Lombardo(trans) , Odyssey (ISBN 978-0872204843)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Ulysses",
+          "authors": "James Joyce, Hans Walter Gabler(ed)",
+          "edition": null,
+          "isbn": "978-0394743127",
+          "assignment_role": "required",
+          "citation": "(Required) James Joyce, Hans Walter Gabler(ed), Ulysses (ISBN 978-0394743127)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Circe",
+          "authors": "Madeline Miller",
+          "edition": null,
+          "isbn": "978-0316556323",
+          "assignment_role": "required",
+          "citation": "(Required) Madeline Miller, Circe (ISBN 978-0316556323)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Omeros",
+          "authors": "Derek Walcott",
+          "edition": null,
+          "isbn": "978-0374523503",
+          "assignment_role": "required",
+          "citation": "(Required) Derek Walcott, Omeros (ISBN 978-0374523503)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Penelopiad",
+          "authors": "Margaret Atwood",
+          "edition": null,
+          "isbn": "978-1786892485",
+          "assignment_role": "required",
+          "citation": "(Required) Margaret Atwood, The Penelopiad (ISBN 978-1786892485)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "An Odyssey",
+          "authors": "Daniel Mendelsohn",
+          "edition": null,
+          "isbn": "978-0345806215",
+          "assignment_role": "required",
+          "citation": "(Required) Daniel Mendelsohn, An Odyssey (ISBN 978-0345806215)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Invisible Man",
+          "authors": "Ralph Ellison",
+          "edition": null,
+          "isbn": "978-0679732761",
+          "assignment_role": "optional",
+          "citation": "(Optional) Ralph Ellison, Invisible Man (ISBN 978-0679732761)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Meadowlands",
+          "authors": "Louise Glück",
+          "edition": null,
+          "isbn": "978-0880015066",
+          "assignment_role": "optional",
+          "citation": "(Optional) Louise Glück, Meadowlands (ISBN 978-0880015066)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "9c29a7579fb75a2c08e6c4195e3bca92380782603479de7e2090f68ca3113cb7"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-72cb269c12f401ff3b51",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/communication-essentials-for-work-and-life/20261_COM-101",
+      "source_title": "COM 101 — Communication Essentials for Work and Life",
+      "source_course_code": "COM101",
+      "source_course_title": "Communication Essentials for Work and Life",
+      "source_course_identity_excerpt": "COM 101 — Communication Essentials for Work and Life",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Matt Abrahams , Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot (ISBN 978-1035024964 )",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_COM-101",
+          "code": "COM101",
+          "title": "Communication Essentials for Work and Life",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot",
+          "authors": "Matt Abrahams",
+          "edition": null,
+          "isbn": "978-1035024964",
+          "assignment_role": "optional",
+          "citation": "(Optional) Matt Abrahams , Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot (ISBN 978-1035024964 )",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Acting with Power: Why We Are More Powerful Than We Believe",
+          "authors": "Deborah Gruenfeld",
+          "edition": null,
+          "isbn": "978-1101903971",
+          "assignment_role": "optional",
+          "citation": "(Optional) Deborah Gruenfeld , Acting with Power: Why We Are More Powerful Than We Believe (ISBN 978-1101903971)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Get to the Point! Second Edition: Simplify, Sharpen, and Sell Your Message",
+          "authors": "joel Schwartzberg",
+          "edition": "Second Edition",
+          "isbn": "979-8890571052",
+          "assignment_role": "optional",
+          "citation": "(Optional) joel Schwartzberg , Get to the Point! Second Edition: Simplify, Sharpen, and Sell Your Message (ISBN 979-8890571052)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Connect: Building Exceptional Relationships with Family, Friends and Colleagues",
+          "authors": "David L. Bradford & Carole Robin",
+          "edition": null,
+          "isbn": "978-0008251369",
+          "assignment_role": "optional",
+          "citation": "(Optional) David L. Bradford & Carole Robin, Connect: Building Exceptional Relationships with Family, Friends and Colleagues (ISBN 978-0008251369)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Made You Look: How to Use Brain Science to Attract Attention and Persuade Others",
+          "authors": "(Optioinal) Carmen Simon",
+          "edition": null,
+          "isbn": "978-1265128654",
+          "assignment_role": "not-stated",
+          "citation": "(Optioinal) Carmen Simon, Made You Look: How to Use Brain Science to Attract Attention and Persuade Others (ISBN 978-1265128654)",
+          "role_evidence": null
+        },
+        {
+          "title": "Finding Confidence in Conflict: How to Negotiate Anything and Live Your Best Life",
+          "authors": "Kwame Christian",
+          "edition": null,
+          "isbn": "978-0578413730",
+          "assignment_role": "optional",
+          "citation": "(Optional) Kwame Christian, Finding Confidence in Conflict: How to Negotiate Anything and Live Your Best Life (ISBN 978-0578413730)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Moments of Impact: How to Design Strategic Conversations That Accelerate Change",
+          "authors": "Chris Ertel & Lisa Kay Solomon",
+          "edition": null,
+          "isbn": "978-1451697629",
+          "assignment_role": "optional",
+          "citation": "(Optional) Chris Ertel & Lisa Kay Solomon, Moments of Impact: How to Design Strategic Conversations That Accelerate Change (ISBN 978-1451697629)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "58bcdb2d308633e1b287b3fa0a8bbf8941ac189d98954e6c6c76b6c8d419c653"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-fa7de044b737233705cb",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/killer-fiction-mysteries-thrillers-and-horror-workshop/20261_CW-98-W",
+      "source_title": "CW 98 W — Killer Fiction: Mysteries, Thrillers, and Horror Workshop",
+      "source_course_code": "CW98W",
+      "source_course_title": "Killer Fiction: Mysteries, Thrillers, and Horror Workshop",
+      "source_course_identity_excerpt": "CW 98 W — Killer Fiction: Mysteries, Thrillers, and Horror Workshop",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Adam Cesare, Clown In a Cornfield (ISBN 978-0062854605)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_CW-98-W",
+          "code": "CW98W",
+          "title": "Killer Fiction: Mysteries, Thrillers, and Horror Workshop",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Clown In a Cornfield",
+          "authors": "Adam Cesare",
+          "edition": null,
+          "isbn": "978-0062854605",
+          "assignment_role": "required",
+          "citation": "(Required) Adam Cesare, Clown In a Cornfield (ISBN 978-0062854605)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Girl on the Train",
+          "authors": "Paula Hawkins",
+          "edition": null,
+          "isbn": "978-1594634024",
+          "assignment_role": "required",
+          "citation": "(Required) Paula Hawkins, The Girl on the Train (ISBN 978-1594634024)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "b46c437102d8ac420bfb4b683df707514571b65511f82831e24abb8dc2578ecf"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-5063493f5b49bc623ab7",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/economics-of-fine-art/20261_ECON-10",
+      "source_title": "ECON 10 — Economics of Fine Art",
+      "source_course_code": "ECON10",
+      "source_course_title": "Economics of Fine Art",
+      "source_course_identity_excerpt": "ECON 10 — Economics of Fine Art",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Amy Whitaker, Economics of Visual Art (ISBN 978-1108704977)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_ECON-10",
+          "code": "ECON10",
+          "title": "Economics of Fine Art",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Economics of Visual Art",
+          "authors": "Amy Whitaker",
+          "edition": null,
+          "isbn": "978-1108704977",
+          "assignment_role": "required",
+          "citation": "(Required) Amy Whitaker, Economics of Visual Art (ISBN 978-1108704977)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "c4c46768f00b7b04c22affe2488b0e104e65397e2bf996306920a596ac06c65a"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-8e98ff10888b10201698",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/autumn-fermentation-from-harvest-to-pantry/20261_FD-08",
+      "source_title": "FD 08 — Autumn Fermentation: From Harvest to Pantry",
+      "source_course_code": "FD08",
+      "source_course_title": "Autumn Fermentation: From Harvest to Pantry",
+      "source_course_identity_excerpt": "FD 08 — Autumn Fermentation: From Harvest to Pantry",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Sandor Katz, The Art of Fermentation (ISBN 978-1603582865)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_FD-08",
+          "code": "FD08",
+          "title": "Autumn Fermentation: From Harvest to Pantry",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Art of Fermentation",
+          "authors": "Sandor Katz",
+          "edition": null,
+          "isbn": "978-1603582865",
+          "assignment_role": "required",
+          "citation": "(Required) Sandor Katz, The Art of Fermentation (ISBN 978-1603582865)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Wildcrafted Fermentation: Exploring, Transforming, and Preserving the Wild Flavors of Your Local Terroir",
+          "authors": "Pascal Baudar",
+          "edition": null,
+          "isbn": "978-1603588515",
+          "assignment_role": "optional",
+          "citation": "(Optional) Pascal Baudar, Wildcrafted Fermentation: Exploring, Transforming, and Preserving the Wild Flavors of Your Local Terroir (ISBN 978-1603588515)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Fiery Ferments : 70 Stimulating Recipes for Hot Sauces, Spicy Chutneys, Kimchis with Kick, and Other Blazing Fermented Condiments",
+          "authors": "Kirsten Shockey & Christopher Shockey",
+          "edition": null,
+          "isbn": "978-1612127286",
+          "assignment_role": "optional",
+          "citation": "(Optional) Kirsten Shockey & Christopher Shockey, Fiery Ferments : 70 Stimulating Recipes for Hot Sauces, Spicy Chutneys, Kimchis with Kick, and Other Blazing Fermented Condiments (ISBN 978-1612127286)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "The Science of Fermentation",
+          "authors": "Robin Sherriff",
+          "edition": null,
+          "isbn": "979-8217126477",
+          "assignment_role": "optional",
+          "citation": "(Optional) Robin Sherriff, The Science of Fermentation (ISBN 979-8217126477)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "aa55fe7fb23733acb8e80fe0736061f0f0fbe9239a942bbdb0efccce496872a0"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-835779d3f108106c7c94",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/fiction-club-a-guided-writing-group/20261_FICT-118",
+      "source_title": "FICT 118 — Fiction Club: A Guided Writing Group",
+      "source_course_code": "FICT118",
+      "source_course_title": "Fiction Club: A Guided Writing Group",
+      "source_course_identity_excerpt": "FICT 118 — Fiction Club: A Guided Writing Group",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Michelle Huneven, Bug Hollow (ISBN 978-0593834893)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_FICT-118",
+          "code": "FICT118",
+          "title": "Fiction Club: A Guided Writing Group",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Bug Hollow",
+          "authors": "Michelle Huneven",
+          "edition": null,
+          "isbn": "978-0593834893",
+          "assignment_role": "required",
+          "citation": "(Required) Michelle Huneven, Bug Hollow (ISBN 978-0593834893)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "A Century of Fiction in The New Yorker: 1925–2025",
+          "authors": "Deborah Treisman, Ed.",
+          "edition": null,
+          "isbn": "978-0593801918",
+          "assignment_role": "required",
+          "citation": "(Required) Deborah Treisman, Ed., A Century of Fiction in The New Yorker: 1925–2025 (ISBN 978-0593801918)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "82d2a5fd001aff6add935826e85597bf4f139271dc094dbb178f99a7298d88b7"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-947827c20fbcf9f7f536",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/build-a-story-from-the-ground-up-short-fiction-workshop/20261_FICT-54-W",
+      "source_title": "FICT 54 W — Build a Story from the Ground Up: Short Fiction Workshop",
+      "source_course_code": "FICT54W",
+      "source_course_title": "Build a Story from the Ground Up: Short Fiction Workshop",
+      "source_course_identity_excerpt": "FICT 54 W — Build a Story from the Ground Up: Short Fiction Workshop",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Anne Bernays & Pamela Painter, What If? Writing Exercises for Fiction Writers, Second Edition (ISBN 978-0673990020)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_FICT-54-W",
+          "code": "FICT54W",
+          "title": "Build a Story from the Ground Up: Short Fiction Workshop",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "What If? Writing Exercises for Fiction Writers, Second Edition",
+          "authors": "Anne Bernays & Pamela Painter",
+          "edition": "Second Edition",
+          "isbn": "978-0673990020",
+          "assignment_role": "required",
+          "citation": "(Required) Anne Bernays & Pamela Painter, What If? Writing Exercises for Fiction Writers, Second Edition (ISBN 978-0673990020)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "8bebb2fc28005f328b67dffe0df0ad297078fc5bbf2b986c85a4c30d54608cae"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-5fa685fd6e9de4730852",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/flash-fiction-workshop-five-stories-in-five-weeks/20261_FICT-99-W",
+      "source_title": "FICT 99 W — Flash Fiction Workshop: Five Stories in Five Weeks",
+      "source_course_code": "FICT99W",
+      "source_course_title": "Flash Fiction Workshop: Five Stories in Five Weeks",
+      "source_course_identity_excerpt": "FICT 99 W — Flash Fiction Workshop: Five Stories in Five Weeks",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Robert Shapard (Ed.) & James Thomas(Ed.) , Flash Fiction Forward: 80 Very Short Stories, 1st edition (ISBN 978-0393328028)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_FICT-99-W",
+          "code": "FICT99W",
+          "title": "Flash Fiction Workshop: Five Stories in Five Weeks",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Flash Fiction Forward: 80 Very Short Stories, 1st edition",
+          "authors": "Robert Shapard (Ed.) & James Thomas(Ed.)",
+          "edition": "1st edition",
+          "isbn": "978-0393328028",
+          "assignment_role": "required",
+          "citation": "(Required) Robert Shapard (Ed.) & James Thomas(Ed.) , Flash Fiction Forward: 80 Very Short Stories, 1st edition (ISBN 978-0393328028)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "532980f106428696af02b9711ee40e9cfd47185701fa051dc85dd2e297992682"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-86fed7f47cbc3f1650ea",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-french-part-i/20261_FRN-01",
+      "source_title": "FRN 01 — Beginning French: Part I",
+      "source_course_code": "FRN01",
+      "source_course_title": "Beginning French: Part I",
+      "source_course_identity_excerpt": "FRN 01 — Beginning French: Part I",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Evelyne Amon, Judith Muyskens, & Alice Omaggio Hadley, Looseleaf for Vis-a-vis 8th Edition (ISBN 978-1265130138)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_FRN-01",
+          "code": "FRN01",
+          "title": "Beginning French: Part I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Looseleaf for Vis-a-vis 8th Edition",
+          "authors": "Evelyne Amon, Judith Muyskens, & Alice Omaggio Hadley",
+          "edition": "8th Edition",
+          "isbn": "978-1265130138",
+          "assignment_role": "required",
+          "citation": "(Required) Evelyne Amon, Judith Muyskens, & Alice Omaggio Hadley, Looseleaf for Vis-a-vis 8th Edition (ISBN 978-1265130138)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "3b105141e11bd8573c57ede5fc6921104aeaa8d5e38e39e23cf6dc8064729ea5"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-4ec765569cddfbe035a9",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/vladimir-lenin-hero-tyrant-revolutionary/20261_HIS-203",
+      "source_title": "HIS 203 — Vladimir Lenin: Hero, Tyrant, Revolutionary",
+      "source_course_code": "HIS203",
+      "source_course_title": "Vladimir Lenin: Hero, Tyrant, Revolutionary",
+      "source_course_identity_excerpt": "HIS 203 — Vladimir Lenin: Hero, Tyrant, Revolutionary",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Victor Sebestyen, Lenin: The Man, the Dictator, and the Master of Terror (ISBN 978-1101974308)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_HIS-203",
+          "code": "HIS203",
+          "title": "Vladimir Lenin: Hero, Tyrant, Revolutionary",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Lenin: The Man, the Dictator, and the Master of Terror",
+          "authors": "Victor Sebestyen",
+          "edition": null,
+          "isbn": "978-1101974308",
+          "assignment_role": "required",
+          "citation": "(Required) Victor Sebestyen, Lenin: The Man, the Dictator, and the Master of Terror (ISBN 978-1101974308)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Essential Works of Lenin: \"What Is to Be Done?\" and Other Writings",
+          "authors": "Vladimir Lenin",
+          "edition": null,
+          "isbn": "978-0486253336",
+          "assignment_role": "required",
+          "citation": "(Required) Vladimir Lenin, Essential Works of Lenin: \"What Is to Be Done?\" and Other Writings (ISBN 978-0486253336)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "3c37eabf2610e23863d69867f03d36cd822a1fa1738d54aebea8c88e9ec3c3b1"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-99f12430634fd9a63f62",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-italian-part-i/20261_ITA-01",
+      "source_title": "ITA 01 — Beginning Italian: Part I",
+      "source_course_code": "ITA01",
+      "source_course_title": "Beginning Italian: Part I",
+      "source_course_identity_excerpt": "ITA 01 — Beginning Italian: Part I",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Suzanne Branciforte, PARLIAMO ITALIANO, 5th Edition,(LLF w/ 12mo Supersite) (ISBN 978-1543374087)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_ITA-01",
+          "code": "ITA01",
+          "title": "Beginning Italian: Part I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "PARLIAMO ITALIANO, 5th Edition,(LLF w/ 12mo Supersite)",
+          "authors": "Suzanne Branciforte",
+          "edition": "5th Edition",
+          "isbn": "978-1543374087",
+          "assignment_role": "required",
+          "citation": "(Required) Suzanne Branciforte, PARLIAMO ITALIANO, 5th Edition,(LLF w/ 12mo Supersite) (ISBN 978-1543374087)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "f5a7a712ced40341f88215d75b93e34581b925828fdb0e4f65b03ed427fb3cfc"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-8165cbe92d99d0cc66e4",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/back-to-basics-understanding-latin-and-greek-roots-of-english-words/20261_LIN-16",
+      "source_title": "LIN 16 — Back to Basics: Understanding Latin and Greek Roots of English Words",
+      "source_course_code": "LIN16",
+      "source_course_title": "Back to Basics: Understanding Latin and Greek Roots of English Words",
+      "source_course_identity_excerpt": "LIN 16 — Back to Basics: Understanding Latin and Greek Roots of English Words",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Tamara M. Green, The Greek and Latin Roots of English, 6th Edition (ISBN 978-1538128633)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_LIN-16",
+          "code": "LIN16",
+          "title": "Back to Basics: Understanding Latin and Greek Roots of English Words",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Greek and Latin Roots of English, 6th Edition",
+          "authors": "Tamara M. Green",
+          "edition": "6th Edition",
+          "isbn": "978-1538128633",
+          "assignment_role": "required",
+          "citation": "(Required) Tamara M. Green, The Greek and Latin Roots of English, 6th Edition (ISBN 978-1538128633)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "53db00df1218f8a01efaa4161be3e1736a8a8fd5f408d9e3ad83b70516a4868c"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-f5cd8aa2397646bfa427",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/love-s-madness-romeo-and-juliet-and-a-midsummer-night-s-dream/20261_LIT-90",
+      "source_title": "LIT 90 — Love’s Madness: Romeo and Juliet and A Midsummer Night’s Dream",
+      "source_course_code": "LIT90",
+      "source_course_title": "Love’s Madness: Romeo and Juliet and A Midsummer Night’s Dream",
+      "source_course_identity_excerpt": "LIT 90 — Love’s Madness: Romeo and Juliet and A Midsummer Night’s Dream",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) William Shakespeare, Barbara A. Mowat (Ed.), & Paul Werstine(Ed.), Romeo and Juliet, Folger Shakespeare Library (ISBN 978-1451621709)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_LIT-90",
+          "code": "LIT90",
+          "title": "Love’s Madness: Romeo and Juliet and A Midsummer Night’s Dream",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Romeo and Juliet, Folger Shakespeare Library",
+          "authors": "William Shakespeare, Barbara A. Mowat (Ed.), & Paul Werstine(Ed.)",
+          "edition": null,
+          "isbn": "978-1451621709",
+          "assignment_role": "optional",
+          "citation": "(Optional) William Shakespeare, Barbara A. Mowat (Ed.), & Paul Werstine(Ed.), Romeo and Juliet, Folger Shakespeare Library (ISBN 978-1451621709)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "A Midsummer Night’s Dream, Folger Shakespeare Library Updated Edition",
+          "authors": "William Shakespeare, Barbara A. Mowat (Ed), & Paul Werstine (Ed)",
+          "edition": null,
+          "isbn": "978-1501146213",
+          "assignment_role": "optional",
+          "citation": "(Optional) William Shakespeare, Barbara A. Mowat (Ed), & Paul Werstine (Ed), A Midsummer Night’s Dream, Folger Shakespeare Library Updated Edition (ISBN 978-1501146213)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "3826ddf2834a2c2adea234178fb8854a480e89c745d2c52253b00295879a1584"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-99db5fbc967d2309f179",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/romantic-poetry-nature-consciousness-and-the-sublime/20261_LIT-91",
+      "source_title": "LIT 91 — Romantic Poetry: Nature, Consciousness, and the Sublime",
+      "source_course_code": "LIT91",
+      "source_course_title": "Romantic Poetry: Nature, Consciousness, and the Sublime",
+      "source_course_identity_excerpt": "LIT 91 — Romantic Poetry: Nature, Consciousness, and the Sublime",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Mary Wollstonecraft Shelley & Percy Bysshe Shelley, History of a Six Week’s Tour (ISBN 978-0192858276)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_LIT-91",
+          "code": "LIT91",
+          "title": "Romantic Poetry: Nature, Consciousness, and the Sublime",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "History of a Six Week’s Tour",
+          "authors": "Mary Wollstonecraft Shelley & Percy Bysshe Shelley",
+          "edition": null,
+          "isbn": "978-0192858276",
+          "assignment_role": "required",
+          "citation": "(Required) Mary Wollstonecraft Shelley & Percy Bysshe Shelley, History of a Six Week’s Tour (ISBN 978-0192858276)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Shelley’s Poetry and Prose, 2nd ed.",
+          "authors": "Percy Bysshe Shelley",
+          "edition": null,
+          "isbn": "978-0393977523",
+          "assignment_role": "required",
+          "citation": "(Required) Percy Bysshe Shelley, Shelley’s Poetry and Prose, 2nd ed. (ISBN 978-0393977523)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Wordsworth’s Poetry and Prose",
+          "authors": "William Wordsworth",
+          "edition": null,
+          "isbn": "978-0393924787",
+          "assignment_role": "required",
+          "citation": "(Required) William Wordsworth, Wordsworth’s Poetry and Prose (ISBN 978-0393924787)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "dbd79700de27cdc0c14db60e66193b1f0cf12e7d7907a405b5b4acb99563d8e1"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-391b9c2323e60acf82e3",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-science-of-sleep-and-dreams/20261_MED-82",
+      "source_title": "MED 82 — The Science of Sleep and Dreams",
+      "source_course_code": "MED82",
+      "source_course_title": "The Science of Sleep and Dreams",
+      "source_course_identity_excerpt": "MED 82 — The Science of Sleep and Dreams",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Rafael Pelayo, How to Sleep (ISBN 978-1579659578)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_MED-82",
+          "code": "MED82",
+          "title": "The Science of Sleep and Dreams",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "How to Sleep",
+          "authors": "Rafael Pelayo",
+          "edition": null,
+          "isbn": "978-1579659578",
+          "assignment_role": "optional",
+          "citation": "(Optional) Rafael Pelayo, How to Sleep (ISBN 978-1579659578)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "df281a61a5c4a8245f8deb08785b76e6a66a035c67d86d9638884f3f94901540"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-0fc5f6f4b1c9ddb3256a",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/taking-inspiration-from-the-masters-personal-essay-workshop/20261_MEM-23-W",
+      "source_title": "MEM 23 W — Taking Inspiration from the Masters: Personal Essay Workshop",
+      "source_course_code": "MEM23W",
+      "source_course_title": "Taking Inspiration from the Masters: Personal Essay Workshop",
+      "source_course_identity_excerpt": "MEM 23 W — Taking Inspiration from the Masters: Personal Essay Workshop",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Judith Kitchen(Ed.), Short Takes: Brief Encounters with Contemporary Nonfiction (ISBN 978-0393326000)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_MEM-23-W",
+          "code": "MEM23W",
+          "title": "Taking Inspiration from the Masters: Personal Essay Workshop",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Short Takes: Brief Encounters with Contemporary Nonfiction",
+          "authors": "Judith Kitchen(Ed.)",
+          "edition": null,
+          "isbn": "978-0393326000",
+          "assignment_role": "optional",
+          "citation": "(Optional) Judith Kitchen(Ed.), Short Takes: Brief Encounters with Contemporary Nonfiction (ISBN 978-0393326000)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "10efbe554806d003bb498242321104677a5087d452a1387a82b73e6368e5d1f4"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-ac834f9f7ab1654052f1",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/play-the-acoustic-guitar-the-songs-of-the-rolling-stones-van-morrison-and-more/20261_MUS-202",
+      "source_title": "MUS 202 — Play the Acoustic Guitar: The Songs of the Rolling Stones, Van Morrison, and More",
+      "source_course_code": "MUS202",
+      "source_course_title": "Play the Acoustic Guitar: The Songs of the Rolling Stones, Van Morrison, and More",
+      "source_course_identity_excerpt": "MUS 202 — Play the Acoustic Guitar: The Songs of the Rolling Stones, Van Morrison, and More",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Will Schmid & Greg Koch, Hal Leonard Guitar Method Book 1, 2nd Edition (ISBN 978-0793533923)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_MUS-202",
+          "code": "MUS202",
+          "title": "Play the Acoustic Guitar: The Songs of the Rolling Stones, Van Morrison, and More",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Hal Leonard Guitar Method Book 1, 2nd Edition",
+          "authors": "Will Schmid & Greg Koch",
+          "edition": "2nd Edition",
+          "isbn": "978-0793533923",
+          "assignment_role": "required",
+          "citation": "(Required) Will Schmid & Greg Koch, Hal Leonard Guitar Method Book 1, 2nd Edition (ISBN 978-0793533923)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "b1dd1c15078eb525817cc9c98f5570612c7a506b27a37b4ba6d06eb8ac81a3e6"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-519602e994e9f187594e",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/saint-of-circumstance-the-music-of-bob-weir/20261_MUS-205",
+      "source_title": "MUS 205 — Saint of Circumstance: The Music of Bob Weir",
+      "source_course_code": "MUS205",
+      "source_course_title": "Saint of Circumstance: The Music of Bob Weir",
+      "source_course_identity_excerpt": "MUS 205 — Saint of Circumstance: The Music of Bob Weir",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Blair Jackson & David Gans, This Is All a Dream We Dreamed: An Oral History of the Grateful Dead (ISBN 978-1250098160)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_MUS-205",
+          "code": "MUS205",
+          "title": "Saint of Circumstance: The Music of Bob Weir",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "This Is All a Dream We Dreamed: An Oral History of the Grateful Dead",
+          "authors": "Blair Jackson & David Gans",
+          "edition": null,
+          "isbn": "978-1250098160",
+          "assignment_role": "optional",
+          "citation": "(Optional) Blair Jackson & David Gans, This Is All a Dream We Dreamed: An Oral History of the Grateful Dead (ISBN 978-1250098160)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "A Long, Strange Trip: The Inside History of the Grateful Dead",
+          "authors": "Dennis McNally",
+          "edition": null,
+          "isbn": "978-0767911863",
+          "assignment_role": "optional",
+          "citation": "(Optional) Dennis McNally, A Long, Strange Trip: The Inside History of the Grateful Dead (ISBN 978-0767911863)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "So Many Roads: The Life and TImes of the Grateful Dead",
+          "authors": "David Browne",
+          "edition": null,
+          "isbn": "978-0306824470",
+          "assignment_role": "optional",
+          "citation": "(Optional) David Browne, So Many Roads: The Life and TImes of the Grateful Dead (ISBN 978-0306824470)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Conversations with the Dead: The Grateful Dead Interview Book",
+          "authors": "David Gans",
+          "edition": null,
+          "isbn": "978-0306810992",
+          "assignment_role": "optional",
+          "citation": "(Optional) David Gans, Conversations with the Dead: The Grateful Dead Interview Book (ISBN 978-0306810992)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "827cd14d626d136393af4c59cf88fcaae1426e16467834c3bbb6db3dadacd980"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-160dcc7de8d473978227",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/write-a-novel-in-30-days-no-critics-no-fear/20261_NVL-37",
+      "source_title": "NVL 37 — Write a Novel in 30 Days: No Critics, No Fear",
+      "source_course_code": "NVL37",
+      "source_course_title": "Write a Novel in 30 Days: No Critics, No Fear",
+      "source_course_identity_excerpt": "NVL 37 — Write a Novel in 30 Days: No Critics, No Fear",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Matt Bell, Refuse to Be Done: How to Write and Rewrite a Novel in Three Drafts (ISBN 978-1641293419)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_NVL-37",
+          "code": "NVL37",
+          "title": "Write a Novel in 30 Days: No Critics, No Fear",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Refuse to Be Done: How to Write and Rewrite a Novel in Three Drafts",
+          "authors": "Matt Bell",
+          "edition": null,
+          "isbn": "978-1641293419",
+          "assignment_role": "optional",
+          "citation": "(Optional) Matt Bell, Refuse to Be Done: How to Write and Rewrite a Novel in Three Drafts (ISBN 978-1641293419)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "1fbf44fcfaca03579dceb89e2a5010583d2ebb6de9e433f7f6fd6ebc27752ada"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-606fbdcc96cb410b9130",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-A",
+      "source_title": "OWC 101 A — The Writing Life: Form and Theory of the Novel",
+      "source_course_code": "OWC101A",
+      "source_course_title": "The Writing Life: Form and Theory of the Novel",
+      "source_course_identity_excerpt": "OWC 101 A — The Writing Life: Form and Theory of the Novel",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Nancy Kress, Beginnings, Middles and Ends, 2nd Edition (ISBN 978-1599632193)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-101-A",
+          "code": "OWC101A",
+          "title": "The Writing Life: Form and Theory of the Novel",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Beginnings, Middles and Ends, 2nd Edition",
+          "authors": "Nancy Kress",
+          "edition": "2nd Edition",
+          "isbn": "978-1599632193",
+          "assignment_role": "required",
+          "citation": "(Required) Nancy Kress, Beginnings, Middles and Ends, 2nd Edition (ISBN 978-1599632193)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Nothing to See Here",
+          "authors": "Kevin Wilson",
+          "edition": null,
+          "isbn": "978-0062913494",
+          "assignment_role": "required",
+          "citation": "(Required) Kevin Wilson, Nothing to See Here (ISBN 978-0062913494)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Should the Waters Take Us",
+          "authors": "Stephanie Soileau",
+          "edition": null,
+          "isbn": "979-8217347025",
+          "assignment_role": "required",
+          "citation": "(Required) Stephanie Soileau, Should the Waters Take Us (ISBN 979-8217347025)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Modern Library Writer’s Workshop",
+          "authors": "Stephen Koch",
+          "edition": null,
+          "isbn": "978-0375755583",
+          "assignment_role": "required",
+          "citation": "(Required) Stephen Koch, The Modern Library Writer’s Workshop (ISBN 978-0375755583)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Art of Slow Writing: Reflections on Time, Craft, and Creativity",
+          "authors": "Louise Desalvo",
+          "edition": null,
+          "isbn": "978-1250051035",
+          "assignment_role": "optional",
+          "citation": "(Optional) Louise Desalvo, The Art of Slow Writing: Reflections on Time, Craft, and Creativity (ISBN 978-1250051035)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Saves the Cat! Writes a Novel",
+          "authors": "Jessica Brody",
+          "edition": null,
+          "isbn": "978-0399579745",
+          "assignment_role": "optional",
+          "citation": "(Optional) Jessica Brody, Saves the Cat! Writes a Novel (ISBN 978-0399579745)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "dbc88c596e45dfe4a89d2b9d1b651c2c843815282b909e0a3245a9da95fa9d9f"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-aafe00ad61d94639cae7",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-B",
+      "source_title": "OWC 101 B — The Writing Life: Form and Theory of the Novel",
+      "source_course_code": "OWC101B",
+      "source_course_title": "The Writing Life: Form and Theory of the Novel",
+      "source_course_identity_excerpt": "OWC 101 B — The Writing Life: Form and Theory of the Novel",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Claire Keegan, Small Things Like These (ISBN 978-0571368709)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-101-B",
+          "code": "OWC101B",
+          "title": "The Writing Life: Form and Theory of the Novel",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Small Things Like These",
+          "authors": "Claire Keegan",
+          "edition": null,
+          "isbn": "978-0571368709",
+          "assignment_role": "required",
+          "citation": "(Required) Claire Keegan, Small Things Like These (ISBN 978-0571368709)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Martyr!",
+          "authors": "Kaveh Akbar",
+          "edition": null,
+          "isbn": "978-0593685778",
+          "assignment_role": "required",
+          "citation": "(Required) Kaveh Akbar, Martyr! (ISBN 978-0593685778)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Beginnings, Middles, and Ends",
+          "authors": "Nancy Kress",
+          "edition": null,
+          "isbn": "978-1599632193",
+          "assignment_role": "required",
+          "citation": "(Required) Nancy Kress, Beginnings, Middles, and Ends (ISBN 978-1599632193)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Should the Waters Take Us",
+          "authors": "Stephanie Soileau",
+          "edition": null,
+          "isbn": "979-8217347025",
+          "assignment_role": "optional",
+          "citation": "(Optional) Stephanie Soileau, Should the Waters Take Us (ISBN 979-8217347025)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "7e10f5314eae3576fba62c7434839afa7a171a08ec483871d9c4179fa086b8f0"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-4d00fcf7a2a0b0b0363d",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-C",
+      "source_title": "OWC 101 C — The Writing Life: Form and Theory of the Novel",
+      "source_course_code": "OWC101C",
+      "source_course_title": "The Writing Life: Form and Theory of the Novel",
+      "source_course_identity_excerpt": "OWC 101 C — The Writing Life: Form and Theory of the Novel",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Nancy Kress, Element of Fiction: Beginnings, Middles and Ends (ISBN 978-1599632193)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-101-C",
+          "code": "OWC101C",
+          "title": "The Writing Life: Form and Theory of the Novel",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Element of Fiction: Beginnings, Middles and Ends",
+          "authors": "Nancy Kress",
+          "edition": null,
+          "isbn": "978-1599632193",
+          "assignment_role": "required",
+          "citation": "(Required) Nancy Kress, Element of Fiction: Beginnings, Middles and Ends (ISBN 978-1599632193)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Modern Library Writer’s Workshop",
+          "authors": "Stephen Koch",
+          "edition": null,
+          "isbn": "978-0375755583",
+          "assignment_role": "required",
+          "citation": "(Required) Stephen Koch, The Modern Library Writer’s Workshop (ISBN 978-0375755583)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "My Name Is Lucy Barton",
+          "authors": "Elizabeth Strout",
+          "edition": null,
+          "isbn": "978-0812979527",
+          "assignment_role": "required",
+          "citation": "(Required) Elizabeth Strout, My Name Is Lucy Barton (ISBN 978-0812979527)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Martyr!",
+          "authors": "Kaveh Akbar",
+          "edition": null,
+          "isbn": "978-0593685778",
+          "assignment_role": "required",
+          "citation": "(Required) Kaveh Akbar, Martyr! (ISBN 978-0593685778)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Should the Waters Take Us",
+          "authors": "Stephanie Soileau",
+          "edition": null,
+          "isbn": "979-8217347025",
+          "assignment_role": "optional",
+          "citation": "(Optional) Stephanie Soileau, Should the Waters Take Us (ISBN 979-8217347025)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "9abfbae2a974bfa012a11ccc648592e3165db16952ae429538a73191f6997f04"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-3a01e0d4ef5ad68c7cc3",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-D",
+      "source_title": "OWC 101 D — The Writing Life: Form and Theory of the Novel",
+      "source_course_code": "OWC101D",
+      "source_course_title": "The Writing Life: Form and Theory of the Novel",
+      "source_course_identity_excerpt": "OWC 101 D — The Writing Life: Form and Theory of the Novel",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Stephen Koch, Modern Library Writers' Workshop (ISBN 978-0375755583)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-101-D",
+          "code": "OWC101D",
+          "title": "The Writing Life: Form and Theory of the Novel",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Modern Library Writers' Workshop",
+          "authors": "Stephen Koch",
+          "edition": null,
+          "isbn": "978-0375755583",
+          "assignment_role": "required",
+          "citation": "(Required) Stephen Koch, Modern Library Writers' Workshop (ISBN 978-0375755583)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Syllabus: Notes From an Accidental Professor",
+          "authors": "Lynda Barry",
+          "edition": null,
+          "isbn": "978-1770461611",
+          "assignment_role": "required",
+          "citation": "(Required) Lynda Barry, Syllabus: Notes From an Accidental Professor (ISBN 978-1770461611)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Vanishing Half",
+          "authors": "Brit Bennett",
+          "edition": null,
+          "isbn": "978-0525536963",
+          "assignment_role": "required",
+          "citation": "(Required) Brit Bennett, The Vanishing Half (ISBN 978-0525536963)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Old School",
+          "authors": "Tobias Wolff",
+          "edition": null,
+          "isbn": "978-0375701498",
+          "assignment_role": "required",
+          "citation": "(Required) Tobias Wolff, Old School (ISBN 978-0375701498)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "49d20cc1c13f13601483f4e6df1f79a3aeaa23f7fdc9ea03f2d94909a375f86c"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-0994fdda3f59d4bc5539",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-E",
+      "source_title": "OWC 101 E — The Writing Life: Form and Theory of the Novel",
+      "source_course_code": "OWC101E",
+      "source_course_title": "The Writing Life: Form and Theory of the Novel",
+      "source_course_identity_excerpt": "OWC 101 E — The Writing Life: Form and Theory of the Novel",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Ernest Gaines, A Lesson Before Dying (ISBN 978-0375702709)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-101-E",
+          "code": "OWC101E",
+          "title": "The Writing Life: Form and Theory of the Novel",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "A Lesson Before Dying",
+          "authors": "Ernest Gaines",
+          "edition": null,
+          "isbn": "978-0375702709",
+          "assignment_role": "required",
+          "citation": "(Required) Ernest Gaines, A Lesson Before Dying (ISBN 978-0375702709)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Trust",
+          "authors": "Hernan Diaz",
+          "edition": null,
+          "isbn": "978-0593420324",
+          "assignment_role": "required",
+          "citation": "(Required) Hernan Diaz, Trust (ISBN 978-0593420324)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Write Away: One Novelist's Approach to Fiction and the Writing Life",
+          "authors": "Elizabeth George",
+          "edition": null,
+          "isbn": "978-0060560447",
+          "assignment_role": "required",
+          "citation": "(Required) Elizabeth George, Write Away: One Novelist's Approach to Fiction and the Writing Life (ISBN 978-0060560447)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Should the Waters Take Us",
+          "authors": "Stephanie Soileau",
+          "edition": null,
+          "isbn": "978-0385551786",
+          "assignment_role": "optional",
+          "citation": "(Optional) Stephanie Soileau, Should the Waters Take Us (ISBN 978-0385551786)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "d613e48edcff63c809c99f1dd5ffd9655a0807ebd92fa13068c9138bd195b831"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-e8516acfee0982573feb",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-in-memoir/20261_OWC-201-A",
+      "source_title": "OWC 201 A — The Writing Life: Form and Theory in Memoir",
+      "source_course_code": "OWC201A",
+      "source_course_title": "The Writing Life: Form and Theory in Memoir",
+      "source_course_identity_excerpt": "OWC 201 A — The Writing Life: Form and Theory in Memoir",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Elissa Altman, Permission: The New Memoirist and the Courage to Create (ISBN 978-1567927634)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-201-A",
+          "code": "OWC201A",
+          "title": "The Writing Life: Form and Theory in Memoir",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Permission: The New Memoirist and the Courage to Create",
+          "authors": "Elissa Altman",
+          "edition": null,
+          "isbn": "978-1567927634",
+          "assignment_role": "required",
+          "citation": "(Required) Elissa Altman, Permission: The New Memoirist and the Courage to Create (ISBN 978-1567927634)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "My Mother's Daughter: Finding Myself in My Family's Fractured Past",
+          "authors": "Tracy Clark-Flory",
+          "edition": null,
+          "isbn": "978-1668083321",
+          "assignment_role": "required",
+          "citation": "(Required) Tracy Clark-Flory, My Mother's Daughter: Finding Myself in My Family's Fractured Past (ISBN 978-1668083321)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "c2a669804fc9e293c41a7ea3da506fd7c6dd04d2cdbe2d3bea7f6e90d343acd6"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-5e798968a7900f416c50",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-in-memoir/20261_OWC-201-B",
+      "source_title": "OWC 201 B — The Writing Life: Form and Theory in Memoir",
+      "source_course_code": "OWC201B",
+      "source_course_title": "The Writing Life: Form and Theory in Memoir",
+      "source_course_identity_excerpt": "OWC 201 B — The Writing Life: Form and Theory in Memoir",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Tracy Clark-Flory, My Mother's Daughter: Finding Myself in My Family's Fractured Past (ISBN 978-1668083321)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-201-B",
+          "code": "OWC201B",
+          "title": "The Writing Life: Form and Theory in Memoir",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "My Mother's Daughter: Finding Myself in My Family's Fractured Past",
+          "authors": "Tracy Clark-Flory",
+          "edition": null,
+          "isbn": "978-1668083321",
+          "assignment_role": "required",
+          "citation": "(Required) Tracy Clark-Flory, My Mother's Daughter: Finding Myself in My Family's Fractured Past (ISBN 978-1668083321)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Permission: The New Memoirist and the Courage to Create",
+          "authors": "Elissa Altman",
+          "edition": null,
+          "isbn": "978-1567927634",
+          "assignment_role": "required",
+          "citation": "(Required) Elissa Altman, Permission: The New Memoirist and the Courage to Create (ISBN 978-1567927634)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "7ecbc0be63bf8c41ac3be4fe15c7485fe0c7d9df586aa0ca530c14862aefda21"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-11d51a9896fe6c2f6fdf",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-in-memoir/20261_OWC-201-C",
+      "source_title": "OWC 201 C — The Writing Life: Form and Theory in Memoir",
+      "source_course_code": "OWC201C",
+      "source_course_title": "The Writing Life: Form and Theory in Memoir",
+      "source_course_identity_excerpt": "OWC 201 C — The Writing Life: Form and Theory in Memoir",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Mary Karr, The Art of Memoir (ISBN 978-0062223074)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-201-C",
+          "code": "OWC201C",
+          "title": "The Writing Life: Form and Theory in Memoir",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Art of Memoir",
+          "authors": "Mary Karr",
+          "edition": null,
+          "isbn": "978-0062223074",
+          "assignment_role": "required",
+          "citation": "(Required) Mary Karr, The Art of Memoir (ISBN 978-0062223074)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "My Mother's Daughter: Finding Myself in My Family's Fractured Past",
+          "authors": "Tracy Clark-Flory",
+          "edition": null,
+          "isbn": "978-1668083321",
+          "assignment_role": "required",
+          "citation": "(Required) Tracy Clark-Flory, My Mother's Daughter: Finding Myself in My Family's Fractured Past (ISBN 978-1668083321)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "a996957d23beed0a0414e96416fc72b6fd656054a3021831ee2e4be1cc495c82"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-2eeab7b9a45091d6d052",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-iii-envisioning-an-ending/20261_OWC-205-A",
+      "source_title": "OWC 205 A — Memoir III: Envisioning an Ending",
+      "source_course_code": "OWC205A",
+      "source_course_title": "Memoir III: Envisioning an Ending",
+      "source_course_identity_excerpt": "OWC 205 A — Memoir III: Envisioning an Ending",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Tobias Wolff, This Boys Life (ISBN 978-0802136688)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-205-A",
+          "code": "OWC205A",
+          "title": "Memoir III: Envisioning an Ending",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "This Boys Life",
+          "authors": "Tobias Wolff",
+          "edition": null,
+          "isbn": "978-0802136688",
+          "assignment_role": "required",
+          "citation": "(Required) Tobias Wolff, This Boys Life (ISBN 978-0802136688)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Chronology of Water",
+          "authors": "Lidia Yuknavitch",
+          "edition": null,
+          "isbn": "978-0979018831",
+          "assignment_role": "required",
+          "citation": "(Required) Lidia Yuknavitch, The Chronology of Water (ISBN 978-0979018831)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "9d44c01d461e8e2535a6ef3eebbd58db76cf7873e4f61b6cb4f4d584a6365789"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-4919fddf95946c7660b7",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-iii-envisioning-an-ending/20261_OWC-205-B",
+      "source_title": "OWC 205 B — Memoir III: Envisioning an Ending",
+      "source_course_code": "OWC205B",
+      "source_course_title": "Memoir III: Envisioning an Ending",
+      "source_course_identity_excerpt": "OWC 205 B — Memoir III: Envisioning an Ending",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Vivian Gornick, Fierce Attachments (ISBN 978-0374529963)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-205-B",
+          "code": "OWC205B",
+          "title": "Memoir III: Envisioning an Ending",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Fierce Attachments",
+          "authors": "Vivian Gornick",
+          "edition": null,
+          "isbn": "978-0374529963",
+          "assignment_role": "required",
+          "citation": "(Required) Vivian Gornick, Fierce Attachments (ISBN 978-0374529963)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The White Mosque",
+          "authors": "Sofia Samatar",
+          "edition": null,
+          "isbn": "978-1646222032",
+          "assignment_role": "required",
+          "citation": "(Required) Sofia Samatar, The White Mosque (ISBN 978-1646222032)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Showing and Telling: Learn How to Show & When to Tell for Powerful & Balanced Writing",
+          "authors": "Laurie Alberts",
+          "edition": null,
+          "isbn": "978-1582977058",
+          "assignment_role": "required",
+          "citation": "(Required) Laurie Alberts, Showing and Telling: Learn How to Show & When to Tell for Powerful & Balanced Writing (ISBN 978-1582977058)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "14c6caaf2335366abb4f68002df4c84518bcc5c5209e0797246a484508cb563a"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-754a297e3fda8140fa0d",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-iii-envisioning-an-ending/20261_OWC-205-C",
+      "source_title": "OWC 205 C — Memoir III: Envisioning an Ending",
+      "source_course_code": "OWC205C",
+      "source_course_title": "Memoir III: Envisioning an Ending",
+      "source_course_identity_excerpt": "OWC 205 C — Memoir III: Envisioning an Ending",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Cameron Crowe, The Uncool, A Memior (ISBN 978-1668059432)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-205-C",
+          "code": "OWC205C",
+          "title": "Memoir III: Envisioning an Ending",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Uncool, A Memior",
+          "authors": "Cameron Crowe",
+          "edition": null,
+          "isbn": "978-1668059432",
+          "assignment_role": "required",
+          "citation": "(Required) Cameron Crowe, The Uncool, A Memior (ISBN 978-1668059432)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Crying in H Mart, A Memior",
+          "authors": "Michelle Zauner",
+          "edition": null,
+          "isbn": "978-1984898951",
+          "assignment_role": "required",
+          "citation": "(Required) Michelle Zauner, Crying in H Mart, A Memior (ISBN 978-1984898951)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "dde0bdd73af55c04e48fbf8416c43363205d91ff1c4fb5b1a347c3a7862f35c9"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-518ab2e8809293305496",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-A",
+      "source_title": "OWC 305 A — Novel III: Subtext, Theme, and Language",
+      "source_course_code": "OWC305A",
+      "source_course_title": "Novel III: Subtext, Theme, and Language",
+      "source_course_identity_excerpt": "OWC 305 A — Novel III: Subtext, Theme, and Language",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Tobias Wolff, Old School (ISBN 978-0375701498)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-305-A",
+          "code": "OWC305A",
+          "title": "Novel III: Subtext, Theme, and Language",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Old School",
+          "authors": "Tobias Wolff",
+          "edition": null,
+          "isbn": "978-0375701498",
+          "assignment_role": "optional",
+          "citation": "(Optional) Tobias Wolff, Old School (ISBN 978-0375701498)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "The Vanishing Half",
+          "authors": "Brit Bennett",
+          "edition": null,
+          "isbn": "978-0525536963",
+          "assignment_role": "optional",
+          "citation": "(Optional) Brit Bennett, The Vanishing Half (ISBN 978-0525536963)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "The Buddha in the Attic",
+          "authors": "Julia Otsuka",
+          "edition": null,
+          "isbn": "978-0307744425",
+          "assignment_role": "optional",
+          "citation": "(Optional) Julia Otsuka, The Buddha in the Attic (ISBN 978-0307744425)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "The Namesake",
+          "authors": "Jhumpa Lahiri",
+          "edition": null,
+          "isbn": "978-0358062684",
+          "assignment_role": "optional",
+          "citation": "(Optional) Jhumpa Lahiri, The Namesake (ISBN 978-0358062684)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Writing Subtext: What Lies Beneath",
+          "authors": "Linda Seger",
+          "edition": null,
+          "isbn": "978-1615932580",
+          "assignment_role": "required",
+          "citation": "(Required) Linda Seger, Writing Subtext: What Lies Beneath (ISBN 978-1615932580)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "f9e7324185d2da0d04a6427e4e561d1786d89223b53f1b716e2ccec063163b5c"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-a1e2e4f65c37917c8321",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-B",
+      "source_title": "OWC 305 B — Novel III: Subtext, Theme, and Language",
+      "source_course_code": "OWC305B",
+      "source_course_title": "Novel III: Subtext, Theme, and Language",
+      "source_course_identity_excerpt": "OWC 305 B — Novel III: Subtext, Theme, and Language",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Dorothy B. Hughes, In a Lonely Place (ISBN 978-1681371474)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-305-B",
+          "code": "OWC305B",
+          "title": "Novel III: Subtext, Theme, and Language",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "In a Lonely Place",
+          "authors": "Dorothy B. Hughes",
+          "edition": null,
+          "isbn": "978-1681371474",
+          "assignment_role": "required",
+          "citation": "(Required) Dorothy B. Hughes, In a Lonely Place (ISBN 978-1681371474)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "dfe47042e67b1287ef8f7d4260b9cc1b51c216550c73507f2809b83f4a223441"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-63aa695a147fc47deacc",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-C",
+      "source_title": "OWC 305 C — Novel III: Subtext, Theme, and Language",
+      "source_course_code": "OWC305C",
+      "source_course_title": "Novel III: Subtext, Theme, and Language",
+      "source_course_identity_excerpt": "OWC 305 C — Novel III: Subtext, Theme, and Language",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Jeanette Winterson, The Passion (ISBN 978-0802135223)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-305-C",
+          "code": "OWC305C",
+          "title": "Novel III: Subtext, Theme, and Language",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The Passion",
+          "authors": "Jeanette Winterson",
+          "edition": null,
+          "isbn": "978-0802135223",
+          "assignment_role": "required",
+          "citation": "(Required) Jeanette Winterson, The Passion (ISBN 978-0802135223)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "authors": "Gabrielle Zevin",
+          "edition": null,
+          "isbn": "978-0593466490",
+          "assignment_role": "required",
+          "citation": "(Required) Gabrielle Zevin, Tomorrow, and Tomorrow, and Tomorrow (ISBN 978-0593466490)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "3c37d1a85dff85bc2f0aa8c4a96f3dab0b059413129b44b7b82e457bfd144cac"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-bc477340b061669efd0a",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-D",
+      "source_title": "OWC 305 D — Novel III: Subtext, Theme, and Language",
+      "source_course_code": "OWC305D",
+      "source_course_title": "Novel III: Subtext, Theme, and Language",
+      "source_course_identity_excerpt": "OWC 305 D — Novel III: Subtext, Theme, and Language",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Jane Smiley, 13 Ways of Looking at the Novel (ISBN 978-1400033188)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-305-D",
+          "code": "OWC305D",
+          "title": "Novel III: Subtext, Theme, and Language",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "13 Ways of Looking at the Novel",
+          "authors": "Jane Smiley",
+          "edition": null,
+          "isbn": "978-1400033188",
+          "assignment_role": "required",
+          "citation": "(Required) Jane Smiley, 13 Ways of Looking at the Novel (ISBN 978-1400033188)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Remains of the Day, Paperback",
+          "authors": "Kazuo Ishiguro",
+          "edition": null,
+          "isbn": "978-0679731726",
+          "assignment_role": "required",
+          "citation": "(Required) Kazuo Ishiguro, The Remains of the Day, Paperback (ISBN 978-0679731726)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "715472a20b65ac2aad6ae26d63117dca69fa6270fa2ba9ce924e3b8bb8addec4"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-193a4fb294146f8b96df",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-E",
+      "source_title": "OWC 305 E — Novel III: Subtext, Theme, and Language",
+      "source_course_code": "OWC305E",
+      "source_course_title": "Novel III: Subtext, Theme, and Language",
+      "source_course_identity_excerpt": "OWC 305 E — Novel III: Subtext, Theme, and Language",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Zadie Smith, On Beauty (ISBN 978-0143037743)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_OWC-305-E",
+          "code": "OWC305E",
+          "title": "Novel III: Subtext, Theme, and Language",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "On Beauty",
+          "authors": "Zadie Smith",
+          "edition": null,
+          "isbn": "978-0143037743",
+          "assignment_role": "required",
+          "citation": "(Required) Zadie Smith, On Beauty (ISBN 978-0143037743)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "88abe8bf6cf86db762c1c89078020d824a5327c055b29148ff333e650048a5ea"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-845df4a69eabe0afafd8",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-meaning-of-life-kierkegaard-nietzsche-and-more/20261_PHI-91",
+      "source_title": "PHI 91 — The Meaning of Life: Kierkegaard, Nietzsche, and More",
+      "source_course_code": "PHI91",
+      "source_course_title": "The Meaning of Life: Kierkegaard, Nietzsche, and More",
+      "source_course_identity_excerpt": "PHI 91 — The Meaning of Life: Kierkegaard, Nietzsche, and More",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Søren Kierkegaard & Alastair Hannay (Trans), Fear and Trembling, Penguin Classics (ISBN 978-0140444490)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_PHI-91",
+          "code": "PHI91",
+          "title": "The Meaning of Life: Kierkegaard, Nietzsche, and More",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Fear and Trembling, Penguin Classics",
+          "authors": "Søren Kierkegaard & Alastair Hannay (Trans)",
+          "edition": null,
+          "isbn": "978-0140444490",
+          "assignment_role": "required",
+          "citation": "(Required) Søren Kierkegaard & Alastair Hannay (Trans), Fear and Trembling, Penguin Classics (ISBN 978-0140444490)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Sickness Unto Death, Penguin Classics",
+          "authors": "Søren Kierkegaard & Alastair Hannay (Trans)",
+          "edition": null,
+          "isbn": "978-0140445336",
+          "assignment_role": "required",
+          "citation": "(Required) Søren Kierkegaard & Alastair Hannay (Trans), The Sickness Unto Death, Penguin Classics (ISBN 978-0140445336)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Gay Science",
+          "authors": "Friedrich Nietzsche & Walter Kaufmann (Trans)",
+          "edition": null,
+          "isbn": "978-0394719856",
+          "assignment_role": "required",
+          "citation": "(Required) Friedrich Nietzsche & Walter Kaufmann (Trans), The Gay Science (ISBN 978-0394719856)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "Twilight of the Idols and The Anti-Christ, Penguin",
+          "authors": "Friedrich Nietzsche & R. J. Hollingdale (Trans)",
+          "edition": null,
+          "isbn": "978-0140445145",
+          "assignment_role": "required",
+          "citation": "(Required) Friedrich Nietzsche & R. J. Hollingdale (Trans), Twilight of the Idols and The Anti-Christ, Penguin (ISBN 978-0140445145)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "efe89a208888a8ec1279314e4236599a0308e6eefa73b7a7c8d6b7e1eadb6d74"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-310ffb2143ea87797c36",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/creative-writing/getting-to-the-quick-of-it-poetry-workshop/20261_POET-47-W",
+      "source_title": "POET 47 W — Getting to the Quick of It: Poetry Workshop",
+      "source_course_code": "POET47W",
+      "source_course_title": "Getting to the Quick of It: Poetry Workshop",
+      "source_course_identity_excerpt": "POET 47 W — Getting to the Quick of It: Poetry Workshop",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Asa Drake, Maybe the Body (ISBN 978-1963108682)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_POET-47-W",
+          "code": "POET47W",
+          "title": "Getting to the Quick of It: Poetry Workshop",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Maybe the Body",
+          "authors": "Asa Drake",
+          "edition": null,
+          "isbn": "978-1963108682",
+          "assignment_role": "required",
+          "citation": "(Required) Asa Drake, Maybe the Body (ISBN 978-1963108682)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "After Image",
+          "authors": "Jenny George",
+          "edition": null,
+          "isbn": "978-1556596957",
+          "assignment_role": "required",
+          "citation": "(Required) Jenny George, After Image (ISBN 978-1556596957)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "The Poet's Companion: A Guide to the Pleasures of Writing Poetry",
+          "authors": "Kim Addonizio & Dorianne Laux",
+          "edition": null,
+          "isbn": "978-0393316544",
+          "assignment_role": "required",
+          "citation": "(Required) Kim Addonizio & Dorianne Laux, The Poet's Companion: A Guide to the Pleasures of Writing Poetry (ISBN 978-0393316544)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "ed74f5ed2604e5d7e49f10fcd32e94571ced95b3392fc57dfeef901cf755bbbf"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-d7c830b3888dc9f3a510",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/demystifying-the-middle-east/20261_POL-177",
+      "source_title": "POL 177 — Demystifying the Middle East",
+      "source_course_code": "POL177",
+      "source_course_title": "Demystifying the Middle East",
+      "source_course_identity_excerpt": "POL 177 — Demystifying the Middle East",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) James L. Gelvin, The New Middle East: What Everyone Needs to Know (ISBN 978-0197622094)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_POL-177",
+          "code": "POL177",
+          "title": "Demystifying the Middle East",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "The New Middle East: What Everyone Needs to Know",
+          "authors": "James L. Gelvin",
+          "edition": null,
+          "isbn": "978-0197622094",
+          "assignment_role": "required",
+          "citation": "(Required) James L. Gelvin, The New Middle East: What Everyone Needs to Know (ISBN 978-0197622094)",
+          "role_evidence": "Required"
+        },
+        {
+          "title": "A History of the Modern Middle East",
+          "authors": "William L. Cleveland & Martin Bunton",
+          "edition": null,
+          "isbn": "978-0367516468",
+          "assignment_role": "required",
+          "citation": "(Required) William L. Cleveland & Martin Bunton, A History of the Modern Middle East (ISBN 978-0367516468)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "fc62890982c1e851df9fc8304dc582e1c8952d889425a57acb550419660a8ea0"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-0962c138ba6ffa15aa17",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/will-america-fail-the-midterms-the-state-of-democracy-at-home-and-abroad/20261_POL-72-H",
+      "source_title": "POL 72 H — Will America Fail the Midterms? The State of Democracy at Home and Abroad",
+      "source_course_code": "POL72H",
+      "source_course_title": "Will America Fail the Midterms? The State of Democracy at Home and Abroad",
+      "source_course_identity_excerpt": "POL 72 H — Will America Fail the Midterms? The State of Democracy at Home and Abroad",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) James P. Steyer, Which Side of History?: How Technology Is Reshaping Democracy and Our Lives (ISBN 978-1797205168)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_POL-72-H",
+          "code": "POL72H",
+          "title": "Will America Fail the Midterms? The State of Democracy at Home and Abroad",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Which Side of History?: How Technology Is Reshaping Democracy and Our Lives",
+          "authors": "James P. Steyer",
+          "edition": null,
+          "isbn": "978-1797205168",
+          "assignment_role": "optional",
+          "citation": "(Optional) James P. Steyer, Which Side of History?: How Technology Is Reshaping Democracy and Our Lives (ISBN 978-1797205168)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "012f623363f04731f640d9762eb37d0c32ffac8c1a629cb238147bb3f8d23d68"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-edba4d7b43b6be71038e",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/will-america-fail-the-midterms-the-state-of-democracy-at-home-and-abroad/20261_POL-72-Z",
+      "source_title": "POL 72 Z — Will America Fail the Midterms? The State of Democracy at Home and Abroad",
+      "source_course_code": "POL72Z",
+      "source_course_title": "Will America Fail the Midterms? The State of Democracy at Home and Abroad",
+      "source_course_identity_excerpt": "POL 72 Z — Will America Fail the Midterms? The State of Democracy at Home and Abroad",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) James P. Steyer, Which Side of History?: How Technology Is Reshaping Democracy and Our Lives (ISBN 978-1797205168)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_POL-72-Z",
+          "code": "POL72Z",
+          "title": "Will America Fail the Midterms? The State of Democracy at Home and Abroad",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Which Side of History?: How Technology Is Reshaping Democracy and Our Lives",
+          "authors": "James P. Steyer",
+          "edition": null,
+          "isbn": "978-1797205168",
+          "assignment_role": "optional",
+          "citation": "(Optional) James P. Steyer, Which Side of History?: How Technology Is Reshaping Democracy and Our Lives (ISBN 978-1797205168)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Regime Change: Inside the Imperial Presidency of Donald Trump",
+          "authors": "aggie Haberman & Jonathan Swan",
+          "edition": null,
+          "isbn": "978-1668067246",
+          "assignment_role": "optional",
+          "citation": "(Optional) aggie Haberman & Jonathan Swan, Regime Change: Inside the Imperial Presidency of Donald Trump (ISBN 978-1668067246)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "743b2d0b705be4d9886bbdaa2f0d6d9f244715b40ecfaffe211beec5cb0e5583"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-8c32ad8b7d9237b949b9",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-neuroscience-of-emotions-and-regulation/20261_PSY-08",
+      "source_title": "PSY 08 — The Neuroscience of Emotions and Regulation",
+      "source_course_code": "PSY08",
+      "source_course_title": "The Neuroscience of Emotions and Regulation",
+      "source_course_identity_excerpt": "PSY 08 — The Neuroscience of Emotions and Regulation",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Lisa Feldman Barrett, How Emotions are Made: The Secret Life of the Brain (ISBN 978-1328915436)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_PSY-08",
+          "code": "PSY08",
+          "title": "The Neuroscience of Emotions and Regulation",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "How Emotions are Made: The Secret Life of the Brain",
+          "authors": "Lisa Feldman Barrett",
+          "edition": null,
+          "isbn": "978-1328915436",
+          "assignment_role": "optional",
+          "citation": "(Optional) Lisa Feldman Barrett, How Emotions are Made: The Secret Life of the Brain (ISBN 978-1328915436)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Understanding Emotions",
+          "authors": "Dacher Keltner, Keith Oatley, &, Jennifer M. Jenkins",
+          "edition": null,
+          "isbn": "978-1119492566",
+          "assignment_role": "optional",
+          "citation": "(Optional) Dacher Keltner, Keith Oatley, &, Jennifer M. Jenkins , Understanding Emotions (ISBN 978-1119492566)",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "Emotions",
+          "authors": "Michelle N. Shiota & James W. Kalat",
+          "edition": null,
+          "isbn": "978-0190635510",
+          "assignment_role": "optional",
+          "citation": "(Optional) Michelle N. Shiota & James W. Kalat, Emotions (ISBN 978-0190635510)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "bd80c300b66e72fe1048c3f36719304bcb9416802700293bf083930976daa0a6"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-b4ca4bbe665c08f0fed1",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-making-of-genius-creativity-purpose-and-extraordinary-achievement/20261_PSY-104",
+      "source_title": "PSY 104 — The Making of Genius: Creativity, Purpose, and Extraordinary Achievement",
+      "source_course_code": "PSY104",
+      "source_course_title": "The Making of Genius: Creativity, Purpose, and Extraordinary Achievement",
+      "source_course_identity_excerpt": "PSY 104 — The Making of Genius: Creativity, Purpose, and Extraordinary Achievement",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optioinal) Mihaly Czikszentmihalyi, Creativity: The Psychology of Discovery and Invention (ISBN 978-0062283252)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_PSY-104",
+          "code": "PSY104",
+          "title": "The Making of Genius: Creativity, Purpose, and Extraordinary Achievement",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Creativity: The Psychology of Discovery and Invention",
+          "authors": "(Optioinal) Mihaly Czikszentmihalyi",
+          "edition": null,
+          "isbn": "978-0062283252",
+          "assignment_role": "not-stated",
+          "citation": "(Optioinal) Mihaly Czikszentmihalyi, Creativity: The Psychology of Discovery and Invention (ISBN 978-0062283252)",
+          "role_evidence": null
+        },
+        {
+          "title": "Creating Minds: An Anatomy of Creativity Seen Through the Lives of Freud, Einstein, Picasso, Stravinsky, Eliot, Graham, and Ghandi",
+          "authors": "Howard Gardner",
+          "edition": null,
+          "isbn": "978-0465027743",
+          "assignment_role": "optional",
+          "citation": "(Optional) Howard Gardner, Creating Minds: An Anatomy of Creativity Seen Through the Lives of Freud, Einstein, Picasso, Stravinsky, Eliot, Graham, and Ghandi (ISBN 978-0465027743 )",
+          "role_evidence": "Optional"
+        },
+        {
+          "title": "The Path to Purpose: How Young People Find Their Calling in Life",
+          "authors": "William Damon",
+          "edition": null,
+          "isbn": "978-1416537243",
+          "assignment_role": "optional",
+          "citation": "(Optional) William Damon, The Path to Purpose: How Young People Find Their Calling in Life (ISBN 978-1416537243 )",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "961648a7256250d00de181e419f794bc1aa7f2f2bf150980191ddbe54e84f04d"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-c071da3daaeb2cdbc06c",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-spanish-part-i/20261_SPA-01",
+      "source_title": "SPA 01 — Beginning Spanish: Part I",
+      "source_course_code": "SPA01",
+      "source_course_title": "Beginning Spanish: Part I",
+      "source_course_identity_excerpt": "SPA 01 — Beginning Spanish: Part I",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Jose Blanco, Adelante! 1, 3rd edition (w/ code for Supersite Plus and WebSAM workbook) (ISBN 978-1543321036)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_SPA-01",
+          "code": "SPA01",
+          "title": "Beginning Spanish: Part I",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Adelante! 1, 3rd edition (w/ code for Supersite Plus and WebSAM workbook)",
+          "authors": "Jose Blanco",
+          "edition": "3rd edition",
+          "isbn": "978-1543321036",
+          "assignment_role": "required",
+          "citation": "(Required) Jose Blanco, Adelante! 1, 3rd edition (w/ code for Supersite Plus and WebSAM workbook) (ISBN 978-1543321036)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "b3f383c61ff1d689ecf658c50c317fed2930d2a6dd8422833e8b46fa69aefd7e"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-564bc9753155cbaa0210",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-spanish-part-iv/20261_SPA-04",
+      "source_title": "SPA 04 — Beginning Spanish: Part IV",
+      "source_course_code": "SPA04",
+      "source_course_title": "Beginning Spanish: Part IV",
+      "source_course_identity_excerpt": "SPA 04 — Beginning Spanish: Part IV",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Jose Blanco, Adelante! 3, 3rd Edition (ISBN 978-1543321111)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_SPA-04",
+          "code": "SPA04",
+          "title": "Beginning Spanish: Part IV",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Adelante! 3, 3rd Edition",
+          "authors": "Jose Blanco",
+          "edition": "3rd Edition",
+          "isbn": "978-1543321111",
+          "assignment_role": "required",
+          "citation": "(Required) Jose Blanco, Adelante! 3, 3rd Edition (ISBN 978-1543321111)",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "105f895538bc75fba149f4e156324294efe4ecb6d2a096c186b13879f4e6cc6d"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-6dc3efa87f18ee817336",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/beginning-programming-in-python/20261_TECH-46",
+      "source_title": "TECH 46 — Beginning Programming in Python",
+      "source_course_code": "TECH46",
+      "source_course_title": "Beginning Programming in Python",
+      "source_course_identity_excerpt": "TECH 46 — Beginning Programming in Python",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Required) Al Sweigart, Automate the Boring Stuff with Python, 2nd or newer (ISBN 978-1593279929 )",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_TECH-46",
+          "code": "TECH46",
+          "title": "Beginning Programming in Python",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Automate the Boring Stuff with Python, 2nd or newer",
+          "authors": "Al Sweigart",
+          "edition": null,
+          "isbn": "978-1593279929",
+          "assignment_role": "required",
+          "citation": "(Required) Al Sweigart, Automate the Boring Stuff with Python, 2nd or newer (ISBN 978-1593279929 )",
+          "role_evidence": "Required"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "07ee3797215e001c7512a70bed70b789121ca1371f642ef3bdb53444c11b40f5"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-4cf11bab5542113f0e3b",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/machine-learning-for-business-with-python/20261_TECH-68",
+      "source_title": "TECH 68 — Machine Learning for Business with Python",
+      "source_course_code": "TECH68",
+      "source_course_title": "Machine Learning for Business with Python",
+      "source_course_identity_excerpt": "TECH 68 — Machine Learning for Business with Python",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Optional) Aurélien Géron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems, 2nd Edition (ISBN 978-1492032649)",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_TECH-68",
+          "code": "TECH68",
+          "title": "Machine Learning for Business with Python",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems, 2nd Edition",
+          "authors": "Aurélien Géron",
+          "edition": "2nd Edition",
+          "isbn": "978-1492032649",
+          "assignment_role": "optional",
+          "citation": "(Optional) Aurélien Géron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems, 2nd Edition (ISBN 978-1492032649)",
+          "role_evidence": "Optional"
+        }
+      ],
+      "gaps": [
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "dba13302a85e1b374efb6b28ed0c091c35b0a5f627a0cb824cc44e477f7c95ad"
+      },
+      "source_identity_basis": "source-header"
+    },
+    {
+      "evidence_id": "stanford-continuing-cfb5687bf69c8507a816",
+      "institution": "Stanford University",
+      "source_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/your-next-life-chapter-a-design-thinking-and-behavioral-science-based-approach/20261_WELL-11",
+      "source_title": "WELL 11 — Your Next Life Chapter: A Design Thinking and Behavioral Science–Based Approach",
+      "source_course_code": "WELL11",
+      "source_course_title": "Your Next Life Chapter: A Design Thinking and Behavioral Science–Based Approach",
+      "source_course_identity_excerpt": "WELL 11 — Your Next Life Chapter: A Design Thinking and Behavioral Science–Based Approach",
+      "source_year": "2026",
+      "source_kind": "official-course-reading-metadata",
+      "evidence_excerpt": "(Choice) Viktor Frank, Man’s Search for Meaning (ISBN 978-0807014271 )",
+      "evidence_location": "Public course metadata > Textbooks for this course",
+      "matches": [
+        {
+          "inventory": "stanford-continuing-courses-2026-10-01",
+          "course_key": "stanford:continuing:20261_WELL-11",
+          "code": "WELL11",
+          "title": "Your Next Life Chapter: A Design Thinking and Behavioral Science–Based Approach",
+          "match_basis": "exact-code-and-title"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Man’s Search for Meaning",
+          "authors": "Viktor Frank",
+          "edition": null,
+          "isbn": "978-0807014271",
+          "assignment_role": "not-stated",
+          "citation": "(Choice) Viktor Frank, Man’s Search for Meaning (ISBN 978-0807014271 )",
+          "role_evidence": null
+        },
+        {
+          "title": "Mindset: The New Psychology of Success",
+          "authors": "Carol Dweck",
+          "edition": null,
+          "isbn": "978-0345472328",
+          "assignment_role": "not-stated",
+          "citation": "(Choice) Carol Dweck, Mindset: The New Psychology of Success (ISBN 978-0345472328)",
+          "role_evidence": null
+        },
+        {
+          "title": "Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead",
+          "authors": "Brene Brown",
+          "edition": null,
+          "isbn": "978-1592408412",
+          "assignment_role": "not-stated",
+          "citation": "(Choice) Brene Brown, Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead (ISBN 978-1592408412)",
+          "role_evidence": null
+        },
+        {
+          "title": "Atomic Habits: An Easy & Proven Way to Build Good Habits and Break Bad Ones",
+          "authors": "James Clear",
+          "edition": null,
+          "isbn": "979-8999178299",
+          "assignment_role": "not-stated",
+          "citation": "(Choice) James Clear, Atomic Habits: An Easy & Proven Way to Build Good Habits and Break Bad Ones (ISBN 979-8999178299)",
+          "role_evidence": null
+        },
+        {
+          "title": "Rewire Your Anxious Brain: : How to Use the Neuroscience of Fear to Overcome Anxiety, Panic, and Worry",
+          "authors": "Catherine Pittman & Elizabeth Karle",
+          "edition": null,
+          "isbn": "978-1648486388",
+          "assignment_role": "not-stated",
+          "citation": "(Choice) Catherine Pittman & Elizabeth Karle, Rewire Your Anxious Brain: : How to Use the Neuroscience of Fear to Overcome Anxiety, Panic, and Worry (ISBN 978-1648486388)",
+          "role_evidence": null
+        }
+      ],
+      "gaps": [
+        "Unparsed textbook entry retained: See syllabus for details, Students will be assigned to read one of the listed books.",
+        "Continuing Studies nondegree source; not a degree-program course or complete current reading list."
+      ],
+      "acquisition_provenance": {
+        "method": "public-native-html-course-metadata",
+        "checked_on": "2026-10-01",
+        "body_sha256": "b572aec6911ebdc5d67022de1e4d5856c7dcecebe1b249351edb0c9534e2f62d"
+      },
+      "source_identity_basis": "source-header"
+    }
+  ]
+}

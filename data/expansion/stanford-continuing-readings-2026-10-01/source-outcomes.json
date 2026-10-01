@@ -1,0 +1,1157 @@
+[
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/courses-by-course-code",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/courses-by-course-code",
+    "body_sha256": "e28c4e80cf0efd89ad6a3a4816f37532a822af2991332a39a8bcdf1fd1dfd766"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/sitemap.xml",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/sitemap.xml",
+    "body_sha256": "c309f856a63497fe02101a7e0579bba346258f062891e5d267cbf1c435915786"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/art-and-archaeology-of-persia/20261_ARC-118",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/art-and-archaeology-of-persia/20261_ARC-118",
+    "body_sha256": "1ed36209920da5abfde884f55e9bd502d81ba5fac1863e76a92d7be9db7072fc"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-cantor-arts-center-a-story-of-art-architecture-and-resilience/20261_ARCH-05",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-cantor-arts-center-a-story-of-art-architecture-and-resilience/20261_ARCH-05",
+    "body_sha256": "4186fb9468e9db49364940447f05ac2c65d28f15dbedc5949ab5dc2c260c7ff3"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/drawing-the-realistic-portrait/20261_ART-132",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/drawing-the-realistic-portrait/20261_ART-132",
+    "body_sha256": "09e372c6ef82995891fad28de94d6a9469104fa8212aee31d4f1a3aed584e497"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/painting-from-observation/20261_ART-187",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/painting-from-observation/20261_ART-187",
+    "body_sha256": "637fb6a5238098774ea5de9d7d12c8200de3dd6d568ce2f0e58b5ac2fd9e1988"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/drawing-flowers-an-introduction-to-botanical-art/20261_ART-20",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/drawing-flowers-an-introduction-to-botanical-art/20261_ART-20",
+    "body_sha256": "f10ff9cbebaf5f9bef7a7f38ea4924b132cc51c47fc178c39d0b273e4dc0a50f"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/from-idea-to-launch-create-and-produce-your-own-podcast/20261_ART-21",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/from-idea-to-launch-create-and-produce-your-own-podcast/20261_ART-21",
+    "body_sha256": "7834694b99e8949bdf76ca5e6541a595b382ed3d84faf5ba047d506a547163a4"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/farm-to-palette-watercolor-painting-for-beginners/20261_ART-34",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/farm-to-palette-watercolor-painting-for-beginners/20261_ART-34",
+    "body_sha256": "2859b57d832453d7495b5c52f29a743af198991a0dc954dac72e1b1b028a5d30"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-sketchbook-drawing-creativity-into-daily-life/20261_ART-39",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-sketchbook-drawing-creativity-into-daily-life/20261_ART-39",
+    "body_sha256": "f56229350575f702b386e7b3ddd25a5f9329e3f93944d25c9787c18af0f1f033"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-landscape-drawing/20261_ART-40",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-landscape-drawing/20261_ART-40",
+    "body_sha256": "ba7e71d9dfdcbf888fad2f65db94cd2f584074fb6bbe8f0d327d194686083922"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/drawing-and-painting-birds-a-naturalist-s-approach-to-art-and-observation/20261_ART-45",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/drawing-and-painting-birds-a-naturalist-s-approach-to-art-and-observation/20261_ART-45",
+    "body_sha256": "d0593b7439b99aaadf6c5589336ee3da4318216893c3eea9a6c2dbd910f76f0c"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/calligraphy-and-letterform-history-methods-and-practice/20261_ART-50",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/calligraphy-and-letterform-history-methods-and-practice/20261_ART-50",
+    "body_sha256": "2e7c89df3c00b7b6892eb88532c4c0fa1d3c1cafddac20694c7d76de64441278"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/art-and-anatomy-drawing-the-human-hand/20261_ART-69",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/art-and-anatomy-drawing-the-human-hand/20261_ART-69",
+    "body_sha256": "aa30f9cee6d251eb76461420e09f6511764f376daec169929a384eeccc80100b"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/explorations-in-mixed-media-unleashing-creativity-through-daily-practice/20261_ART-98-W",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/explorations-in-mixed-media-unleashing-creativity-through-daily-practice/20261_ART-98-W",
+    "body_sha256": "eb4cca67d7f6113563a23fde2106127a19de0541291ab070e1441a0dab55a6cf"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/masterworks-uncovering-hidden-meaning-within-great-paintings/20261_ARTH-46",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/masterworks-uncovering-hidden-meaning-within-great-paintings/20261_ARTH-46",
+    "body_sha256": "abec6d137e0a24dba9147f73c0c6c916ca7e541cbdef1fd4ba6c93a443336113"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/medium-as-message-how-materials-shape-meaning-in-art/20261_ARTH-65",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/medium-as-message-how-materials-shape-meaning-in-art/20261_ARTH-65",
+    "body_sha256": "ff242dec1708def3d93df87c80dfcbfb441b6ea39f6e68ed497e1819ea1b142a"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/navigate-the-workplace-managing-up-down-and-across/20261_BUS-126",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/navigate-the-workplace-managing-up-down-and-across/20261_BUS-126",
+    "body_sha256": "1371344281052c0d0d7fcc64fcc4de3d8d3593448a9b18b9d94d16d24d3a185b"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/how-to-think-like-a-futurist/20261_BUS-132",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/how-to-think-like-a-futurist/20261_BUS-132",
+    "body_sha256": "e6f3c71aeba0527325ee27518f087e8b1027446350a8ac31575de48efc59b91d"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/high-performance-habits-for-rising-managers/20261_BUS-138",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/high-performance-habits-for-rising-managers/20261_BUS-138",
+    "body_sha256": "9be64d494a885a0f019d68d2128fcf7c24039295680fc780a19f0eff5242be98"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/how-to-build-and-grow-a-saas-startup/20261_BUS-144",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/how-to-build-and-grow-a-saas-startup/20261_BUS-144",
+    "body_sha256": "3592b2017a2db1d94ed9d784bcd57b58dc5e3e5cdedb9fc3abda7a6b0bb3244c"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-driven-product-development-workshop/20261_BUS-146",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-driven-product-development-workshop/20261_BUS-146",
+    "body_sha256": "34aaa69c6335e0f1102b1aae6c69cf31c91c6a6d0c83d0ee3e53252e314f6f38"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-powered-leadership-transforming-impact-in-the-digital-age/20261_BUS-148",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-powered-leadership-transforming-impact-in-the-digital-age/20261_BUS-148",
+    "body_sha256": "7ab54d6c00433b0954aebbce0253bc50f539ca9c53780231d816d65331ec7b98"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/agentic-ai-for-workplace-productivity/20261_BUS-162",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/agentic-ai-for-workplace-productivity/20261_BUS-162",
+    "body_sha256": "53ba6f55a2e1ebf0536b57bed23f1b506223ec431b6ffaa40ec0dfbfde0da99c"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/develop-an-authentic-leadership-presence/20261_BUS-170",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/develop-an-authentic-leadership-presence/20261_BUS-170",
+    "body_sha256": "41d410c4f8d88db6de7df81fcd2480249e415ccb242f702ad4a67af1d268b4e0"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/unlock-financial-freedom-a-smart-and-practical-guide-to-early-retirement/20261_BUS-177",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/unlock-financial-freedom-a-smart-and-practical-guide-to-early-retirement/20261_BUS-177",
+    "body_sha256": "07e5c900ff43b3969d805981de000013f6250c472b12b24268b430bf45edc995"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/building-generative-and-agentic-ai-products-a-first-principles-guide-for-product-managers/20261_BUS-190",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/building-generative-and-agentic-ai-products-a-first-principles-guide-for-product-managers/20261_BUS-190",
+    "body_sha256": "4676bd1c7e2a0c9e06c28cb78641805aea68e04f23bda3de5fa369cd2f27d3b0"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/before-you-build-idea-validation-for-startups-and-innovation-teams/20261_BUS-211",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/before-you-build-idea-validation-for-startups-and-innovation-teams/20261_BUS-211",
+    "body_sha256": "4489541429ddc8fef5155d31acb7e03d26191e79a7ee144802caa4f186a36843"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/introduction-to-project-management-tools-for-achieving-success/20261_BUS-259",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/introduction-to-project-management-tools-for-achieving-success/20261_BUS-259",
+    "body_sha256": "e4ab89cafdf26a8305a344a8d3c6ab752b57eb89e3d5f8cd1f4ce1d88f5f2bf2"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/women-leaders-mastering-organizational-strategy/20261_BUS-276",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/women-leaders-mastering-organizational-strategy/20261_BUS-276",
+    "body_sha256": "7702497e11cbf91f616d4b8972f50f7de405650af2f17bc7043559e64c893da3"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/work-smarter-systems-for-managing-complexity/20261_BUS-303",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/work-smarter-systems-for-managing-complexity/20261_BUS-303",
+    "body_sha256": "5ebaad93e42cb97e23779d816c0cbff1576346cbb9ffb1002e4c21570eb4972d"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/why-stocks-move-a-framework-for-understanding-market-behavior/20261_BUS-304",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/why-stocks-move-a-framework-for-understanding-market-behavior/20261_BUS-304",
+    "body_sha256": "ea4a4fb89ec448ce3724f7aa1add9c34fc7b25add769568ce7089c2c61ed20b6"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/financial-planning-and-business-decision-making/20261_BUS-306",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/financial-planning-and-business-decision-making/20261_BUS-306",
+    "body_sha256": "a68e11b262e1d2b543776fc1a4344d2c482719304a23e7264f2ac58c336fc641"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/executive-presence-in-action/20261_BUS-307",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/executive-presence-in-action/20261_BUS-307",
+    "body_sha256": "c07127d5a52a29829ebff70609fdcd787260ddefc738384b5fe29d390f438d67"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-powered-content-strategy-from-seo-to-geo/20261_BUS-308",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-powered-content-strategy-from-seo-to-geo/20261_BUS-308",
+    "body_sha256": "ecbd3be084ea151c5ed29c35c13983a7722f7b9cbe0abf1ecb5e70ef85e480fa"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/leadership-judgment-and-decision-making-in-the-age-of-ai/20261_BUS-310",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/leadership-judgment-and-decision-making-in-the-age-of-ai/20261_BUS-310",
+    "body_sha256": "0dfa0f456eda786c6c182b207cb342aa8fbfa993cde4dbca03dae6c3d9f0d09d"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-driven-product-strategy-from-technical-excellence-to-market-resonance/20261_BUS-311",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-driven-product-strategy-from-technical-excellence-to-market-resonance/20261_BUS-311",
+    "body_sha256": "fc2b5350bcc62ec79f9a859202354fc3e2bac88b5cb30c27b0e0d41b7205220b"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/launching-from-idea-to-reality-a-practical-course-for-first-time-startup-founders/20261_BUS-81",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/launching-from-idea-to-reality-a-practical-course-for-first-time-startup-founders/20261_BUS-81",
+    "body_sha256": "73706b33ed42654b46af03fb6e32b98e2aa963e62381572e6e26a3c35208f3e4"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/euripidean-tragedy-power-passion-and-punishment/20261_CLA-48",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/euripidean-tragedy-power-passion-and-punishment/20261_CLA-48",
+    "body_sha256": "6abb8ee94579766762c4abccb936a2b5745f736176f79c707d5542db7ffb2dad"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/ancient-rome-and-its-legacies/20261_CLA-85",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/ancient-rome-and-its-legacies/20261_CLA-85",
+    "body_sha256": "56f78a6627556ef9ada0f902df90d558ea0790c6d219202b260e27d223491ed5"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/cities-of-intrigue-london-paris-berlin-and-vienna/20261_CLS-135",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/cities-of-intrigue-london-paris-berlin-and-vienna/20261_CLS-135",
+    "body_sha256": "40af818af7c51dedb3ad3863e783e3dc60984fcfeb4082b9aee16c95630ac5e4"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/medicine-the-uncertain-art/20261_CLS-138",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/medicine-the-uncertain-art/20261_CLS-138",
+    "body_sha256": "8e44cfe5114497b5e67b123b706cdd086ca83eb009ec1d762e287935abae916d"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/american-wilderness-and-its-discontents-an-mla-style-course/20261_CLS-141",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/american-wilderness-and-its-discontents-an-mla-style-course/20261_CLS-141",
+    "body_sha256": "cf4fafbd7b2cdbcd369b9328dde8903ff9bc60e46389a3c1787877dc7c3fea53"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/modern-odysseys-homer-in-the-20th-century-an-mla-style-course/20261_CLS-202",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/modern-odysseys-homer-in-the-20th-century-an-mla-style-course/20261_CLS-202",
+    "body_sha256": "9c29a7579fb75a2c08e6c4195e3bca92380782603479de7e2090f68ca3113cb7"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/idea-to-book-deal-develop-the-nonfiction-book-that-only-you-can-write/20261_CNF-99",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/idea-to-book-deal-develop-the-nonfiction-book-that-only-you-can-write/20261_CNF-99",
+    "body_sha256": "2d9ba88baf85c63b474b37f276011d7407536cdfc0850ecd73a7351591288625"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/communication-essentials-for-work-and-life/20261_COM-101",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/communication-essentials-for-work-and-life/20261_COM-101",
+    "body_sha256": "58bcdb2d308633e1b287b3fa0a8bbf8941ac189d98954e6c6c76b6c8d419c653"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/dialogue-and-the-art-of-impossible-conversations/20261_COM-107",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/dialogue-and-the-art-of-impossible-conversations/20261_COM-107",
+    "body_sha256": "31c2bb2af99317db65b65f50e5215d98c1f189cece38f130cca5281e6c0c7b2f"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/unscripted-presence-the-art-of-public-speaking/20261_COM-108",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/unscripted-presence-the-art-of-public-speaking/20261_COM-108",
+    "body_sha256": "50751bbbdb58a3ebbf1b482d4d6d83b0b85940cc1b0c3d78d5c36bec6d5b7ea0"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/clarity-structure-and-impact-delivering-persuasive-presentations/20261_COM-109",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/clarity-structure-and-impact-delivering-persuasive-presentations/20261_COM-109",
+    "body_sha256": "16f4ac96f71b75f7bec75f8aae1af1f1d6a163aefe026925a75915e6c5af65d9"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/building-interpersonal-skills-an-experiential-workshop/20261_COM-19",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/building-interpersonal-skills-an-experiential-workshop/20261_COM-19",
+    "body_sha256": "7c0868ff09379ceddad2bdb25ad6652e8d12f802fe74b9792b396fa88b1223af"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/think-on-your-feet-an-improviser-s-guide-to-business-and-communication/20261_COM-66",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/think-on-your-feet-an-improviser-s-guide-to-business-and-communication/20261_COM-66",
+    "body_sha256": "36670ca8e0535dc1ef63665fd99c45784d002964095905a72c1e979f7690170f"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/public-relations-playbook-media-messaging-and-reputation/20261_COM-97",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/public-relations-playbook-media-messaging-and-reputation/20261_COM-97",
+    "body_sha256": "b00ac2e5e6e3065611f5b7c93d7c6e495e385f4a037eff753b618d34c60fdfb7"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/how-to-use-storytelling-to-pitch-your-ideas/20261_COM-98",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/how-to-use-storytelling-to-pitch-your-ideas/20261_COM-98",
+    "body_sha256": "4cee40a1170b44f1b7b9b73fddd2a95acc1a1f07d5a0d74b251edf04354a7aab"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/presenting-with-confidence-skills-for-non-native-english-speakers/20261_COM-99",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/presenting-with-confidence-skills-for-non-native-english-speakers/20261_COM-99",
+    "body_sha256": "c2d5b1c7e54a1350fa5a336bb44448c5827d4c719d0a87f3a6dde6c15b467c87"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/romance-club-a-guided-writing-group/20261_CW-113",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/romance-club-a-guided-writing-group/20261_CW-113",
+    "body_sha256": "a3c43ac3e5192f4090589d71766db2fd1ad7725d25a5b35d63149283b5b61d57"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/ignite-your-imagination-a-generative-course/20261_CW-114-WA",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/ignite-your-imagination-a-generative-course/20261_CW-114-WA",
+    "body_sha256": "27882a67e8e041166360a45465898f0c1c018bad86ee1227233a4da5b1fa4490"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/ignite-your-imagination-a-generative-course/20261_CW-114-WB",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/ignite-your-imagination-a-generative-course/20261_CW-114-WB",
+    "body_sha256": "e63a2ab5c65f4e03ed322cc483125d33a9a93390a76f14617482dd67e164721c"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/between-memory-and-imagination-a-generative-retreat-for-fiction-and-memoir-writers/20261_CW-115",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/between-memory-and-imagination-a-generative-retreat-for-fiction-and-memoir-writers/20261_CW-115",
+    "body_sha256": "35e0bfab8f5eee8b088c699455a95008419f3abb5454ca9b3aa337c0e84e53f6"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/speakeasy-the-pleasures-of-writing-good-dialogue/20261_CW-165",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/speakeasy-the-pleasures-of-writing-good-dialogue/20261_CW-165",
+    "body_sha256": "2a3b1741fb7799b6e42153dc419689035920bab5f1bd94ee3fee4112e50f3b58"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-bleeding-pounding-heart-of-prose-the-art-and-craft-of-the-sentence/20261_CW-25",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-bleeding-pounding-heart-of-prose-the-art-and-craft-of-the-sentence/20261_CW-25",
+    "body_sha256": "7d2bfa768ffbef08d0c43d5b90450ae341e2f1481c3ccd3897941ce33caa41e7"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/beyond-scene-the-secrets-to-writing-page-turning-summary/20261_CW-80",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/beyond-scene-the-secrets-to-writing-page-turning-summary/20261_CW-80",
+    "body_sha256": "8f222c8f26a702f7c8d63db3f870c5b4011949bf7ba12acb71527b0a6a858cd5"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/reading-like-a-writer-and-writing-like-a-reader/20261_CW-86",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/reading-like-a-writer-and-writing-like-a-reader/20261_CW-86",
+    "body_sha256": "b6872ac1edc98329accd4a995ca16c9d1789c8071bd5f109583548e553d9cca2"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/strange-sparks-unlocking-stories-through-the-uncanny-and-supernatural/20261_CW-96",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/strange-sparks-unlocking-stories-through-the-uncanny-and-supernatural/20261_CW-96",
+    "body_sha256": "05a21a81368040571670f12fbd1613fd4f3307ea67823c7fcfdc5d20f255173b"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/killer-fiction-mysteries-thrillers-and-horror-workshop/20261_CW-98-W",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/killer-fiction-mysteries-thrillers-and-horror-workshop/20261_CW-98-W",
+    "body_sha256": "b46c437102d8ac420bfb4b683df707514571b65511f82831e24abb8dc2578ecf"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-hip-hop-dance/20261_DAN-33",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-hip-hop-dance/20261_DAN-33",
+    "body_sha256": "0ce6a07c31de7946cbd0a6734f0acd6bc773533cf4bcb5ff95d889eb17b96d8b"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-ballet/20261_DAN-40",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-ballet/20261_DAN-40",
+    "body_sha256": "34fbcf8b7fafc6049a093408b4690358b28fdb7368d85ed62358c0bc00a029f5"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/economics-of-fine-art/20261_ECON-10",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/economics-of-fine-art/20261_ECON-10",
+    "body_sha256": "c4c46768f00b7b04c22affe2488b0e104e65397e2bf996306920a596ac06c65a"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/teaching-deliberative-democracy-civil-discourse-in-the-k-12-classroom/20261_EDU-09",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/teaching-deliberative-democracy-civil-discourse-in-the-k-12-classroom/20261_EDU-09",
+    "body_sha256": "57d68577269583790369731aed087ea2a57a153966f00656eed05f3e879443f4"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/autumn-fermentation-from-harvest-to-pantry/20261_FD-08",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/autumn-fermentation-from-harvest-to-pantry/20261_FD-08",
+    "body_sha256": "aa55fe7fb23733acb8e80fe0736061f0f0fbe9239a942bbdb0efccce496872a0"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/fiction-club-a-guided-writing-group/20261_FICT-118",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/fiction-club-a-guided-writing-group/20261_FICT-118",
+    "body_sha256": "82d2a5fd001aff6add935826e85597bf4f139271dc094dbb178f99a7298d88b7"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/build-a-story-from-the-ground-up-short-fiction-workshop/20261_FICT-54-W",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/build-a-story-from-the-ground-up-short-fiction-workshop/20261_FICT-54-W",
+    "body_sha256": "8bebb2fc28005f328b67dffe0df0ad297078fc5bbf2b986c85a4c30d54608cae"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/writing-character-driven-fiction/20261_FICT-92-W",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/writing-character-driven-fiction/20261_FICT-92-W",
+    "body_sha256": "34cfd9de72956b72867e04e4366eb7ae708e10df0a23f7c4098337f385ba4d3a"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/writing-character-driven-fiction/20261_FICT-92-WB",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/writing-character-driven-fiction/20261_FICT-92-WB",
+    "body_sha256": "dbdfd9a2e28bd734ba24af86e281c19715b049b7c2a94c12fdb2922bb97941d7"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/flash-fiction-workshop-five-stories-in-five-weeks/20261_FICT-99-W",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/flash-fiction-workshop-five-stories-in-five-weeks/20261_FICT-99-W",
+    "body_sha256": "532980f106428696af02b9711ee40e9cfd47185701fa051dc85dd2e297992682"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/film-noir-the-glamour-and-the-grit-1950-65/20261_FLM-171",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/film-noir-the-glamour-and-the-grit-1950-65/20261_FLM-171",
+    "body_sha256": "b365d252394a959982262d441ab6b9d61c1748e56761f403605f00a265ddbde5"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/auteur-cinema-six-directors-and-their-signature-styles/20261_FLM-172",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/auteur-cinema-six-directors-and-their-signature-styles/20261_FLM-172",
+    "body_sha256": "6e09a64842c47276cdc17241ef4922d14e739b53a450053972c5f1ca3184a2b6"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-french-part-i/20261_FRN-01",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-french-part-i/20261_FRN-01",
+    "body_sha256": "3b105141e11bd8573c57ede5fc6921104aeaa8d5e38e39e23cf6dc8064729ea5"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/vladimir-lenin-hero-tyrant-revolutionary/20261_HIS-203",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/vladimir-lenin-hero-tyrant-revolutionary/20261_HIS-203",
+    "body_sha256": "3c37eabf2610e23863d69867f03d36cd822a1fa1738d54aebea8c88e9ec3c3b1"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/sunken-history-six-iconic-shipwrecks/20261_HIS-204",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/sunken-history-six-iconic-shipwrecks/20261_HIS-204",
+    "body_sha256": "18cf2c5b6738ae052e0a249d273c3346c3c6729694255afa17a0746d7c9e48dc"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/from-samurai-to-superpower-japan-s-modern-century-1850-1950/20261_HIS-26",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/from-samurai-to-superpower-japan-s-modern-century-1850-1950/20261_HIS-26",
+    "body_sha256": "ee039ef8d5b36844b56ec7212487a80e2a356e2abc9bbb545f7527edde7f71e0"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-italian-part-i/20261_ITA-01",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-italian-part-i/20261_ITA-01",
+    "body_sha256": "f5a7a712ced40341f88215d75b93e34581b925828fdb0e4f65b03ed427fb3cfc"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/back-to-basics-understanding-latin-and-greek-roots-of-english-words/20261_LIN-16",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/back-to-basics-understanding-latin-and-greek-roots-of-english-words/20261_LIN-16",
+    "body_sha256": "53db00df1218f8a01efaa4161be3e1736a8a8fd5f408d9e3ad83b70516a4868c"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/love-s-madness-romeo-and-juliet-and-a-midsummer-night-s-dream/20261_LIT-90",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/love-s-madness-romeo-and-juliet-and-a-midsummer-night-s-dream/20261_LIT-90",
+    "body_sha256": "3826ddf2834a2c2adea234178fb8854a480e89c745d2c52253b00295879a1584"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/romantic-poetry-nature-consciousness-and-the-sublime/20261_LIT-91",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/romantic-poetry-nature-consciousness-and-the-sublime/20261_LIT-91",
+    "body_sha256": "dbd79700de27cdc0c14db60e66193b1f0cf12e7d7907a405b5b4acb99563d8e1"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/diet-and-gene-expression-you-are-what-you-eat/20261_MED-103",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/diet-and-gene-expression-you-are-what-you-eat/20261_MED-103",
+    "body_sha256": "e647edd41a197744bebb89a463f2c0050c6f789902eac4fed51fac609f783e3e"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-anatomy-at-stanford-medicine-exploring-the-forearm-wrist-and-hand/20261_MED-30",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-anatomy-at-stanford-medicine-exploring-the-forearm-wrist-and-hand/20261_MED-30",
+    "body_sha256": "64b134087ba9ecdef3d1e2dd4428c0d080ba7d13822ca026808766ab78b4eaac"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/sports-nutrition/20261_MED-46",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/sports-nutrition/20261_MED-46",
+    "body_sha256": "b0c58107b0e536a1da2ba2abe8f0dc322dd91c16f705111da6cbeb1ad1c94a39"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-science-of-sleep-and-dreams/20261_MED-82",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-science-of-sleep-and-dreams/20261_MED-82",
+    "body_sha256": "df281a61a5c4a8245f8deb08785b76e6a66a035c67d86d9638884f3f94901540"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/what-makes-us-sick-exploring-the-molecular-roots-of-human-disease/20261_MED-85",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/what-makes-us-sick-exploring-the-molecular-roots-of-human-disease/20261_MED-85",
+    "body_sha256": "d17186b9050e68e527fda9df60efc4e8c06016faf4c8cee1a32977384d00c64b"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-producer-s-chair-how-movies-and-tv-get-made/20261_MEDIA-04",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-producer-s-chair-how-movies-and-tv-get-made/20261_MEDIA-04",
+    "body_sha256": "6a26f1ddaabfe9d5e1fe9ec0f7ac2349004b37bad55e41dbf08ce1a1401960a6"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-club-a-guided-writing-group/20261_MEM-112-A",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-club-a-guided-writing-group/20261_MEM-112-A",
+    "body_sha256": "666b45131ab86c25c282fea916a17fdf3922926a450c0158cebb45f74dab456d"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-club-a-guided-writing-group/20261_MEM-112-B",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-club-a-guided-writing-group/20261_MEM-112-B",
+    "body_sha256": "2bb408ebb234f924b98bd15ded7818a9fc7ebc8d45cfabf4fdc975723729ed08"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/exquisite-attention-personal-essay-workshop/20261_MEM-119-W",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/exquisite-attention-personal-essay-workshop/20261_MEM-119-W",
+    "body_sha256": "344c0e04b7c6ab1d8df4924f197c95242108f4644b0edc945d02b4d747573872"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/taking-inspiration-from-the-masters-personal-essay-workshop/20261_MEM-23-W",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/taking-inspiration-from-the-masters-personal-essay-workshop/20261_MEM-23-W",
+    "body_sha256": "10efbe554806d003bb498242321104677a5087d452a1387a82b73e6368e5d1f4"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/play-the-acoustic-guitar-the-songs-of-the-rolling-stones-van-morrison-and-more/20261_MUS-202",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/play-the-acoustic-guitar-the-songs-of-the-rolling-stones-van-morrison-and-more/20261_MUS-202",
+    "body_sha256": "b1dd1c15078eb525817cc9c98f5570612c7a506b27a37b4ba6d06eb8ac81a3e6"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/paul-simon-and-the-making-of-a-global-sound/20261_MUS-204",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/paul-simon-and-the-making-of-a-global-sound/20261_MUS-204",
+    "body_sha256": "1fba2203963a980df6fd6b77b6e9e4259dcd81c5e117b9e2fd9466f7fad21485"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/saint-of-circumstance-the-music-of-bob-weir/20261_MUS-205",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/saint-of-circumstance-the-music-of-bob-weir/20261_MUS-205",
+    "body_sha256": "827cd14d626d136393af4c59cf88fcaae1426e16467834c3bbb6db3dadacd980"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/write-a-novel-in-30-days-no-critics-no-fear/20261_NVL-37",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/write-a-novel-in-30-days-no-critics-no-fear/20261_NVL-37",
+    "body_sha256": "1fbf44fcfaca03579dceb89e2a5010583d2ebb6de9e433f7f6fd6ebc27752ada"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-speculative-and-the-fantastic-novel-workshop/20261_NVL-53-W",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-speculative-and-the-fantastic-novel-workshop/20261_NVL-53-W",
+    "body_sha256": "7a7c891a95b488d040718d981f557d99c446afddcf0ac50b9f3a33ee27cee780"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-club-a-guided-writing-group/20261_NVL-54",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-club-a-guided-writing-group/20261_NVL-54",
+    "body_sha256": "1eacf53fc2093db03ee1b93232af3b221131011c73225fba87d90bf2d4331a7f"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/beyond-chapter-one-novel-workshop-for-manuscripts-in-progress/20261_NVL-58",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/beyond-chapter-one-novel-workshop-for-manuscripts-in-progress/20261_NVL-58",
+    "body_sha256": "986170c2be39a454ff03f863a0b7179c5981852c298155ced1a0cb0292901509"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-A",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-A",
+    "body_sha256": "dbc88c596e45dfe4a89d2b9d1b651c2c843815282b909e0a3245a9da95fa9d9f"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-B",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-B",
+    "body_sha256": "7e10f5314eae3576fba62c7434839afa7a171a08ec483871d9c4179fa086b8f0"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-C",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-C",
+    "body_sha256": "9abfbae2a974bfa012a11ccc648592e3165db16952ae429538a73191f6997f04"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-D",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-D",
+    "body_sha256": "49d20cc1c13f13601483f4e6df1f79a3aeaa23f7fdc9ea03f2d94909a375f86c"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-E",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-of-the-novel/20261_OWC-101-E",
+    "body_sha256": "d613e48edcff63c809c99f1dd5ffd9655a0807ebd92fa13068c9138bd195b831"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-in-memoir/20261_OWC-201-A",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-in-memoir/20261_OWC-201-A",
+    "body_sha256": "c2a669804fc9e293c41a7ea3da506fd7c6dd04d2cdbe2d3bea7f6e90d343acd6"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-in-memoir/20261_OWC-201-B",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-in-memoir/20261_OWC-201-B",
+    "body_sha256": "7ecbc0be63bf8c41ac3be4fe15c7485fe0c7d9df586aa0ca530c14862aefda21"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-in-memoir/20261_OWC-201-C",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-writing-life-form-and-theory-in-memoir/20261_OWC-201-C",
+    "body_sha256": "a996957d23beed0a0414e96416fc72b6fd656054a3021831ee2e4be1cc495c82"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-iii-envisioning-an-ending/20261_OWC-205-A",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-iii-envisioning-an-ending/20261_OWC-205-A",
+    "body_sha256": "9d44c01d461e8e2535a6ef3eebbd58db76cf7873e4f61b6cb4f4d584a6365789"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-iii-envisioning-an-ending/20261_OWC-205-B",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-iii-envisioning-an-ending/20261_OWC-205-B",
+    "body_sha256": "14c6caaf2335366abb4f68002df4c84518bcc5c5209e0797246a484508cb563a"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-iii-envisioning-an-ending/20261_OWC-205-C",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/memoir-iii-envisioning-an-ending/20261_OWC-205-C",
+    "body_sha256": "dde0bdd73af55c04e48fbf8416c43363205d91ff1c4fb5b1a347c3a7862f35c9"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-A",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-A",
+    "body_sha256": "f9e7324185d2da0d04a6427e4e561d1786d89223b53f1b716e2ccec063163b5c"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-B",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-B",
+    "body_sha256": "dfe47042e67b1287ef8f7d4260b9cc1b51c216550c73507f2809b83f4a223441"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-C",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-C",
+    "body_sha256": "3c37d1a85dff85bc2f0aa8c4a96f3dab0b059413129b44b7b82e457bfd144cac"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-D",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-D",
+    "body_sha256": "715472a20b65ac2aad6ae26d63117dca69fa6270fa2ba9ce924e3b8bb8addec4"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-E",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/novel-iii-subtext-theme-and-language/20261_OWC-305-E",
+    "body_sha256": "88abe8bf6cf86db762c1c89078020d824a5327c055b29148ff333e650048a5ea"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-A",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-A",
+    "body_sha256": "85cef8e0fa566c686ff5daf68fecc2c980e80db6d8e1f3601acbfbdb0e728bc5"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-B",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-B",
+    "body_sha256": "cbe973bafbea7c120a5b80d5da0a93319ac89a908cc37f33106c4a339e63132b"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-C",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-C",
+    "body_sha256": "f1a25d39f3fda01e0c06a25f55ec50f1881da9659d8f63ce1095b0cdab73e091"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-D",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-D",
+    "body_sha256": "85265be8a49a29eacd55d57129e02ef4378d0b2879662109e497ddf68702232e"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-E",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-E",
+    "body_sha256": "3e89f32351a648a99d52c77967cf0d0b6843bb2fb876fa3ce62bb80275ff9f83"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-F",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/one-on-one-tutorial-novel/20261_OWC-310-F",
+    "body_sha256": "7e1edd02736477b6f983fd6068c4b3ad624b517503bca11ca74968baf81445a8"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-meaning-of-life-kierkegaard-nietzsche-and-more/20261_PHI-91",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-meaning-of-life-kierkegaard-nietzsche-and-more/20261_PHI-91",
+    "body_sha256": "efe89a208888a8ec1279314e4236599a0308e6eefa73b7a7c8d6b7e1eadb6d74"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/digital-photography-basics/20261_PHOTO-07",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/digital-photography-basics/20261_PHOTO-07",
+    "body_sha256": "88c028a6529cab3411ae491c2b36699d95997c0b67dc4526215901cfd2e0d5a7"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-daily-photograph-developing-your-creative-intuition/20261_PHOTO-10",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-daily-photograph-developing-your-creative-intuition/20261_PHOTO-10",
+    "body_sha256": "152eb036e92e90e42d5bc122d7d4bada1193ae6a4256970dc6b475ba4cee1a99"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/capturing-the-action-sports-photography/20261_PHOTO-209",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/capturing-the-action-sports-photography/20261_PHOTO-209",
+    "body_sha256": "11431b395310aaca3c03f86aed8cf509f577f6bc4fe6647fbfa4f5989822918f"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-iphoneography-using-your-smartphone-to-make-extraordinary-images/20261_PHOTO-32",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/introduction-to-iphoneography-using-your-smartphone-to-make-extraordinary-images/20261_PHOTO-32",
+    "body_sha256": "74d94b335030bdfd286fb1770cec8f0579837afa0b3cfdeee00447cf342c55a9"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/getting-to-the-quick-of-it-poetry-workshop/20261_POET-47-W",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/getting-to-the-quick-of-it-poetry-workshop/20261_POET-47-W",
+    "body_sha256": "ed74f5ed2604e5d7e49f10fcd32e94571ced95b3392fc57dfeef901cf755bbbf"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-power-of-plain-language-poetry-workshop/20261_POET-48",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/creative-writing/the-power-of-plain-language-poetry-workshop/20261_POET-48",
+    "body_sha256": "772eac435baede88dc0be9841f0234b5404f187e148c98a988201ed516c5c9a9"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/demystifying-the-middle-east/20261_POL-177",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/demystifying-the-middle-east/20261_POL-177",
+    "body_sha256": "fc62890982c1e851df9fc8304dc582e1c8952d889425a57acb550419660a8ea0"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/india-the-united-states-and-the-new-geopolitics-of-asia/20261_POL-40",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/india-the-united-states-and-the-new-geopolitics-of-asia/20261_POL-40",
+    "body_sha256": "8f25c53690320a81f8f00c93dc98ea7f421af5cbc635c87370bd1a7b710cfc25"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/will-america-fail-the-midterms-the-state-of-democracy-at-home-and-abroad/20261_POL-72-H",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/will-america-fail-the-midterms-the-state-of-democracy-at-home-and-abroad/20261_POL-72-H",
+    "body_sha256": "012f623363f04731f640d9762eb37d0c32ffac8c1a629cb238147bb3f8d23d68"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/will-america-fail-the-midterms-the-state-of-democracy-at-home-and-abroad/20261_POL-72-Z",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/will-america-fail-the-midterms-the-state-of-democracy-at-home-and-abroad/20261_POL-72-Z",
+    "body_sha256": "743b2d0b705be4d9886bbdaa2f0d6d9f244715b40ecfaffe211beec5cb0e5583"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-neuroscience-of-emotions-and-regulation/20261_PSY-08",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-neuroscience-of-emotions-and-regulation/20261_PSY-08",
+    "body_sha256": "bd80c300b66e72fe1048c3f36719304bcb9416802700293bf083930976daa0a6"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-making-of-genius-creativity-purpose-and-extraordinary-achievement/20261_PSY-104",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/the-making-of-genius-creativity-purpose-and-extraordinary-achievement/20261_PSY-104",
+    "body_sha256": "961648a7256250d00de181e419f794bc1aa7f2f2bf150980191ddbe54e84f04d"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/cultivating-calm-exploring-spiritual-wellness/20261_REL-89",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/cultivating-calm-exploring-spiritual-wellness/20261_REL-89",
+    "body_sha256": "0afdb828a7750888bd64b206733bb6b5009fbae8c2a65d5ec48b3216dd010119"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-spanish-part-i/20261_SPA-01",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-spanish-part-i/20261_SPA-01",
+    "body_sha256": "b3f383c61ff1d689ecf658c50c317fed2930d2a6dd8422833e8b46fa69aefd7e"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-spanish-part-iv/20261_SPA-04",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/beginning-spanish-part-iv/20261_SPA-04",
+    "body_sha256": "105f895538bc75fba149f4e156324294efe4ecb6d2a096c186b13879f4e6cc6d"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/seeing-the-game-a-basketball-masterclass/20261_SPT-15-H",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/seeing-the-game-a-basketball-masterclass/20261_SPT-15-H",
+    "body_sha256": "b7ca85a13ca560ad9cfa17598e55bc89233f71f56c93fe48e70a6509911e9783"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/seeing-the-game-a-basketball-masterclass/20261_SPT-15-Z",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/seeing-the-game-a-basketball-masterclass/20261_SPT-15-Z",
+    "body_sha256": "1b12b7711e91461fe251dd35cecf18098a3bbab9b3a35cc1028a7183b7b12aa0"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/stanford-distinguished-faculty-lecture-series/20261_SSU-119",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/stanford-distinguished-faculty-lecture-series/20261_SSU-119",
+    "body_sha256": "d881774da3b9b34b047bc3429f3c5e84fa28d2c515423ed0ffcf5f97cdf35b2c"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/demystifying-machine-learning-and-generative-ai/20261_TECH-17",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/demystifying-machine-learning-and-generative-ai/20261_TECH-17",
+    "body_sha256": "d620e6b7f6421761e2dbeba2840e4910c7c7b306e41b7499632f13a0e64e0785"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/applied-machine-learning-with-python-for-ai-applications/20261_TECH-27",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/applied-machine-learning-with-python-for-ai-applications/20261_TECH-27",
+    "body_sha256": "d3caafd688c2e861d97f3c062d347032ff11327a79a61de9fe5699f18628aceb"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/introduction-to-ai-what-it-is-how-it-works-and-why-it-matters/20261_TECH-30-H",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/introduction-to-ai-what-it-is-how-it-works-and-why-it-matters/20261_TECH-30-H",
+    "body_sha256": "b9aba491f5dacf66d5c920d6bc678d6fa37206e905120e985cc3a92c38ffe25c"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/introduction-to-ai-what-it-is-how-it-works-and-why-it-matters/20261_TECH-30-Z",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/introduction-to-ai-what-it-is-how-it-works-and-why-it-matters/20261_TECH-30-Z",
+    "body_sha256": "6203c9e35e8b621525984110dd21c103b1709cf1f015c76b6d73c3e14874005c"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/vibe-coding-using-ai-for-programming/20261_TECH-36-A",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/vibe-coding-using-ai-for-programming/20261_TECH-36-A",
+    "body_sha256": "ff5901e6b716d337c63fba1c91f10f47ab5e0cb4e8f264e13a774dc1b484f181"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/vibe-coding-using-ai-for-programming/20261_TECH-36-B",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/vibe-coding-using-ai-for-programming/20261_TECH-36-B",
+    "body_sha256": "ee01d9cd0bd0272c64768d2b25e095102197a5beca3be8130f97ca5afb8d0698"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/building-ai-products-through-rapid-prototyping/20261_TECH-41",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/building-ai-products-through-rapid-prototyping/20261_TECH-41",
+    "body_sha256": "9a611b26e6a29a01bb3d6c5943b31b65c6d27d83e29b788d39f90830a20d2719"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/vibe-coding-building-software-in-conversation-with-ai/20261_TECH-42",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/vibe-coding-building-software-in-conversation-with-ai/20261_TECH-42",
+    "body_sha256": "1fb474c00898249951d0cc24eee741714d727a19c9224a378166dc98fcd3d9cd"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/supervising-ai-coding-agents-design-test-and-trust-the-output/20261_TECH-43",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/supervising-ai-coding-agents-design-test-and-trust-the-output/20261_TECH-43",
+    "body_sha256": "365d0d6a4c5b448f2f952ea4dbf2db856e6075561f6953138fa04a093e1d2922"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/beginning-programming-in-python/20261_TECH-46",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/beginning-programming-in-python/20261_TECH-46",
+    "body_sha256": "07ee3797215e001c7512a70bed70b789121ca1371f642ef3bdb53444c11b40f5"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/demystifying-ai-insights-from-the-stanford-institute-for-human-centered-artificial-intelligence/20261_TECH-50",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/demystifying-ai-insights-from-the-stanford-institute-for-human-centered-artificial-intelligence/20261_TECH-50",
+    "body_sha256": "7605e90ab05ca35733ed73373da39c7731064c76f9aa7746d827e3a9c7294ffe"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/machine-learning-for-business-with-python/20261_TECH-68",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/machine-learning-for-business-with-python/20261_TECH-68",
+    "body_sha256": "dba13302a85e1b374efb6b28ed0c091c35b0a5f627a0cb824cc44e477f7c95ad"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/no-code-ai-unlocking-business-potential/20261_TECH-78",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/no-code-ai-unlocking-business-potential/20261_TECH-78",
+    "body_sha256": "899c44b530e74e75e123070452f60915ac054cef001e1dcfe7b828aac00e3ff7"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/systems-under-stress-ai-cybersecurity-and-critical-infrastructure/20261_TECH-79",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/systems-under-stress-ai-cybersecurity-and-critical-infrastructure/20261_TECH-79",
+    "body_sha256": "d4f18aed14007028285983bf914e839ed0da67e1be9f0971b8ca13e65ca69d49"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/the-future-of-robotics/20261_TECH-80",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/the-future-of-robotics/20261_TECH-80",
+    "body_sha256": "3a9cfd318f991cad2a7520d78a78eeb2ce146b3760876247a11b38fef3cfec07"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-in-healthcare-from-innovation-to-impact/20261_TECH-81",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/ai-in-healthcare-from-innovation-to-impact/20261_TECH-81",
+    "body_sha256": "5321d10d9d69da3762b8b6fc3ce20147689530ab534f05d856a09d1743a8adcb"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/enterprise-ai-from-experimentation-to-execution/20261_TECH-83",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/enterprise-ai-from-experimentation-to-execution/20261_TECH-83",
+    "body_sha256": "7379a036888b15b47e62455b6da2f923ff6b2acfe5d4fb36d0f2b0c5e20e1444"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/introduction-to-agentic-ai-how-intelligent-systems-reason-act-and-transform-work/20261_TECH-84",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/introduction-to-agentic-ai-how-intelligent-systems-reason-act-and-transform-work/20261_TECH-84",
+    "body_sha256": "49947ce9e9b9634caae0372e5cace667c755065f72ace503d64b2249f12c0a72"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/your-next-life-chapter-a-design-thinking-and-behavioral-science-based-approach/20261_WELL-11",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/professional-and-personal-development/your-next-life-chapter-a-design-thinking-and-behavioral-science-based-approach/20261_WELL-11",
+    "body_sha256": "b572aec6911ebdc5d67022de1e4d5856c7dcecebe1b249351edb0c9534e2f62d"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/designing-your-life/20261_WELL-30",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/designing-your-life/20261_WELL-30",
+    "body_sha256": "367ddb2179cc14da774ab9c0b4f7dd7521d2400d28bd13ceab0d02d2d1944ea1"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/excellence-is-no-accident-mental-skills-training-for-work-sport-and-life/20261_WELL-33",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/excellence-is-no-accident-mental-skills-training-for-work-sport-and-life/20261_WELL-33",
+    "body_sha256": "e5e4014427b108c17331943258223b48cb1c2bf2f6a1c5df38961d41254a4090"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/connected-the-science-and-practice-of-building-friendship/20261_WELL-36",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/connected-the-science-and-practice-of-building-friendship/20261_WELL-36",
+    "body_sha256": "f9ff92c01a6792f777206e44558dd28b4aa293789ff89da4f9d396387848f79d"
+  },
+  {
+    "url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/finding-your-meditation-practice/20261_WELL-39",
+    "status": 200,
+    "checked_on": "2026-10-01",
+    "final_url": "https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/finding-your-meditation-practice/20261_WELL-39",
+    "body_sha256": "406fb9a6e5d481de682f3db6efe5c9868fc6a8477051cc372c79058c12a769a3"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "checked_on": "2026-10-01",
+  "institution": "Stanford University",
+  "scope": "Dated historical and undated official indexed course identities; undated identities establish no offering date. Not current offerings or adoptions.",
+  "source_years": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2008",
+    "2009",
+    "2012"
+  ],
+  "classification_version": "2.0",
+  "classifier_version": "rules-v2",
+  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
+  "files": [
+    {
+      "file": "courses.json.xz",
+      "institution": "Stanford University",
+      "records": 8,
+      "primary_area_counts": {
+        "humanities-history-languages": 4,
+        "other-academic-subject": 4
+      },
+      "expertise_tag_counts": {
+        "history-archaeology": 4
+      },
+      "classification_status_counts": {
+        "candidate": 4,
+        "needs-review": 4
+      },
+      "review_needed": 4,
+      "unmapped_area_count": 4,
+      "compressed_bytes": 2148,
+      "compressed_sha256": "18dfaffaa38e02526646643ba8123496ebd5414aaf5de014bc9d7c01fc734c28"
+    }
+  ]
+}

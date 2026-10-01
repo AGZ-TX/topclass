@@ -43,7 +43,7 @@ Two exact ISBN matches are good acquisition-deduplication candidates: `B041`/`B1
 
 ## Current expanded ledger
 
-The targeted Stanford, MIT, and Columbia pass brings the ledger to 96,841 source course identities and 43,143 material records. All 95,023 previous identities and 26,562 previous material dictionaries remain intact. There are 33,356 named-book evidence rows. These include historical course versions and indexed-only sources; they do not establish current assignments.
+The targeted three-school expansion and subsequent broader Stanford pass bring the ledger to 97,120 source course identities and 43,534 material records. The broader Stanford pass preserves all 96,841 previous identities and 43,143 previous material dictionaries. There are 33,747 named-book evidence rows. These include historical, undated, indexed-only, and separate nondegree sources; they do not establish current assignments.
 
 The ledger's diagnostic grouping finds 29,540 course-to-book candidates and 24,779 bibliography identity candidates across 4,598 grouped identities. It finds 3,061 book-candidate groups repeated across distinct course identities. These internal recurrence groups use a different identity scope from the [main university → courses → books map](reports/universe-review-2026-10-01.md). Use that map for displayed course and book-link totals. A repeated mention is not processed knowledge or a verified unique edition.
 

@@ -228,7 +228,9 @@ def candidate_urls(targets, per_subject):
     return result
 
 
-def build_indexed(observations, targets):
+def build_indexed(observations, targets, archive_inventory='stanford-public-course-archives-2026-10-01'):
+    if not isinstance(archive_inventory, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', archive_inventory):
+        raise ValueError('Archive inventory must be a lowercase directory identifier')
     if not isinstance(observations, dict) or not isinstance(observations.get('sources'), list) or len(observations['sources']) > 500:
         raise ValueError('Indexed observations require a bounded source list')
     records, archives = [], []
@@ -238,16 +240,23 @@ def build_indexed(observations, targets):
         identity = source['identity']
         if not code_supported(source['code'], identity) or not supported(source['title'], identity):
             raise ValueError('Indexed source identity must support literal code and title')
+        school_fields = {field: source[field] for field in ['school', 'college'] if field in source}
+        for value in school_fields.values():
+            if not isinstance(value, str) or not value.strip() or not supported(value, identity):
+                raise ValueError('Indexed school metadata must occur in the saved identity excerpt')
         if source['year'] != 'undated' and source['year'] not in identity:
             raise ValueError('A historical course year must occur in its saved identity excerpt')
         parts = urlsplit(source['url'])
         if parts.scheme != 'https' or not (parts.hostname or '').endswith('.stanford.edu'):
             raise ValueError('Indexed source must have an official Stanford HTTPS URL')
-        matching = [row for row in targets if row['code'].casefold() == source['code'].casefold() and plain(row['title']) == plain(source['title'])]
+        matching = [row for row in targets if row['code'].casefold() == source['code'].casefold() and plain(row['title']) == plain(source['title']) and all(plain(row.get(field) or '') == plain(value) for field, value in school_fields.items())]
         if matching:
             matches = [{'inventory': 'course-inventory-2026-27', 'course_key': row['course_key'], 'code': row['code'], 'title': row['title'], 'match_basis': 'exact-code-and-title'} for row in matching]
-        elif source['year'] != 'undated':
-            key = 'stanford:public-archive:' + digest((source['code'] + '\0' + plain(source['title']) + '\0' + source['year'] + '\0' + source['url']).encode())[:20]
+        elif source['year'] != 'undated' or archive_inventory != 'stanford-public-course-archives-2026-10-01':
+            identity_key = source['code'] + '\0' + plain(source['title']) + '\0' + source['year'] + '\0' + source['url']
+            if school_fields:
+                identity_key += '\0' + json.dumps(school_fields, sort_keys=True)
+            key = 'stanford:public-archive:' + digest(identity_key.encode())[:20]
             course = {'institution': 'Stanford University', 'course_key': key, 'course_record_id': key,
                       'code': source['code'], 'title': source['title'], 'description': '',
                       'subject_code': re.sub(r'\d.*$', '', source['code']), 'catalog_department': None,
@@ -257,8 +266,11 @@ def build_indexed(observations, targets):
                       'materials_research_status': 'Indexed-only explicit course bibliography metadata; live page not verified.',
                       'source_scope': 'Historical official course page identity from indexed metadata; not current catalog adoption.',
                       'source_course_identity_excerpt': identity, 'source_verification_status': 'indexed-only; live page not verified'}
+            course.update(school_fields)
+            if source['year'] == 'undated':
+                course.update(offering_status='not-established', source_scope='Undated official indexed course identity; not a dated archive or established current offering or adoption.')
             archives.append(course)
-            matches = [{'inventory': 'stanford-public-course-archives-2026-10-01', 'course_key': key, 'code': source['code'], 'title': source['title'], 'match_basis': 'exact-code-and-title'}]
+            matches = [{'inventory': archive_inventory, 'course_key': key, 'code': source['code'], 'title': source['title'], 'match_basis': 'exact-code-and-title'}]
         else:
             continue
         materials = []
@@ -352,6 +364,7 @@ def main():
     parser.add_argument('--urls', type=Path)
     parser.add_argument('--indexed-observations', type=Path)
     parser.add_argument('--archive-output', type=Path)
+    parser.add_argument('--archive-inventory', default='stanford-public-course-archives-2026-10-01')
     args = parser.parse_args()
     output = args.output
     owned_paths = [output, args.cache] + ([args.archive_output] if args.archive_output else [])
@@ -372,7 +385,10 @@ def main():
     targets = json.loads(lzma.decompress(raw))['courses']
     if args.indexed_observations:
         observations = json.loads(args.indexed_observations.read_text())
-        records, archives = build_indexed(observations, targets)
+        if args.archive_inventory == 'stanford-public-course-archives-2026-10-01':
+            records, archives = build_indexed(observations, targets)
+        else:
+            records, archives = build_indexed(observations, targets, archive_inventory=args.archive_inventory)
         if not args.archive_output or args.archive_output.is_symlink() or args.archive_output.exists() and any(args.archive_output.iterdir()):
             raise ValueError('A new or empty archive-output directory is required')
         fresh_outputs(output, args.archive_output)
@@ -381,8 +397,14 @@ def main():
         archive_bytes = lzma.compress(archive_payload)
         with (args.archive_output / 'courses.json.xz').open('xb') as handle:
             handle.write(archive_bytes)
-        exclusive_json(args.archive_output / 'manifest.json', {'checked_on': CHECKED, 'institution': 'Stanford University', 'scope': 'Explicitly dated historical official course identities from indexed source excerpts; not current offerings or adoptions.', 'source_years': sorted({row['source_year'] for row in archives}), 'files': [{'file': 'courses.json.xz', 'institution': 'Stanford University', 'collection': 'courses', 'records': len(archives), 'sha256': digest(archive_bytes), 'compressed_sha256': digest(archive_bytes), 'compressed_bytes': len(archive_bytes)}]})
-        exclusive_json(output / 'manifest.json', {'checked_on': CHECKED, 'scope': 'Manually transcribed explicit indexed official course bibliography metadata; native live collection remains stopped.', 'source_records': len(records), 'book_mentions': sum(len(row['materials']) for row in records), 'course_keys': len({match['course_key'] for row in records for match in row['matches']}), 'historical_archive_course_rows': len(archives), 'indexed_only': True, 'files': [{'file': 'evidence.json', 'sha256': digest((output / 'evidence.json').read_bytes())}], 'observations_sha256': digest(args.indexed_observations.read_bytes())})
+        archive_scope = 'Explicitly dated historical official course identities from indexed source excerpts; not current offerings or adoptions.'
+        if args.archive_inventory != 'stanford-public-course-archives-2026-10-01':
+            archive_scope = 'Dated historical and undated official indexed course identities; undated identities establish no offering date. Not current offerings or adoptions.'
+        exclusive_json(args.archive_output / 'manifest.json', {'checked_on': CHECKED, 'institution': 'Stanford University', 'scope': archive_scope, 'source_years': sorted({row['source_year'] for row in archives}), 'files': [{'file': 'courses.json.xz', 'institution': 'Stanford University', 'collection': 'courses', 'records': len(archives), 'sha256': digest(archive_bytes), 'compressed_sha256': digest(archive_bytes), 'compressed_bytes': len(archive_bytes)}]})
+        reading_manifest = {'checked_on': CHECKED, 'scope': 'Manually transcribed explicit indexed official course bibliography metadata; native live collection remains stopped.', 'source_records': len(records), 'book_mentions': sum(len(row['materials']) for row in records), 'course_keys': len({match['course_key'] for row in records for match in row['matches']}), 'historical_archive_course_rows': len(archives), 'indexed_only': True, 'files': [{'file': 'evidence.json', 'sha256': digest((output / 'evidence.json').read_bytes())}], 'observations_sha256': digest(args.indexed_observations.read_bytes())}
+        if args.archive_inventory != 'stanford-public-course-archives-2026-10-01':
+            reading_manifest.update(archive_inventory=args.archive_inventory, historical_archive_course_rows=sum(row['source_year'] != 'undated' for row in archives), undated_registered_course_rows=sum(row['source_year'] == 'undated' for row in archives), registered_archive_course_rows=len(archives))
+        exclusive_json(output / 'manifest.json', reading_manifest)
         print(json.dumps({'sources': len(records), 'archive_rows': len(archives), 'books': sum(len(row['materials']) for row in records)}))
         return
     urls = json.loads(args.urls.read_text()) if args.urls else candidate_urls(targets, args.per_subject)

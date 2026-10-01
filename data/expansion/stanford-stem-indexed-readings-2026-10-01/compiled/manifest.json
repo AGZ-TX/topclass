@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-10-01",
+  "scope": "Manually transcribed explicit indexed official course bibliography metadata; native live collection remains stopped.",
+  "source_records": 33,
+  "book_mentions": 81,
+  "course_keys": 33,
+  "historical_archive_course_rows": 16,
+  "indexed_only": true,
+  "files": [
+    {
+      "file": "evidence.json",
+      "sha256": "fe2703f02cd91cfafa81980cea3365788fd455d410a8ff85d908409e57689baf"
+    }
+  ],
+  "observations_sha256": "8ee6b0a5f5fe45132b99102b18c21c29d0430455ba09180fcd90cbd291b88cfd",
+  "archive_inventory": "stanford-stem-course-archives-2026-10-01",
+  "undated_registered_course_rows": 5,
+  "registered_archive_course_rows": 21
+}

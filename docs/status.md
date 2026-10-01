@@ -2,9 +2,9 @@
 
 ## Main universe view
 
-The main view is university → courses → books. The [covered map](reports/universe-2026-10-01.html) has 4,788 covered course groups and 31,256 course-to-book links at the same 12 universities. The full saved projection has 96,325 conservative course groups; 91,537 have no named-book evidence. These are grouped saved views, not verified distinct current courses or a complete university denominator.
+The main view is university → courses → books. The [covered map](reports/universe-2026-10-01.html) has 4,971 covered course groups and 31,647 course-to-book links at the same 12 universities. The full saved projection has 96,600 conservative course groups; 91,629 have no named-book evidence. These are grouped saved views, not verified distinct current courses or a complete university denominator.
 
-Repeated citations remain evidence under each book, not extra displayed books. Original source keys, citations, and snapshots remain unchanged. The projection represents 33,356 raw book-evidence rows. Library candidates, source editions, invalid ISBNs, and source-version conflicts remain explicit. The [review](reports/universe-review-2026-10-01.md) records improvements and remaining gaps. Source-level counts below are diagnostic counts, not the main view's course or book-link totals.
+Repeated citations remain evidence under each book, not extra displayed books. Original source keys, citations, and snapshots remain unchanged. The projection represents 33,747 raw book-evidence rows. Library candidates, source editions, invalid ISBNs, and source-version conflicts remain explicit. The [review](reports/universe-review-2026-10-01.md) records improvements and remaining gaps. Source-level counts below are diagnostic counts, not the main view's course or book-link totals.
 
 ## Preserved v0.4 baseline
 
@@ -16,13 +16,13 @@ The 27 September 2026 expansion did not rewrite the baseline or turn an earlier 
 
 ## Course inventories and historical sources
 
-The current 12-university inventory has 102,532 source course rows in 27 dataset pairs and 28 course inventory files. Stable source keys merge to 96,475 expansion identities; the 366 baseline records bring the consolidated ledger to 96,841 keys. These raw keys are distinct from the main view's conservative course groups.
+The current 12-university inventory has 102,811 source course rows in 31 dataset pairs and 32 course inventory files. Stable source keys merge to 96,754 expansion identities; the 366 baseline records bring the consolidated ledger to 97,120 keys. These raw keys are distinct from the main view's conservative course groups.
 
-The earlier 100,714-row snapshot comprises 100,179 year-labelled catalog, offering, or program-curriculum rows, 487 Princeton Fall 2026 bookstore identities with unverified Registrar status, and 48 undated PHS rows. The new historical inventories add 1,781 MIT, 16 Stanford, and 21 Columbia identities. Printed MIT source dates take precedence over URL dates. Stanford's new evidence is indexed-only after a live HTTP 403. Columbia preserves explicit individual syllabus dates or `undated`, separately from its compilation year. These additions do not establish 2026–27 offerings or current book adoption. The map remains a broad discovery map, not a complete all-school catalog.
+The earlier 100,714-row snapshot comprises 100,179 year-labelled catalog, offering, or program-curriculum rows, 487 Princeton Fall 2026 bookstore identities with unverified Registrar status, and 48 undated PHS rows. The first historical inventories add 1,781 MIT, 16 Stanford, and 21 Columbia identities. The broader Stanford pass then adds 116 indexed academic identities and 163 nondegree Continuing Studies identities. Printed MIT source dates take precedence over URL dates. Stanford's academic additions are indexed-only after native access stops; Continuing Studies uses native public metadata. Columbia preserves explicit individual syllabus dates or `undated`, separately from its compilation year. These additions do not establish 2026–27 offerings or current book adoption. The map remains a broad discovery map, not a complete all-school catalog.
 
 Coverage by university, source type, and access limit is documented in [catalog expansion](catalog-expansion.md). The Columbia additions remain partial; Princeton now includes annual undergraduate and permanent graduate catalogs, while term-level schedules remain limited to Computer Science. Cornell includes its 2026–27 Ithaca/Tech annual catalog and a separate Weill Cornell public supplement; the unified Weill Cornell catalog requires login. Yale professional-school coverage, CMU graduate coverage, Brown’s annual course index, and selected Harvard/Dartmouth school sources remain partial. Catalog scope is not silently expanded to an entire university.
 
-All 102,532 source rows pass the inventory verifier. Classification uses taxonomy version 2.0 and classifier rules-v2. The current combined inventory has 18,658 source rows marked for review, across mixed current-catalog and historical-archive scopes. The previous 100,714-row snapshot had 17,599. Review flags expose equal-strength subject conflicts, description-only subject evidence, parser warnings, and unmapped identities; they do not establish a measured error rate. The 487 Registrar-unverified Princeton bookstore identities remain unmapped. The 21 broad areas and 37 specialty tags are Topclass discovery candidates, not official university labels or verified course outcomes. Merged source views can add further review flags.
+All 102,811 source rows pass the inventory verifier. Classification uses taxonomy version 2.0 and classifier rules-v2. The current combined inventory has 18,762 source rows marked for review, across mixed catalog, historical, undated, and nondegree scopes. The previous 100,714-row snapshot had 17,599. Review flags expose equal-strength subject conflicts, description-only subject evidence, parser warnings, and unmapped identities; they do not establish a measured error rate. The 487 Registrar-unverified Princeton bookstore identities remain unmapped. The 21 broad areas and 37 specialty tags are Topclass discovery candidates, not official university labels or verified course outcomes. Merged source views can add further review flags.
 
 ## Course materials and overlap
 
@@ -30,11 +30,11 @@ The consolidated course-materials index creates one evidence/status row for ever
 
 Named records include books and other learning resources where official course descriptions, term fields, or public course sources exposed them. Bibliographic candidates are grouped without deleting each course's assignment relationship. Unparsed compound lists are preserved as evidence but excluded from recurrence. The per-course file and its manifest are under data/expansion/course-materials-2026-27; [resource overlap and recurrence](resource-recurrence.md) explains identity confidence and current findings.
 
-The earlier [1 October reading-enrichment passes](reading-enrichment.md) built a small supplement of 154 course keys and 398 book mentions. The [bulk public-source pass](bulk-readings.md) then expanded it through MIT OCW HTML, CMU public reserves, saved Dartmouth fields, and Harvard public reserves. After the targeted Stanford, MIT, and Columbia expansion, the curated supplement has 7,700 source records, 25,469 materials, and 25,444 book mentions across 2,720 book-covered raw course keys. Non-book literary works remain separate. Historical, undated, and indexed-only sources do not prove current adoption or live access.
+The earlier [1 October reading-enrichment passes](reading-enrichment.md) built a small supplement of 154 course keys and 398 book mentions. The [bulk public-source pass](bulk-readings.md) then expanded it through MIT OCW HTML, CMU public reserves, saved Dartmouth fields, and Harvard public reserves. After the three-school expansion and broader Stanford pass, the curated supplement has 7,888 source records, 25,860 materials, and 25,835 book mentions across 2,907 book-covered raw course keys. Non-book literary works remain separate. Historical, undated, and indexed-only sources do not prove current adoption or live access.
 
-The direct course-to-book view in `scripts/book_matches.py` exports titles, authors, stated editions, ISBNs, roles, and source URLs. The curated view has 17,306 checksum-valid course-source ISBN rows, 12 publisher edition matches, 1,828 library ISBN candidates, three unresolved publisher candidates, 6,200 missing ISBNs, and 95 invalid source ISBNs. Library ISBNs and editions remain separate from assigned metadata. Publisher evidence still binds only the original citations it resolved. No original citation is changed. The optional `--all-saved` view includes all 33,356 raw saved book-evidence rows. Course-listed ISBNs are checksum-checked, not independently verified bibliographies.
+The direct course-to-book view in `scripts/book_matches.py` exports titles, authors, stated editions, ISBNs, roles, and source URLs. The curated view has 17,452 checksum-valid course-source ISBN rows, 12 publisher edition matches, 1,828 library ISBN candidates, three unresolved publisher candidates, 6,445 missing ISBNs, and 95 invalid source ISBNs. Library ISBNs and editions remain separate from assigned metadata. Publisher evidence still binds only the original citations it resolved. No original citation is changed. The optional `--all-saved` view includes all 33,747 raw saved book-evidence rows. Course-listed ISBNs are checksum-checked, not independently verified bibliographies.
 
-Reading coverage separates named-book evidence from inspected curated reading sources and unresolved lookups. The combined ledger has 96,841 raw course keys; 4,856 have named books. It records 7,667 inspected curated sources at 2,698 keys. The 33 new indexed-only Stanford source records are not counted as inspected live sources. All 95,023 earlier keys and 26,562 earlier material dictionaries remain preserved; the targeted expansion adds 1,818 keys and 16,581 material dictionaries. Earlier access-limited and no-citation statuses remain visible when a later source names a book. Run `python3 scripts/reading_coverage.py --by-code-prefix --format json` for university and saved code-prefix coverage. These prefixes are not verified department boundaries.
+Reading coverage separates named-book evidence from inspected curated reading sources and unresolved lookups. The combined ledger has 97,120 raw course keys; 5,043 have named books. It records 7,727 inspected curated sources at 2,758 keys. The 161 indexed-only Stanford source records are not counted as inspected live sources. All 95,023 earlier keys and 26,562 earlier material dictionaries remain preserved; the targeted expansion adds 1,818 keys and 16,581 material dictionaries. Earlier access-limited and no-citation statuses remain visible when a later source names a book. Run `python3 scripts/reading_coverage.py --by-code-prefix --format json` for university and saved code-prefix coverage. These prefixes are not verified department boundaries.
 
 ### Historical bulk-pass comparison
 
@@ -57,15 +57,25 @@ This table records the earlier bulk pass, not the current targeted expansion.
 
 The historical table counts raw source mentions, not unique books or complete required-reading lists. Harvard reserves include several participating schools, but one public query reached its pagination limit. Restricted or unpublished reading lists remain gaps; those routes were not bypassed.
 
-### Targeted expansion: current main-map view
+### Earlier targeted expansion
 
-| University | Covered course groups, before → current | Course-to-book links, before → current |
+| University | Covered course groups, before → earlier pass | Course-to-book links, before → earlier pass |
 |---|---:|---:|
 | Stanford | 14 → 42 | 51 → 142 |
 | MIT | 446 → 1,857 | 3,704 → 19,189 |
 | Columbia | 24 → 84 | 33 → 243 |
 
 This comparison uses conservative main-map groups and displayed book links, not the historical table's raw keys and mentions. Historical versions and indexed-only evidence remain labelled. Coverage is still partial. Topclass stores metadata and evidence, not a shared book library. Users supply their own books.
+
+### Broader Stanford expansion: current main-map view
+
+| Scope | Covered course groups, before → now | Course-to-book links, before → now |
+|---|---:|---:|
+| Academic courses, including source archives | 42 → 165 | 142 → 391 |
+| Continuing Studies, nondegree | 0 → 60 | 0 → 142 |
+| Combined Stanford display | 42 → 225 | 142 → 533 |
+
+The broader pass adds 279 source keys and 391 exact book-evidence records. All 96,841 previous keys and 43,143 previous material dictionaries remain intact. Law, STEM, humanities, and philosophy sources add academic breadth. Continuing Studies remains separate and visibly nondegree. The combined display is not degree-course coverage. All other universities retain their previous coverage counts.
 
 Degree and graduate-program requirements remain useful context for required and elective courses. The current enrichment does not collect term schedules, class times, or full graduation plans. Existing source dates and versions remain preserved.
 
