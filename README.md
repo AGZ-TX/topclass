@@ -8,6 +8,8 @@ The [editable course planner](docs/education-planner.md) lets you keep, remove, 
 
 The [discovery hardening review](docs/reports/2026-10-01-discovery-hardening.md) records source-first ranking, stronger description parsing, keyless local-agent review, and evidence checks through editable selection. Export original course and book evidence with `--review-out`; import your agent's source decisions with `--reviews`. Supporting matches and missing work context stay open until reviewed.
 
+The [task outcome check](docs/reports/2026-10-01-task-outcome.md) tests the original robotics description through course review, editable selection and book supply. The default shortlist now finds book-backed sensor and motor selection, feedback control, physical calibration and mechanical prototyping choices. Course fit is source-reviewed; the original books have not yet been supplied or processed.
+
 ## Target experience
 
 Describe the domain expert your agent needs to be and the work it must do. The agent should propose must-have courses and their documented books, plus useful supplemental courses and electives. Topclass should then process supplied materials automatically, with review at key steps and methods that adapt to the content.

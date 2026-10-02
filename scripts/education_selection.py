@@ -26,6 +26,8 @@ WORD_FORMS = {
     "histories": "history", "historical": "history", "history": "history",
     "statutes": "statute", "statutory": "statute", "laws": "law",
     "calibrates": "calibration", "calibrate": "calibration", "calibrations": "calibration",
+    "calibrated": "calibration", "choose": "selection", "choosing": "selection",
+    "select": "selection", "selecting": "selection", "selected": "selection",
     "prototypes": "prototype", "designing": "design", "designs": "design",
     "mechanisms": "mechanism", "measurements": "measurement", "archives": "archive",
     "archival": "archive", "studies": "study", "epidemiological": "epidemiology",
@@ -76,7 +78,7 @@ def source_quote_lineage(payload, evidence):
                    if isinstance(variant,dict) and isinstance(variant.get("description"),str)
                    and quote in variant["description"]]
         if matches:
-            return [{key:variant[key] for key in ("course_key", "source_course_key", "inventory", "source_url", "source_urls", "source_year", "term", "snapshot")
+            return [{key:variant[key] for key in ("course_key", "source_course_key", "inventory", "source_url", "source_urls", "source_year", "term", "snapshot", "locator", "source_version")
                      if key in variant} | {"source_course_key":variant.get("source_course_key") or variant.get("course_key"),
                                            "scope":"matching-description-variant"} for variant in matches]
         if field == "description_variants":
@@ -100,12 +102,13 @@ def source_term_window(text, wanted):
     return best
 
 
-def match_requirement(requirement, fields, context="", search_terms=None):
+def match_requirement(requirement, fields, context="", search_terms=None, *, allow_single_term=False):
     alternatives = [requirement] + list(search_terms or [])
     best = None
     context_terms = meaningful_tokens(context) - GENERIC_WORDS
+    role_noise = {"engineer", "expertise", "need", "help", "work", "develop", "create", "build", "apply", "adviser", "advisor", "specialist", "guide", "user", "use", "support"}
+    task_terms = meaningful_tokens(requirement) - role_noise
     for query in alternatives:
-        role_noise = {"engineer", "expertise", "need", "help", "work", "develop", "create", "build", "apply", "adviser", "advisor", "specialist", "guide", "user", "use", "support"}
         wanted = meaningful_tokens(query) - role_noise
         if not wanted or not (wanted - GENERIC_WORDS):
             continue
@@ -120,7 +123,9 @@ def match_requirement(requirement, fields, context="", search_terms=None):
                 found = wanted & meaningful_tokens(passage)
                 if not found:
                     continue
-                if len(wanted) > 1 and len(found) < 2:
+                if not allow_single_term and len(wanted) > 1 and len(found) < 2:
+                    continue
+                if allow_single_term and found == {"physical"} and len(wanted) > 1:
                     continue
                 if "selection" in meaningful_tokens(query):
                     positions = tokens(passage)
@@ -135,24 +140,26 @@ def match_requirement(requirement, fields, context="", search_terms=None):
                 if field not in {"description", "description_variants"} and len(found) > 1 and source_term_window(passage, found) > 5:
                     continue
                 strength = len(found) + (8 if field in {"title", "course_title"} else 0) + (5 if contains_phrase(passage, query) else 0)
-                matches.append((len(found) / len(wanted), strength, field, passage, found))
+                task_found = task_terms & meaningful_tokens(passage)
+                task_score = len(task_found) / len(task_terms) if task_terms else 0
+                matches.append((task_score, len(found) / len(wanted), strength, field, passage, task_found))
         if not matches:
             continue
-        score, strength, field, passage, matched = max(matches, key=lambda value: (value[0], value[1], value[2] in {"title", "course_title"}, value[2], value[3]))
-        result = {"matched_terms": sorted(matched), "missing_terms": sorted(wanted - matched),
-                  "coverage_fraction": score, "lexical_fit_fraction": score, "candidate_label_terms": sorted(label_terms),
+        score, lexical_score, strength, field, passage, matched = max(matches, key=lambda value: (value[0], value[1], value[2], value[3] in {"title", "course_title"}, value[3], value[4]))
+        result = {"matched_terms": sorted(matched), "missing_terms": sorted(task_terms - matched),
+                  "coverage_fraction": score, "lexical_fit_fraction": lexical_score, "candidate_label_terms": sorted(label_terms),
                   "fit_basis": "same-passage source terms; candidate fit, not verified educational coverage",
                   "evidence": [{"field": field, "text": passage, "matched_terms": sorted(matched), "basis": "source-field"}],
                   "source_strength": strength, "review_state": "candidate", "query_used": query,
                   "relevance_method": "context-gated source passage"}
-        if best is None or (score, strength) > (best["coverage_fraction"], best["source_strength"]):
+        if best is None or (score, lexical_score, strength) > (best["coverage_fraction"], best["lexical_fit_fraction"], best["source_strength"]):
             best = result
     if best is not None:
         context_terms -= {"expert", "expertise", "agent", "adviser", "advisor", "specialist"}
         source_context = set().union(*(meaningful_tokens(text) for field, text in fields
                                      if field not in {"academic_areas", "expertise_tags", "code", "course_code", "subject_code"}))
         best["context_review_needed"] = bool(context_terms and not context_terms.issubset(source_context))
-        best["support_level"] = "context-review-needed" if best["context_review_needed"] else "direct" if best["coverage_fraction"] == 1 else "partial"
+        best["support_level"] = "supporting" if best["coverage_fraction"] == 0 else "context-review-needed" if best["context_review_needed"] else "direct" if best["coverage_fraction"] == 1 else "partial"
     return best
 
 
@@ -299,7 +306,8 @@ def rank_candidates(graph, candidates, requirements, brief):
                 matches[key] = {"matched_terms": [], "missing_terms": [], "coverage_fraction": 1.0,
                                 "lexical_fit_fraction": None, "candidate_label_terms": [],
                                 "fit_basis": "reviewed task rationale with locally validated source quote; not verified outcomes",
-                                "evidence": [{"field": review["field"], "text": review["quote"], "basis": "source-field"}],
+                                "evidence": [{"field": anchor["field"], "text": anchor["quote"], "basis": "source-field"}
+                                             for anchor in [review] + review.get("supporting_evidence", [])],
                                 "source_strength": 10, "review_state": "host-reviewed",
                                 "support_level": "supporting" if review["decision"] == "supplemental" else "direct",
                                 "review_rationale": review["rationale"], "review_decision": review["decision"], "relevance_method": "source-anchored review"}
@@ -419,7 +427,7 @@ def acquisition_plan(courses, gaps):
                 if not exact_edition:
                     key += (node_id, status.get("source_course_key", ""), index)
                 reading_role = str(material.get("assignment_role") or material.get("assigned_vs_suggested_wording") or "not_stated").casefold()
-                material_priority = ("supplemental" if any(word in reading_role for word in ("optional", "recommended", "suggested", "supplemental")) else
+                material_priority = ("supplemental" if any(word in reading_role for word in ("optional", "recommended", "suggested", "supplemental", "supplementary")) else
                                      course["selection_role"] if any(word in reading_role for word in ("required", "assigned", "primary")) and "not" not in reading_role else "review-needed")
                 acquisition = acquisitions.setdefault(key, {
                     "identity_candidate": candidate, "acquisition_status": "not supplied", "processing_status": "not processed",
@@ -451,9 +459,17 @@ def validate_course_reviews(graph, brief, requirements):
             raise ValueError("Course review requires a course id")
         if any(not isinstance(review.get(field), str) or not review[field].strip() for field in ("field", "quote", "rationale")):
             raise ValueError("Course review requires source field, quote and rationale")
-        sources = [text for field, text in grounded_fields(node["payload"]) if field == review["field"] and field not in REVIEW_FIELDS_EXCLUDED]
-        if not any(review["quote"] in text for text in sources):
-            raise ValueError("Course review quote does not occur in the named source field")
+        supporting = review.get("supporting_evidence", [])
+        if not isinstance(supporting, list) or len(supporting) > 20:
+            raise ValueError("Course review supporting evidence must contain at most 20 anchors")
+        for anchor in supporting:
+            if not isinstance(anchor, dict) or set(anchor) != {"field", "quote"} or any(
+                    not isinstance(anchor.get(key), str) or not anchor[key].strip() for key in ("field", "quote")):
+                raise ValueError("Course review supporting evidence requires source field and quote")
+        for anchor in [review] + supporting:
+            sources = [text for field, text in grounded_fields(node["payload"]) if field == anchor["field"] and field not in REVIEW_FIELDS_EXCLUDED]
+            if not any(anchor["quote"] in text for text in sources):
+                raise ValueError("Course review quote does not occur in the named source field")
     return reviews
 
 

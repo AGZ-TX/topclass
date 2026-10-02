@@ -13,6 +13,18 @@ class ExpertIntentRegressions(unittest.TestCase):
         self.assertIn('choose sensors and actuators', descriptions)
         self.assertIn('design feedback control', descriptions)
         self.assertFalse(any('agent to choose' in value for value in descriptions))
+        self.assertNotIn('embedded robotics engineering agent', descriptions)
+        self.assertEqual(brief['role'], 'embedded robotics engineering agent')
+
+    def test_domain_role_without_work_still_requests_course_candidates(self):
+        brief = interpret_description('I need a medieval poetry expert.')
+        self.assertEqual(brief['role'], 'medieval poetry expert')
+        self.assertEqual(brief['capabilities'][0]['description'], 'medieval poetry expert')
+
+    def test_optional_interest_does_not_replace_the_main_expert_domain(self):
+        brief = interpret_description('Public health expert. Medieval history optional.')
+        self.assertEqual([(item['description'], item['priority']) for item in brief['capabilities']],
+                         [('Public health expert', 'essential'), ('Medieval history', 'supplemental')])
 
     def capabilities(self, text):
         return interpret_description(text)["capabilities"]

@@ -14,6 +14,7 @@ from education_selection import STOP_WORDS, grounded_fields, tokens, match_requi
 from reading_enrichment import FOLDER, child
 from universe import build_universe, explicitly_nondegree
 from materials_ledger import baseline_material_entries
+from course_evidence import load_course_evidence
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -113,6 +114,11 @@ def load_discovery(root=ROOT, *, include_nondegree=False, baseline_only=False, r
                [child(child(expansion, FOLDER), name) for name in RESOLUTION_FILES if child(child(expansion, FOLDER), name).exists()] +
                [expansion / "course-materials-2026-27" / "manifest.json", child(expansion, FOLDER) / "manifest.json"]}
     readings = baseline_material_entries(root) if baseline_only else load_readings(expansion, all_saved=True)
+    evidence_path = root / "data" / "course-evidence" / "verified-courses.json"
+    if not baseline_only and evidence_path.exists():
+        watched[evidence_path] = hashlib.sha256(evidence_path.read_bytes()).hexdigest()
+    supplement = {"reading_rows": [], "description_passages": {}} if baseline_only else load_course_evidence(evidence_path)
+    readings = [*readings, *supplement["reading_rows"]]
     if not include_nondegree:
         readings = [row for row in readings if not explicitly_nondegree(row)]
     resolutions = {} if baseline_only else load_resolutions(child(expansion, FOLDER), load_readings(expansion))
@@ -137,6 +143,12 @@ def load_discovery(root=ROOT, *, include_nondegree=False, baseline_only=False, r
         record = groups.get(row["course_key"])
         if record:
             enrich_classification(record, row, taxonomy)
+            for passage in supplement["description_passages"].get(row["course_key"], []):
+                record["description_variants"].append({
+                    "description": passage["quote"], "course_key": row["course_key"],
+                    "inventory": "verified-course-evidence", "source_urls": [passage["source_url"]],
+                    "locator": passage["locator"], "source_year": passage["source_year"],
+                    "term": passage["source_term"]})
     backlog = {}
     status_by_key = {row["course_key"]: row for row in readings} if research_brief else {}
     research_requirements = ([item["description"] for item in research_brief.get("capabilities", [])] or
@@ -145,6 +157,8 @@ def load_discovery(root=ROOT, *, include_nondegree=False, baseline_only=False, r
                  for name in RESOLUTION_FILES if child(child(expansion, FOLDER), name).exists()]
     if taxonomy_bytes is not None:
         manifests.append({"dataset": "discovery-taxonomy", "sha256": watched[taxonomy_path]})
+    if evidence_path in watched:
+        manifests.append({"dataset": "verified-course-evidence", "sha256": watched[evidence_path]})
     baseline, _, baseline_manifest = load_catalog()
     manifests.append({"dataset": "v0.4", "sha256": baseline_manifest["compressed_sha256"]})
     for original in baseline["courses"]:

@@ -27,6 +27,19 @@ class BibliographyDisplayTests(unittest.TestCase):
         self.assertEqual(display_identity({}, original)['authors'], 'Sedra, Adel S')
         self.assertIn('$$Q', original['authors'])
 
+    def test_unknown_edition_marker_is_not_presented_as_an_edition(self):
+        original = self.identity(edition='NA')
+        self.assertEqual(display_identity({}, original)['edition'], '')
+        self.assertEqual(original['edition'], 'NA')
+
+    def test_supplementary_reading_does_not_become_a_purchase_requirement(self):
+        course = {'course': {'id': 'course:robotics'}, 'selection_role': 'must-have', 'prerequisites': 'Not mapped',
+                  'program_core_or_elective': 'Not mapped', 'materials_evidence': [{'status': 'found', 'materials': [
+                      {'material_type': 'book', 'title': 'Motor Reference', 'assignment_role': 'supplementary'}]}]}
+        result = acquisition_plan([course], [])[0][0]
+        self.assertEqual(result['topclass_priority'], 'supplemental')
+        self.assertEqual(result['assignments'][0]['evidence']['assignment_role'], 'supplementary')
+
     def test_citation_alias_is_removed_only_when_original_citation_binds_it(self):
         original = self.identity(authors='FPE] = Franklin, Gene, J. David Powell, and Abbas Emami–Naeini')
         self.assertEqual(display_identity({}, original)['authors'], original['authors'])

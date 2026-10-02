@@ -15,4 +15,6 @@ def display_identity(material, identity):
         if marker:
             authors = re.sub(r"^" + re.escape(marker[1]) + r"\]\s*=\s*", "", authors)
     result["authors"] = authors
+    if str(result.get("edition", "")).strip().casefold() in {"na", "n/a", "unknown", "not stated", "not_stated"}:
+        result["edition"] = ""
     return result

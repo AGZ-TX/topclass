@@ -1,0 +1,253 @@
+{
+  "format": "topclass-verified-course-evidence-v1",
+  "checked_on": "2026-10-01",
+  "courses": [
+    {
+      "course_key": "mit-historical:rss-spring-2010",
+      "evidence_id": "mit-rss-spring-2010-reviewed-books",
+      "institution": "Massachusetts Institute of Technology",
+      "code": "6.141J/16.405J",
+      "title": "Robotics: Science and Systems I",
+      "source_year": "2010",
+      "source_term": "Spring 2010",
+      "source_url": "https://courses.csail.mit.edu/6.141/spring2010/",
+      "source_verification_status": "reviewed-primary-source",
+      "current_adoption_verified": false,
+      "knowledge_processed": false,
+      "materials": [
+        {
+          "material_type": "book",
+          "title": "Introduction to Autonomous Mobile Robots (Intelligent Robotics and Autonomous Agents)",
+          "authors": "Roland Siegwart, Illah R. Nourbakhsh",
+          "edition": null,
+          "isbn": null,
+          "citation": "Textbook (recommended): Introduction to Autonomous Mobile Robots (Intelligent Robotics and Autonomous Agents) by Roland Siegwart, Illah R. Nourbakhsh",
+          "assignment_role": "recommended",
+          "role_evidence": "Textbook (recommended)",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/",
+          "locator": "Course information, Textbook (recommended)"
+        },
+        {
+          "material_type": "book",
+          "title": "Foundations of Electric Power",
+          "authors": "J.R. Cogdell",
+          "edition": null,
+          "isbn": null,
+          "citation": "Foundations of Electric Power, J.R. Cogdell",
+          "assignment_role": "supplementary",
+          "role_evidence": "Supplementary Reading",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 6, slide 24: Supplementary Reading"
+        },
+        {
+          "material_type": "book",
+          "title": "Electric Motors and their Controls: An Introduction",
+          "authors": "Tak Kenjo",
+          "edition": null,
+          "isbn": null,
+          "citation": "Electric Motors and their Controls: An Introduction, Tak Kenjo",
+          "assignment_role": "supplementary",
+          "role_evidence": "Supplementary Reading",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 6, slide 24: Supplementary Reading"
+        },
+        {
+          "material_type": "book",
+          "title": "Building Robot Drive Trains",
+          "authors": "D. Clark and M. Owings",
+          "edition": null,
+          "isbn": null,
+          "citation": "Building Robot Drive Trains, D. Clark and M. Owings",
+          "assignment_role": "supplementary",
+          "role_evidence": "Supplementary Reading",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 6, slide 24: Supplementary Reading"
+        },
+        {
+          "material_type": "book",
+          "title": "Mobile Robots: Inspiration to Implementation",
+          "authors": "J.L. Jones, B. Seiger, A.M. Flynn",
+          "edition": null,
+          "isbn": null,
+          "citation": "Mobile Robots: Inspiration to Implementation, J.L. Jones, B. Seiger, A.M. Flynn",
+          "assignment_role": "supplementary",
+          "role_evidence": "Supplementary Reading",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 6, slide 24: Supplementary Reading"
+        }
+      ],
+      "description_passages": [
+        {
+          "quote": "Sensor Selection\n• Issues taken into consideration\n– Computational expense\n– Physical properties - Power, weight, mounting,\n– Speed of data reporting /operation\n– Robustness in environment condition tolerance\n– Cost\n– Error rate",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec02-SensingAndControlArchitecturesPartI.pdf",
+          "locator": "Physical PDF page 3, slide 12; pdftotext -raw contiguous text"
+        },
+        {
+          "quote": "Practical Aspects of Motors for Mobile Robots",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 1, slide 2"
+        },
+        {
+          "quote": "Today\n• DC (permanent magnet) motors\n– Basic principles\n– Characterization\n– Sensing rotation with encoders\n– Choosing one that’s adequate (“sizing”)\n– Gears\n– Electronic support for control\n• Servo Motors\n• Stepper Motors - time permitting",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 1, slide 3; pdftotext -raw contiguous text"
+        },
+        {
+          "quote": "Choosing one that’s adequate (“sizing”)",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 1, slide 3"
+        },
+        {
+          "quote": "Motor operating regimes",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 3, slide 12"
+        },
+        {
+          "quote": "Torque that won't overheat the motor",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 3, slide 12"
+        },
+        {
+          "quote": "Motor Sizing Example",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 4, slide 16"
+        },
+        {
+          "quote": "Comparison of Motor Types",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/lectures/Lec03-ElectricMotors.pdf",
+          "locator": "Physical PDF page 6, slide 23"
+        }
+      ],
+      "source_records": [
+        {
+          "code": "6.141J/16.405J",
+          "title": "Robotics: Science and Systems I",
+          "source_year": "2010",
+          "source_term": "Spring 2010",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/",
+          "locator": "Course header and recommended textbook"
+        },
+        {
+          "code": "6.141/16.405J",
+          "title": "Robotics: Science and Systems I",
+          "source_year": "2010",
+          "source_term": "Spring 2010",
+          "source_url": "https://courses.csail.mit.edu/6.141/spring2010/pub/syllabus.html",
+          "locator": "Course header and lecture links"
+        }
+      ],
+      "gaps": [
+        "Historical 2010 reading list, not current adoption.",
+        "Recommended textbook edition and ISBN not stated.",
+        "Lecture supplementary reading is documented course-linked material, but edition/ISBN/whole-book reading extent are unstated.",
+        "Some slides retain S08/16.415 reused slide markings: course home/syllabus and opening title establish S10; preserve reuse caveat.",
+        "This supports introductory mobile-robot DC/servo/stepper decisions, not comprehensive production procurement, certification, reliability qualification, hydraulics or advanced actuator optimization.",
+        "Combined historical cross-list retains source identity; no current catalog renumbering is inferred."
+      ]
+    },
+    {
+      "course_key": "mit-historical:experimental-projects-spring-2003",
+      "evidence_id": "mit-experimental-projects-spring-2003-reviewed-books",
+      "institution": "Massachusetts Institute of Technology",
+      "code": "16.621 / 16.622",
+      "title": "Experimental Projects Lab I / II",
+      "source_year": "2003",
+      "source_term": "Spring 2003",
+      "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/55bb9a8777352bdb636d24b276c1d18f_62x_syll.pdf",
+      "source_verification_status": "reviewed-primary-source",
+      "current_adoption_verified": false,
+      "knowledge_processed": false,
+      "materials": [
+        {
+          "material_type": "book",
+          "title": "Mechanical Measurements",
+          "authors": "T. G. Beckwith",
+          "edition": "5th Edition",
+          "isbn": "",
+          "citation": "Beckwith, T. G., Mechanical Measurements, 5th Edition, New York: Addison-Wesley, 1993.",
+          "assignment_role": "recommended",
+          "role_evidence": "Resources that we have found particularly useful:",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/55bb9a8777352bdb636d24b276c1d18f_62x_syll.pdf",
+          "locator": "physical PDF page 38, Appendix F: Reference Booklist, Experimental Design References"
+        },
+        {
+          "material_type": "book",
+          "title": "An Introduction to Error Analysis",
+          "authors": "J. R. Taylor",
+          "edition": "",
+          "isbn": "",
+          "citation": "Taylor, J. R., 1997, An Introduction to Error Analysis, University Science Books, Sauselito, CA",
+          "assignment_role": "recommended",
+          "role_evidence": "SOME REFERENCES I HAVE FOUND USEFUL",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/95611e0d7e8670a26d6f04d90dc9733f_10_errors03.pdf",
+          "locator": "physical PDF page 23, Some References I Have Found Useful"
+        }
+      ],
+      "description_passages": [
+        {
+          "quote": "Once a measurement device is selected, it must be calibrated",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/bb1c0a906b690832fad0c2e02982e165_09_measurement03.pdf",
+          "locator": "Physical PDF page 19, Calibration (slide 20)"
+        },
+        {
+          "quote": "Calibration – Comparison of instrument’s reading to a calibration standard",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/bb1c0a906b690832fad0c2e02982e165_09_measurement03.pdf",
+          "locator": "Physical PDF page 19, Calibration (slide 20)"
+        },
+        {
+          "quote": "Zero Drift and Sensitivity Drift",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/bb1c0a906b690832fad0c2e02982e165_09_measurement03.pdf",
+          "locator": "Physical PDF page 16, Understanding Measurement Devices"
+        },
+        {
+          "quote": "Hysteresis (dead band)",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/bb1c0a906b690832fad0c2e02982e165_09_measurement03.pdf",
+          "locator": "Physical PDF page 16, Understanding Measurement Devices"
+        },
+        {
+          "quote": "Error propagation in the measurement chain",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/95611e0d7e8670a26d6f04d90dc9733f_10_errors03.pdf",
+          "locator": "Physical PDF page 2, Topics to Be Covered"
+        },
+        {
+          "quote": "In propagating uncorrelated errors from individual measurement to final result, use the square root of the sums of the squares of the errors",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/95611e0d7e8670a26d6f04d90dc9733f_10_errors03.pdf",
+          "locator": "Physical PDF page 22, Summary"
+        }
+      ],
+      "source_records": [
+        {
+          "code": "16.621 / 16.622",
+          "title": "Experimental Projects Lab I / II",
+          "source_year": "2003",
+          "source_term": "Spring 2003",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/55bb9a8777352bdb636d24b276c1d18f_62x_syll.pdf",
+          "locator": "Physical PDF page 1, syllabus sequence header"
+        },
+        {
+          "code": "16.621",
+          "title": "Experimental Projects Lab I",
+          "source_year": "2003",
+          "source_term": "Spring 2003",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/bb1c0a906b690832fad0c2e02982e165_09_measurement03.pdf",
+          "locator": "Physical PDF page 1, lecture header"
+        },
+        {
+          "code": "16.621",
+          "title": "Experimental Projects Lab I",
+          "source_year": "2003",
+          "source_term": "Spring 2003",
+          "source_url": "https://ocw.mit.edu/courses/16-621-experimental-projects-i-spring-2003/95611e0d7e8670a26d6f04d90dc9733f_10_errors03.pdf",
+          "locator": "Physical PDF page 1, lecture header"
+        }
+      ],
+      "gaps": [
+        "Historical 2003 course evidence does not prove current book adoption.",
+        "16.621 teaches experiment conception/design; 16.622 executes the project. Calibration execution belongs to the sequence, not solely 16.621.",
+        "Books were not downloaded/read. Course lecture evidence establishes course fit but does not establish identical coverage inside every named edition.",
+        "ISBN is unresolved; do not substitute sixth-edition ISBN for the documented fifth edition.",
+        "Taylor edition is unstated in lecture; year alone does not authorize choosing an edition."
+      ]
+    }
+  ]
+}

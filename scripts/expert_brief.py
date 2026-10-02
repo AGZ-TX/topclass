@@ -87,7 +87,12 @@ def interpret_description(description, reader=None):
         capabilities, constraints, exclusions, known, institutions = extract_intent(description)
         if not capabilities:
             raise ValueError("Description has no positive expert capability; add the work to perform")
-        result = {"role": capabilities[0]["description"], "capabilities": capabilities,
+        roles = [item for item in capabilities if re.search(r"\b(?:agent|expert|specialist|adviser|advisor|assistant)$", item["description"], re.I)]
+        work = [item for item in capabilities if item not in roles]
+        role = roles[0]["description"] if roles else capabilities[0]["description"]
+        if roles and any(item["priority"] == "essential" for item in work):
+            capabilities = work
+        result = {"role": role, "capabilities": capabilities,
                   "specialties": [item["description"] for item in capabilities],
                   "deliverables": [], "constraints": constraints, "exclude": exclusions, "institutions": institutions,
                   "existing_knowledge": known,
