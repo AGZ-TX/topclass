@@ -1,0 +1,103 @@
+{
+  "format": "topclass-supported-field-preservation-review-v1",
+  "checked_on": "2026-10-01",
+  "classification_accuracy_measured": false,
+  "books_processed": 0,
+  "unplaced_bookless_source_identities": 2745,
+  "preservation": {
+    "source_identities": 97143,
+    "original_material_dictionaries_preserved": 43627,
+    "source_facts_statuses_citations_preserved": true,
+    "supported_source_identities": 94398,
+    "book_backed_source_identities": 5072,
+    "academic_book_backed_source_identities": 5012,
+    "academic_book_backed_unplaced_source_identities": 0,
+    "primary_unknown_source_identities": 10897,
+    "source_identity_warning_count": 487,
+    "covered_summary": {
+      "universities": 12,
+      "courses": 4940,
+      "courses_with_books": 4940,
+      "course_book_links": 31598
+    },
+    "stable_course_ids_books_and_all_evidence_preserved": true,
+    "universities": [
+      {
+        "id": "berkeley",
+        "courses": 21,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "brown",
+        "courses": 373,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "carnegie-mellon",
+        "courses": 66,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "columbia",
+        "courses": 84,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "cornell",
+        "courses": 1237,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "dartmouth",
+        "courses": 92,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "harvard",
+        "courses": 552,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "mit",
+        "courses": 1857,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "penn",
+        "courses": 15,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "princeton",
+        "courses": 432,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "stanford",
+        "courses": 194,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      },
+      {
+        "id": "yale",
+        "courses": 17,
+        "unplaced_groups": 0,
+        "unplaced_ids": []
+      }
+    ],
+    "unplaced_groups": 0,
+    "immutable_expansion_files_preserved": 387,
+    "immutable_upstream_snapshot_files_preserved": 400
+  },
+  "limits": "Supported fields are source-bound discovery candidates, not verified course outcomes, current adoption, assigned editions, task fit, or learned knowledge. Unknown primaries, source identities, editions, and access states remain separate."
+}

@@ -17,9 +17,9 @@
   "materials_scope": "Public timetable Required Materials field; blank values are not a finding of no materials; private course LMS and other instructor sources were not audited.",
   "section_records_are_term_specific": true,
   "catalog_records_are_not_term_schedules": true,
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -29,25 +29,25 @@
       "primary_area_counts": {
         "agriculture-animal-veterinary": 1,
         "architecture-built-environment": 7,
-        "arts-design-media": 82,
-        "business-economics-management": 46,
-        "communication-journalism": 7,
-        "computing-data-information": 31,
-        "education-learning": 26,
-        "engineering-applied-technology": 15,
-        "environment-earth-climate": 27,
-        "health-medicine": 21,
-        "humanities-history-languages": 178,
-        "interdisciplinary-general": 58,
-        "law-policy-governance": 35,
-        "mathematics-statistics": 7,
+        "arts-design-media": 79,
+        "business-economics-management": 27,
+        "communication-journalism": 9,
+        "computing-data-information": 54,
+        "education-learning": 24,
+        "engineering-applied-technology": 26,
+        "environment-earth-climate": 35,
+        "health-medicine": 22,
+        "humanities-history-languages": 170,
+        "interdisciplinary-general": 2,
+        "law-policy-governance": 22,
+        "mathematics-statistics": 21,
         "military-security": 2,
-        "natural-physical-sciences": 57,
-        "other-academic-subject": 571,
-        "philosophy-religion-ethics": 19,
-        "psychology-cognitive-science": 12,
-        "social-sciences": 30,
-        "sports-wellness": 89
+        "natural-physical-sciences": 42,
+        "other-academic-subject": 616,
+        "philosophy-religion-ethics": 22,
+        "psychology-cognitive-science": 14,
+        "social-sciences": 36,
+        "sports-wellness": 90
       },
       "expertise_tag_counts": {
         "agriculture-food-animal": 6,
@@ -87,13 +87,13 @@
         "statistics-research-methods": 43
       },
       "classification_status_counts": {
-        "candidate": 554,
-        "needs-review": 767
+        "candidate": 531,
+        "needs-review": 790
       },
-      "review_needed": 767,
-      "unmapped_area_count": 571,
-      "compressed_bytes": 296812,
-      "compressed_sha256": "fddcf3fca5ed8ad90e65fce5b5a4672a3a3fd33e55f33e9e59c5ff5fabc533af"
+      "review_needed": 790,
+      "unmapped_area_count": 616,
+      "compressed_bytes": 295428,
+      "compressed_sha256": "d048067c938504ddf92a461bf94891162f1373f0171577acc8254f71be8f8a14"
     }
   ]
 }

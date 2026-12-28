@@ -191,9 +191,9 @@
       "course_blocks": 45
     }
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -202,21 +202,21 @@
       "records": 4051,
       "primary_area_counts": {
         "architecture-built-environment": 203,
-        "arts-design-media": 955,
-        "business-economics-management": 255,
-        "communication-journalism": 3,
-        "computing-data-information": 853,
-        "education-learning": 5,
-        "engineering-applied-technology": 267,
-        "environment-earth-climate": 6,
+        "arts-design-media": 948,
+        "business-economics-management": 248,
+        "communication-journalism": 4,
+        "computing-data-information": 784,
+        "education-learning": 6,
+        "engineering-applied-technology": 311,
+        "environment-earth-climate": 20,
         "health-medicine": 3,
-        "humanities-history-languages": 645,
-        "interdisciplinary-general": 20,
-        "law-policy-governance": 53,
-        "mathematics-statistics": 104,
+        "humanities-history-languages": 646,
+        "interdisciplinary-general": 29,
+        "law-policy-governance": 51,
+        "mathematics-statistics": 122,
         "military-security": 22,
-        "natural-physical-sciences": 257,
-        "other-academic-subject": 132,
+        "natural-physical-sciences": 287,
+        "other-academic-subject": 99,
         "philosophy-religion-ethics": 89,
         "psychology-cognitive-science": 86,
         "public-service-social-work": 1,
@@ -263,13 +263,13 @@
         "statistics-research-methods": 266
       },
       "classification_status_counts": {
-        "candidate": 3895,
-        "needs-review": 156
+        "candidate": 3927,
+        "needs-review": 124
       },
-      "review_needed": 156,
-      "unmapped_area_count": 132,
-      "compressed_bytes": 1333308,
-      "compressed_sha256": "cbbfc7d396b13967ecb4aa24fa813e4d3efcb467dedb1cf05107b6415655af1c"
+      "review_needed": 124,
+      "unmapped_area_count": 99,
+      "compressed_bytes": 1328000,
+      "compressed_sha256": "97336f909628014c36a732edd6950025410ea4ad60f70f7e7caff2879278a92c"
     }
   ]
 }

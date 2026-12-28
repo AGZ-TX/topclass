@@ -1,0 +1,8 @@
+{
+  "format": "topclass-public-subject-evidence-v1",
+  "retrieved_date": "2026-10-01",
+  "records": 13,
+  "evidence_sha256": "edb350609ee4e66cdccc5a631904c46e2b0bc3972ababf2a2666f1df2d4f719f",
+  "scope": "Bounded public official course metadata quotations. Supplements discovery fields only after exact original identity and source URL matching. No supplied book contents, current adoption, reviewed classification, or task-fit claims.",
+  "files": [{"file": "evidence.json", "collection": "public_subject_evidence", "records": 13, "sha256": "edb350609ee4e66cdccc5a631904c46e2b0bc3972ababf2a2666f1df2d4f719f"}]
+}

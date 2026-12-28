@@ -24,8 +24,8 @@ class ReviewTaskCandidatesTests(unittest.TestCase):
              "description": "Once a measurement device is selected, it must be calibrated."}])
         brief = {"capabilities": [{"id": "calibration", "description": "calibrate physical sensors",
                                     "priority": "essential", "search_terms": []}]}
-        packet = course_review_packet(catalog, brief, max_candidates=1)
-        self.assertEqual(packet["courses"][0]["course_id"], "course:measurements")
+        packet = course_review_packet(catalog, brief, max_candidates=2)
+        self.assertEqual({course["course_id"] for course in packet["courses"]}, {'course:measurements', 'course:devices'})
         plan = education_plan(catalog, brief)
         self.assertEqual(plan["requirement_coverage"][0]["status"], "partial-candidate-match")
         self.assertFalse(plan["must_have_courses"])
@@ -37,9 +37,12 @@ class ReviewTaskCandidatesTests(unittest.TestCase):
         self.assertIn("actuators", match["missing_terms"])
         self.assertIn("selection", match["matched_terms"])
 
-    def test_modifier_only_source_does_not_become_review_task_match(self):
-        self.assertIsNone(match_requirement("calibrate physical sensors", [("title", "Physical Chemistry")],
-                                            allow_single_term=True))
+    def test_modifier_only_source_stays_pending_without_field_exceptions(self):
+        match = match_requirement("calibrate physical sensors", [("title", "Physical Chemistry")],
+                                  allow_single_term=True)
+        self.assertTrue(match["context_review_needed"])
+        self.assertTrue(match["relation_review_needed"])
+        self.assertLess(match["coverage_fraction"], 1)
 
     def test_physical_design_remains_a_real_task(self):
         self.assertEqual(match_requirement("physical design", [("description", "Physical design of integrated circuits.")])["coverage_fraction"], 1)

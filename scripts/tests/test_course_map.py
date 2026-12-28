@@ -7,9 +7,36 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.course_map import load_course_map, matches
+from scripts.jev_course_classification import batch_record
 
 
 class CourseMapTests(unittest.TestCase):
+    def test_model_overlay_is_used_by_course_map_queries_without_rewriting_sources(self):
+        taxonomy = {"version": "test", "academic_areas": [{"id": "computing", "label": "Computing"},
+                                                          {"id": "math", "label": "Mathematics"}]}
+        course = {"course_key": "mit:1", "institution": "MIT", "code": "6.006", "title": "Algorithms"}
+        labels = {"course_key": "mit:1", "primary_academic_area": "math", "academic_areas": [{"id": "math"}],
+                  "expertise_tags": [], "classification_status": "candidate", "review_reasons": []}
+        answer = {"type": "choice", "choice": "computing", "confidence": 1.,
+                  "probabilities": {"computing": 1., "math": 0., "unknown": 0.}}
+        record = batch_record(course | labels, taxonomy, answer, "jev-test")
+        manifest = {"classification_version": "test", "files": [{"file": "one.xz", "records": 1,
+                                                                    "compressed_sha256": "synthetic-fixture"}]}
+        def payload(folder, entry, collection):
+            return {"courses": [course], "institution": "MIT"} if collection == "courses" else {"classifications": [labels]}
+        def exists(path):
+            return path.name not in {"expertise-taxonomy-v1.json", "course-materials.json.xz", "public-subject-evidence-2026-10-01"}
+        def read_text(path, **kwargs):
+            return json.dumps(taxonomy if path.name == "expertise-taxonomy-v1.json" else manifest)
+        with patch.object(Path, "exists", exists), patch.object(Path, "read_text", read_text), \
+             patch("scripts.course_map.read_payload", side_effect=payload), \
+             patch("scripts.course_map.load_overlay", return_value={"mit:1": record}):
+            result = load_course_map(Path("/synthetic-fixture"), [("first", "class-first")], include_materials=False)
+        self.assertEqual(result[0]["primary_academic_area"], "computing")
+        self.assertTrue(matches(result[0], area="computing"))
+        self.assertEqual(result[0]["original_primary_academic_area"], "math")
+        self.assertEqual(labels["primary_academic_area"], "math")
+
     def test_secondary_parser_review_is_not_lost_in_merged_candidate(self):
         manifest = json.dumps({"files": [{"file": "one.xz", "records": 1,
                                           "compressed_sha256": "synthetic-fixture"}]})
@@ -27,7 +54,7 @@ class CourseMapTests(unittest.TestCase):
             return {"classifications": [second if folder.name == "class-second" else labels]}
 
         def exists(path):
-            return path.name not in {"expertise-taxonomy-v1.json", "course-materials.json.xz"}
+            return path.name not in {"expertise-taxonomy-v1.json", "course-materials.json.xz", "course-classification-jev-2026-10-01"}
 
         with patch.object(Path, "exists", exists), patch.object(Path, "read_text", return_value=manifest), \
                 patch("scripts.course_map.read_payload", side_effect=payload):
@@ -51,6 +78,13 @@ class CourseMapTests(unittest.TestCase):
         self.assertFalse(matches({"institution": "Cornell University"}, institution="Weill Cornell Medicine"))
         self.assertFalse(matches({"institution": "Weill Cornell Medicine", "title": "Medicine"},
                                  institution="Weill Cornell Medicine", query="robotics"))
+
+    def test_area_filters_follow_supported_facets_not_superseded_primary_labels(self):
+        course = {"primary_academic_area": "philosophy", "academic_areas": [{"id": "philosophy"}],
+                  "discovery_academic_areas": [{"id": "math", "label": "Mathematics"}]}
+        self.assertTrue(matches(course, area="math"))
+        self.assertFalse(matches(course, area="philosophy"))
+        self.assertFalse(matches(course | {"discovery_academic_areas": []}, area="philosophy"))
 
     def test_loads_and_filters_by_school_area_expertise_term_and_query(self):
         source = {
@@ -170,7 +204,8 @@ class CourseMapTests(unittest.TestCase):
         self.assertEqual(len(rows[0]["description_variants"]), 1)
 
     def test_preserves_princeton_bookstore_only_term_rows_as_unmapped(self):
-        rows = load_course_map(include_materials=False)
+        with patch("scripts.course_map.load_overlay", return_value=None):
+            rows = load_course_map(include_materials=False)
         term_only = [row for row in rows if row.get("inventory") == "princeton-fall-2026-ecampus-term-only"]
         self.assertEqual(len(term_only), 487)
         self.assertTrue(all(row["offering_status"] == "bookstore-listed/registrar-unverified"

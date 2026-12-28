@@ -15,9 +15,9 @@
     "2026",
     "undated"
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -25,12 +25,10 @@
       "institution": "Stanford University",
       "records": 21,
       "primary_area_counts": {
-        "arts-design-media": 1,
         "business-economics-management": 1,
-        "computing-data-information": 1,
-        "humanities-history-languages": 1,
+        "computing-data-information": 6,
         "mathematics-statistics": 3,
-        "other-academic-subject": 14
+        "other-academic-subject": 11
       },
       "expertise_tag_counts": {
         "ai-data": 3,
@@ -40,13 +38,13 @@
         "software-systems": 1
       },
       "classification_status_counts": {
-        "candidate": 7,
-        "needs-review": 14
+        "candidate": 10,
+        "needs-review": 11
       },
-      "review_needed": 14,
-      "unmapped_area_count": 14,
-      "compressed_bytes": 4288,
-      "compressed_sha256": "acdd95cecedc7719114fcc7360ade3583b1eb3370a47f2d0be916094a532b4bb"
+      "review_needed": 11,
+      "unmapped_area_count": 11,
+      "compressed_bytes": 4292,
+      "compressed_sha256": "5ae6aefd0696373108116fe828bfd220487203c6279ade9116355438d5c7ffec"
     }
   ]
 }

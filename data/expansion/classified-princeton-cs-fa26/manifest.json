@@ -20,9 +20,9 @@
   "restricted_source_note": "Princeton states that the Canvas Syllabus Library requires a Princeton NetID; course-site public-page coverage is partial.",
   "university_catalog_gap": "This source is Princeton Computer Science only. The 2026-27 Undergraduate Announcement is the central undergraduate catalog; the Registrar course-offerings frontend is JavaScript-only in the web index, and the 2026-27 Graduate course catalog has not been imported across departments.",
   "materials_scope": "Explicitly named public Fall 2026 course-site materials are preserved per course; empty rows remain source-access-limited rather than no-textbook.",
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -30,7 +30,8 @@
       "institution": "Princeton University",
       "records": 51,
       "primary_area_counts": {
-        "computing-data-information": 51
+        "computing-data-information": 49,
+        "natural-physical-sciences": 2
       },
       "expertise_tag_counts": {
         "ai-data": 7,
@@ -51,8 +52,8 @@
       },
       "review_needed": 0,
       "unmapped_area_count": 0,
-      "compressed_bytes": 7756,
-      "compressed_sha256": "d3de3271ac4bc6c702875c8bbfcb5dfca6600f7fec20bca80db9a15da7dc20b8"
+      "compressed_bytes": 7860,
+      "compressed_sha256": "3e1de1e6153a470940c6c69603ab60825c6450e95e59bf359c09a10d8c758756"
     }
   ]
 }

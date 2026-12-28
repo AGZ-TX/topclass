@@ -32,7 +32,12 @@ CSV_FIELDS = ("university_id", "university", "course_id", "course_code", "course
               "isbn_origins", "isbn_statuses", "assignment_roles", "evidence", "source_records")
 UNKNOWN_IDENTITIES = {"", "unknown", "n/a", "na", "not stated", "no code listed", "unresolved"}
 SOURCE_FIELDS = ("course_key", "baseline_course_id", "institution", "code", "course_code", "title", "course_title",
-                 "school", "status", "evidence_statuses", "sources", "source_records", "gaps", "primary_academic_area")
+                 "school", "status", "evidence_statuses", "sources", "source_records", "gaps", "primary_academic_area",
+                 "classification_status", "review_reasons", "primary_candidates", "primary_resolution",
+                 "classification_method", "classification_version", "taxonomy_version", "classification_evidence",
+                 "original_primary_academic_area", "rule_classification", "model_classification",
+                 "expertise_tags", "primary_expertise", "original_expertise_tags", "discovery_academic_areas", "facet_classification",
+                 "literal_facet_classification", "public_subject_evidence", "bibliographic_subject_evidence", "source_subject_context_evidence")
 
 
 def normalized(value):
@@ -163,6 +168,91 @@ def explicitly_nondegree(row):
     return False
 
 
+def compact_specialty_tags(tags):
+    fields = ("id", "label", "basis", "human_reviewed", "confidence", "model", "state_fingerprint", "source_fingerprint", "specialty_id")
+    return [{field: tag[field] for field in fields if field in tag and isinstance(tag[field], (str, bool, int, float))
+             and (not isinstance(tag[field], str) or len(tag[field]) <= 200)}
+            for tag in tags if isinstance(tag, dict) and isinstance(tag.get("id"), str)
+            and len(tag["id"]) <= 100
+            and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", tag["id"])
+            and isinstance(tag.get("label"), str) and 0 < len(tag["label"]) <= 200]
+
+
+def compact_source(row):
+    result = {key: row[key] for key in SOURCE_FIELDS if key in row
+              and key not in {"expertise_tags", "original_expertise_tags", "discovery_academic_areas", "facet_classification",
+                              "literal_facet_classification", "public_subject_evidence", "bibliographic_subject_evidence", "source_subject_context_evidence"}}
+    for field in ("expertise_tags", "original_expertise_tags", "discovery_academic_areas"):
+        tags = compact_specialty_tags(row.get(field) or [])
+        if tags or field == "discovery_academic_areas" and field in row:
+            result[field] = tags
+    if "discovery_academic_areas" in row:
+        result["discovery_academic_areas"] = compact_discovery_areas(row["discovery_academic_areas"])
+    model = row.get("facet_classification")
+    if isinstance(model, dict):
+        fields = ("course_key", "question_version", "source_fingerprint", "reading_fingerprint", "taxonomy_fingerprint",
+                  "rubric_fingerprint", "anchor_fingerprint", "resolved_model", "supported_academic_area_ids",
+                  "classification_status", "human_reviewed", "identity_warning", "current_adoption_verified", "task_fit_verified",
+                  "provider_receipt")
+        result["facet_classification"] = {field: model[field] for field in fields if field in model}
+        result["facet_classification"]["accepted_facets"] = compact_discovery_areas(model.get("accepted_facets", []))
+    literal = row.get("literal_facet_classification")
+    if isinstance(literal, dict):
+        result["literal_facet_classification"] = {key: literal[key] for key in (
+            "grounding_version", "source_fingerprint", "reading_fingerprint", "taxonomy_fingerprint", "human_reviewed") if key in literal}
+        result["literal_facet_classification"]["facets"] = compact_discovery_areas(literal.get("facets", []))
+    public = row.get("public_subject_evidence")
+    if isinstance(public, dict):
+        result["public_subject_evidence"] = {key: public[key] for key in (
+            "source_course_key", "source_url", "source_year", "source_term", "identity_binding", "human_reviewed",
+            "current_adoption_verified", "task_fit_verified") if key in public}
+        result["public_subject_evidence"]["facets"] = compact_discovery_areas(public.get("facets", []))
+    for name in ("bibliographic_subject_evidence", "source_subject_context_evidence"):
+        proof = row.get(name)
+        if isinstance(proof, dict):
+            result[name] = {key: proof[key] for key in ("policy_version", "human_reviewed", "current_adoption_verified", "task_fit_verified", "limit") if key in proof}
+            result[name]["facets"] = compact_discovery_areas(proof.get("facets", []))
+    return result
+
+
+def compact_discovery_areas(areas):
+    result = []
+    anchor_fields = ("id", "kind", "field", "quote", "reading_index", "probability", "source_urls", "source_year",
+                     "source_course_versions", "citation", "course_key", "book_id", "covered_group_id", "assignment_role",
+                     "assignment_roles", "source_url", "matched_field", "prefix", "locator", "source_term",
+                     "bibliographic_source_url", "assigned_isbn", "bibliographic_candidate_isbn", "course_citation", "reviewer", "reviewed_on", "record_fingerprint", "source_text_fingerprint")
+    for area in areas:
+        compact = compact_specialty_tags([area])
+        if not compact:
+            continue
+        facet = compact[0]
+        for field in ("grounding_version", "grounding_basis", "reading_fingerprint", "taxonomy_fingerprint", "rubric_fingerprint",
+                      "source_status", "catalog_metadata_review", "edition_status", "context_version"):
+            if isinstance(area.get(field), str) and len(area[field]) <= 200:
+                facet[field] = area[field]
+        for field in ("matched_phrases", "source_evidence_fields", "context_bases", "record_fingerprints"):
+            if isinstance(area.get(field), list):
+                facet[field] = [value for value in area[field] if isinstance(value, str) and len(value) <= 200]
+        if isinstance(area.get("anchor_candidates"), list):
+            facet["anchor_candidates"] = [{field: anchor[field] for field in anchor_fields if field in anchor}
+                for anchor in area["anchor_candidates"] if isinstance(anchor, dict) and anchor.get("kind") in {"course", "reading"}
+                and isinstance(anchor.get("quote"), str) and len(anchor["quote"]) <= 2000]
+            for original, projected in zip((anchor for anchor in area["anchor_candidates"] if isinstance(anchor, dict)
+                    and anchor.get("kind") in {"course", "reading"} and isinstance(anchor.get("quote"), str)
+                    and len(anchor["quote"]) <= 2000), facet["anchor_candidates"]):
+                if isinstance(original.get("lexical_proofs"), list):
+                    projected["lexical_proofs"] = [{key: proof[key] for key in (
+                        "taxonomy_phrase", "matched_text", "field", "method", "identity_source")
+                        if isinstance(proof.get(key), str) and len(proof[key]) <= 2000}
+                        for proof in original["lexical_proofs"] if isinstance(proof, dict)]
+                if isinstance(original.get("phrase_proofs"), list):
+                    projected["phrase_proofs"] = [{key: proof[key] for key in ("academic_area_id", "phrase", "matched_text", "method", "match")
+                        if isinstance(proof.get(key), str) and len(proof[key]) <= 2000}
+                        for proof in original["phrase_proofs"] if isinstance(proof, dict)]
+        result.append(facet)
+    return result
+
+
 def build_universe(source_rows, resolutions=None, *, university=None, course=None, with_books=False):
     selected = resolve_institution(university) if university else None
     if selected and not selected["in_scope"]:
@@ -178,7 +268,7 @@ def build_universe(source_rows, resolutions=None, *, university=None, course=Non
             continue
         identity = course_identity(row, institution)
         group = groups.setdefault(identity, {"institution": institution, "sources": [], "schools": set(), "books": {}})
-        group["sources"].append({key: row[key] for key in SOURCE_FIELDS if key in row})
+        group["sources"].append(compact_source(row))
         group["schools"].add(course_school(row, institution))
         for match in build_matches([row], resolutions):
             group["books"].setdefault(book_identity(match), []).append(match)

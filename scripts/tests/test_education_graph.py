@@ -18,6 +18,25 @@ class EducationTest(unittest.TestCase):
     def tearDown(self):
         self.g.close();self.temp.cleanup()
 
+    def test_sql_area_edges_use_supported_facets_not_raw_primary(self):
+        course = {"course_key": "test:multi", "title": "Robot planning", "institution": "Example College",
+                  "classification_status": "reviewed", "academic_areas": [{"id": "law", "label": "Law"}],
+                  "discovery_academic_areas": [{"id": "engineering", "label": "Engineering", "human_reviewed": False}]}
+        import_curriculum(self.g, [course], [], "facet-test")
+        rows = self.g.db.execute("SELECT dst,status FROM edges WHERE relation='area-candidate'").fetchall()
+        self.assertEqual([(row[0], row[1]) for row in rows], [("area:engineering", "candidate")])
+        from education_store import search_text
+        self.assertNotIn('"Law"', search_text("course", course["title"], course))
+        self.assertIn('"Engineering"', search_text("course", course["title"], course))
+
+    def test_sql_empty_facets_do_not_fall_back_to_unsupported_primary(self):
+        course = {"course_key": "test:empty", "title": "Special topics", "institution": "Example College",
+                  "academic_areas": [{"id": "law", "label": "Law"}], "discovery_academic_areas": []}
+        import_curriculum(self.g, [course], [], "facet-test")
+        self.assertEqual(self.g.db.execute("SELECT COUNT(*) FROM edges WHERE relation='area-candidate'").fetchone()[0], 0)
+        from education_store import search_text
+        self.assertNotIn('"Law"', search_text("course", course["title"], course))
+
     def curriculum(self):
         courses=[{"course_key":"school:robotics","institution":"Example College","title":"Robotics control",
             "code":"ROB 101","description":"Robot control and embedded systems",
@@ -51,6 +70,26 @@ class EducationTest(unittest.TestCase):
         self.assertEqual(stats["nodes"]["materials-status"],366)
         self.assertGreater(stats["nodes"]["assignment"],190)
         self.assertEqual(self.g.get("course:topclass-v0.4:C001")["payload"]["course_id"],"C001")
+
+    def test_baseline_graph_preserves_supported_discovery_evidence(self):
+        from materials_ledger import baseline_material_entries
+        from unittest.mock import patch
+        entries = baseline_material_entries()
+        entry = next(row for row in entries if row["baseline_course_id"] == "C001")
+        facet = {"id": "computing-data-information", "label": "Computing, data & information",
+                 "basis": "synthetic-source-context-candidate", "human_reviewed": False,
+                 "anchor_candidates": [{"kind": "course", "quote": "Synthetic source context"}]}
+        entry["discovery_academic_areas"] = [facet]
+        entry["model_classification"] = {"human_reviewed": False, "resolved_model": "synthetic-test"}
+        with patch("education_graph.baseline_material_entries", return_value=entries):
+            build(self.g, baseline_only=True)
+        saved = self.g.get("course:topclass-v0.4:C001")["payload"]
+        self.assertEqual(saved["discovery_academic_areas"], [facet])
+        self.assertEqual(saved["model_classification"], entry["model_classification"])
+        self.assertEqual(saved["course_id"], "C001")
+        edges = self.g.db.execute("SELECT dst,status FROM edges WHERE src=? AND relation='area-candidate'",
+                                 ("course:topclass-v0.4:C001",)).fetchall()
+        self.assertEqual([(row[0], row[1]) for row in edges], [("area:computing-data-information", "candidate")])
 
     def test_real_brown_inventory_and_material_links(self):
         import lzma

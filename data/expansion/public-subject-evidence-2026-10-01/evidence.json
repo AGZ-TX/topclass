@@ -1,0 +1,160 @@
+{
+  "records": [
+    {
+      "source_course_key": "topclass-v0.4:C350",
+      "source_identity": {"title": "Human Factors", "code": "05-413 / 813", "dates": {"year": [], "term": [], "snapshot": [], "version": ["reference catalog; offerings vary"]}},
+      "source_url": "https://www.cs.cmu.edu/~kiesler/pdfs/syllabus_Human-Factors_05413-05813_Fall-2012.pdf",
+      "source_year": "2012", "source_term": "Fall",
+      "identity_binding": "Exact original reading URL, course name, both codes and historical syllabus match; this does not establish current adoption.",
+      "quotes": [
+        {"field": "named_institute", "quote": "Human-Computer Interaction Institute", "locator": "page 1"},
+        {"field": "subject_description", "quote": "research in engineering, psychology, cognitive science, and organization science", "locator": "page 2"}
+      ],
+      "candidate_subjects": ["engineering-applied-technology", "psychology-cognitive-science", "computing-data-information"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "topclass-v0.4:C042",
+      "source_identity": {"title": "Design using C++", "code": "COMS 4995", "dates": {"year": [], "term": [], "snapshot": [], "version": ["fall 2026 + historical topics"]}},
+      "source_url": "https://www.cs.columbia.edu/education/courses/",
+      "source_year": null, "source_term": null,
+      "identity_binding": "Exact original URL and distinctive Design using C++ entry match the named third-edition reading; offering date unstated. Other COMS4995 topics are not the same version.",
+      "quotes": [{"field": "subject_description", "quote": "examples of software design and design decisions", "locator": "Abstract in COMS 4995 Design using C++ entry"}],
+      "candidate_subjects": ["computing-data-information"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "stanford:public-archive:d5f7872c4a06f6af675e",
+      "source_identity": {"title": "Foundations of Vision", "code": "PSYCH203", "dates": {"year": ["2003"], "term": [], "snapshot": [], "version": []}},
+      "source_url": "https://web.stanford.edu/class/psych203/",
+      "source_year": "2003", "source_term": "Spring",
+      "identity_binding": "Exact original historical URL, course code/title and year match.",
+      "quotes": [{"field": "subject_description", "quote": "an overview of visual neuroscience", "locator": "first description paragraph"}],
+      "candidate_subjects": ["natural-physical-sciences", "psychology-cognitive-science"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "stanford:public-archive:9107eed52ee4c1806e82",
+      "source_identity": {"title": "Computational Neuroimaging", "code": "PSYCH204A", "dates": {"year": ["2004"], "term": [], "snapshot": [], "version": []}},
+      "source_url": "https://web.stanford.edu/class/archive/psych/psych204a/psych204a.1052/coursework/syllabus.html",
+      "source_year": "2004", "source_term": "Fall",
+      "identity_binding": "Exact archived syllabus URL, Computational Neuroimaging title and historical year match.",
+      "quotes": [
+        {"field": "subject_description", "quote": "functional magnetic resonance imaging (fMRI) and diffusion tensor imaging", "locator": "Course Overview first paragraph"},
+        {"field": "subject_description", "quote": "neural circuit properties", "locator": "Course Overview second paragraph"}
+      ],
+      "candidate_subjects": ["natural-physical-sciences", "psychology-cognitive-science"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "stanford:public-archive:a32aca9285b98ba013b4",
+      "source_identity": {"title": "Model Theory", "code": "PHIL350A", "dates": {"year": ["2008"], "term": [], "snapshot": [], "version": []}},
+      "source_url": "https://ai.stanford.edu/~epacuit/classes/modelfall08.html",
+      "source_year": "2008", "source_term": "Fall",
+      "identity_binding": "Exact original Phil350A page, title and September2008 first-class date match. No philosophy facet inferred from code.",
+      "quotes": [{"field": "subject_description", "quote": "Model theory is a branch of mathematical logic", "locator": "Overview"}],
+      "candidate_subjects": ["mathematics-statistics"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "mit-ocw:410019f89529549d50d6",
+      "source_identity": {"title": "Models, Data and Inference for Socio-Technical Systems", "code": "ESD.86", "dates": {"year": ["2007"], "term": [], "snapshot": [], "version": []}},
+      "source_url": "https://ocw.mit.edu/courses/esd-86-models-data-and-inference-for-socio-technical-systems-spring-2007/pages/syllabus/",
+      "source_year": "2007", "source_term": "Spring",
+      "identity_binding": "Exact original syllabus URL, full course title, code and Spring2007 source match. Official topic labels provide discovery context, not current adoption.",
+      "quotes": [
+        {"field": "official_topics", "quote": "Systems Engineering", "locator": "Course Info > Topics"},
+        {"field": "official_topics", "quote": "Computer Science", "locator": "Course Info > Topics"},
+        {"field": "official_topics", "quote": "Probability and Statistics", "locator": "Course Info > Topics"}
+      ],
+      "candidate_subjects": ["engineering-applied-technology", "computing-data-information", "mathematics-statistics"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "mit-ocw:46fdaac60a0fb8324cd9",
+      "source_identity": {"title": "X PRIZE Workshop: Grand Challenges in Energy", "code": "ESD.172J", "dates": {"year": ["2009"], "term": [], "snapshot": [], "version": []}},
+      "source_url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/syllabus/",
+      "source_year": "2009", "source_term": "Fall",
+      "identity_binding": "Exact original syllabus URL, full course title, code and Fall2009 source match. Official topic labels distinguish business context from a guessed engineering label based on ESD.",
+      "quotes": [
+        {"field": "official_topics", "quote": "Entrepreneurship", "locator": "Course Info > Topics"},
+        {"field": "official_topics", "quote": "Economics", "locator": "Course Info > Topics"}
+      ],
+      "candidate_subjects": ["business-economics-management"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "harvard:FAS:FYSEMR 50Y:b95a5c0914e3",
+      "source_identity": {"title": "A Sense of Space (and Time)", "code": "FYSEMR 50Y", "dates": {"year": ["2026-27"], "term": [], "snapshot": [], "version": []}},
+      "binding_source_url": "https://my.harvard.edu/course/FYSEMR50Y/2026-Fall/Full-Term/001",
+      "original_description_sha256": "39e3f9dfcc0cf31653d9f18816622bd30acd62ea3bd132d1c62a53c503bdbe5f",
+      "source_url": "https://www.coursicle.com/harvard/courses/FYSEMR/50Y/",
+      "source_year": "2026", "source_term": "Fall", "source_status": "public-secondary-course-metadata",
+      "identity_binding": "Public secondary Fall2026 record matches exact code and distinctive title, original description prefix and named instructor John Huth. Original truncated description remains unchanged; this is corroborating context, not a new official course record.",
+      "quotes": [{"field": "corroborating_description", "quote": "The developments of relativity, quantum mechanics", "locator": "Description"}],
+      "candidate_subjects": ["natural-physical-sciences"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "harvard:FAS:FYSEMR 54C:3fdaf25e8f21",
+      "source_identity": {"title": "WEIRD Minds: Understanding How Culture Shapes Our Thinking, Feeling and Reasoning", "code": "FYSEMR 54C", "dates": {"year": ["2026-27"], "term": [], "snapshot": [], "version": []}},
+      "binding_source_url": "https://my.harvard.edu/course/FYSEMR54C/2026-Fall/Full-Term/001",
+      "original_description_sha256": "97bb985e5a2c91705e07c060969582bf582ab1b3c06492f540dc6d8a4660e849",
+      "source_url": "https://courses.my.harvard.edu/dw_course/fas_crse_cat.pdf",
+      "source_year": "2026", "source_term": "Fall", "source_status": "indexed-public-official-metadata",
+      "identity_binding": "Search-indexed official FAS catalog page1559 identifies exact full title, FYSEMR54C, Joseph Henrich, CourseID233244 and Fall2026. Original description prefix matches. Direct URL now redirects to my.harvard, so this quote is indexed metadata, not a live PDF verification.",
+      "quotes": [{"field": "corroborating_description", "quote": "research on human psychological variation", "locator": "FAS catalog page1559, FYSEMR54C description"}],
+      "candidate_subjects": ["psychology-cognitive-science"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "harvard:FAS:FYSEMR 54L:cc247d3fb496",
+      "source_identity": {"title": "What Is Science For?", "code": "FYSEMR 54L", "dates": {"year": ["2026-27"], "term": [], "snapshot": [], "version": []}},
+      "binding_source_url": "https://my.harvard.edu/course/FYSEMR54L/2026-Fall/Full-Term/001",
+      "original_description_sha256": "75373f2340f541b2c320dbc57032f75fbb4c9d79f1038a168ca0d4ff1c43b7c7",
+      "source_url": "https://www.coursicle.com/harvard/courses/FYSEMR/54L/",
+      "source_year": "2026", "source_term": "Fall", "source_status": "public-secondary-course-metadata",
+      "identity_binding": "Public secondary record matches exact code, title, Fall2026 and original description prefix. Its linked course locator is colgsas233463/2026/fall/20171. This provides candidate context, not official outcome verification.",
+      "quotes": [{"field": "corroborating_description", "quote": "Scientific knowledge can inform foreign policy objectives", "locator": "Description"}],
+      "candidate_subjects": ["law-policy-governance"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "harvard:FAS:FYSEMR 54M:37d45ac30dbd",
+      "source_identity": {"title": "Consciousness and the Universe", "code": "FYSEMR 54M", "dates": {"year": ["2026-27"], "term": [], "snapshot": [], "version": []}},
+      "binding_source_url": "https://my.harvard.edu/course/FYSEMR54M/2026-Fall/Full-Term/001",
+      "original_description_sha256": "42a042190f20377f8db5d85a73f260a8d5050a2692bfe9d7b3a191a585d3a8df",
+      "source_url": "https://firstyearseminarprogram.college.harvard.edu/directory/consciousness-and-the-universe/?cp-dir-id=401",
+      "source_year": "2026", "source_term": "Fall", "source_status": "indexed-public-official-metadata",
+      "identity_binding": "Indexed official seminar page identifies exact full title, First-YearSeminar54M, John Johnson and Fall2026 with matching original description prefix. Candidate fields concern explicitly stated topics; they do not establish knowledge learned.",
+      "quotes": [
+        {"field": "corroborating_description", "quote": "modern astrophysics and cosmology", "locator": "Description paragraph3"},
+        {"field": "corroborating_description", "quote": "philosophical foundations of science", "locator": "Description paragraph3"}
+      ],
+      "candidate_subjects": ["natural-physical-sciences", "philosophy-religion-ethics"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "harvard:FAS:FYSEMR 68H:8c3ceefe1e8f",
+      "source_identity": {"title": "Examine Everything: Socrates and the Liberal Arts", "code": "FYSEMR 68H", "dates": {"year": ["2026-27"], "term": [], "snapshot": [], "version": []}},
+      "binding_source_url": "https://my.harvard.edu/course/FYSEMR68H/2026-Fall/Full-Term/001",
+      "original_description_sha256": "86346e5645b974e3224094abbdc54c9665182e294ede3dd1426e84dbdab3d31e",
+      "source_url": "https://www.coursicle.com/harvard/courses/FYSEMR/68H/",
+      "source_year": "2026", "source_term": "Fall", "source_status": "public-secondary-course-metadata",
+      "identity_binding": "Public secondary Fall2026 record matches exact code, full title, original description prefix and Peter Osorio. It links official locator colgsas233454/2026/fall/20155. Do not infer this field from Socrates' name alone.",
+      "quotes": [{"field": "corroborating_description", "quote": "an inquiry into the life and philosophy of Socrates", "locator": "Description"}],
+      "candidate_subjects": ["philosophy-religion-ethics"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    },
+    {
+      "source_course_key": "stanford:public-archive:f8e66c362960b0f13417",
+      "source_identity": {"title": "Human Sexuality", "code": "HUMBIO10", "dates": {"year": ["2003"], "term": [], "snapshot": [], "version": []}},
+      "source_url": "https://web.stanford.edu/class/humbio10/coursework/syllabus.html",
+      "source_year": "2003", "source_term": "Winter",
+      "identity_binding": "Exact original HUMBIO10 syllabus, Human Sexuality title, Winter2003 and LeVay/Valente2002 assigned book match. Explicitly named approaches provide broad retrieval context, not professional or clinical competence.",
+      "quotes": [{"field": "subject_description", "quote": "academic approaches to sex (from biology and medicine to social psychology, anthropology, law, and politics)", "locator": "Course Description, third diversity bullet"}],
+      "candidate_subjects": ["natural-physical-sciences", "health-medicine", "psychology-cognitive-science", "social-sciences", "law-policy-governance"],
+      "human_reviewed": false, "current_adoption_verified": false, "task_fit_verified": false
+    }
+  ]
+}

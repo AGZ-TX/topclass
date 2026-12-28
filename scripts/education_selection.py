@@ -28,9 +28,24 @@ WORD_FORMS = {
     "calibrates": "calibration", "calibrate": "calibration", "calibrations": "calibration",
     "calibrated": "calibration", "choose": "selection", "choosing": "selection",
     "select": "selection", "selecting": "selection", "selected": "selection",
+    "evaluate": "evaluation", "evaluates": "evaluation", "evaluating": "evaluation",
+    "evaluated": "evaluation", "evaluations": "evaluation",
+    "explain": "explanation", "explains": "explanation", "explaining": "explanation",
+    "explained": "explanation", "explanations": "explanation",
+    "interpret": "interpretation", "interprets": "interpretation", "interpreting": "interpretation",
+    "interpreted": "interpretation", "interpretations": "interpretation",
+    "assess": "assessment", "assesses": "assessment", "assessing": "assessment",
+    "assessed": "assessment", "assessments": "assessment",
+    "analyze": "analysis", "analyzes": "analysis", "analyzing": "analysis", "analyzed": "analysis",
+    "analyse": "analysis", "analyses": "analysis", "analysing": "analysis", "analysed": "analysis",
+    "diagnose": "diagnosis", "diagnoses": "diagnosis", "diagnosing": "diagnosis", "diagnosed": "diagnosis",
+    "forecasts": "forecast", "forecasting": "forecast", "forecasted": "forecast",
     "prototypes": "prototype", "designing": "design", "designs": "design",
     "mechanisms": "mechanism", "measurements": "measurement", "archives": "archive",
     "archival": "archive", "studies": "study", "epidemiological": "epidemiology",
+    "curricula": "curriculum", "syllabi": "syllabus", "criteria": "criterion",
+    "analyses": "analysis", "hypotheses": "hypothesis", "theses": "thesis",
+    "matrices": "matrix", "indices": "index", "phenomena": "phenomenon",
     "statistical": "statistics", "statistic": "statistics", "communications": "communication",
     "engineers": "engineer", "historians": "history", "medievalist": "medieval",
 }
@@ -125,40 +140,42 @@ def match_requirement(requirement, fields, context="", search_terms=None, *, all
                     continue
                 if not allow_single_term and len(wanted) > 1 and len(found) < 2:
                     continue
-                if allow_single_term and found == {"physical"} and len(wanted) > 1:
-                    continue
-                if "selection" in meaningful_tokens(query):
-                    positions = tokens(passage)
-                    relationship = [index for index, word in enumerate(positions) if word in {"selection", "select", "selecting", "choose", "choosing"}]
-                    anchors = [index for index, word in enumerate(positions) if word in wanted - {"selection", "select", "selecting", "choose", "choosing"}]
-                    if not relationship or not anchors or min(abs(left - right) for left in relationship for right in anchors) > 3:
-                        continue
-                if "calibration" in wanted and not (wanted - GENERIC_WORDS - {"calibration"}) and context_terms and not (context_terms & meaningful_tokens(passage)):
-                    continue
+                task_found = task_terms & meaningful_tokens(passage)
+                relation_review_needed = False
+                if "selection" in wanted or ("selection" in task_terms and task_found == task_terms):
+                    relation_terms = task_terms if "selection" in task_terms else wanted
+                    objects = relation_terms - GENERIC_WORDS - {"selection"}
+                    groups = re.split(r"[,;]|\b(?:and|or)\b", passage, flags=re.I)
+                    relation_supported = any("selection" in meaningful_tokens(group) and objects & meaningful_tokens(group)
+                                             for group in groups)
+                    if not relation_supported:
+                        if not allow_single_term:
+                            continue
+                        relation_review_needed = True
                 if not (found - GENERIC_WORDS):
                     continue
                 if field not in {"description", "description_variants"} and len(found) > 1 and source_term_window(passage, found) > 5:
                     continue
                 strength = len(found) + (8 if field in {"title", "course_title"} else 0) + (5 if contains_phrase(passage, query) else 0)
-                task_found = task_terms & meaningful_tokens(passage)
                 task_score = len(task_found) / len(task_terms) if task_terms else 0
-                matches.append((task_score, len(found) / len(wanted), strength, field, passage, task_found))
+                weak_source_match = allow_single_term and len(task_found) < min(2, len(task_terms))
+                matches.append((task_score, len(found) / len(wanted), strength, field, passage, task_found, relation_review_needed or weak_source_match))
         if not matches:
             continue
-        score, lexical_score, strength, field, passage, matched = max(matches, key=lambda value: (value[0], value[1], value[2], value[3] in {"title", "course_title"}, value[3], value[4]))
+        score, lexical_score, strength, field, passage, matched, relation_review_needed = max(matches, key=lambda value: (value[0], value[1], value[2], value[3] in {"title", "course_title"}, value[3], value[4]))
         result = {"matched_terms": sorted(matched), "missing_terms": sorted(task_terms - matched),
                   "coverage_fraction": score, "lexical_fit_fraction": lexical_score, "candidate_label_terms": sorted(label_terms),
                   "fit_basis": "same-passage source terms; candidate fit, not verified educational coverage",
                   "evidence": [{"field": field, "text": passage, "matched_terms": sorted(matched), "basis": "source-field"}],
                   "source_strength": strength, "review_state": "candidate", "query_used": query,
-                  "relevance_method": "context-gated source passage"}
+                  "relevance_method": "context-gated source passage", "relation_review_needed": relation_review_needed}
         if best is None or (score, lexical_score, strength) > (best["coverage_fraction"], best["lexical_fit_fraction"], best["source_strength"]):
             best = result
     if best is not None:
         context_terms -= {"expert", "expertise", "agent", "adviser", "advisor", "specialist"}
         source_context = set().union(*(meaningful_tokens(text) for field, text in fields
                                      if field not in {"academic_areas", "expertise_tags", "code", "course_code", "subject_code"}))
-        best["context_review_needed"] = bool(context_terms and not context_terms.issubset(source_context))
+        best["context_review_needed"] = bool(best.get("relation_review_needed") or (context_terms and not context_terms.issubset(source_context)))
         best["support_level"] = "supporting" if best["coverage_fraction"] == 0 else "context-review-needed" if best["context_review_needed"] else "direct" if best["coverage_fraction"] == 1 else "partial"
     return best
 
@@ -174,7 +191,7 @@ def validate_brief(brief, per_specialty, semantic_candidates):
             raise ValueError(field + " must be a list of nonempty strings")
     if not brief.get("specialties") and not brief.get("capabilities"):
         raise ValueError("Provide specialties or capabilities")
-    for field in ("require_reviewed_classifications", "require_material_evidence", "require_course_review", "include_nondegree"):
+    for field in ("require_reviewed_classifications", "require_material_evidence", "require_course_review", "require_semantic_review", "include_nondegree"):
         if field in brief and not isinstance(brief[field], bool):
             raise ValueError(field + " must be a boolean")
     if semantic_candidates is not None:
@@ -195,6 +212,12 @@ def expanded_query(requirement):
     wanted = meaningful_tokens(requirement)
     alternatives = {word for word, normalized in WORD_FORMS.items() if normalized in wanted}
     return " ".join(sorted(wanted | alternatives))
+
+
+def retrieval_queries(requirement, search_terms=None):
+    phrases = [requirement, *(search_terms or [])]
+    anchors = sorted(set().union(*(meaningful_tokens(query) - GENERIC_WORDS for query in phrases)))
+    return list(dict.fromkeys([*phrases, *anchors]))
 
 
 def contains_phrase(text, phrase):
@@ -269,8 +292,9 @@ def retrieve_candidates(graph, requirements, semantic_candidates):
     candidates = {}
     similarities = {}
     for kind, requirement in requirements:
-        for node in graph.search(expanded_query(requirement), limit=1000):
-            candidates[node["id"]] = node
+        for query in retrieval_queries(requirement):
+            for node in graph.search(expanded_query(query), limit=1000):
+                candidates[node["id"]] = node
         for node in (semantic_candidates or {}).get(requirement, []):
             canonical = graph.get(node["id"])
             if canonical["kind"] != "course":
@@ -314,6 +338,9 @@ def rank_candidates(graph, candidates, requirements, brief):
         matches = {requirement: match for requirement, match in matches.items() if match and
                    (not brief.get("require_course_review") or match.get("review_state") == "host-reviewed")}
         for match in matches.values():
+            if brief.get("require_semantic_review") and match.get("review_state") != "host-reviewed":
+                match["context_review_needed"] = True
+                match["support_level"] = "task-review-needed"
             for evidence in match.get("evidence", []):
                 evidence["source_lineage"] = source_quote_lineage(node["payload"],evidence)
         if not matches:
@@ -487,8 +514,9 @@ def education_plan(graph, brief, per_specialty=3, semantic_candidates=None, subj
     candidates, similarities = retrieve_candidates(graph, requirements, semantic_candidates)
     for capability in brief.get("capabilities", []):
         for term in capability.get("search_terms", []):
-            for node in graph.search(expanded_query(term), limit=1000):
-                candidates[node["id"]] = node
+            for query in retrieval_queries(term):
+                for node in graph.search(expanded_query(query), limit=1000):
+                    candidates[node["id"]] = node
     for review in reviews:
         candidates[review["course_id"]] = graph.get(review["course_id"])
     ranked = rank_candidates(graph, candidates, requirements, brief)

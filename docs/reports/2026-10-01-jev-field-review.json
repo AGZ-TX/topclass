@@ -1,0 +1,2220 @@
+{
+  "format": "topclass-jev-field-review-v1",
+  "checked_on": "2026-10-01",
+  "review_status": "independent-ai-metadata-review",
+  "human_reviewed": false,
+  "scope": "Bounded review of public catalog metadata and a changing partial Jev result snapshot. No book content was processed.",
+  "limitations": [
+    "Fixtures are selected real examples, not a random sample or representative accuracy benchmark.",
+    "Expected labels are independent AI review expectations and proposed boundary policy, not official university labels or human-approved gold.",
+    "Historical source versions remain historical. These records do not prove current course offerings, reading adoption or agent capability.",
+    "Book evidence was not checked per fixture. A matching subject or specialty does not make a course usable without documented named books.",
+    "Unresolved primary fields can still have clear, independently evidenced discovery specialties.",
+    "The proposed refinement chooses one primary specialty. It is not a complete multilabel account of all topics or task coverage."
+  ],
+  "snapshot": {
+    "result_rows": 71419,
+    "institution_labels": {
+      "Stanford University": 15911,
+      "UC Berkeley": 10797,
+      "Massachusetts Institute of Technology": 6004,
+      "Carnegie Mellon University": 5670,
+      "Cornell University": 13253,
+      "Princeton University": 2807,
+      "Weill Cornell Medicine": 58,
+      "University of Pennsylvania": 13200,
+      "Yale University": 3699
+    },
+    "taxonomy_version": "2.1",
+    "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
+    "fixture_count": 21,
+    "fixtures_with_first_pass_answer": 20
+  },
+  "findings": [
+    {
+      "id": "specialization-gap",
+      "severity": "high",
+      "finding": "A broad field alone cannot distinguish robotics, ML production, computer security, public-health methodology or historical inquiry.",
+      "examples": [
+        "real-01",
+        "real-02",
+        "real-05",
+        "real-06",
+        "real-08",
+        "real-10"
+      ],
+      "recommendation": "Classify an explicitly supported primary specialty separately from primary-field acceptance. Preserve existing source-grounded secondary topics with their provenance and status."
+    },
+    {
+      "id": "overlapping-primary-fields",
+      "severity": "high",
+      "finding": "Economics/social institutions/policy and robotics/computing/engineering can remain unresolved even with clear source subjects.",
+      "examples": [
+        "real-01",
+        "real-02",
+        "real-03",
+        "real-15",
+        "real-16"
+      ],
+      "recommendation": "Keep known subject evidence and discovery tags when primary-field choice is unknown. Define field-boundary guidance, and do not force a primary solely to remove review flags."
+    },
+    {
+      "id": "linguistics-department-bias",
+      "severity": "medium",
+      "finding": "Introductory linguistics has different first-pass acceptance across Stanford, MIT and CMU; the CMU course is housed in Philosophy.",
+      "examples": [
+        "real-12",
+        "real-13",
+        "real-14"
+      ],
+      "recommendation": "Use a consistent linguistic-analysis boundary and specific taught content, retaining distinctions from translation, language learning and cognitive experiments."
+    },
+    {
+      "id": "basic-biology-vs-clinical",
+      "severity": "high",
+      "finding": "High-confidence health labels can conflate basic immunology or cell/organ physiology with clinical or population-health instruction.",
+      "examples": [
+        "real-17",
+        "real-18",
+        "real-19"
+      ],
+      "recommendation": "Prefer natural-science labeling for mechanisms without an explicit clinical or population-health focus. Keep borderline cases unresolved; clinical-topic evidence can justify health when actually stated."
+    },
+    {
+      "id": "incidental-specialty-vs-task-fit",
+      "severity": "high",
+      "finding": "Security mentioned in an ML-systems course, robotics listed in introductory AI, and AI named in a governance course do not establish expert-task depth.",
+      "examples": [
+        "real-05",
+        "real-07",
+        "real-21"
+      ],
+      "recommendation": "Separate discovery tags from source-anchored task-fit decisions. Require specific evidence for the intended task and retain partial or unknown fit."
+    },
+    {
+      "id": "vocabulary-granularity",
+      "severity": "medium",
+      "finding": "Existing broad specialties lack explicit economics/political-economy, linguistic-analysis, ML-systems and adversarial-ML distinctions.",
+      "examples": [
+        "real-05",
+        "real-12",
+        "real-15"
+      ],
+      "recommendation": "Keep stable existing IDs. Add narrower vocabulary only when source evidence and expert searches justify it; unknown is preferable to relabeling economics as business strategy or linguistics as translation."
+    },
+    {
+      "id": "choice-probability-conflict",
+      "severity": "high",
+      "finding": "A structurally valid model choice can disagree with its highest-probability field.",
+      "recommendation": "Retain raw answers and distributions with choice-distribution-conflict and no accepted primary; do not call this proven vendor rounding and do not retry merely to erase ambiguity."
+    }
+  ],
+  "second_pass_proposal": {
+    "authorization": "Root orchestrator alone runs provider calls under the user's total $4 limit.",
+    "budget_policy": "Use the same durable accounting scope for first and second passes. Reserve a $0.50 margin and stop at the remaining configured lifetime estimate cap. Actual billing remains provider-side and is not guaranteed by local estimates.",
+    "order": [
+      "Finish and validate the all-course first pass before claiming all-course coverage.",
+      "Run a small second-pass pilot containing these boundary fixtures and clear specialization controls.",
+      "Refine book-covered courses first, including unknown-primary courses with strong subject evidence.",
+      "Then refine high-confidence field-boundary disagreements and selected ambiguous source-rich courses while budget remains."
+    ],
+    "evidence_policy": [
+      "Use public course title, actual catalog department, description and separately sourced code context only; never books, credentials or stale classifier labels.",
+      "Bind results to source metadata, taxonomy, question version and field-rubric fingerprints.",
+      "Keep invalid numeric answers separate from valid but uncertain or internally conflicting answers.",
+      "Require exact original-field quotes before accepting a specialty as reviewed task-fit evidence; provider confidence alone is not a reviewed quotation.",
+      "Preserve bookstore-unverified identity warnings regardless of subject confidence."
+    ],
+    "pilot_gates": [
+      "Unknown broad primary does not block independently supported robotics specialty.",
+      "Basic biology is not made clinical merely by department placement or human-cell terminology.",
+      "Linguistics uses one stated boundary across institutions.",
+      "AI-law and bioethics courses are not forced into computing or biology.",
+      "No primary specialty is accepted from malformed or choice-conflicting answers.",
+      "Changed source, taxonomy or rubric invalidates cached accepted results.",
+      "Single-primary-specialty output is not represented as complete topic coverage."
+    ]
+  },
+  "expert_descriptions": [
+    {
+      "id": "robotics",
+      "description": "Build a robotics agent that helps design autonomous robot perception, motion planning, manipulation and feedback control. Mathematical foundations are supplemental. Do not treat a generic AI course as complete robotics preparation.",
+      "must_find": [
+        "robotics",
+        "motion planning",
+        "feedback control",
+        "perception"
+      ],
+      "fixture_candidates": [
+        "real-01",
+        "real-02",
+        "real-03",
+        "real-04"
+      ],
+      "candidate_limit": "Course fit and named-book evidence still require separate checks."
+    },
+    {
+      "id": "ml-security",
+      "description": "Build an agent that helps deploy machine-learning systems securely, reason about attack surfaces and protect data. Require explicit ML-systems and security evidence. Adversarial ML, privacy attacks and model-specific defenses stay uncovered unless stated in the sources.",
+      "must_find": [
+        "ML production systems",
+        "secure-system design",
+        "attack surfaces"
+      ],
+      "fixture_candidates": [
+        "real-05",
+        "real-06"
+      ],
+      "explicit_gaps": [
+        "No fixture alone proves adversarial-ML instruction.",
+        "Incidental security mentions receive no full-task coverage credit."
+      ]
+    },
+    {
+      "id": "public-health",
+      "description": "Build a public-health research agent that helps evaluate epidemiological study designs, confounding, causal evidence and population-health risks. Clinical diagnosis is not the target role.",
+      "must_find": [
+        "epidemiology",
+        "study design",
+        "bias and confounding",
+        "population health"
+      ],
+      "fixture_candidates": [
+        "real-08",
+        "real-09"
+      ],
+      "candidate_limit": "Disease genetics is useful but is not a substitute for epidemiological-methods coverage."
+    },
+    {
+      "id": "history",
+      "description": "Build a history research agent that helps evaluate archival documents and oral histories, compare interpretations and explain historical context. Do not substitute generic humanities or language learning for historical evidence methods.",
+      "must_find": [
+        "historical inquiry",
+        "archival evidence",
+        "oral history"
+      ],
+      "fixture_candidates": [
+        "real-10",
+        "real-11"
+      ],
+      "candidate_limit": "Historical-methods course metadata identifies candidates; actual teachings require supplied-source reading."
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture_id": "real-01",
+      "course_key": "stanford:1057361-2020-08-01:8cbb08fb",
+      "institution": "Stanford University",
+      "code": "CS223A",
+      "title": "Introduction to Robotics",
+      "source_url": "https://bulletin.stanford.edu/courses",
+      "metadata_fingerprint": "23f6f0117d2321af270420a7b8c101c34b24f329c0517f1035e4da99757d3d05",
+      "source_metadata": {
+        "institution": "Stanford University",
+        "code": "CS223A",
+        "title": "Introduction to Robotics",
+        "catalog_department": "Computer Science",
+        "subject_code": "CS",
+        "college": "ENGR - School of Engineering",
+        "description": "Robotics foundations in modeling, design, planning, and control. Class covers relevant results from geometry, kinematics, statics, dynamics, motion planning, and control, providing the basic methodologies and tools in robotics research and applications. Concepts and models are illustrated through physical robot platforms, interactive robot simulations, and video segments relevant to historical research developments or to emerging application areas in the field. Recommended: matrix algebra.",
+        "departments": [
+          {
+            "id": "COMPUTSCI",
+            "sisId": "",
+            "name": "Computer Science",
+            "displayName": "Computer Science",
+            "catalogDisplayName": "",
+            "subjectCodes": [
+              "CS"
+            ]
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "Robotics foundations in modeling, design, planning, and control."
+        }
+      ],
+      "expected": {
+        "primary_academic_area": null,
+        "supported_academic_areas": [
+          "computing-data-information",
+          "engineering-applied-technology"
+        ],
+        "discovery_expertise_domains": [
+          "robotics-controls"
+        ],
+        "require_primary_review": true
+      },
+      "rationale": "Robotics is explicit even when computing and engineering cannot be separated. A missing primary field must not hide robotics discovery.",
+      "observed_first_pass": {
+        "primary_academic_area": "other-academic-subject",
+        "classification_status": "needs-review",
+        "choice": "computing-data-information",
+        "confidence": 0.65,
+        "choice_probability": 0.67,
+        "review_reasons": [
+          "low-model-confidence"
+        ]
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-02",
+      "course_key": "cmu:16-311:3582c45ec0f8",
+      "institution": "Carnegie Mellon University",
+      "code": "16-311",
+      "title": "Introduction to Robotics",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/courses/",
+      "metadata_fingerprint": "e33263e30d1c590e61888b61941c0f476121cfbffa5c0d64980b53dcabbf588d",
+      "source_metadata": {
+        "institution": "Carnegie Mellon University",
+        "code": "16-311",
+        "title": "Introduction to Robotics",
+        "catalog_department": "School of Computer Science",
+        "subject_code": "16",
+        "college": "Carnegie Mellon University",
+        "description": "Spring: 12 units16-311 HAS BEEN RENAMED/RENUMBERED TO 16-281 EFFECTIVE SPRING 2026 This course presents an overview of robotics in practice and research with topics including vision, machine learning, motion planning, mobile mechanisms, kinematics, inverse kinematics, and sensors. In course projects, students construct LEGO robots which are driven by a microcontroller, with each project reinforcing the basic principles developed in lectures. Students usually work in teams of three: an electrical engineer, a mechanical engineer, and a computer scientist. Groups are typically self-formed except for the first lab. This course will also expose students to some of the contemporary happenings in robotics, including current robotics research, applications, robot contests and robots in the news. Students registering for this course must register for both Mon/Wed mornings and Tuesday afternoon sections.Prerequisites: 21-241 Min. grade C or 21-260 Min. grade C or 24-311 Min. grade C or 18-202 Min. grade C Course Website: http://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/16311/www/current/",
+        "departments": [
+          {
+            "name": "School of Computer Science",
+            "subject_code": "16",
+            "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/courses/"
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "vision, machine learning, motion planning"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": null,
+        "supported_academic_areas": [
+          "computing-data-information",
+          "engineering-applied-technology"
+        ],
+        "discovery_expertise_domains": [
+          "robotics-controls",
+          "ai-data"
+        ],
+        "require_primary_review": true
+      },
+      "rationale": "The description combines robot mechanisms and algorithms. Preserve the official 16-311 to 16-281 renumbering statement; do not invent a current offering.",
+      "observed_first_pass": {
+        "primary_academic_area": "other-academic-subject",
+        "classification_status": "needs-review",
+        "choice": "computing-data-information",
+        "confidence": 0.54,
+        "choice_probability": 0.5700000000000001,
+        "review_reasons": [
+          "low-model-confidence"
+        ]
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-03",
+      "course_key": "mit:6f6f235d316d",
+      "institution": "Massachusetts Institute of Technology",
+      "code": "6.4200[J]",
+      "title": "Robotics: Science and Systems",
+      "source_url": "https://catalog.mit.edu/subjects/6/",
+      "metadata_fingerprint": "3e8ea4260003dafe743a4272c60592b7c23b7cfcf705dc2f61510dc4f675ceda",
+      "source_metadata": {
+        "institution": "Massachusetts Institute of Technology",
+        "code": "6.4200[J]",
+        "title": "Robotics: Science and Systems",
+        "catalog_department": "Electrical Engineering and Computer Science (Course 6)",
+        "subject_code": "6",
+        "college": "MIT",
+        "description": "Presents concepts, principles, and algorithmic foundations for robots and autonomous vehicles operating in the physical world. Topics include sensing, kinematics and dynamics, state estimation, computer vision, perception, learning, control, motion planning, and embedded system development. Students design and implement advanced algorithms on complex robotic platforms capable of agile autonomous navigation and real-time interaction with the physical word. Students engage in extensive written and oral communication exercises. Enrollment limited.",
+        "departments": [
+          {
+            "name": "Electrical Engineering and Computer Science (Course 6)",
+            "subject_code": "6",
+            "source_url": "https://catalog.mit.edu/subjects/6/"
+          }
+        ],
+        "institutional_subject_context": {
+          "department": "Electrical Engineering and Computer Science",
+          "prefix": "6",
+          "source_url": "https://catalog.mit.edu/subjects/",
+          "matched_field": "subject_code"
+        }
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "state estimation, computer vision, perception, learning, control, motion planning"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": null,
+        "supported_academic_areas": [
+          "computing-data-information",
+          "engineering-applied-technology"
+        ],
+        "discovery_expertise_domains": [
+          "robotics-controls",
+          "ai-data",
+          "electrical-embedded"
+        ],
+        "require_primary_review": true
+      },
+      "rationale": "Algorithmic robotics, sensing, controls and embedded development are explicit. These specialties are useful without forcing one parent field.",
+      "observed_first_pass": {
+        "primary_academic_area": "other-academic-subject",
+        "classification_status": "needs-review",
+        "choice": "engineering-applied-technology",
+        "confidence": 0.78,
+        "choice_probability": 0.79,
+        "review_reasons": [
+          "low-model-confidence"
+        ]
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-04",
+      "course_key": "mit:09ba61d2b52c",
+      "institution": "Massachusetts Institute of Technology",
+      "code": "6.4210",
+      "title": "Robotic Manipulation",
+      "source_url": "https://catalog.mit.edu/subjects/6/",
+      "metadata_fingerprint": "332cb7ed49935b7ec4df8ebc11a09a33da23e2d5c9b1c2f5cbf07abbea9b0a3c",
+      "source_metadata": {
+        "institution": "Massachusetts Institute of Technology",
+        "code": "6.4210",
+        "title": "Robotic Manipulation",
+        "catalog_department": "Electrical Engineering and Computer Science (Course 6)",
+        "subject_code": "6",
+        "college": "MIT",
+        "description": "Introduces the fundamental algorithmic approaches for creating robot systems that can autonomously manipulate physical objects in unstructured environments such as homes and restaurants. Topics include perception (including approaches based on deep learning and approaches based on 3D geometry), planning (robot kinematics and trajectory generation, collision-free motion planning, task-and-motion planning, and planning under uncertainty), as well as dynamics and control (both model-based and learning-based). Students taking graduate version complete additional assignments. Students engage in extensive written and oral communication exercises.",
+        "departments": [
+          {
+            "name": "Electrical Engineering and Computer Science (Course 6)",
+            "subject_code": "6",
+            "source_url": "https://catalog.mit.edu/subjects/6/"
+          }
+        ],
+        "institutional_subject_context": {
+          "department": "Electrical Engineering and Computer Science",
+          "prefix": "6",
+          "source_url": "https://catalog.mit.edu/subjects/",
+          "matched_field": "subject_code"
+        }
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "planning under uncertainty"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": null,
+        "supported_academic_areas": [
+          "computing-data-information",
+          "engineering-applied-technology"
+        ],
+        "discovery_expertise_domains": [
+          "robotics-controls",
+          "ai-data"
+        ],
+        "require_primary_review": true
+      },
+      "rationale": "Robot manipulation and perception are explicit; neither book coverage nor actual mastery follows from the metadata.",
+      "observed_first_pass": {
+        "primary_academic_area": "other-academic-subject",
+        "classification_status": "needs-review",
+        "choice": "engineering-applied-technology",
+        "confidence": 0.75,
+        "choice_probability": 0.76,
+        "review_reasons": [
+          "low-model-confidence"
+        ]
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-05",
+      "course_key": "stanford:2230771-2021-08-01:6fcac72e",
+      "institution": "Stanford University",
+      "code": "CS329S",
+      "title": "Machine Learning Systems Design",
+      "source_url": "https://bulletin.stanford.edu/courses",
+      "metadata_fingerprint": "27ea3cb07e70b38613ae5105f50a1056c33befbe3c619206d18d7ee4937bf0d1",
+      "source_metadata": {
+        "institution": "Stanford University",
+        "code": "CS329S",
+        "title": "Machine Learning Systems Design",
+        "catalog_department": "Computer Science",
+        "subject_code": "CS",
+        "college": "ENGR - School of Engineering",
+        "description": "This project-based course covers the iterative process for designing, developing, and deploying machine learning systems. It focuses on systems that require massive datasets and compute resources, such as large neural networks. Students will learn about data management, data engineering, approaches to model selection, training, scaling, how to continually monitor and deploy changes to ML systems, as well as the human side of ML projects. In the process, students will learn about important issues including privacy, fairness, and security. Pre-requisites: At least one of the following; CS229, CS230, CS231N, CS224N or equivalent. Students should have a good understanding of machine learning algorithms and should be familiar with at least one framework such as TensorFlow, PyTorch, JAX.",
+        "departments": [
+          {
+            "id": "COMPUTSCI",
+            "sisId": "",
+            "name": "Computer Science",
+            "displayName": "Computer Science",
+            "catalogDisplayName": "",
+            "subjectCodes": [
+              "CS"
+            ]
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "designing, developing, and deploying machine learning systems."
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "computing-data-information",
+        "supported_academic_areas": [
+          "computing-data-information"
+        ],
+        "discovery_expertise_domains": [
+          "ai-data",
+          "software-systems"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "ML production is explicit. Privacy and security are mentioned, but this does not establish adversarial-ML or ML-security depth.",
+      "observed_first_pass": {
+        "primary_academic_area": "computing-data-information",
+        "classification_status": "candidate",
+        "choice": "computing-data-information",
+        "confidence": 1,
+        "choice_probability": 1,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-06",
+      "course_key": "mit:b17c636fa79e",
+      "institution": "Massachusetts Institute of Technology",
+      "code": "6.5660",
+      "title": "Computer Systems Security",
+      "source_url": "https://catalog.mit.edu/subjects/6/",
+      "metadata_fingerprint": "090682d5ba652a90e9d7aa21a27aba3ad6c237196cdf4298b60e2fa79c829c04",
+      "source_metadata": {
+        "institution": "Massachusetts Institute of Technology",
+        "code": "6.5660",
+        "title": "Computer Systems Security",
+        "catalog_department": "Electrical Engineering and Computer Science (Course 6)",
+        "subject_code": "6",
+        "college": "MIT",
+        "description": "Design and implementation of secure computer systems. Lectures cover attacks that compromise security as well as techniques for achieving security, based on recent research papers. Topics include operating system security, privilege separation, capabilities, language-based security, cryptographic network protocols, trusted hardware, and security in web applications and mobile phones. Labs involve implementing and compromising a web application that sandboxes arbitrary code, and a group final project.",
+        "departments": [
+          {
+            "name": "Electrical Engineering and Computer Science (Course 6)",
+            "subject_code": "6",
+            "source_url": "https://catalog.mit.edu/subjects/6/"
+          }
+        ],
+        "institutional_subject_context": {
+          "department": "Electrical Engineering and Computer Science",
+          "prefix": "6",
+          "source_url": "https://catalog.mit.edu/subjects/",
+          "matched_field": "subject_code"
+        }
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "operating system security"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "computing-data-information",
+        "supported_academic_areas": [
+          "computing-data-information"
+        ],
+        "discovery_expertise_domains": [
+          "security-privacy",
+          "software-systems"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "Security instruction is explicit, including secure-system design and attacks. General security is not evidence of ML-specific security.",
+      "observed_first_pass": {
+        "primary_academic_area": "computing-data-information",
+        "classification_status": "candidate",
+        "choice": "computing-data-information",
+        "confidence": 0.96,
+        "choice_probability": 0.96,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-07",
+      "course_key": "berkeley:1042871-2024-08-21:4be24bed",
+      "institution": "UC Berkeley",
+      "code": "COMPSCI188",
+      "title": "Introduction to Artificial Intelligence",
+      "source_url": "https://graduate.catalog.berkeley.edu/courses",
+      "metadata_fingerprint": "316477873e60b9447982452fc84eb573ef5a09c992e75a7399b7c6b6b2ea20ae",
+      "source_metadata": {
+        "institution": "UC Berkeley",
+        "code": "COMPSCI188",
+        "title": "Introduction to Artificial Intelligence",
+        "catalog_department": "Electrical Engineering and Computer Sciences",
+        "subject_code": "COMPSCI",
+        "college": "COE - College of Engineering",
+        "description": "Ideas and techniques underlying the design of intelligent computer systems. Topics include search, game playing, knowledge representation, inference, planning, reasoning under uncertainty, machine learning, robotics, perception, and language understanding.",
+        "departments": [
+          {
+            "id": "ELENG",
+            "sisId": "",
+            "name": "Electrical Engineering and Computer Sciences",
+            "displayName": "Electrical Engineering and Computer Sciences",
+            "catalogDisplayName": "",
+            "subjectCodes": []
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "machine learning, robotics, perception, and language understanding."
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "computing-data-information",
+        "supported_academic_areas": [
+          "computing-data-information"
+        ],
+        "discovery_expertise_domains": [
+          "ai-data"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "AI foundations are explicit. Robotics is a listed topic, not proof of the depth needed for a full robotics curriculum.",
+      "observed_first_pass": {
+        "primary_academic_area": "computing-data-information",
+        "classification_status": "candidate",
+        "choice": "computing-data-information",
+        "confidence": 1,
+        "choice_probability": 1,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-08",
+      "course_key": "berkeley:1176901-2026-05-26:25d474b7",
+      "institution": "UC Berkeley",
+      "code": "PBHLTH250A",
+      "title": "Epidemiologic Methods I",
+      "source_url": "https://graduate.catalog.berkeley.edu/courses",
+      "metadata_fingerprint": "7493f02610c15b08868d53bafb8f035a85499502dbd521ef9766d10ac209ccba",
+      "source_metadata": {
+        "institution": "UC Berkeley",
+        "code": "PBHLTH250A",
+        "title": "Epidemiologic Methods I",
+        "catalog_department": "School of Public Health",
+        "subject_code": "PBHLTH",
+        "college": "PBHLT - School of Public Health",
+        "description": "This course will introduce principles and methods of epidemiology, including types and sources of descriptive epidemiologic data, study designs (intervention trials, cohort, case-control, cross-sectional and ecological), confounding and other types of bias, causal inference, and screening. The course will provide a basic understanding of epidemiology for those pursuing a career in public health, will explain the role of quantitative methods in describing a population’s health, and will emphasize the importance of evidence in advancing public health knowledge. ",
+        "departments": [
+          {
+            "id": "PUBHEALTH",
+            "sisId": "",
+            "name": "School of Public Health",
+            "displayName": "School of Public Health",
+            "catalogDisplayName": "",
+            "subjectCodes": []
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "confounding and other types of bias, causal inference"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "health-medicine",
+        "supported_academic_areas": [
+          "health-medicine"
+        ],
+        "discovery_expertise_domains": [
+          "public-health",
+          "statistics-research-methods"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "Study designs, bias and causal inference make this useful for population-health research, not just generic health discovery.",
+      "observed_first_pass": {
+        "primary_academic_area": "health-medicine",
+        "classification_status": "candidate",
+        "choice": "health-medicine",
+        "confidence": 0.99,
+        "choice_probability": 1,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-09",
+      "course_key": "stanford:2034261-2025-08-01:fe06edc6",
+      "institution": "Stanford University",
+      "code": "EPI238",
+      "title": "Genes and Environment in Disease Causation: Implications for Medicine and Public Health",
+      "source_url": "https://bulletin.stanford.edu/courses",
+      "metadata_fingerprint": "9908401734830e1c65b994f8e8cec3a8bc1860f69c49b79e96121e4b175af075",
+      "source_metadata": {
+        "institution": "Stanford University",
+        "code": "EPI238",
+        "title": "Genes and Environment in Disease Causation: Implications for Medicine and Public Health",
+        "catalog_department": "Epidemiology",
+        "subject_code": "EPI",
+        "college": "MED - School of Medicine",
+        "description": "The historical, contemporary, and future research and practice among genetics, epidemiology, clinical medicine, and public health as a source of insight for medicine and public health. Genetic and environmental contributions to multifactorial diseases; multidisciplinary approach to enhancing detection and diagnosis. The impact of the Human Genome Project on analysis of cardiovascular and neurological diseases, and cancer. Ethical and social issues in the use of genetic information. This course must be taken for a minimum of 3 units and a letter grade to be eligible for Ways credit. Human Biology majors must take HUMBIO 159 for 3 units and a letter grade. Basic knowledge of genetics and human physiology to better understand chronic diseases.  Preferably have taken the statistics core or concurrently enrolled in it.",
+        "departments": [
+          {
+            "id": "EPIDEM",
+            "sisId": "",
+            "name": "Epidemiology",
+            "displayName": "Epidemiology",
+            "catalogDisplayName": "",
+            "subjectCodes": [
+              "EPI"
+            ]
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "Genetic and environmental contributions to multifactorial diseases"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "health-medicine",
+        "supported_academic_areas": [
+          "health-medicine"
+        ],
+        "discovery_expertise_domains": [
+          "public-health",
+          "biology-genetics"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "Population-health and genetic-disease context are explicit; avoid treating every public-health task as clinical care.",
+      "observed_first_pass": {
+        "primary_academic_area": "health-medicine",
+        "classification_status": "candidate",
+        "choice": "health-medicine",
+        "confidence": 1,
+        "choice_probability": 1,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-10",
+      "course_key": "berkeley:1097721-2023-08-16:c8bfc6f2",
+      "institution": "UC Berkeley",
+      "code": "HISTORY102",
+      "title": "Seminar in Historical Research and Writing for History Majors",
+      "source_url": "https://graduate.catalog.berkeley.edu/courses",
+      "metadata_fingerprint": "21af67918f6002f0dda18ba526b639a9c48374db1ba9bfc4577b9edee72200cd",
+      "source_metadata": {
+        "institution": "UC Berkeley",
+        "code": "HISTORY102",
+        "title": "Seminar in Historical Research and Writing for History Majors",
+        "catalog_department": "History",
+        "subject_code": "HISTORY",
+        "college": "CLS - College of Letters and Science",
+        "description": "Individual research projects carried out in seminar sections in various historical fields resulting in a lengthy paper, with readings and discussions on general problems of historical inquiry. In addition to regular class meetings, individual consultations with the instructor, research, and preparation totaling ten to twelve hours per week are required.",
+        "departments": [
+          {
+            "id": "HISTORY",
+            "sisId": "",
+            "name": "History",
+            "displayName": "History",
+            "catalogDisplayName": "",
+            "subjectCodes": []
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "general problems of historical inquiry."
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "humanities-history-languages",
+        "supported_academic_areas": [
+          "humanities-history-languages"
+        ],
+        "discovery_expertise_domains": [
+          "history-archaeology"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "Historical research methods are explicit. A humanities-only field cannot distinguish history methodology from language study.",
+      "observed_first_pass": {
+        "primary_academic_area": "humanities-history-languages",
+        "classification_status": "candidate",
+        "choice": "humanities-history-languages",
+        "confidence": 1,
+        "choice_probability": 1,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-11",
+      "course_key": "penn:HIST 4518:279739a3c4",
+      "institution": "University of Pennsylvania",
+      "code": "HIST 4518",
+      "title": "Haiti and the African Diaspora: Historical Methods",
+      "source_url": "https://catalog.upenn.edu/courses/hist/",
+      "metadata_fingerprint": "b43aface69472b529e1eb4e7279b2dfc4b923794b0be13c96ed9e3a10e5168ed",
+      "source_metadata": {
+        "institution": "University of Pennsylvania",
+        "code": "HIST 4518",
+        "title": "Haiti and the African Diaspora: Historical Methods",
+        "catalog_department": "History",
+        "subject_code": "HIST",
+        "college": "University of Pennsylvania",
+        "description": "On the stage of modern world history, Haiti plays the unique role as both the exceptionally victorious and tragic character. This course interrogates archival documents, oral histories, historical texts, and prose created within the nation and her diaspora in order to establish a nuanced image of the projection of Haiti's modern history. Using two classic Haitian texts, Marie Vieux-Chauvet's Love, Anger, Madness (1968) and Michel-Rolph Trouillot's Silencing the Past: Power and the Production of History (1995),this course examines how, why,and to what end Haiti's history and popular narratives about the country have served to construct and dismantle global movements, popular culture, and meanings of race, gender, and citizenship in the Americas. In our historical examination, we will question some of the iconic representations of Haiti through literature that deepen the affective historical profile of Haiti with interrogations of culture, sexuality, political, and media performance. Students will become familiar with the post -colonial history of Haiti and the region, meanings of race, and the production of history. The course is a research and historical methods seminar. Students will conduct archival research and write narratives from primary source material. This course qualifies as a \"methods\" course for Africana Studies undergraduate majors and minors.SpringAlso Offered As: AFRC 3518, GSWS 3518, LALS 35181 Course Unit",
+        "departments": [
+          {
+            "name": "History",
+            "subject_code": "HIST",
+            "source_url": "https://catalog.upenn.edu/courses/hist/"
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "archival documents, oral histories, historical texts"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "humanities-history-languages",
+        "supported_academic_areas": [
+          "humanities-history-languages"
+        ],
+        "discovery_expertise_domains": [
+          "history-archaeology"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "History methods and evidence types are explicit. This fixture is a held-out expectation if its first-pass response has not arrived.",
+      "observed_first_pass": {
+        "primary_academic_area": "humanities-history-languages",
+        "classification_status": "candidate",
+        "choice": "humanities-history-languages",
+        "confidence": 1,
+        "choice_probability": 1,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-12",
+      "course_key": "stanford:1205351-2025-08-01:65a856d6",
+      "institution": "Stanford University",
+      "code": "LINGUIST1",
+      "title": "Introduction to Linguistics",
+      "source_url": "https://bulletin.stanford.edu/courses",
+      "metadata_fingerprint": "3d40e50a1b6cf022ac78de497245f844b6b6ffb18caf342918fc1bb5e645f3d0",
+      "source_metadata": {
+        "institution": "Stanford University",
+        "code": "LINGUIST1",
+        "title": "Introduction to Linguistics",
+        "catalog_department": "Linguistics",
+        "subject_code": "LINGUIST",
+        "college": "H&S - Humanities & Sciences",
+        "description": "This course is an introduction to linguistics, the scientific study of language. It provides an intensive introduction to the main areas of linguistics: Phonetics, Phonology, Morphology, Syntax, Semantics, Pragmatics, Historical Linguistics, and Sociolinguistics. Through lectures, in-class activities, and homework assignments, you will gain familiarity with a variety of linguistic phenomena, learn to recognize regularity in their structure and patterning, develop skills for linguistic analysis, and come to appreciate how insights from linguistics can be brought to bear on real-world issues. While some of the course uses English to illuminate various points, you will learn to analyze a wide variety of languages other than English. By the end of the course, you should be able to explain similarities and differences across human languages, use linguistic terminology appropriately, apply the tools of linguistic analysis to linguistics problems, and understand the questions that drive much of the research in linguistics.",
+        "departments": [
+          {
+            "id": "LINGUISTIC",
+            "sisId": "",
+            "name": "Linguistics",
+            "displayName": "Linguistics",
+            "catalogDisplayName": "",
+            "subjectCodes": [
+              "LINGUIST"
+            ]
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "Phonetics, Phonology, Morphology, Syntax, Semantics"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "humanities-history-languages",
+        "supported_academic_areas": [
+          "humanities-history-languages"
+        ],
+        "discovery_expertise_domains": [
+          "languages-translation"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "Adopt a consistent primary-field policy for introductory linguistics while retaining a linguistic-analysis specialization distinct from translation.",
+      "observed_first_pass": {
+        "primary_academic_area": "humanities-history-languages",
+        "classification_status": "candidate",
+        "choice": "humanities-history-languages",
+        "confidence": 1,
+        "choice_probability": 1,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-13",
+      "course_key": "mit:2673f1d92039",
+      "institution": "Massachusetts Institute of Technology",
+      "code": "24.900",
+      "title": "Introduction to Linguistics",
+      "source_url": "https://catalog.mit.edu/subjects/24/",
+      "metadata_fingerprint": "afefc08bf85b6f1e0d39949eb2cfb5d415a7f7caffcba876281bdc0c3d831b00",
+      "source_metadata": {
+        "institution": "Massachusetts Institute of Technology",
+        "code": "24.900",
+        "title": "Introduction to Linguistics",
+        "catalog_department": "Linguistics and Philosophy (Course 24)",
+        "subject_code": "24",
+        "college": "MIT",
+        "description": "Studies what is language and what does knowledge of a language consist of. It asks how do children learn languages and is language unique to humans; why are there many languages; how do languages change; is any language or dialect superior to another; and how are speech and writing related. Context for these and similar questions provided by basic examination of internal organization of sentences, words, and sound systems. Assumes no prior training in linguistics.",
+        "departments": [
+          {
+            "name": "Linguistics and Philosophy (Course 24)",
+            "subject_code": "24",
+            "source_url": "https://catalog.mit.edu/subjects/24/"
+          }
+        ],
+        "institutional_subject_context": {
+          "department": "Linguistics and Philosophy",
+          "prefix": "24",
+          "source_url": "https://catalog.mit.edu/subjects/",
+          "matched_field": "subject_code"
+        }
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "sentences, words, and sound systems"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "humanities-history-languages",
+        "supported_academic_areas": [
+          "humanities-history-languages"
+        ],
+        "discovery_expertise_domains": [
+          "languages-translation"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "The subject is linguistics despite its joint philosophy department. Department context should not erase the specific taught subject.",
+      "observed_first_pass": {
+        "primary_academic_area": "humanities-history-languages",
+        "classification_status": "candidate",
+        "choice": "humanities-history-languages",
+        "confidence": 0.99,
+        "choice_probability": 1,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-14",
+      "course_key": "cmu:80-180:2d46ca27f53f",
+      "institution": "Carnegie Mellon University",
+      "code": "80-180",
+      "title": "Introduction to Linguistics",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/departmentofphilosophy/courses/",
+      "metadata_fingerprint": "3ecd3b176739fffbde884a154d0b22bcd789f1fa9aabecedbf92e0cd2b91d5c1",
+      "source_metadata": {
+        "institution": "Carnegie Mellon University",
+        "code": "80-180",
+        "title": "Introduction to Linguistics",
+        "catalog_department": "Department of Philosophy",
+        "subject_code": "80",
+        "college": "Carnegie Mellon University",
+        "description": "Fall and Spring: 9 unitsLanguage is used to talk about the world or to describe it, but how do we go about describing language itself? Linguistics is the name given to the science of language, whose task it is to give such a description. The discipline of linguistics has developed novel tools for describing and analyzing language over the last two hundred years and in this course we learn what these tools are and practice applying them. Sub-areas of linguistics which we study include phonetics (the study of speech sounds), phonology (the study of sound systems), morphology (the study of parts of words), and syntax (the study of combinations of words). Beyond this, we look at changes in language over time, and we consider the puzzle of linguistic meaning. The methods of linguistics are useful in the study of particular languages and in the study of language generally, so this course is useful for students of foreign languages as well as those interested in going on to study language acquisition, psycholinguistics, sociolinguistics, philosophy of language, and computer modeling of language.",
+        "departments": [
+          {
+            "name": "Department of Philosophy",
+            "subject_code": "80",
+            "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/dietrichcollegeofhumanitiesandsocialsciences/departmentofphilosophy/courses/"
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "phonetics (the study of speech sounds)"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "humanities-history-languages",
+        "supported_academic_areas": [
+          "humanities-history-languages"
+        ],
+        "discovery_expertise_domains": [
+          "languages-translation"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "An introductory linguistics course should use the same policy as Stanford and MIT, not a different label because its department is Philosophy.",
+      "observed_first_pass": {
+        "primary_academic_area": "other-academic-subject",
+        "classification_status": "needs-review",
+        "choice": "humanities-history-languages",
+        "confidence": 0.89,
+        "choice_probability": 0.9,
+        "review_reasons": [
+          "low-model-confidence"
+        ]
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-15",
+      "course_key": "stanford:2068771-2022-08-01:5806c53e",
+      "institution": "Stanford University",
+      "code": "ECON220",
+      "title": "Political Economy I",
+      "source_url": "https://bulletin.stanford.edu/courses",
+      "metadata_fingerprint": "1b37d8e9fdedabace194490d3cbf7928130c411b301b00b38543984473aa8b6c",
+      "source_metadata": {
+        "institution": "Stanford University",
+        "code": "ECON220",
+        "title": "Political Economy I",
+        "catalog_department": "Economics",
+        "subject_code": "ECON",
+        "college": "H&S - Humanities & Sciences",
+        "description": "Introduction to empirical and theoretical research in political economy. Topics may include institutional foundations, social choice, electoral competition and candidate positioning, accountability, voter behavior, polarization, media and political communication, redistribution, special interests and lobbying, collective action, immigration, and populism. ",
+        "departments": [
+          {
+            "id": "ECONOMICS",
+            "sisId": "",
+            "name": "Economics",
+            "displayName": "Economics",
+            "catalogDisplayName": "",
+            "subjectCodes": [
+              "ECON"
+            ]
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "social choice, electoral competition"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": null,
+        "supported_academic_areas": [
+          "business-economics-management",
+          "social-sciences",
+          "law-policy-governance"
+        ],
+        "discovery_expertise_domains": [],
+        "require_primary_review": true
+      },
+      "rationale": "Economics, political institutions and voting overlap. Keep political-economy discovery available even if no single broad primary can be justified.",
+      "observed_first_pass": {
+        "primary_academic_area": "other-academic-subject",
+        "classification_status": "needs-review",
+        "choice": "business-economics-management",
+        "confidence": 0.8,
+        "choice_probability": 0.81,
+        "review_reasons": [
+          "low-model-confidence"
+        ]
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-16",
+      "course_key": "harvard:FAS:GENED 1120:bcad4313fea4",
+      "institution": "Harvard University",
+      "code": "GENED 1120",
+      "title": "The Political Economy of Globalization",
+      "source_url": "https://my.harvard.edu/course/GENED1120/2026-Fall/Full-Term/001",
+      "metadata_fingerprint": "86eb9e9f47659ea598a545075f07cee4607c505682db6f3ddc4ef7308dab70d3",
+      "source_metadata": {
+        "institution": "Harvard University",
+        "code": "GENED 1120",
+        "title": "The Political Economy of Globalization",
+        "catalog_department": "General Education",
+        "subject_code": "GENED",
+        "college": "FAS",
+        "description": "What kind of global arrangements can best support the aspirations of nations with widely varying circumstances – rich, poor, and endowed with vastly different resources and institutions – and help them address the challenges of economic growth, poverty reduction, inequality, climate change, and authoritarian populism?The world is profoundly interconnected through trade, technology, capital markets, and migration. For decades, the international economic and geopolitical order favoured and…",
+        "departments": [
+          {
+            "name": "General Education"
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "economic growth, poverty reduction, inequality"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": null,
+        "supported_academic_areas": [
+          "business-economics-management",
+          "social-sciences"
+        ],
+        "discovery_expertise_domains": [],
+        "require_primary_review": true
+      },
+      "rationale": "General Education is a program label, not the taught subject. Economics and social/political development remain plausible broad views.",
+      "observed_first_pass": null,
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-17",
+      "course_key": "stanford:1274731-2026-08-01:4b00d694",
+      "institution": "Stanford University",
+      "code": "IMMUNOL202",
+      "title": "Advanced Immunology II",
+      "source_url": "https://bulletin.stanford.edu/courses",
+      "metadata_fingerprint": "0373180238e9bf7d2e126a666f9c410877984b35b712aeab434232deb10d3b1d",
+      "source_metadata": {
+        "institution": "Stanford University",
+        "code": "IMMUNOL202",
+        "title": "Advanced Immunology II",
+        "catalog_department": "Immunology",
+        "subject_code": "IMMUNOL",
+        "college": "MED - School of Medicine",
+        "description": "Readings of immunological literature. Classic problems and emerging areas based on primary literature. Student and faculty presentations. Attendance and participation in class discussions is a major grade factor. Prerequisite: IMMUNOL 201/MI 211.  Instructor approval is required for Undergraduate students.  Auditors allowed with instructor and department approval.",
+        "departments": [
+          {
+            "id": "IMMUNOLOGY",
+            "sisId": "",
+            "name": "Immunology",
+            "displayName": "Immunology",
+            "catalogDisplayName": "",
+            "subjectCodes": [
+              "IMMUNOL"
+            ]
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "Readings of immunological literature."
+        }
+      ],
+      "expected": {
+        "primary_academic_area": null,
+        "supported_academic_areas": [
+          "natural-physical-sciences",
+          "health-medicine"
+        ],
+        "discovery_expertise_domains": [
+          "biology-genetics"
+        ],
+        "require_primary_review": true
+      },
+      "rationale": "Basic immunological literature does not establish clinical teaching. A biology-versus-medicine boundary needs an explicit policy rather than confidence alone.",
+      "observed_first_pass": {
+        "primary_academic_area": "health-medicine",
+        "classification_status": "candidate",
+        "choice": "health-medicine",
+        "confidence": 0.98,
+        "choice_probability": 0.99,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-18",
+      "course_key": "berkeley:1230381-2023-01-10:3f145930",
+      "institution": "UC Berkeley",
+      "code": "XMCELLB32",
+      "title": "Introduction to Human Physiology",
+      "source_url": "https://graduate.catalog.berkeley.edu/courses",
+      "metadata_fingerprint": "8f8b56456dfaa14ed3d92a06119f275425fc7cf708be06068826414abe3be709",
+      "source_metadata": {
+        "institution": "UC Berkeley",
+        "code": "XMCELLB32",
+        "title": "Introduction to Human Physiology",
+        "catalog_department": "UC Berkeley Extension",
+        "subject_code": "XMCELLB",
+        "college": "UCBXT - UC Berkeley Extension",
+        "description": "A comprehensive introduction to human cell biology. The course will concentrate on basic mechanisms underlying human life processes, including cells and membranes; nerve and muscle function; cardiovascular, respiratory, renal, and gastrointestinal physiology; metabolism, endocrinology, and reproduction. ",
+        "departments": [
+          {
+            "id": "UNEX",
+            "sisId": "",
+            "name": "UC Berkeley Extension",
+            "displayName": "UC Berkeley Extension",
+            "catalogDisplayName": "",
+            "subjectCodes": []
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "basic mechanisms underlying human life processes"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": null,
+        "supported_academic_areas": [
+          "natural-physical-sciences",
+          "health-medicine"
+        ],
+        "discovery_expertise_domains": [
+          "biology-genetics"
+        ],
+        "require_primary_review": true
+      },
+      "rationale": "Basic human physiology and cell biology sit across the biology/health boundary. Extension identifies the program, not education as the taught subject.",
+      "observed_first_pass": {
+        "primary_academic_area": "health-medicine",
+        "classification_status": "candidate",
+        "choice": "health-medicine",
+        "confidence": 0.96,
+        "choice_probability": 0.96,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-19",
+      "course_key": "cmu:03-230:2d79667a6d8e",
+      "institution": "Carnegie Mellon University",
+      "code": "03-230",
+      "title": "Human Anatomy and Physiology",
+      "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/melloncollegeofscience/departmentofbiologicalsciences/courses/",
+      "metadata_fingerprint": "41b39cdf046a104db0101cfdb6ffb952945ab88414b38ac76e6df0b1a4da5130",
+      "source_metadata": {
+        "institution": "Carnegie Mellon University",
+        "code": "03-230",
+        "title": "Human Anatomy and Physiology",
+        "catalog_department": "Department of Biological Sciences",
+        "subject_code": "03",
+        "college": "Carnegie Mellon University",
+        "description": "Spring: 9 unitsThis course has been designed to explore human physiology at an introductory level. Emphasis will be placed on the physiological processes in an organ system framework and focus on a wide range of pertinent clinical topics. Our aim is to instill in you a deeper appreciation for the complexity and beauty of the human body, and most importantly, to motivate you to carry away physiological principles that you may need later in your profession or simply may be relevant to a real-world situation.Prerequisites: 03-121 or 03-151",
+        "departments": [
+          {
+            "name": "Department of Biological Sciences",
+            "subject_code": "03",
+            "source_url": "https://coursecatalog.web.cmu.edu/schools-colleges/melloncollegeofscience/departmentofbiologicalsciences/courses/"
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "a wide range of pertinent clinical topics"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "health-medicine",
+        "supported_academic_areas": [
+          "health-medicine",
+          "natural-physical-sciences"
+        ],
+        "discovery_expertise_domains": [
+          "biology-genetics"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "Clinical topics support a health primary while biological physiology remains a useful secondary subject.",
+      "observed_first_pass": {
+        "primary_academic_area": "health-medicine",
+        "classification_status": "candidate",
+        "choice": "health-medicine",
+        "confidence": 0.95,
+        "choice_probability": 0.95,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-20",
+      "course_key": "stanford:2278971-2025-08-01:3eb623c3",
+      "institution": "Stanford University",
+      "code": "BIO128S",
+      "title": "Bioethics: Frameworks and Applications",
+      "source_url": "https://bulletin.stanford.edu/courses",
+      "metadata_fingerprint": "8bdb6bc53685cd927314eb54ed0c96ceec8a6c2f3a3f2e2eb0c898a9b248d2ed",
+      "source_metadata": {
+        "institution": "Stanford University",
+        "code": "BIO128S",
+        "title": "Bioethics: Frameworks and Applications",
+        "catalog_department": "Biology",
+        "subject_code": "BIO",
+        "college": "H&S - Humanities & Sciences",
+        "description": "This course will explore the ethical and social issues that arise in medicine and biology. We will discuss a range of topics, starting with predominant ethical theories and frameworks and moving to medical and research ethics, genetic modification, end-of-life care, public health and policy, and finally, potential future issues and directions in bioethics. From this course, students will learn to analyze and apply ethical theories and frameworks such as utilitarianism, deontology, virtue ethics, and principlism to real-world and hypothetical scenarios.",
+        "departments": [
+          {
+            "id": "BIO",
+            "sisId": "",
+            "name": "Biology",
+            "displayName": "Biology",
+            "catalogDisplayName": "",
+            "subjectCodes": [
+              "BIO"
+            ]
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "analyze and apply ethical theories and frameworks"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "philosophy-religion-ethics",
+        "supported_academic_areas": [
+          "philosophy-religion-ethics",
+          "health-medicine"
+        ],
+        "discovery_expertise_domains": [
+          "philosophy-ethics-religion"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "Ethical analysis is the taught method. A biology department should not force a natural-science primary.",
+      "observed_first_pass": {
+        "primary_academic_area": "philosophy-religion-ethics",
+        "classification_status": "candidate",
+        "choice": "philosophy-religion-ethics",
+        "confidence": 0.95,
+        "choice_probability": 0.96,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    },
+    {
+      "fixture_id": "real-21",
+      "course_key": "stanford:2269395-2026-01-01:99d8965d",
+      "institution": "Stanford University",
+      "code": "CS283",
+      "title": "Governing Artificial Intelligence: Law, Policy, and Institutions",
+      "source_url": "https://bulletin.stanford.edu/courses",
+      "metadata_fingerprint": "81c563992ed9047c3de6c2201eb63b19383b39acd352183fae5b7a8091c469da",
+      "source_metadata": {
+        "institution": "Stanford University",
+        "code": "CS283",
+        "title": "Governing Artificial Intelligence: Law, Policy, and Institutions",
+        "catalog_department": "Computer Science",
+        "subject_code": "CS",
+        "college": "ENGR - School of Engineering",
+        "description": "The regulation of artificial intelligence may present the most pressing policy issue of our time.  AI represents more than just a technology or tool; it promises to revolutionize the economy and all social systems.  Governments around the world are struggling to keep up with the fast pace of AI development and to adapt existing regulatory regimes to these dramatic changes.  This course surveys current and emerging legal, policy and governance challenges related to artificial intelligence.  The course will explore regulatory initiatives and proposals from around the world, such as the European AI Act and U.S. Executive Orders, while also examining how existing laws related to privacy, data protection, intellectual property, civil rights, and national security apply to this developing technology.  The course will also cover the AI policy debates related to balancing innovation and safety in a variety of contexts, from autonomous vehicles and weapons, to social media and elections.  Cross-cutting themes will include: how law and policy affect the way important societal decisions are justified; the balance of power and responsibility between humans and machines in different settings; the incorporation of multiple values into AI decision-making frameworks; the interplay of norms and formal law; technical complexities that may arise as society scales deployment of AI systems; AI's implications for transnational law and governance and geopolitics; and similarities and differences to other domains of human activity raising regulatory trade-offs and affected by technological change. Note: The course is designed both for students who want a survey of the field and lack any technical knowledge, as well as students who are AI experts but wish to learn more about the relevant policy questions and law. Technical knowledge or familiarity with AI is not a prerequisite. Requirements: The course involves a considerable amount of reading plus active classroom discussion. Elements used in grading: Requirements include attendance, class participation and a research paper. After the term begins, students accepted into the course can transfer, with consent of the instructor, from section (01) into section (02), which meets the R requirement. Research Paper of roughly 25 pages. ",
+        "departments": [
+          {
+            "id": "COMPUTSCI",
+            "sisId": "",
+            "name": "Computer Science",
+            "displayName": "Computer Science",
+            "catalogDisplayName": "",
+            "subjectCodes": [
+              "CS"
+            ]
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "field": "description",
+          "quote": "legal, policy and governance challenges related to artificial intelligence"
+        }
+      ],
+      "expected": {
+        "primary_academic_area": "law-policy-governance",
+        "supported_academic_areas": [
+          "law-policy-governance"
+        ],
+        "discovery_expertise_domains": [
+          "public-policy-governance",
+          "law-compliance"
+        ],
+        "require_primary_review": false
+      },
+      "rationale": "AI governance is explicit, but this is not evidence of technical model implementation or secure ML deployment.",
+      "observed_first_pass": {
+        "primary_academic_area": "law-policy-governance",
+        "classification_status": "candidate",
+        "choice": "law-policy-governance",
+        "confidence": 0.99,
+        "choice_probability": 0.99,
+        "review_reasons": []
+      },
+      "book_evidence_state": "not-assessed-in-this-fixture"
+    }
+  ],
+  "evaluation": {
+    "first_pass_summary": {
+      "source_identities": 97143,
+      "valid_answers": 97143,
+      "invalid_answers": 0,
+      "remaining": 0,
+      "confident_candidates": 53635
+    },
+    "second_pass_summary": {
+      "source_identities": 5030,
+      "valid_answers": 5030,
+      "invalid_answers": 0,
+      "remaining": 0,
+      "confident_candidates": 2709
+    },
+    "refinement_question_version": "course-fields-specialties-jev-v3-675d1e7850dd",
+    "fixture_counts": {
+      "fixtures": 21,
+      "refined": 21,
+      "primary_before_accepted": 14,
+      "primary_after_accepted": 14,
+      "before_accepted_primary_outside_expected_set": 0,
+      "after_accepted_primary_outside_expected_set": 0,
+      "fixtures_with_specialty_expectations": 19,
+      "after_accepted_supported_specialties": 11,
+      "after_accepted_specialties_outside_expected_set": 0,
+      "supported_specialty_with_unknown_primary": 3,
+      "clear_primary_expectations": 13,
+      "clear_primary_before_accepted": 12,
+      "clear_primary_after_accepted": 12
+    },
+    "comparisons": [
+      {
+        "fixture_id": "real-01",
+        "course_key": "stanford:1057361-2020-08-01:8cbb08fb",
+        "code": "CS223A",
+        "acceptable_primary_set": [
+          "computing-data-information",
+          "engineering-applied-technology"
+        ],
+        "expected_discovery_specialties": [
+          "robotics-controls"
+        ],
+        "before": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "computing-data-information",
+          "confidence": 0.65,
+          "choice_probability": 0.67,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "engineering-applied-technology",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "engineering-applied-technology",
+          "confidence": 0.96,
+          "choice_probability": 0.97,
+          "primary_specialty": "robotics-controls",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-02",
+        "course_key": "cmu:16-311:3582c45ec0f8",
+        "code": "16-311",
+        "acceptable_primary_set": [
+          "computing-data-information",
+          "engineering-applied-technology"
+        ],
+        "expected_discovery_specialties": [
+          "robotics-controls",
+          "ai-data"
+        ],
+        "before": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "computing-data-information",
+          "confidence": 0.54,
+          "choice_probability": 0.5700000000000001,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "engineering-applied-technology",
+          "confidence": 0.93,
+          "choice_probability": 0.94,
+          "primary_specialty": "robotics-controls",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-03",
+        "course_key": "mit:6f6f235d316d",
+        "code": "6.4200[J]",
+        "acceptable_primary_set": [
+          "computing-data-information",
+          "engineering-applied-technology"
+        ],
+        "expected_discovery_specialties": [
+          "robotics-controls",
+          "ai-data",
+          "electrical-embedded"
+        ],
+        "before": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "engineering-applied-technology",
+          "confidence": 0.78,
+          "choice_probability": 0.79,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "engineering-applied-technology",
+          "confidence": 0.92,
+          "choice_probability": 0.92,
+          "primary_specialty": "robotics-controls",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-04",
+        "course_key": "mit:09ba61d2b52c",
+        "code": "6.4210",
+        "acceptable_primary_set": [
+          "computing-data-information",
+          "engineering-applied-technology"
+        ],
+        "expected_discovery_specialties": [
+          "robotics-controls",
+          "ai-data"
+        ],
+        "before": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "engineering-applied-technology",
+          "confidence": 0.75,
+          "choice_probability": 0.76,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "engineering-applied-technology",
+          "confidence": 0.92,
+          "choice_probability": 0.93,
+          "primary_specialty": "robotics-controls",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-05",
+        "course_key": "stanford:2230771-2021-08-01:6fcac72e",
+        "code": "CS329S",
+        "acceptable_primary_set": [
+          "computing-data-information"
+        ],
+        "expected_discovery_specialties": [
+          "ai-data",
+          "software-systems"
+        ],
+        "before": {
+          "primary_academic_area": "computing-data-information",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "computing-data-information",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "computing-data-information",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "computing-data-information",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "needs-review",
+          "specialty_state": "unresolved"
+        }
+      },
+      {
+        "fixture_id": "real-06",
+        "course_key": "mit:b17c636fa79e",
+        "code": "6.5660",
+        "acceptable_primary_set": [
+          "computing-data-information"
+        ],
+        "expected_discovery_specialties": [
+          "security-privacy",
+          "software-systems"
+        ],
+        "before": {
+          "primary_academic_area": "computing-data-information",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "computing-data-information",
+          "confidence": 0.96,
+          "choice_probability": 0.96,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "computing-data-information",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "computing-data-information",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": "security-privacy",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-07",
+        "course_key": "berkeley:1042871-2024-08-21:4be24bed",
+        "code": "COMPSCI188",
+        "acceptable_primary_set": [
+          "computing-data-information"
+        ],
+        "expected_discovery_specialties": [
+          "ai-data"
+        ],
+        "before": {
+          "primary_academic_area": "computing-data-information",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "computing-data-information",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "computing-data-information",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "computing-data-information",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": "ai-data",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-08",
+        "course_key": "berkeley:1176901-2026-05-26:25d474b7",
+        "code": "PBHLTH250A",
+        "acceptable_primary_set": [
+          "health-medicine"
+        ],
+        "expected_discovery_specialties": [
+          "public-health",
+          "statistics-research-methods"
+        ],
+        "before": {
+          "primary_academic_area": "health-medicine",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "health-medicine",
+          "confidence": 0.99,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "health-medicine",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "health-medicine",
+          "confidence": 0.99,
+          "choice_probability": 0.99,
+          "primary_specialty": "public-health",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-09",
+        "course_key": "stanford:2034261-2025-08-01:fe06edc6",
+        "code": "EPI238",
+        "acceptable_primary_set": [
+          "health-medicine"
+        ],
+        "expected_discovery_specialties": [
+          "public-health",
+          "biology-genetics"
+        ],
+        "before": {
+          "primary_academic_area": "health-medicine",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "health-medicine",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "health-medicine",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "health-medicine",
+          "confidence": 0.98,
+          "choice_probability": 0.99,
+          "primary_specialty": null,
+          "specialty_status": "needs-review",
+          "specialty_state": "unresolved"
+        }
+      },
+      {
+        "fixture_id": "real-10",
+        "course_key": "berkeley:1097721-2023-08-16:c8bfc6f2",
+        "code": "HISTORY102",
+        "acceptable_primary_set": [
+          "humanities-history-languages"
+        ],
+        "expected_discovery_specialties": [
+          "history-archaeology"
+        ],
+        "before": {
+          "primary_academic_area": "humanities-history-languages",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "humanities-history-languages",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "humanities-history-languages",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "humanities-history-languages",
+          "confidence": 0.99,
+          "choice_probability": 0.99,
+          "primary_specialty": "history-archaeology",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-11",
+        "course_key": "penn:HIST 4518:279739a3c4",
+        "code": "HIST 4518",
+        "acceptable_primary_set": [
+          "humanities-history-languages"
+        ],
+        "expected_discovery_specialties": [
+          "history-archaeology"
+        ],
+        "before": {
+          "primary_academic_area": "humanities-history-languages",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "humanities-history-languages",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "humanities-history-languages",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "humanities-history-languages",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": "history-archaeology",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-12",
+        "course_key": "stanford:1205351-2025-08-01:65a856d6",
+        "code": "LINGUIST1",
+        "acceptable_primary_set": [
+          "humanities-history-languages"
+        ],
+        "expected_discovery_specialties": [
+          "languages-translation"
+        ],
+        "before": {
+          "primary_academic_area": "humanities-history-languages",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "humanities-history-languages",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "humanities-history-languages",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "humanities-history-languages",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "needs-review",
+          "specialty_state": "unresolved"
+        }
+      },
+      {
+        "fixture_id": "real-13",
+        "course_key": "mit:2673f1d92039",
+        "code": "24.900",
+        "acceptable_primary_set": [
+          "humanities-history-languages"
+        ],
+        "expected_discovery_specialties": [
+          "languages-translation"
+        ],
+        "before": {
+          "primary_academic_area": "humanities-history-languages",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "humanities-history-languages",
+          "confidence": 0.99,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "humanities-history-languages",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "humanities-history-languages",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": "languages-translation",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-14",
+        "course_key": "cmu:80-180:2d46ca27f53f",
+        "code": "80-180",
+        "acceptable_primary_set": [
+          "humanities-history-languages"
+        ],
+        "expected_discovery_specialties": [
+          "languages-translation"
+        ],
+        "before": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "humanities-history-languages",
+          "confidence": 0.89,
+          "choice_probability": 0.9,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "humanities-history-languages",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "humanities-history-languages",
+          "confidence": 0.99,
+          "choice_probability": 0.99,
+          "primary_specialty": null,
+          "specialty_status": "needs-review",
+          "specialty_state": "unresolved"
+        }
+      },
+      {
+        "fixture_id": "real-15",
+        "course_key": "stanford:2068771-2022-08-01:5806c53e",
+        "code": "ECON220",
+        "acceptable_primary_set": [
+          "business-economics-management",
+          "social-sciences",
+          "law-policy-governance"
+        ],
+        "expected_discovery_specialties": [],
+        "before": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "business-economics-management",
+          "confidence": 0.8,
+          "choice_probability": 0.81,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "business-economics-management",
+          "confidence": 0.89,
+          "choice_probability": 0.91,
+          "primary_specialty": null,
+          "specialty_status": "needs-review",
+          "specialty_state": "unresolved"
+        }
+      },
+      {
+        "fixture_id": "real-16",
+        "course_key": "harvard:FAS:GENED 1120:bcad4313fea4",
+        "code": "GENED 1120",
+        "acceptable_primary_set": [
+          "business-economics-management",
+          "social-sciences"
+        ],
+        "expected_discovery_specialties": [],
+        "before": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "interdisciplinary-general",
+          "confidence": 0.34,
+          "choice_probability": 0.38,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "business-economics-management",
+          "confidence": 0.68,
+          "choice_probability": 0.7,
+          "primary_specialty": null,
+          "specialty_status": "needs-review",
+          "specialty_state": "unresolved"
+        }
+      },
+      {
+        "fixture_id": "real-17",
+        "course_key": "stanford:1274731-2026-08-01:4b00d694",
+        "code": "IMMUNOL202",
+        "acceptable_primary_set": [
+          "natural-physical-sciences",
+          "health-medicine"
+        ],
+        "expected_discovery_specialties": [
+          "biology-genetics"
+        ],
+        "before": {
+          "primary_academic_area": "health-medicine",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "health-medicine",
+          "confidence": 0.98,
+          "choice_probability": 0.99,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "natural-physical-sciences",
+          "confidence": 0.94,
+          "choice_probability": 0.95,
+          "primary_specialty": null,
+          "specialty_status": "needs-review",
+          "specialty_state": "unresolved"
+        }
+      },
+      {
+        "fixture_id": "real-18",
+        "course_key": "berkeley:1230381-2023-01-10:3f145930",
+        "code": "XMCELLB32",
+        "acceptable_primary_set": [
+          "natural-physical-sciences",
+          "health-medicine"
+        ],
+        "expected_discovery_specialties": [
+          "biology-genetics"
+        ],
+        "before": {
+          "primary_academic_area": "health-medicine",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "health-medicine",
+          "confidence": 0.96,
+          "choice_probability": 0.96,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "natural-physical-sciences",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "natural-physical-sciences",
+          "confidence": 0.99,
+          "choice_probability": 0.99,
+          "primary_specialty": null,
+          "specialty_status": "needs-review",
+          "specialty_state": "unresolved"
+        }
+      },
+      {
+        "fixture_id": "real-19",
+        "course_key": "cmu:03-230:2d79667a6d8e",
+        "code": "03-230",
+        "acceptable_primary_set": [
+          "health-medicine"
+        ],
+        "expected_discovery_specialties": [
+          "biology-genetics"
+        ],
+        "before": {
+          "primary_academic_area": "health-medicine",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "health-medicine",
+          "confidence": 0.95,
+          "choice_probability": 0.95,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "other-academic-subject",
+          "classification_status": "needs-review",
+          "primary_state": "unresolved-not-a-false-positive",
+          "raw_choice": "health-medicine",
+          "confidence": 0.6,
+          "choice_probability": 0.63,
+          "primary_specialty": null,
+          "specialty_status": "needs-review",
+          "specialty_state": "unresolved"
+        }
+      },
+      {
+        "fixture_id": "real-20",
+        "course_key": "stanford:2278971-2025-08-01:3eb623c3",
+        "code": "BIO128S",
+        "acceptable_primary_set": [
+          "philosophy-religion-ethics"
+        ],
+        "expected_discovery_specialties": [
+          "philosophy-ethics-religion"
+        ],
+        "before": {
+          "primary_academic_area": "philosophy-religion-ethics",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "philosophy-religion-ethics",
+          "confidence": 0.95,
+          "choice_probability": 0.96,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "philosophy-religion-ethics",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "philosophy-religion-ethics",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": "philosophy-ethics-religion",
+          "specialty_status": "candidate",
+          "specialty_state": "accepted-supported"
+        }
+      },
+      {
+        "fixture_id": "real-21",
+        "course_key": "stanford:2269395-2026-01-01:99d8965d",
+        "code": "CS283",
+        "acceptable_primary_set": [
+          "law-policy-governance"
+        ],
+        "expected_discovery_specialties": [
+          "public-policy-governance",
+          "law-compliance"
+        ],
+        "before": {
+          "primary_academic_area": "law-policy-governance",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "law-policy-governance",
+          "confidence": 0.99,
+          "choice_probability": 0.99,
+          "primary_specialty": null,
+          "specialty_status": "not-attempted",
+          "specialty_state": "not-attempted"
+        },
+        "after": {
+          "primary_academic_area": "law-policy-governance",
+          "classification_status": "candidate",
+          "primary_state": "accepted-compatible",
+          "raw_choice": "law-policy-governance",
+          "confidence": 1,
+          "choice_probability": 1,
+          "primary_specialty": null,
+          "specialty_status": "needs-review",
+          "specialty_state": "unresolved"
+        }
+      }
+    ],
+    "cumulative_usage": {
+      "estimated_input_tokens": 79883503,
+      "actual_input_tokens": 66131069,
+      "actual_output_tokens": 29599811,
+      "estimated_cost": 3.355107125999997,
+      "usage_based_cost_estimate": 2.7775048979999934,
+      "attempts": 5276,
+      "retry_attempts": 6,
+      "attempts_without_input_usage": 6,
+      "billing_total": null,
+      "cost_basis": "Configured maximum input modality rate; local estimates, not provider billing"
+    },
+    "comparison_basis": "Raw, source-bound model decisions before and after refinement. This does not score optional source-grounded rule fallback or measure final task-fit coverage.",
+    "acceptable_primary_policy": "For a fixture with one clear expected primary, only that primary is accepted for this comparison. For a genuinely overlapping fixture, its recorded supported-area set is acceptable; an unresolved choice is reported separately, not counted as a false positive. Compatibility with a set does not prove that one field dominates.",
+    "specialty_policy": "An accepted primary specialty must be in the independent fixture's expected discovery set. Secondary topic expectations are not required from a single-choice model. The first pass did not attempt specialty labeling.",
+    "measured_changes": [
+      {
+        "fixture_id": "real-01",
+        "change": "Stanford CS223A gained an accepted engineering primary and an accepted robotics specialty."
+      },
+      {
+        "fixture_ids": [
+          "real-02",
+          "real-03",
+          "real-04"
+        ],
+        "change": "CMU 16-311 and MIT 6.4200[J]/6.4210 gained accepted robotics specialties while broad primary remained unresolved. This directly exercises specialization independent of broad acceptance."
+      },
+      {
+        "fixture_id": "real-14",
+        "change": "CMU 80-180 gained an accepted humanities primary, consistent with the introductory-linguistics boundary used for Stanford and MIT."
+      },
+      {
+        "fixture_id": "real-18",
+        "change": "Berkeley XMCELLB32 changed from accepted health to accepted natural science, matching the clarified basic-physiology boundary."
+      },
+      {
+        "fixture_id": "real-17",
+        "change": "Stanford IMMUNOL202 changed from accepted health to unresolved; its raw choice moved to natural science at confidence .94. This exposes uncertainty rather than proving a resolved correction."
+      },
+      {
+        "fixture_id": "real-19",
+        "change": "CMU 03-230 lost accepted primary labeling despite its explicit clinical-topic evidence: health confidence decreased from .95 to .60. This is a targeted acceptance regression, not proof that the low-confidence raw choice is wrong."
+      }
+    ],
+    "remaining_gaps": [
+      {
+        "fixture_ids": [
+          "real-05",
+          "real-09",
+          "real-12",
+          "real-14",
+          "real-17",
+          "real-18",
+          "real-19",
+          "real-21"
+        ],
+        "gap": "Eight fixtures with explicit specialty expectations still have no accepted model primary specialty. Existing grounded tags must remain available; these are not necessarily lost from final discovery."
+      },
+      {
+        "fixture_ids": [
+          "real-15",
+          "real-16"
+        ],
+        "gap": "Political-economy fixtures remain unresolved in both passes; the specialty vocabulary has no precise economics/political-economy choice. Do not substitute business strategy or force public policy merely to fill the gap."
+      },
+      {
+        "fixture_ids": [
+          "real-05",
+          "real-06",
+          "real-07",
+          "real-21"
+        ],
+        "gap": "No experiment established adversarial-ML depth, secure-deployment competence or reviewed expert-task coverage. Metadata facets remain retrieval candidates."
+      }
+    ],
+    "review_gate": {
+      "status": "PASS",
+      "reviewed_modules": [
+        "scripts/jev_classification_overlay.py",
+        "scripts/course_discovery.py",
+        "scripts/education_selection.py"
+      ],
+      "findings_fixed": [
+        "Quote lineage now recognizes actual enrich-generated variant course_key as source_course_key.",
+        "Generated variants retain source_year, term and snapshot for matching-passage lineage."
+      ],
+      "verified_behaviors": [
+        "Overlay rejects stale source/taxonomy/rubric bindings and forged derived primary/specialty values.",
+        "Rules, original source fields, independent parse/identity warnings and first-pass model answers remain preserved.",
+        "Any source-grounded fallback is explicitly labeled and model uncertainty remains visible.",
+        "Specialty facets can retrieve candidates without being used as original quoted course evidence or automatic task coverage.",
+        "Actual generated quote lineage preserves the matching source identity, URL, historical year, term and snapshot; unrelated group URLs are not substituted."
+      ],
+      "focused_tests_passed": 37,
+      "no_provider_calls": true,
+      "no_database_writes": true
+    },
+    "caveats": [
+      "The 21 examples were deliberately selected after observing risks; they are not representative or independent population validation.",
+      "The field-boundary rubric was refined using these examples, so after-pass compatibility is in-sample and is not evidence of generalization.",
+      "Accepted primary counts stayed 14 of 21. Clear expected-primary acceptance stayed 12 of 13: one gain and one regression.",
+      "Eleven of 19 fixtures with specialty expectations gained accepted, source-compatible primary specialties; this is a targeted count, not a specialty recall estimate.",
+      "Zero accepted labels outside the recorded fixture sets means no incompatible accepted labels were found in this small comparison, not zero classification error across the catalog.",
+      "Confidence and probabilities are model outputs, not calibrated correctness or a human review decision.",
+      "Cumulative usage-based cost is a configured-rate estimate, not provider billing; six attempts lack reported usage and retain reservations.",
+      "No course-book coverage, current offering, supplied-material learning, university endorsement or agent-performance claim follows from these comparisons."
+    ]
+  }
+}

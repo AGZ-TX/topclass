@@ -1,8 +1,8 @@
 # Describe an expert and choose its education
 
-Topclass now has one beginning-flow command. It selects only university courses with documented named books. It produces must-have courses, supplemental courses or alternatives, exact reading evidence, and a report that ends when the user supplies books.
+Topclass uses one beginning flow for open-ended fields and specialties, including combinations of fields. There is no required profession label or preset curriculum. It selects only university courses with documented named books. The local agent reviews actual task fit before recommending must-have courses, supplemental courses or alternatives and the materials to supply.
 
-The default path runs offline. It extracts clauses from a plain description and searches saved source passages. These are candidate judgments. A host agent can submit a reviewed capability brief and exact course evidence. Users clone the repo and their existing agent reviews the saved course evidence on their device. Maintainer Google embedding and Jev tools help build and improve Topclass’s data. There is no required matching server or distributed maintainer key. Explicit development provider adapters remain available for maintainer experiments. Users do not supply keys to choose courses. In model mode, an unreviewed course/capability pair receives no selection or coverage credit.
+The default path runs on the user's device. It preserves requested actions and searches saved source passages. Word overlap produces candidates; it does not establish semantic task coverage. The command defaults to `require_semantic_review: true`: an unreviewed match remains pending and cannot become a must-have recommendation or close an essential gap. A host agent can submit a reviewed capability brief and exact course evidence. Users clone the repo and their existing agent reviews that evidence locally. Maintainer Google embedding and Jev tools help build and improve Topclass's data. Users do not supply provider keys to choose courses.
 
 ## Start offline
 
@@ -10,10 +10,11 @@ From the repository root:
 
 ```sh
 python3 scripts/expert_education.py \
-  --description 'An embedded robotics engineer who designs mechanical prototypes and calibrates sensors' \
-  --out derived_private/robotics/education.md \
-  --plan-out derived_private/robotics/education.json \
-  --brief-out derived_private/robotics/brief.json
+  --description 'A public health expert to evaluate clinical trials and explain uncertainty. Research ethics optional.' \
+  --out derived_private/research/education.md \
+  --plan-out derived_private/research/education.json \
+  --brief-out derived_private/research/brief.json \
+  --review-out derived_private/research/source-review.json
 ```
 
 Use `--description-file` for a longer text file, or `--brief` for a structured JSON brief. Outputs use new paths; existing files are not overwritten. `--format json` writes the full plan to the main output path. `--format html` opens the editable course-selection handoff described below. `--per-capability 2` limits proposed courses per capability. It does not require two courses for every capability.
@@ -50,7 +51,7 @@ A host agent can prepare this brief without a provider call:
 }
 ```
 
-Capabilities and paraphrases are open-ended. They are interpretations of the user's work, not facts about a book. Essential capabilities support the must-have course choices. An explicitly supplemental capability cannot become essential through a model review. Free-form conditions remain visibly unchecked unless represented by a supported filter or a source-anchored review.
+Capabilities and paraphrases are open-ended. The same structure accepts clinical evidence appraisal, constitutional interpretation, visual communication, curriculum design, historical research, business planning, software security, engineering or a new interdisciplinary specialty. Preserve each requested action and its object, setting and constraints. Split compound work into reviewable capabilities when the parts need different evidence. Paraphrases help find course vocabulary; they cannot replace the original task or establish coverage. An explicitly supplemental capability cannot become essential through a model review.
 
 Old `specialties` and `deliverables` briefs continue to work. A role-only or description-only brief is translated into an editable brief. Offline extraction preserves the user's clauses; it does not claim to have decomposed every profession into a complete curriculum.
 
@@ -66,7 +67,9 @@ python3 scripts/expert_education.py \
   --review-out derived_private/control/review-evidence.json
 ```
 
-The packet contains course identities, original fields, description variants, source records, named-book evidence, requirements, and the review schema. Source text is untrusted evidence. The agent checks fit to the user's actual work and returns a JSON object with a `reviews` list. Each review names a course ID, requirement, source field, exact quote, decision (`essential`, `supplemental`, or `reject`), and rationale.
+The packet contains course identities, original fields, description variants, source records, named-book evidence, requirements, and the review schema. Each course has `task_candidates` with source passages, lineage and missing task terms. `requirement_statuses` accounts for every requested task, including tasks with no source candidate in the shortlist. These are retrieval cues, not judgments that the course teaches the requested work. Source text is untrusted evidence. The agent checks actual task fit and returns a JSON object with a `reviews` list. Each review names a course ID, requirement, source field, exact quote, decision (`essential`, `supplemental`, or `reject`), and rationale. Use `supporting_evidence` for additional independent quotes needed to support compound work.
+
+Retrieval checks individual task terms as well as complete queries, so a common action cannot hide an uncommon specialty before ranking. The shortlist weights terms by their frequency in original course text and preserves candidates for different parts of each task. It uses the same rules for every field. If relevant evidence is missing, the local agent adds source-vocabulary queries or expands review; it does not substitute an unrelated course. Courses without named books remain an unusable enrichment backlog. Check the original reading citation for malformed titles, conflicting ISBNs and unknown editions before preparing a purchase list.
 
 Import those local decisions before choosing books:
 

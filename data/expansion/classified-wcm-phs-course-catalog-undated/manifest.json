@@ -38,9 +38,9 @@
   "not_a_complete_wcm_catalog": true,
   "catalog_access_limit": "The unified WCM Course Catalog/LEARN course search requires a WCM login; this public PHS program page is a partial supplement.",
   "knowledge_corpus_processed": false,
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -77,8 +77,8 @@
       },
       "review_needed": 2,
       "unmapped_area_count": 0,
-      "compressed_bytes": 20640,
-      "compressed_sha256": "b7953125569952e3b8b30bfacdce6a08218e2967dd841fc8a220b4be609fe70e"
+      "compressed_bytes": 20404,
+      "compressed_sha256": "55b632e84d9c8f4a27e3071f5933139bfcf5d260ca7f81a1e42b21075c6a8263"
     }
   ]
 }

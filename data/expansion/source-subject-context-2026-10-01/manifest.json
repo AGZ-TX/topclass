@@ -1,0 +1,27 @@
+{
+  "format": "topclass-source-subject-context-v1-manifest",
+  "context_version": "source-subject-context-v1-ab588dd296aa",
+  "public_metadata_only": true,
+  "human_reviewed": false,
+  "taxonomy_version": "2.1",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
+  "records": 56,
+  "academic_area_links": 68,
+  "evidence_bytes": 211443,
+  "evidence_sha256": "0a8f122575dce8c59608ce063c413d40c30b90dd1b22283b585aa2761c8e17ba",
+  "review_sha256": "909707f8fcc4ba546e8d1becdd528157ad879c74d8a7528850f2a0734ff4b9a0",
+  "scope": "Independently reviewed explicit source-text retrieval candidates. Original course and assigned-reading metadata only; no source outcomes, current adoption, identity verification or paid calls.",
+  "files": [
+    {
+      "file": "evidence.json",
+      "collection": "source_subject_context",
+      "records": 56,
+      "sha256": "0a8f122575dce8c59608ce063c413d40c30b90dd1b22283b585aa2761c8e17ba"
+    },
+    {
+      "file": "review.json",
+      "collection": "source_subject_context_review",
+      "sha256": "909707f8fcc4ba546e8d1becdd528157ad879c74d8a7528850f2a0734ff4b9a0"
+    }
+  ]
+}

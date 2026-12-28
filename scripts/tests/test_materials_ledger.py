@@ -8,10 +8,70 @@ from unittest.mock import patch
 
 from scripts.materials_ledger import (book_metrics, is_book_material, is_nonresource_statement,
                                       material_entry, read_source_rows, is_resource_record,
-                                      recurrence, status_for_material_text, isbn_from_material)
+                                      recurrence, status_for_material_text, isbn_from_material,
+                                      baseline_material_entries)
 
 
 class MaterialsLedgerTests(unittest.TestCase):
+    def test_baseline_classification_uses_saved_course_fields_without_changing_materials(self):
+        data = {"courses": [{"course_id": "C001", "school": "MIT", "course_code": "6.006",
+                             "title": "Computer Science", "version": "2008", "source_url": "https://example.edu/course"}],
+                "book_coverage": [{"course_id": "C001", "book_research_status": "Named references verified"}],
+                "books": [{"book_id": "B001", "course_ids": ["C001"], "title": "Algorithms",
+                           "source_url": "https://example.edu/readings", "authors": "Source Author"}]}
+        with patch("scripts.materials_ledger.load_catalog", return_value=(data, {}, {"catalog_version": "0.4"})), \
+             patch("scripts.materials_ledger.load_overlay", return_value=None):
+            entry = baseline_material_entries()[0]
+        self.assertEqual(entry["primary_academic_area"], "computing-data-information")
+        self.assertEqual(entry["baseline_course_id"], "C001")
+        self.assertEqual(entry["course_key"], "topclass-v0.4:C001")
+        self.assertEqual(entry["status"], "has-saved-reference-records")
+        self.assertEqual(entry["materials"][0]["exact_source_title_or_citation"], "Algorithms")
+        self.assertEqual(entry["source_records"][0]["course_version"], "2008")
+        self.assertIn("classification_evidence", entry)
+        self.assertTrue(entry["source_fingerprint"])
+
+    def test_material_entry_retains_classification_review_reasons(self):
+        entry = material_entry({"course_key": "test:1", "classification_status": "needs-review",
+                                "review_reasons": ["bookstore-identity-unverified"],
+                                "primary_candidates": ["other-academic-subject"],
+                                "classification_evidence": {"official_department_labels": []}})
+        self.assertEqual(entry["review_reasons"], ["bookstore-identity-unverified"])
+        self.assertEqual(entry["classification_status"], "needs-review")
+        self.assertEqual(entry["classification_evidence"], {"official_department_labels": []})
+
+    def test_baseline_model_overlay_binds_to_original_course_metadata(self):
+        from scripts.jev_course_classification import batch_record
+        from scripts.materials_ledger import ROOT
+        taxonomy = json.loads((ROOT / "data/expansion/expertise-taxonomy-v1.json").read_text())
+        course = {"course_id": "C001", "school": "MIT", "course_code": "6.006", "title": "Algorithms", "version": "2008"}
+        data = {"courses": [course], "book_coverage": [{"course_id": "C001", "book_research_status": "Not researched"}], "books": []}
+        with patch("scripts.materials_ledger.load_catalog", return_value=(data, {}, {"catalog_version": "0.4"})), \
+             patch("scripts.materials_ledger.load_overlay", return_value=None):
+            original = baseline_material_entries()[0]
+        source = course | {"course_key": "topclass-v0.4:C001", "institution": "MIT", "code": "6.006",
+                           "source_records": original["source_records"], "classification_evidence": original["classification_evidence"]}
+        probabilities = {area["id"]: 0. for area in taxonomy["academic_areas"]} | {"unknown": 0.}
+        probabilities["mathematics-statistics"] = 1.
+        record = batch_record(source, taxonomy, {"type": "choice", "choice": "mathematics-statistics", "confidence": 1.,
+                                                "probabilities": probabilities}, "jev-test")
+        with patch("scripts.materials_ledger.load_catalog", return_value=(data, {}, {"catalog_version": "0.4"})), \
+             patch("scripts.materials_ledger.load_overlay", return_value={"topclass-v0.4:C001": record}):
+            result = baseline_material_entries()[0]
+        self.assertEqual(result["primary_academic_area"], "mathematics-statistics")
+        self.assertEqual(result["source_records"], original["source_records"])
+        self.assertEqual(result["materials"], original["materials"])
+
+    def test_universe_retains_derived_classification_provenance(self):
+        from scripts.universe import build_universe
+        entry = {"course_key": "mit:test", "institution": "MIT", "code": "6.006", "title": "Algorithms",
+                 "primary_academic_area": "other-academic-subject", "classification_status": "needs-review",
+                 "review_reasons": ["conflicting-primary-areas"], "classification_version": "rules-test",
+                 "classification_evidence": {"official_department_labels": ["Computer Science"]}, "materials": []}
+        source = build_universe([entry])["universities"][0]["courses"][0]["source_records"][0]
+        for field in ("review_reasons", "classification_status", "classification_evidence", "classification_version"):
+            self.assertEqual(source[field], entry[field])
+
     def test_explicit_library_book_bibliography_is_not_a_placeholder_or_compound_list(self):
         for title in ("Na nŭn Pongch'ŏn-dong e sanda", "An explicitly named library book " * 20):
             material = {"resource_type": "book", "exact_source_title_or_citation": title.strip(),
@@ -33,7 +93,9 @@ class MaterialsLedgerTests(unittest.TestCase):
         from scripts.materials_ledger import build_material_index
         with patch("scripts.materials_ledger.load_course_map", return_value=[]) as load_map, \
              patch("scripts.materials_ledger.read_source_rows", return_value={}), \
-             patch("scripts.materials_ledger.baseline_material_entries", return_value=[]):
+             patch("scripts.materials_ledger.baseline_material_entries", return_value=[]), \
+             patch("scripts.materials_ledger.json.loads", return_value={"version": "test"}), \
+             patch.object(Path, "read_text", return_value="{}"):
             payload, manifest = build_material_index(Path("synthetic-expansion"))
         load_map.assert_called_once_with(Path("synthetic-expansion"), include_materials=False)
         self.assertEqual(payload["entries"], [])

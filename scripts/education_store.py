@@ -58,8 +58,9 @@ def search_text(kind, label, payload):
     fields["description_variants"] = [item.get("description", "") for item in payload.get("description_variants", [])
                                       if isinstance(item, dict)]
     for name in ("academic_areas", "expertise_tags"):
+        labels = payload.get("discovery_academic_areas", payload.get(name, [])) if name == "academic_areas" else payload.get(name, [])
         fields[name] = [{key: item[key] for key in ("id", "label", "matched_terms") if key in item}
-                        for item in payload.get(name, []) if isinstance(item, dict)]
+                        for item in labels if isinstance(item, dict)]
     return label + " " + json.dumps(fields, ensure_ascii=False, sort_keys=True)
 
 

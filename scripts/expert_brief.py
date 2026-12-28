@@ -258,9 +258,10 @@ def extract_intent(description):
         boundary = r"\b(?:who can|that can|to help(?: me)?|and then)\b|\b(?:and|as well as)\s+(?=" + ACTION_VERB + r"\b)"
         if not re.match(r"^(?:introduction|intro|access|approach|approaches|relation|relations)\s+to\b", fragment, re.I):
             boundary += r"|\bto\s+(?=" + ACTION_VERB + r"\b)"
-        parts = re.split(boundary, fragment, flags=re.I)
+        role_work = re.match(r"^(.+?\b(?:agent|expert|specialist|adviser|advisor|assistant))\s+to\s+(.+)$", fragment, re.I)
+        parts = [role_work[1], *re.split(boundary, role_work[2], flags=re.I)] if role_work else re.split(boundary, fragment, flags=re.I)
         for part in parts:
-            part = re.sub(r"^(?:and\s+)?(?:understand|know|learn|evaluate|describe|explain|review|apply|advise about)\s+", "", part.strip(), flags=re.I)
+            part = re.sub(r"^(?:and\s+)?(?:understand|know|learn)\s+", "", part.strip(), flags=re.I)
             part = " ".join(part.strip(" ,:").split())
             if not part or re.fullmatch(r"(?:an?\s+)?(?:agent|expert|specialist|adviser|advisor|assistant)", part, re.I):
                 continue

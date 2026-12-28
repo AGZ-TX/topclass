@@ -1,0 +1,11 @@
+{
+  "format": "topclass-bibliographic-subject-evidence-v1",
+  "retrieved_date": "2026-10-01",
+  "policy_version": "bibliographic-subject-context-v2-6971778d15fe2fae3a29884e9c3e7df8842fca416b16d53b2a74697c888b028d",
+  "catalogs": 68,
+  "bindings": 130,
+  "course_groups": 129,
+  "evidence_sha256": "815152836b992fd12c094bad5fb7cf610137e9873b6f9a92ed56600d2a4104a3",
+  "scope": "Reviewed assigned-ISBN bibliographic identity candidates plus four frozen blank-ISBN historical title/contributor/year/publisher contexts. Publisher/catalog ISBNs in the latter mode remain bibliographic candidates, never course-assigned. Public subject/genre semantics remain unreviewed. Original course assignments, editions and dates remain frozen. Fiction plot subjects do not establish scientific or clinical coverage. No book contents, learning outcomes, human-reviewed classification, task fit or current adoption claimed.",
+  "files": [{"file": "evidence.json", "collection": "bibliographic_subject_evidence", "records": 130, "sha256": "815152836b992fd12c094bad5fb7cf610137e9873b6f9a92ed56600d2a4104a3"}]
+}

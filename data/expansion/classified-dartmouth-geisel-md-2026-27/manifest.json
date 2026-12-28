@@ -39,9 +39,9 @@
   },
   "materials_scope": "The curriculum matrix contains no book list or source reading assignments. OASIS course detail links did not return publicly viewable course records during this check.",
   "offering_scope": "MD curriculum sequence only; this is not the term section schedule or a list of every clinical elective section.",
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -49,7 +49,10 @@
       "institution": "Dartmouth College",
       "records": 31,
       "primary_area_counts": {
-        "health-medicine": 31
+        "education-learning": 1,
+        "health-medicine": 27,
+        "other-academic-subject": 1,
+        "psychology-cognitive-science": 2
       },
       "expertise_tag_counts": {
         "clinical-health": 12,
@@ -58,12 +61,13 @@
         "public-health": 2
       },
       "classification_status_counts": {
-        "candidate": 31
+        "candidate": 30,
+        "needs-review": 1
       },
-      "review_needed": 0,
-      "unmapped_area_count": 0,
-      "compressed_bytes": 4648,
-      "compressed_sha256": "3b536ccedf9795f414e48fa9f4394e3c7be4a9c9cfb03f42d8062d3d39494816"
+      "review_needed": 1,
+      "unmapped_area_count": 1,
+      "compressed_bytes": 4756,
+      "compressed_sha256": "cd28bec3fa078c3afeb406e2d0a9ceaabd06c0c74df9b9f405d2e789879d0fe4"
     }
   ]
 }

@@ -12,7 +12,7 @@ from pathlib import Path
 
 from course_map import load_course_map, read_payload
 from materials_ledger import (baseline_material_entries, resource_identity,
-                              material_title, material_assignment_role)
+                              material_title, material_assignment_role, CLASSIFICATION_FIELDS)
 from catalog import load_catalog
 from education_selection import education_plan
 from education_store import (initialize, project_course, begin_import, finish_import,
@@ -196,10 +196,13 @@ def _write_curriculum(graph, courses, materials, scope):
                 "source_institution":course.get("institution") or course.get("university")})
             for field, kind, relation in (("academic_areas","area","area-candidate"),
                                            ("expertise_tags","specialty","specialty-candidate")):
-                for tag in course.get(field,[]):
+                supported = field == "academic_areas" and "discovery_academic_areas" in course
+                labels = course["discovery_academic_areas"] if supported else course.get(field, [])
+                for tag in labels:
                     tid = kind + ":" + tag["id"]
                     graph.node(tid,kind,tag.get("label",tag["id"]),{"id":tag["id"],"label":tag.get("label")})
-                    graph.edge(cid,relation,tid,"reviewed" if course.get("classification_status")=="reviewed" else "candidate",{
+                    reviewed = tag.get("human_reviewed") is True if supported else course.get("classification_status") == "reviewed"
+                    graph.edge(cid,relation,tid,"reviewed" if reviewed else "candidate",{
                         "classification_evidence":course.get("classification_evidence",{}),
                         "match":tag,"status":course.get("classification_status"),
                         "source_fingerprint":course.get("source_fingerprint"),
@@ -245,7 +248,9 @@ def build(graph, root=ROOT, baseline_only=False, reviews=None, _replace=False):
     for original in data["courses"]:
         e = by_id[original["course_id"]]
         baseline.append(original | {"course_key":e["course_key"],"institution":e["institution"],
-                                    "code":e["code"],"title":e["title"]})
+                                    "code":e["code"],"title":e["title"]} |
+                        {field:e[field] for field in (*CLASSIFICATION_FIELDS, "primary_academic_area", "expertise_tags")
+                         if field in e})
     with transaction(graph.db):
         if _replace:
             for old_scope in ("legacy", "2026-27-expansion" if baseline_only else None):

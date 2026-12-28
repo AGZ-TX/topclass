@@ -13,9 +13,9 @@
     "2024",
     "undated"
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -23,9 +23,11 @@
       "institution": "Stanford University",
       "records": 18,
       "primary_area_counts": {
-        "mathematics-statistics": 1,
+        "business-economics-management": 1,
+        "environment-earth-climate": 1,
+        "mathematics-statistics": 2,
         "natural-physical-sciences": 10,
-        "other-academic-subject": 7
+        "other-academic-subject": 4
       },
       "expertise_tag_counts": {
         "earth-climate-environment": 1,
@@ -36,13 +38,13 @@
         "statistics-research-methods": 4
       },
       "classification_status_counts": {
-        "candidate": 11,
-        "needs-review": 7
+        "candidate": 14,
+        "needs-review": 4
       },
-      "review_needed": 7,
-      "unmapped_area_count": 7,
-      "compressed_bytes": 3876,
-      "compressed_sha256": "bbd266f8f6c6f8344b45ad07c9e6d10df6f50b20e92503b622cbaeb1995960dc"
+      "review_needed": 4,
+      "unmapped_area_count": 4,
+      "compressed_bytes": 4056,
+      "compressed_sha256": "eadc05a73939256523adda8b3ba01678a38ca8ceddb81c4552e4185b6893e809"
     }
   ]
 }

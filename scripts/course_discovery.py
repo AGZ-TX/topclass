@@ -30,6 +30,8 @@ class CatalogDiscovery:
         self.edges = defaultdict(list)
         self.postings = defaultdict(set)
         self.search_fields = {}
+        self.source_term_frequencies = defaultdict(int)
+        self.source_document_count = len(courses)
         self.snapshot = snapshot or {"format": "topclass-discovery-snapshot-v1", "fingerprint": fingerprint([courses, materials])}
         for record in courses:
             node_id = record.get("discovery_id") or "course:" + record["course_key"]
@@ -47,6 +49,10 @@ class CatalogDiscovery:
                 self.postings[word].add(node_id)
             self.search_fields[node_id] = [(field, tuple(word for word in tokens(text) if word not in STOP_WORDS))
                                           for field, text in index_fields]
+            for word in {word for field, words in self.search_fields[node_id]
+                         if field in {"title", "course_title", "description", "description_variants"}
+                         for word in words}:
+                self.source_term_frequencies[word] += 1
         by_key = {node["payload"]["course_key"]: node["id"] for node in self.nodes.values()}
         for index, material in enumerate(materials):
             course_id = by_key.get(material["course_key"])

@@ -16,9 +16,9 @@
     "https://dartmouth.smartcatalogiq.com/Institutions/Dartmouth/json/current/orc.json"
   ],
   "catalog_role_mapping": "Course requirement roles are not assigned globally; program-specific elective/core roles remain unmapped.",
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -27,24 +27,24 @@
       "records": 4781,
       "primary_area_counts": {
         "agriculture-animal-veterinary": 1,
-        "arts-design-media": 711,
-        "business-economics-management": 57,
+        "arts-design-media": 678,
+        "business-economics-management": 56,
         "communication-journalism": 14,
-        "computing-data-information": 183,
-        "education-learning": 22,
-        "engineering-applied-technology": 184,
-        "environment-earth-climate": 69,
-        "health-medicine": 6,
-        "humanities-history-languages": 1371,
-        "interdisciplinary-general": 45,
-        "law-policy-governance": 227,
+        "computing-data-information": 180,
+        "education-learning": 23,
+        "engineering-applied-technology": 185,
+        "environment-earth-climate": 94,
+        "health-medicine": 74,
+        "humanities-history-languages": 1474,
+        "interdisciplinary-general": 47,
+        "law-policy-governance": 226,
         "mathematics-statistics": 112,
         "military-security": 1,
-        "natural-physical-sciences": 322,
-        "other-academic-subject": 639,
+        "natural-physical-sciences": 324,
+        "other-academic-subject": 454,
         "philosophy-religion-ethics": 351,
         "psychology-cognitive-science": 155,
-        "social-sciences": 310,
+        "social-sciences": 331,
         "sports-wellness": 1
       },
       "expertise_tag_counts": {
@@ -86,13 +86,13 @@
         "statistics-research-methods": 199
       },
       "classification_status_counts": {
-        "candidate": 4111,
-        "needs-review": 670
+        "candidate": 4289,
+        "needs-review": 492
       },
-      "review_needed": 670,
-      "unmapped_area_count": 639,
-      "compressed_bytes": 1405000,
-      "compressed_sha256": "6e6f06257f8903095bb1688c17ffdf0daa362f4b4512739e9cb2c758ebf71ec9"
+      "review_needed": 492,
+      "unmapped_area_count": 454,
+      "compressed_bytes": 1403832,
+      "compressed_sha256": "6c3430c0be6dc1df5940c60184e76dee2cafba803879fb02c8edbe16715661c0"
     }
   ]
 }

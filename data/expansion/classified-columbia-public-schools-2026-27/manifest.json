@@ -264,9 +264,9 @@
   "books_downloaded": false,
   "no_new_direct_registrar_requests": true,
   "scope_note": "Rows represent only course cards recovered from the public-reader excerpts and the complete stated Journalism cross-registration page. A missing course row or term label in these excerpts is not evidence that a course is absent or unscheduled.",
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -274,8 +274,18 @@
       "institution": "Columbia University",
       "records": 83,
       "primary_area_counts": {
-        "communication-journalism": 5,
-        "public-service-social-work": 78
+        "business-economics-management": 8,
+        "communication-journalism": 2,
+        "computing-data-information": 2,
+        "education-learning": 2,
+        "environment-earth-climate": 4,
+        "health-medicine": 2,
+        "humanities-history-languages": 2,
+        "law-policy-governance": 4,
+        "military-security": 1,
+        "other-academic-subject": 9,
+        "philosophy-religion-ethics": 1,
+        "public-service-social-work": 46
       },
       "expertise_tag_counts": {
         "agriculture-food-animal": 1,
@@ -301,12 +311,13 @@
         "statistics-research-methods": 10
       },
       "classification_status_counts": {
-        "candidate": 83
+        "candidate": 74,
+        "needs-review": 9
       },
-      "review_needed": 0,
-      "unmapped_area_count": 0,
+      "review_needed": 9,
+      "unmapped_area_count": 9,
       "compressed_bytes": 34164,
-      "compressed_sha256": "d2ca8cc5d455365579dfc2dfe683cac0832cf520b912bb71b6ab20ebf67f064c"
+      "compressed_sha256": "fa5f509d97e0e74da5c9caf1d055f58e9e7558c8ce3a9b561f20a4992d04aad4"
     }
   ]
 }

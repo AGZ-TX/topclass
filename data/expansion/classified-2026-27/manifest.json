@@ -37,9 +37,9 @@
     "Stanford University",
     "UC Berkeley"
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -47,24 +47,28 @@
       "institution": "Stanford University",
       "records": 15911,
       "primary_area_counts": {
-        "arts-design-media": 690,
-        "business-economics-management": 631,
-        "communication-journalism": 144,
-        "computing-data-information": 517,
-        "education-learning": 1265,
-        "engineering-applied-technology": 741,
-        "environment-earth-climate": 747,
-        "health-medicine": 1066,
-        "humanities-history-languages": 3990,
+        "agriculture-animal-veterinary": 2,
+        "architecture-built-environment": 6,
+        "arts-design-media": 878,
+        "business-economics-management": 684,
+        "communication-journalism": 151,
+        "computing-data-information": 515,
+        "education-learning": 899,
+        "engineering-applied-technology": 822,
+        "environment-earth-climate": 759,
+        "health-medicine": 1114,
+        "humanities-history-languages": 4158,
         "interdisciplinary-general": 1,
-        "law-policy-governance": 1266,
-        "mathematics-statistics": 295,
-        "natural-physical-sciences": 769,
-        "other-academic-subject": 1708,
-        "philosophy-religion-ethics": 548,
-        "psychology-cognitive-science": 263,
-        "social-sciences": 1186,
-        "sports-wellness": 84
+        "law-policy-governance": 1289,
+        "mathematics-statistics": 301,
+        "military-security": 1,
+        "natural-physical-sciences": 801,
+        "other-academic-subject": 1448,
+        "philosophy-religion-ethics": 591,
+        "psychology-cognitive-science": 280,
+        "public-service-social-work": 1,
+        "social-sciences": 1127,
+        "sports-wellness": 83
       },
       "expertise_tag_counts": {
         "agriculture-food-animal": 139,
@@ -106,39 +110,39 @@
         "statistics-research-methods": 756
       },
       "classification_status_counts": {
-        "candidate": 14203,
-        "needs-review": 1708
+        "candidate": 14461,
+        "needs-review": 1450
       },
-      "review_needed": 1708,
-      "unmapped_area_count": 1708,
-      "compressed_bytes": 4826144,
-      "compressed_sha256": "f42fbc3e798315338cf58fb9c4d166cecccb9ae6386a4d018b71a0fed56c28f7"
+      "review_needed": 1450,
+      "unmapped_area_count": 1448,
+      "compressed_bytes": 4809552,
+      "compressed_sha256": "05871786f2173d8cdf6722b1efaf6c59fd060293aa03f34718b419dce5f28f9b"
     },
     {
       "file": "uc-berkeley.json.xz",
       "institution": "UC Berkeley",
       "records": 10797,
       "primary_area_counts": {
-        "agriculture-animal-veterinary": 21,
-        "architecture-built-environment": 393,
-        "arts-design-media": 501,
-        "business-economics-management": 696,
-        "communication-journalism": 332,
-        "computing-data-information": 125,
-        "education-learning": 405,
-        "engineering-applied-technology": 920,
-        "environment-earth-climate": 147,
-        "health-medicine": 364,
-        "humanities-history-languages": 2238,
-        "law-policy-governance": 415,
-        "mathematics-statistics": 344,
+        "agriculture-animal-veterinary": 30,
+        "architecture-built-environment": 385,
+        "arts-design-media": 575,
+        "business-economics-management": 732,
+        "communication-journalism": 261,
+        "computing-data-information": 128,
+        "education-learning": 412,
+        "engineering-applied-technology": 960,
+        "environment-earth-climate": 274,
+        "health-medicine": 378,
+        "humanities-history-languages": 2582,
+        "law-policy-governance": 479,
+        "mathematics-statistics": 330,
         "military-security": 38,
-        "natural-physical-sciences": 1157,
-        "other-academic-subject": 1482,
-        "philosophy-religion-ethics": 108,
-        "psychology-cognitive-science": 176,
-        "public-service-social-work": 118,
-        "social-sciences": 794,
+        "natural-physical-sciences": 1054,
+        "other-academic-subject": 913,
+        "philosophy-religion-ethics": 120,
+        "psychology-cognitive-science": 182,
+        "public-service-social-work": 119,
+        "social-sciences": 822,
         "sports-wellness": 23
       },
       "expertise_tag_counts": {
@@ -180,13 +184,13 @@
         "statistics-research-methods": 528
       },
       "classification_status_counts": {
-        "candidate": 9315,
-        "needs-review": 1482
+        "candidate": 9884,
+        "needs-review": 913
       },
-      "review_needed": 1482,
-      "unmapped_area_count": 1482,
-      "compressed_bytes": 2434336,
-      "compressed_sha256": "4fac7ca43431ab0dd9376e5674d28a859f33ff5924ff654e9e58a2e53ec3bcff"
+      "review_needed": 913,
+      "unmapped_area_count": 913,
+      "compressed_bytes": 2423060,
+      "compressed_sha256": "bbc69ddb9cffc5657bbfae1d6aaa552d51c8d20d34342494f4d1d13881f2a4d7"
     }
   ]
 }

@@ -1348,9 +1348,9 @@
     "Only the linked 2026-27 Undergraduate Announcement fields exposed by its official Fields of Study index are represented."
   ],
   "course_entries": 1557,
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -1359,23 +1359,23 @@
       "records": 1557,
       "primary_area_counts": {
         "architecture-built-environment": 17,
-        "arts-design-media": 122,
-        "business-economics-management": 28,
-        "communication-journalism": 12,
-        "computing-data-information": 70,
+        "arts-design-media": 140,
+        "business-economics-management": 33,
+        "communication-journalism": 13,
+        "computing-data-information": 67,
         "education-learning": 6,
-        "engineering-applied-technology": 39,
-        "environment-earth-climate": 23,
-        "health-medicine": 1,
-        "humanities-history-languages": 580,
-        "interdisciplinary-general": 11,
-        "law-policy-governance": 35,
+        "engineering-applied-technology": 56,
+        "environment-earth-climate": 44,
+        "health-medicine": 2,
+        "humanities-history-languages": 605,
+        "interdisciplinary-general": 1,
+        "law-policy-governance": 25,
         "mathematics-statistics": 66,
-        "natural-physical-sciences": 73,
-        "other-academic-subject": 266,
+        "natural-physical-sciences": 84,
+        "other-academic-subject": 189,
         "philosophy-religion-ethics": 88,
-        "psychology-cognitive-science": 44,
-        "public-service-social-work": 2,
+        "psychology-cognitive-science": 46,
+        "public-service-social-work": 1,
         "social-sciences": 74
       },
       "expertise_tag_counts": {
@@ -1417,13 +1417,13 @@
         "statistics-research-methods": 53
       },
       "classification_status_counts": {
-        "candidate": 1231,
-        "needs-review": 326
+        "candidate": 1304,
+        "needs-review": 253
       },
-      "review_needed": 326,
-      "unmapped_area_count": 266,
-      "compressed_bytes": 404128,
-      "compressed_sha256": "382b1ebf8624f24aff84bab1a94b3f92389f15494dd2db8877461f76fba57f59"
+      "review_needed": 253,
+      "unmapped_area_count": 189,
+      "compressed_bytes": 405348,
+      "compressed_sha256": "af7b01047f67d5bcce7faf6af979ebdcca6b8aa78afcb4bb3151ed65cd07ef49"
     }
   ]
 }

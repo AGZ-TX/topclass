@@ -1,0 +1,2551 @@
+{
+  "format": "topclass-jev-course-classification-manifest-v1",
+  "public_metadata_only": true,
+  "taxonomy_version": "2.1",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
+  "human_reviewed": false,
+  "scope": "Source metadata discovery candidates, not verified course identities, learning outcomes or book adoption.",
+  "first_pass_summary": {
+    "source_identities": 97143,
+    "unique_metadata": 97054,
+    "saved_results": 97143,
+    "valid_answers": 97143,
+    "invalid_answers": 0,
+    "confident_candidates": 53635,
+    "remaining": 0,
+    "deferred_keys": 0,
+    "usage": {
+      "attempts": 4870,
+      "retry_attempts": 6,
+      "attempts_with_input_usage": 4864,
+      "attempts_without_input_usage": 6,
+      "estimated_input_tokens": 72086836,
+      "actual_input_tokens": 59473677,
+      "actual_output_tokens": 26146927,
+      "estimated_cost": 3.0276471119999995,
+      "usage_based_cost_estimate": 2.4978944339999947,
+      "request_states": {
+        "completed": 4864
+      },
+      "provider": "typesafe",
+      "project_id": "topclass-all-course-fields-2026-10-01",
+      "account_mode": "paid",
+      "day": "2026-10-01",
+      "daily_reset_at": 1790899200.0,
+      "provider_remaining_quota": null,
+      "pricing_date": "2026-10-01",
+      "billing_total": null,
+      "cost_basis": "Configured maximum input modality rate; local estimates, not provider billing"
+    },
+    "not_validly_classified": 0
+  },
+  "files": [
+    {
+      "file": "classifications.json.xz",
+      "collection": "course_classifications",
+      "records": 97143,
+      "compressed_sha256": "c9040cdeb2fd9ff6fe27c872613fd3cc82a2e9a2285b4b31236b6c3ec737872e",
+      "compressed_bytes": 5484572,
+      "question_version": "course-fields-jev-v2",
+      "models": [
+        "jev-1.13.0"
+      ]
+    },
+    {
+      "file": "refinements.json.xz",
+      "collection": "course_refinements",
+      "records": 5030,
+      "compressed_sha256": "9dd4d2e8fbad2343f6eef15ba0d27a2b5f7a2bc8b4a738038f44877869f4528d",
+      "compressed_bytes": 381404,
+      "question_version": "course-fields-specialties-jev-v3-675d1e7850dd",
+      "models": [
+        "jev-1.13.0"
+      ]
+    },
+    {
+      "file": "facets.json.xz",
+      "collection": "course_discovery_facets",
+      "records": 705,
+      "compressed_sha256": "4f978ffc211a8dc27780a3c33df66fb2836332c86256db87d11410325b84f3c3",
+      "compressed_bytes": 998876,
+      "question_version": "course-discovery-facets-jev-v4-a1c38de220d9",
+      "models": [
+        "jev-1.13.0"
+      ]
+    }
+  ],
+  "refinement_summary": {
+    "source_identities": 5030,
+    "unique_metadata": 4978,
+    "saved_results": 5030,
+    "valid_answers": 5030,
+    "invalid_answers": 0,
+    "confident_candidates": 2709,
+    "remaining": 0,
+    "deferred_keys": 0,
+    "usage": {
+      "attempts": 5276,
+      "retry_attempts": 6,
+      "attempts_with_input_usage": 5270,
+      "attempts_without_input_usage": 6,
+      "estimated_input_tokens": 79883503,
+      "actual_input_tokens": 66131069,
+      "actual_output_tokens": 29599811,
+      "estimated_cost": 3.355107125999997,
+      "usage_based_cost_estimate": 2.7775048979999934,
+      "request_states": {
+        "completed": 5270
+      },
+      "provider": "typesafe",
+      "project_id": "topclass-all-course-fields-2026-10-01",
+      "account_mode": "paid",
+      "day": "2026-10-01",
+      "daily_reset_at": 1790899200.0,
+      "provider_remaining_quota": null,
+      "pricing_date": "2026-10-01",
+      "billing_total": null,
+      "cost_basis": "Configured maximum input modality rate; local estimates, not provider billing"
+    },
+    "not_validly_classified": 0
+  },
+  "upstream_source_snapshots": [
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.000",
+      "bytes": 6000,
+      "sha256": "85f71c5996159fdab445365a1f646b6badcb2993152158e87cd9d37d9138c785"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.001",
+      "bytes": 6000,
+      "sha256": "ab5b9d40eae85a4f2cdaf33327b30426e204bbce090d3782dd350f275eef6814"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.002",
+      "bytes": 6000,
+      "sha256": "6528912eff1c2948f1ab027c78d993e67cf149e2d69cb370e22c47615ddfd116"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.003",
+      "bytes": 6000,
+      "sha256": "fba4c7752a969222943ced9735ac36e3d8fb36047d90cc6f4fe1df1e0867c9b4"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.004",
+      "bytes": 6000,
+      "sha256": "a89f24c58197cef699f10c333a878e37a41faf131364e4138a5ee73b99fd9fcb"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.005",
+      "bytes": 6000,
+      "sha256": "6e1c5e1f324507b6b8e3fc2a5d025907f334e9f701eeb045330eee36b8e0f462"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.006",
+      "bytes": 6000,
+      "sha256": "91e672916e20b30e18408ac722ed050e884d1984efa75e7d05b7dc6a18341fe0"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.007",
+      "bytes": 6000,
+      "sha256": "30402b51ecfbac48cd0ada663fdbd996632644ec223073d34c0ab151d0636abc"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.008",
+      "bytes": 6000,
+      "sha256": "bf667e9d930e26d662e1307bce711ceb8a48beffd0b50d64332f1c38716a2461"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.009",
+      "bytes": 6000,
+      "sha256": "e961486269f03a911c88e49d212c7ee3b1708439985a1d5ba4c512f7b46a171e"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.010",
+      "bytes": 6000,
+      "sha256": "00123018585b1a085743cff462bb13bae042a16e1f18b01ba5989f5fa627fa14"
+    },
+    {
+      "scope": "baseline",
+      "path": "catalog.xz.011",
+      "bytes": 5732,
+      "sha256": "134c5eaf3ac62f9785372871a85bd93b8d36b66d598b61812c7415f80b5bf0d9"
+    },
+    {
+      "scope": "baseline",
+      "path": "manifest.json",
+      "bytes": 3151,
+      "sha256": "48e2dd285bc906fc0227f5ac13f12c4f745609ec1a6d36db15c9b9362c4b386b"
+    },
+    {
+      "scope": "expansion",
+      "path": "berkeley-stanford-materials-2026-27/berkeley-stanford-materials.json.xz",
+      "bytes": 922908,
+      "sha256": "f004180ed6d5963ddd57e54eb3bbd1ac3804668e238dcb65c8c0071b7a4ebe6b"
+    },
+    {
+      "scope": "expansion",
+      "path": "berkeley-stanford-materials-2026-27/manifest.json",
+      "bytes": 5947,
+      "sha256": "1749612c991af2ab868ea69a592d05c41aab6aac3f8f657bb8f168de6b1179a4"
+    },
+    {
+      "scope": "expansion",
+      "path": "bibliographic-subject-evidence-2026-10-01/evidence.json",
+      "bytes": 635019,
+      "sha256": "815152836b992fd12c094bad5fb7cf610137e9873b6f9a92ed56600d2a4104a3"
+    },
+    {
+      "scope": "expansion",
+      "path": "bibliographic-subject-evidence-2026-10-01/manifest.json",
+      "bytes": 1091,
+      "sha256": "5e96f50dd8806589a86afdbb1fb2872c5a1701a22455e74efd6f60b8ebb52523"
+    },
+    {
+      "scope": "expansion",
+      "path": "brown-additional-terms-materials-2026-27/bookstore-term-options.json",
+      "bytes": 977,
+      "sha256": "e160a6617279676a909816310b8a9c1c3f644ec6b1a0ca1a9f1938b62893a120"
+    },
+    {
+      "scope": "expansion",
+      "path": "brown-additional-terms-materials-2026-27/brown-additional-terms-materials.json.xz",
+      "bytes": 51688,
+      "sha256": "51dda92ab37461332c13696e21244a7b13df94cb5e48ae3de55b5b62ae8995e2"
+    },
+    {
+      "scope": "expansion",
+      "path": "brown-additional-terms-materials-2026-27/brown-public-course-materials.json",
+      "bytes": 105371,
+      "sha256": "4b2c00b129cb96c5f6b5b6a31f0c9f75eb097ccb754bcd43114ecedf12ee9996"
+    },
+    {
+      "scope": "expansion",
+      "path": "brown-additional-terms-materials-2026-27/manifest.json",
+      "bytes": 4994,
+      "sha256": "9ed28ed07fca6a218dfb315cfdcd43039a78314f7560a685a6d104dafe491707"
+    },
+    {
+      "scope": "expansion",
+      "path": "brown-cab-2026-27/brown-courses.json.xz",
+      "bytes": 704904,
+      "sha256": "35e206924d3296097933b3f2394f5ce4069827ba22ec44f68a795caad3413094"
+    },
+    {
+      "scope": "expansion",
+      "path": "brown-cab-2026-27/brown-materials.json.xz",
+      "bytes": 457152,
+      "sha256": "a12c7a66325477f9cdc8f8f0b6776f4dd6f8d2acbcba0723d7beddd90df6e250"
+    },
+    {
+      "scope": "expansion",
+      "path": "brown-cab-2026-27/manifest.json",
+      "bytes": 20894,
+      "sha256": "cea6065f21a8fcac56bc66f47ea020777678043f7fe79e1e5ff2440371f85d50"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-a-2026-10-01/candidates.json",
+      "bytes": 511434,
+      "sha256": "a90b4e2f6155cc423dc340965edda2ae8bf8885ed49c3f221c7ee1dbf2dda09f"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-a-2026-10-01/evidence.json",
+      "bytes": 541626,
+      "sha256": "027e700b033cfcd50b9eb5eec7c9432d2306ff5fb3a110f6292145775c152155"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-a-2026-10-01/manifest.json",
+      "bytes": 1362,
+      "sha256": "91751fe298847d75a7df653e0dfcc83b08816f84dbba8f90c140d85d1640cef9"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-a-2026-10-01/source-access-audit.json",
+      "bytes": 4425,
+      "sha256": "ceddd3d891ebeb179b41aacbf32f67011cf026d56dcf016bfec106b3eb17282c"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-b-2026-10-01/evidence-dartmouth.json",
+      "bytes": 128063,
+      "sha256": "644f6df266d3ecf6a9ec0f6d9af3ac1bee00c99dcb790d7311a153fd95dfe5ee"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-b-2026-10-01/evidence-harvard.json",
+      "bytes": 15042074,
+      "sha256": "851cba4dd0806ccf153eea3f6e5a91338a9606582ac25343c8029db3ef682aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-b-2026-10-01/harvard-acquisition.json",
+      "bytes": 774,
+      "sha256": "13ce0929bff534f428cbd7a6460d7c5e97c2e8e670105a822c77af6553bab815"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-b-2026-10-01/harvard-manifest.json",
+      "bytes": 58139,
+      "sha256": "73945a722aa2aaf35930b3294260de17363dfebf8d7dc223c1522c26c14aad4d"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-b-2026-10-01/harvard-unparsed-bindings.json",
+      "bytes": 255379,
+      "sha256": "1ac65c9eb36e5ae7f0bcd580188144e461f318b0a660c476adfbb9c21c4fdae2"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-b-2026-10-01/manifest.json",
+      "bytes": 439718,
+      "sha256": "75caa11fd2d4bb8e74a997cf2349c833f072201e86e69fc14aa2a8661cce4320"
+    },
+    {
+      "scope": "expansion",
+      "path": "bulk-reading-sources-b-2026-10-01/source-outcomes.json",
+      "bytes": 5699,
+      "sha256": "558a49b9069b216e7e0bfd40ff6ed3739cdd3222009e69d0585f03e699d34299"
+    },
+    {
+      "scope": "expansion",
+      "path": "catalog-datasets-2026-27.json",
+      "bytes": 8332,
+      "sha256": "a9d2b821c58ee9b00aeb9ba1f2082c65c3be2f27bf43e9ccccbe470f364587b5"
+    },
+    {
+      "scope": "expansion",
+      "path": "cmu-catalog-2026-27/cmu.json.xz",
+      "bytes": 900188,
+      "sha256": "fdd01f2f609b7adc1b01c794881d23e2381eaf96aedf9a47eb2d04beb7032299"
+    },
+    {
+      "scope": "expansion",
+      "path": "cmu-catalog-2026-27/manifest.json",
+      "bytes": 9286,
+      "sha256": "96360d3cc650e4d83ce21310ef914fb2bc029b55b90f4d390c2722c1f1c33d99"
+    },
+    {
+      "scope": "expansion",
+      "path": "cmu-graduate-catalog-2026-27/cmu-graduate.json.xz",
+      "bytes": 234268,
+      "sha256": "4ba414178cd3e2fbfa034dad13da3f83a8e8d45b4a4c49dff0644aaea41a5007"
+    },
+    {
+      "scope": "expansion",
+      "path": "cmu-graduate-catalog-2026-27/manifest.json",
+      "bytes": 10365,
+      "sha256": "c4f4b9a162e22cc90e87b54a5083a40c301aff2708f007745b157f4a21fe47e0"
+    },
+    {
+      "scope": "expansion",
+      "path": "cmu-graduate-materials-2026-27/cmu-graduate-materials.json.xz",
+      "bytes": 135736,
+      "sha256": "f7586c40a3b66b26cfc7b3dcf16e040b1f2c51a35aa221ec072eff13e323183c"
+    },
+    {
+      "scope": "expansion",
+      "path": "cmu-graduate-materials-2026-27/manifest.json",
+      "bytes": 2366,
+      "sha256": "b81ee9ba57786379c74c5ccec33168dc606b06073fa7eb6344ff7cc7de62fbb7"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-course-materials-source-captures-2026-27/public-material-source-captures.json",
+      "bytes": 113609,
+      "sha256": "ed7b43ba85f83ee6b5ba31a053650eafe0641b41893a48aa639b3df837eb6061"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-course-materials-source-captures-2026-27/public-source-reader-captures.json",
+      "bytes": 30997,
+      "sha256": "4ab4a6f5d2db8dc5e4f240252208ed6538adbcfcf80f9027c3a06e13d36f25c1"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-engineering-2026-27/columbia-engineering.json.xz",
+      "bytes": 122492,
+      "sha256": "f410864ebb28f1202c92f18cda193e757120013c472cceff6fe3867418a95e15"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-engineering-2026-27/manifest.json",
+      "bytes": 1671,
+      "sha256": "6282748dc60637e2940e18a54c9c77aa6c93d6e6db90b77b4d0fd2910c67b363"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-materials-2026-27/columbia-materials.json.xz",
+      "bytes": 43408,
+      "sha256": "ec7b3d2f8698d5e0993f0ba99766b38c8c402230dff523fdd94e193c05b03028"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-materials-2026-27/manifest.json",
+      "bytes": 1587,
+      "sha256": "5376821aa70bef2bcf6c223df96c0d96dc407ad30f08e897b81c6d4df1175b5f"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-other-schools-catalog-2026-27/columbia-other-schools.json.xz",
+      "bytes": 583188,
+      "sha256": "4ce1f734a71908dc7ff3536713ced91617da241f70cbc8f5843036fe25a178c9"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-other-schools-catalog-2026-27/course-page-capture.json.xz",
+      "bytes": 588728,
+      "sha256": "6ec10c9b1a37cae0bd93151bb7df8d264ef0a1843d186e3a33109c33758cdc55"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-other-schools-catalog-2026-27/manifest.json",
+      "bytes": 12947,
+      "sha256": "b1c55cf1ba8bb5e5d4d2b95166735d9b992f960453deb39a8df178abdc7f9cdf"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-other-schools-materials-2026-27/columbia-other-schools-materials.json.xz",
+      "bytes": 123272,
+      "sha256": "532194b50c63a46a848a73592ae5412e1c880bdd086098f10fd4010cd3cf359d"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-other-schools-materials-2026-27/manifest.json",
+      "bytes": 1861,
+      "sha256": "ea8358424b9d6c36593be171d31959c846b8787984a5dea3d717cd7d79a84ff9"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-course-archives-2026-10-01/columbia-public-syllabus-courses.json.xz",
+      "bytes": 2452,
+      "sha256": "953b666d0e10a181124b4197f03814570d7b419ad5590cc25838eeb47a325419"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-course-archives-2026-10-01/manifest.json",
+      "bytes": 794,
+      "sha256": "e0e3a8a396b0d42186ffcd1f73761a973bf8cc3bed7c240c917f5e064caa3dd0"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-readings-2026-10-01/candidates.json",
+      "bytes": 54240,
+      "sha256": "3d8abc9ee2661425c005679e22268d6382c28e353aa267eba8aa6b903f1f8281"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-readings-2026-10-01/evidence.json",
+      "bytes": 195774,
+      "sha256": "658a246008513d93cfc2db2d7b591b8cc12bebabacd78be63ea502e9958ecdc5"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-readings-2026-10-01/manifest.json",
+      "bytes": 37949,
+      "sha256": "12a4c871c6934dbf17dc39006ae90adf249b83d17b6a523137bcef8505645e66"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-readings-2026-10-01/reviewed-registry.json",
+      "bytes": 85268,
+      "sha256": "f0c4184cd32050cc03fed82a5b8d5cd2b6db02011bc44f73b9ae9005c976021c"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-readings-2026-10-01/reviewed-selections.json",
+      "bytes": 13027,
+      "sha256": "147a7f3308020acfe8a9d4ac306a34b941062e218684f07a4004da0a639ec263"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-readings-2026-10-01/source-acquisition.json",
+      "bytes": 20233,
+      "sha256": "7aee7cc07fcb35758920f4aee106b6279e1632efab6d3020c7b341a621e6c375"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-readings-2026-10-01/source-urls.json",
+      "bytes": 5173,
+      "sha256": "acd0628a193ce8886aa9c34ab9565b75e21e4fa2cb740d80ef95fbc415651e2b"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-school-course-captures-2026-27/manifest.json",
+      "bytes": 489,
+      "sha256": "09918fa3c068ea3848802a4e387b5fdf92dda83935d6a115da110aee814b0e8b"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-school-course-captures-2026-27/web-reader-excerpts.json",
+      "bytes": 196924,
+      "sha256": "8acf211dd0dec8a60454e54455b79ccbbfc98ba7820057a85566337c4156cacb"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-school-course-catalog-2026-27/columbia-public-school-courses.json.xz",
+      "bytes": 26384,
+      "sha256": "03730d3e0ee72adfbf33f95150aa2ed2058a34301e178eaf293663e1f3a43b66"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-school-course-catalog-2026-27/columbia-public-school-term-offerings.json.xz",
+      "bytes": 1872,
+      "sha256": "792a25c3469bc5d77a7bcabf48d3bc89ba0fbd21143cbe66592e625adfd6fbb1"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-school-course-catalog-2026-27/manifest.json",
+      "bytes": 13481,
+      "sha256": "95457b0d107b914a44f043c2bcfc54b9fcd2cf92ac100a0ccd85753158d73d7d"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-public-school-course-catalog-2026-27/web-reader-excerpts.json.xz",
+      "bytes": 37880,
+      "sha256": "958c0579840cc0e9bb8ad79367d81b692a6abc939fcbae0def364ce93df519e5"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-supplemental-materials-2026-27/columbia-supplemental-materials.json.xz",
+      "bytes": 57248,
+      "sha256": "e2d84e5d9a6d723ce5451cff36ef3f195d8509311462072b49e52b65a4356a23"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-supplemental-materials-2026-27/manifest.json",
+      "bytes": 2853,
+      "sha256": "89aa5ea40ebe6c8e07b28730564a3c31ff2690a3e908dd4cfc0ff6cb10b7ee0b"
+    },
+    {
+      "scope": "expansion",
+      "path": "columbia-supplemental-materials-2026-27/source-captures.json",
+      "bytes": 121369,
+      "sha256": "5272ae275bad246c19a827dcfc9815a9de9b71142528c8bc88f51a30814d49f4"
+    },
+    {
+      "scope": "expansion",
+      "path": "cornell-catalog-2026-27/cornell-catalog.json.xz",
+      "bytes": 2912952,
+      "sha256": "10ad4ea2cd49cc2cca35b14db2d5866305dea55455492be31c2c703425c87bdc"
+    },
+    {
+      "scope": "expansion",
+      "path": "cornell-catalog-2026-27/manifest.json",
+      "bytes": 69720,
+      "sha256": "b7afe4bf13919419244ee23f5b9ea643fbe9c2bf2a7972cb5cda6f6a9aa6740c"
+    },
+    {
+      "scope": "expansion",
+      "path": "cornell-catalog-materials-2026-27/cornell-catalog-materials.json.xz",
+      "bytes": 259208,
+      "sha256": "f828aaa05cf8d7cacca00db6ae76c653b97c49a4c4c94776d67895d74cb0d9fd"
+    },
+    {
+      "scope": "expansion",
+      "path": "cornell-catalog-materials-2026-27/manifest.json",
+      "bytes": 1731,
+      "sha256": "0b61a1c52c200717d52d825ebbdee983ae36e47ef448f3de4659e664ba502f2c"
+    },
+    {
+      "scope": "expansion",
+      "path": "cornell-library-reserves-2026-27/cornell-library-reserves.json.xz",
+      "bytes": 307920,
+      "sha256": "28c77b687f52507a33df23c272127cafc1ae33dc72dbe09d0994138c1091125f"
+    },
+    {
+      "scope": "expansion",
+      "path": "cornell-library-reserves-2026-27/manifest.json",
+      "bytes": 2934,
+      "sha256": "a9e7c4b7ddf309691279c5455a9ae53dd518394757795820816ef332286efc89"
+    },
+    {
+      "scope": "expansion",
+      "path": "cornell-materials-2026-27/cornell-materials.json.xz",
+      "bytes": 721768,
+      "sha256": "0df2e4e1345cd9befdb621466d10cb211c3f7d607c87e9817011b20dfc9df3d7"
+    },
+    {
+      "scope": "expansion",
+      "path": "cornell-materials-2026-27/manifest.json",
+      "bytes": 7734,
+      "sha256": "f84b6ac263f2333ae0cf413c49d81b920026650f425269e3b8cd20ba02b70274"
+    },
+    {
+      "scope": "expansion",
+      "path": "cornell-roster-2026-27/cornell.json.xz",
+      "bytes": 622772,
+      "sha256": "4fbdb44e82fe34f2657949ca5ba3d3990b4471101d9c4ef45d7411a04431709f"
+    },
+    {
+      "scope": "expansion",
+      "path": "cornell-roster-2026-27/manifest.json",
+      "bytes": 814,
+      "sha256": "6ccf92a80cdde54b45f980adbe6ea4e734adc219e1fed010f2f12c2bb71646a1"
+    },
+    {
+      "scope": "expansion",
+      "path": "course-inventory-2026-27/manifest.json",
+      "bytes": 1787,
+      "sha256": "c6f72a5cf794f23442d76af1e0065412222f8f1e30cc5ba790a512dd102321cc"
+    },
+    {
+      "scope": "expansion",
+      "path": "course-inventory-2026-27/stanford-university.json.xz",
+      "bytes": 3219272,
+      "sha256": "1807602b05b1e6c6b19363ab168ead0c3e28ba3f4b51d4c6b002ce368ebbcbac"
+    },
+    {
+      "scope": "expansion",
+      "path": "course-inventory-2026-27/uc-berkeley.json.xz",
+      "bytes": 1347216,
+      "sha256": "dc7f628fecf749aa08022e1244dafd94cc3391c1a5a2cc1cfd6f93ae516477f6"
+    },
+    {
+      "scope": "expansion",
+      "path": "coursedog-2026-27/berkeley-graduate.json.xz",
+      "bytes": 1194144,
+      "sha256": "a462dd2585304dd837d71976b4b013582ddef04133706b51cb2bf588440182f2"
+    },
+    {
+      "scope": "expansion",
+      "path": "coursedog-2026-27/berkeley-undergraduate.json.xz",
+      "bytes": 1195476,
+      "sha256": "c302efaa087dc8a2b281fec3edf1d10baa2a484a13524938356d9fae746f383b"
+    },
+    {
+      "scope": "expansion",
+      "path": "coursedog-2026-27/manifest.json",
+      "bytes": 1377,
+      "sha256": "6497d1fc903be03a4facb1184e87df98cb45fc9f0d4a25cf829db9893f970478"
+    },
+    {
+      "scope": "expansion",
+      "path": "coursedog-2026-27/stanford.json.xz",
+      "bytes": 2969256,
+      "sha256": "a8a9e072b1eacf3abc0c27a1a99ebd96e92b707743e195e5be335f51c8ef9976"
+    },
+    {
+      "scope": "expansion",
+      "path": "coursedog-sources-2026-27.json",
+      "bytes": 4679,
+      "sha256": "d0cfeec6a198218c536dc4f8430aaa7fd68ae8c8ba76b6455f6b3a4019b953d5"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-catalog-2026-27/dartmouth.json.xz",
+      "bytes": 871052,
+      "sha256": "fb7705acf264325ca7b031c1e6623d6943fbd201a5a9429585c482c370d93ea6"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-catalog-2026-27/manifest.json",
+      "bytes": 1282,
+      "sha256": "da4648df1751742285bf615de368916baa475b93fd3982bc58a06f55a001673a"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-fall-2026/dartmouth.json.xz",
+      "bytes": 209756,
+      "sha256": "507a33312cb9d9030c10bc281505ffb657e52a328b189d5f8e1a99dc50fef9c8"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-fall-2026/manifest.json",
+      "bytes": 1341,
+      "sha256": "41566c4ad1f0fb4dc4c71849a86a5f0d585d197e3a4622a7a80daa27dd2dd8cc"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-fall-2026/materials-ledger.json.xz",
+      "bytes": 63160,
+      "sha256": "e378d76d625aac2c031b2c6695b9231f7f1426018b1d0b5662056eb5000da3ca"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-geisel-md-2026-27/geisel-md.json.xz",
+      "bytes": 1996,
+      "sha256": "86c47b10b8247edf567163c875c1192ec9b3f97a8a649f74b28d821a9865a44e"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-geisel-md-2026-27/manifest.json",
+      "bytes": 1892,
+      "sha256": "72749c6f3e866bef7df1fb9af091735495c929a2094e8df9e1f92b535c5096ba"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-geisel-md-2026-27/materials-ledger.json.xz",
+      "bytes": 1656,
+      "sha256": "537e7471f86e5ce78b110303d9ff531bcdba0004b856fa70504f99481e5a3a3a"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-materials-2026-27/cosc10-source-material-capture.json",
+      "bytes": 3277,
+      "sha256": "53d469f015f1aac7da4d380ee080d6583533c5b4582dce9047e2b9eb5a22ede0"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-materials-2026-27/hums1-2-reading-list-capture.json",
+      "bytes": 8628,
+      "sha256": "e0afd9a1ae1cfc90494c45118249c838376e4217c69600ad9a476d24e5ff36c0"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-materials-2026-27/manifest.json",
+      "bytes": 4908,
+      "sha256": "f8157c083b05d2c08ef4636e3de42c4bffaa5826dbaa2fb1e0022cf0385d4933"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-materials-2026-27/materials-ledger.json.xz",
+      "bytes": 241600,
+      "sha256": "98bd232fa7662bb26fd89962dadee3b5cc5141adcaa6c3643fdf433ac5f3d51e"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-orc-materials-2026-27/manifest.json",
+      "bytes": 2182,
+      "sha256": "66cfbe72b8373e0e5a7f0c5e9f92b431a105dfb748e3d886095d86054afc106e"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-orc-materials-2026-27/materials-ledger.json.xz",
+      "bytes": 262516,
+      "sha256": "9a7a664c68f09b85376a71112d66bb25d86d8c6310c10c16d4c4a155c6add5ab"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-tuck-catalog-2026-27/dartmouth-tuck.json.xz",
+      "bytes": 50396,
+      "sha256": "91e2e841a54d8783b96427e599f3274522fefae166e63113f771bb61dfca5837"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-tuck-catalog-2026-27/manifest.json",
+      "bytes": 1602,
+      "sha256": "fafd500782b128ac2047c3bb848b9e6ef228bfd122996eaa22c1c2f59f4b5d4d"
+    },
+    {
+      "scope": "expansion",
+      "path": "dartmouth-tuck-catalog-2026-27/materials-ledger.json.xz",
+      "bytes": 24192,
+      "sha256": "9f67bd98b87b5693a39bb1ffa70763c17366fbfe447af516a6be6a5a644e9501"
+    },
+    {
+      "scope": "expansion",
+      "path": "expertise-taxonomy-v1.json",
+      "bytes": 48565,
+      "sha256": "3fd84b7edfac560d89f83b3b0e9d943c215d2de1967530c311994b6e1e245082"
+    },
+    {
+      "scope": "expansion",
+      "path": "harvard-materials-2026-27/manifest.json",
+      "bytes": 3995,
+      "sha256": "c13b645166da4d2f00d5153a775b15c87d2a16b032504fb5815d47f520955a09"
+    },
+    {
+      "scope": "expansion",
+      "path": "harvard-materials-2026-27/materials-ledger.json.xz",
+      "bytes": 458620,
+      "sha256": "605712754a0132b227279eba23c3df632a52de711b2c15d7c8183e202a2f5acd"
+    },
+    {
+      "scope": "expansion",
+      "path": "harvard-materials-2026-27/source-route-audit.json",
+      "bytes": 18782,
+      "sha256": "5bd661c218a348e76bdb225e10ba156655f547c9f9cea743fbb402530ffa3fd4"
+    },
+    {
+      "scope": "expansion",
+      "path": "harvard-offerings-2026-27/harvard.json.xz",
+      "bytes": 1261480,
+      "sha256": "0ad3f75aff2b201b6ef409d0682470e0d19df365bcc72482140307bde4f1388b"
+    },
+    {
+      "scope": "expansion",
+      "path": "harvard-offerings-2026-27/manifest.json",
+      "bytes": 1711,
+      "sha256": "1a2dc9a6494378e4e785bb234ce4b0442b2538cf957c0fa887830e58c78165f6"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-catalog-2026-27/manifest.json",
+      "bytes": 7443,
+      "sha256": "914c2531431c6d39cdbd5f10b877f1adce43a3fa095af3e9ee3894e1bef87bb3"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-catalog-2026-27/mit.json.xz",
+      "bytes": 694696,
+      "sha256": "2023a6d1b27aabc7aff15b2f0c6ac037df54501cb50cd5bdf854490aad2830ef"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-cmu-materials-2026-27/linked-course-site-checks.json.xz",
+      "bytes": 33352,
+      "sha256": "1ea658aaf76621f6dced70a92d9a22492fb2ac400f473293115e8d4906750d86"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-cmu-materials-2026-27/manifest.json",
+      "bytes": 9515,
+      "sha256": "6370e8bd03d7f932c97c9edf1a6e949e5211517a71cb20efd0763466f219b039"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-cmu-materials-2026-27/mit-cmu-materials.json.xz",
+      "bytes": 325212,
+      "sha256": "038e145f7ad35a3bbe63f09b31d28ec9bbe39f590d99fc41fd6e35b2979c46f2"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-cmu-materials-2026-27/mit-ocw-21l017-spring-2008/historical-materials.json.xz",
+      "bytes": 7720,
+      "sha256": "9c52bd45c5fc9a77446300d1fdc901719afe17b3e07a977d6c9286d8de1160cf"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-cmu-materials-2026-27/mit-ocw-21l017-spring-2008/manifest.json",
+      "bytes": 2757,
+      "sha256": "3f1cb0bebf04e5f7542117e18cf355f7471d7e841672fcf5d13f1b550b98af5a"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-cmu-materials-2026-27/mit-online-subject-listing-fall-2026/manifest.json",
+      "bytes": 4626,
+      "sha256": "add758fc555bd947736d9827c1c6a21bb34dbf4e9a655cb1a0fff08e678ec465"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-cmu-materials-2026-27/mit-online-subject-listing-fall-2026/subject-listing-capture-report.json",
+      "bytes": 22673,
+      "sha256": "0cc98571212af19462c18b3bd3a63ca7507eb0aa589eed51763543d701072534"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-cmu-materials-2026-27/mit-online-subject-listing-fall-2026/subject-listing-materials.json.xz",
+      "bytes": 496084,
+      "sha256": "ac139933517dcb8350a868c1727d6df8536ec2752dade9151ef4dbdd535330a0"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-ocw-course-archives-2026-10-01/courses.json.xz",
+      "bytes": 111108,
+      "sha256": "3bc0856514ed80bf9bd2ff398afd4d5afe352d49e372434ca1d4af19beb07ab7"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-ocw-course-archives-2026-10-01/manifest.json",
+      "bytes": 865,
+      "sha256": "600b19a49b304fc50d3714d760c8f621bcb747b50aeedaa612b4092f62b026c8"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-ocw-readings-2026-10-01/candidates.json",
+      "bytes": 232466,
+      "sha256": "4a252fba52f145d46bb5add4911ac366e7b09718c25a46d9144a5ced86f10006"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-ocw-readings-2026-10-01/eecs-renumbering.json",
+      "bytes": 62692,
+      "sha256": "4f2aa79c304be04fb99e1d362dba3948abfbd61536281e78070582a35958c3ac"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-ocw-readings-2026-10-01/evidence-f.json",
+      "bytes": 4947684,
+      "sha256": "120c4189e1b787ce9c1cea7986cc1f062be28402216b2484dd0c926977aee6de"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-ocw-readings-2026-10-01/manifest.json",
+      "bytes": 744152,
+      "sha256": "fe3246296936938fea11b36294796743aea8c556c8417c8f02705e03406dca38"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-public-readings-2026-10-01/candidates.json",
+      "bytes": 317335,
+      "sha256": "eeef80933d50b58661eb8f768c10d95b1ec61e8b8341c68de8f110fd8b8a3377"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-public-readings-2026-10-01/evidence.json",
+      "bytes": 12471155,
+      "sha256": "f4b6891fb2d9e4c7cff0c2f3f866aa61b1262332f88b52b8c739be9bee27aa89"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-public-readings-2026-10-01/manifest.json",
+      "bytes": 2489,
+      "sha256": "11f97eaa785a0643288a85e84fa3824b104c1aa9924dd62dbba848dc05046865"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-public-readings-2026-10-01/public-sitemap.xml",
+      "bytes": 363047,
+      "sha256": "f5a6b2f7b28f4bcfb0fe3d455d4176b488c5fa3f208f7ae2cdf61de767d2b922"
+    },
+    {
+      "scope": "expansion",
+      "path": "mit-public-readings-2026-10-01/source-outcomes.json",
+      "bytes": 2631300,
+      "sha256": "34c7d1c3f26be6cb3e369caa9163280b11dbd65650ce620c6b3b4ee4571fec29"
+    },
+    {
+      "scope": "expansion",
+      "path": "penn-catalog-2026-27/manifest.json",
+      "bytes": 742,
+      "sha256": "19c7af94a810686bb97ef10b999a4b7889a790b69f035e0c152de74dce210d61"
+    },
+    {
+      "scope": "expansion",
+      "path": "penn-catalog-2026-27/penn.json.xz",
+      "bytes": 2180524,
+      "sha256": "37ee06c600a4954457e0e10752b7aea6925b30fd89adbb9abf42e4115bdc8947"
+    },
+    {
+      "scope": "expansion",
+      "path": "penn-yale-bookstore-access-2026-27/bookstore-access-outcomes.json",
+      "bytes": 2757,
+      "sha256": "1a8e5f1765a07d845017680e8bb9f0c7c00e44fb177b0c485eba1fdfe068928a"
+    },
+    {
+      "scope": "expansion",
+      "path": "penn-yale-bookstore-access-2026-27/manifest.json",
+      "bytes": 1011,
+      "sha256": "977c8465e1ad4964d530884518389c3b7dc26e06b10ece7200b0140b67ce79a7"
+    },
+    {
+      "scope": "expansion",
+      "path": "penn-yale-materials-2026-27/manifest.json",
+      "bytes": 3650,
+      "sha256": "b41918b649207b0c9a8840834c3b5cf5a43bb775701bf43aadc66c452dfb19c5"
+    },
+    {
+      "scope": "expansion",
+      "path": "penn-yale-materials-2026-27/materials-ledger.json.xz",
+      "bytes": 466400,
+      "sha256": "aac5826792a559981a968b799dcc2dbd90246d1e31247e89260adf5af86eed8c"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-catalog-2026-27/grad-reader-pages.jsonl",
+      "bytes": 2314545,
+      "sha256": "996f2cf8c0625934b4d22a070f781698d49edb783a357e0eafa96c56f90dca16"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-catalog-2026-27/ua-reader-pages.jsonl",
+      "bytes": 2786767,
+      "sha256": "276d56eef200624f44f2e9322164df05fd010886c1de6fcd2feb84e1e97b3489"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-cs-fall-2026/manifest.json",
+      "bytes": 1928,
+      "sha256": "161dd8b0526face0119183095bacf8c5322187f55166c575b26e112edf838663"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-cs-fall-2026/materials-ledger.json.xz",
+      "bytes": 10416,
+      "sha256": "ef67e40df178673a3a786493603c62be6ca1d7aa89371fce959a3387cced5090"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-cs-fall-2026/princeton-cs-fall-2026.json.xz",
+      "bytes": 3064,
+      "sha256": "2036df35bcf3db62427ec834b8d9d228ee26d1c17e0efe0c300f95a8ec06d449"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-fall-2026-ecampus-term-only/manifest.json",
+      "bytes": 2119,
+      "sha256": "d099a8d9b66bfa032fbc53ef44375f7dc83061d92d9d1330e966b3cb23aa33b0"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-fall-2026-ecampus-term-only/princeton-ecampus-fall-2026-term-only.json.xz",
+      "bytes": 27400,
+      "sha256": "2ade8f84b94a65fa314cf0492d5dac3483e6ddd188c4ae5504a7790eade34a0b"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-graduate-catalog-2026-27/graduate-permanent-courses.json.xz",
+      "bytes": 222168,
+      "sha256": "349dbec16e56d2c8fa136388dfcb1580a91c8b911d3cb9eb4e9ff5ce656b3f17"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-graduate-catalog-2026-27/manifest.json",
+      "bytes": 40664,
+      "sha256": "6bafaec116139324ed9d6153652159e63bb344cf2ca0c33f2a0d17fb88f86adf"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-materials-2026-27/course-list-captures.jsonl",
+      "bytes": 879618,
+      "sha256": "fcefe72be3557a690b80f40fd8a37a203bb4d5931f614557f6f4d781ffd5c180"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-materials-2026-27/ecampus-fall-2026-selector.json",
+      "bytes": 246000,
+      "sha256": "3533204078e6c5cf08aba6a1dd5b1430863444bb032ee46dd4fa4498d3042dbb"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-materials-2026-27/manifest.json",
+      "bytes": 10991,
+      "sha256": "9b1301d85ebb2cede0b82a7a5ba33a74ffb9ba069ae319a4895623b393370ab2"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-materials-2026-27/materials-ledger.json.xz",
+      "bytes": 273644,
+      "sha256": "2f3e387fcae08c00eca166780ef0e981d2fd083b6231599c14f10a0eeb0483d3"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-materials-2026-27/term-only-course-identities.jsonl",
+      "bytes": 197185,
+      "sha256": "484dcdd8d85a8ac4d58eb1fd05d762e436e48b272e912c20d424cf9b4adc8fcb"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-ua-catalog-2026-27/manifest.json",
+      "bytes": 53812,
+      "sha256": "b4e9a342c1da1025cd337d2b2a582a9f24a963a565f8dcfd799ff67b8b102163"
+    },
+    {
+      "scope": "expansion",
+      "path": "princeton-ua-catalog-2026-27/undergraduate-courses.json.xz",
+      "bytes": 339528,
+      "sha256": "547f33cf12df8cd950e52e3afab4dc921aebdab4c22c35f075309610ca489fff"
+    },
+    {
+      "scope": "expansion",
+      "path": "public-subject-evidence-2026-10-01/evidence.json",
+      "bytes": 14199,
+      "sha256": "edb350609ee4e66cdccc5a631904c46e2b0bc3972ababf2a2666f1df2d4f719f"
+    },
+    {
+      "scope": "expansion",
+      "path": "public-subject-evidence-2026-10-01/manifest.json",
+      "bytes": 613,
+      "sha256": "57323d9bd30bdc0c8232b946976673b565326c9fc3459e9cb58d8d85f14ecd05"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-a.json",
+      "bytes": 48238,
+      "sha256": "2ec34373f2ea56209228553dd6b6cff6affe043869b26fa0c3bb7005f4d26347"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-b.json",
+      "bytes": 48929,
+      "sha256": "172912763b941a57f14521bee6ed3df4059b5d3435d7fc621d2519d0dbb7c94b"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-c.json",
+      "bytes": 91461,
+      "sha256": "4503fbfc460c5d329715f58deaa845068ff633da401fd92af6e3f93498c40488"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-d.json",
+      "bytes": 88185,
+      "sha256": "d98b91717294b5e0da7e51be94235ff41a06f92bf5d823d2761a4a167e0681e5"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-e.json",
+      "bytes": 145503,
+      "sha256": "88638f63eeba63c794c1cf4c5ec91cc542708efc9568e3943bb140d024312594"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-f.json",
+      "bytes": 4947684,
+      "sha256": "120c4189e1b787ce9c1cea7986cc1f062be28402216b2484dd0c926977aee6de"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-g.json",
+      "bytes": 541626,
+      "sha256": "027e700b033cfcd50b9eb5eec7c9432d2306ff5fb3a110f6292145775c152155"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-h.json",
+      "bytes": 128063,
+      "sha256": "644f6df266d3ecf6a9ec0f6d9af3ac1bee00c99dcb790d7311a153fd95dfe5ee"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-i.json",
+      "bytes": 15042074,
+      "sha256": "851cba4dd0806ccf153eea3f6e5a91338a9606582ac25343c8029db3ef682aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-j.json",
+      "bytes": 96816,
+      "sha256": "c759222726f6875e7aab2ce11b625ec72b9ffa1a5b36ffda89656a8c814251e5"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-k.json",
+      "bytes": 195774,
+      "sha256": "658a246008513d93cfc2db2d7b591b8cc12bebabacd78be63ea502e9958ecdc5"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-l.json",
+      "bytes": 12471155,
+      "sha256": "f4b6891fb2d9e4c7cff0c2f3f866aa61b1262332f88b52b8c739be9bee27aa89"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-m.json",
+      "bytes": 32438,
+      "sha256": "d1ad95f517da628abc280534cf6a7f9bfb74cccec81fc328fef02a806584acad"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-n.json",
+      "bytes": 216686,
+      "sha256": "7efd1615dfedd0170febd9ab39f686af5a1c74d8e0a937c04b9895bd20b8fb23"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-o.json",
+      "bytes": 155612,
+      "sha256": "b4c1cf7202743bdd2f56130c93e76cf5bafeeccb0349406bbb9ae03b344c53b5"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-p.json",
+      "bytes": 91197,
+      "sha256": "fe2703f02cd91cfafa81980cea3365788fd455d410a8ff85d908409e57689baf"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-q.json",
+      "bytes": 18923,
+      "sha256": "7d001b6fc818ad8ffe132b164dd4d4b17903855ddb8185dc8f85a5bb1f4879a5"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/evidence-r.json",
+      "bytes": 70320,
+      "sha256": "6725e10237731fb8b9d390f0209fc5b8cf207ec53dfe8ea4d7cdba816883d4ae"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/isbn-evidence-a.json",
+      "bytes": 8517,
+      "sha256": "91f615325c46be27980f3c81978673a3c36ffe6b310f5777f25609faddcd7576"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/isbn-evidence-b.json",
+      "bytes": 13989,
+      "sha256": "8d17c49bb07fa9cdbaacc7500cc673d656bf5e07cf12a1dc0794f30ffdae5cf4"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/manifest.json",
+      "bytes": 5221,
+      "sha256": "d9964334c4d58a6de2608a7640c83676a01c1935298240e2ba9ac6213cb1a2c7"
+    },
+    {
+      "scope": "expansion",
+      "path": "reading-enrichment-2026-10-01/reading-materials.json.xz",
+      "bytes": 2677824,
+      "sha256": "11d3c52afd7ca497be940b39c0b5739bd58b05e86eae6c8b311d8a2da8f97aa8"
+    },
+    {
+      "scope": "expansion",
+      "path": "source-subject-context-2026-10-01/evidence.json",
+      "bytes": 211443,
+      "sha256": "0a8f122575dce8c59608ce063c413d40c30b90dd1b22283b585aa2761c8e17ba"
+    },
+    {
+      "scope": "expansion",
+      "path": "source-subject-context-2026-10-01/manifest.json",
+      "bytes": 1153,
+      "sha256": "e0b81a23a6af8536cc13cd6dc0aea53b56a0a8db7ae41cef94bf2e4c7b6b0e39"
+    },
+    {
+      "scope": "expansion",
+      "path": "source-subject-context-2026-10-01/review.json",
+      "bytes": 17393,
+      "sha256": "909707f8fcc4ba546e8d1becdd528157ad879c74d8a7528850f2a0734ff4b9a0"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/manifest.json",
+      "bytes": 33213,
+      "sha256": "b224b63a0c2336bcfe26c6735793066cd2086a0fc4a136c8299f78ddd8aa293b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/official-source-captures.json",
+      "bytes": 13074,
+      "sha256": "04e2f436c8b477b30fff37cec25c4a77387ddba267ae5502dcc70e293a8a1afc"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-F26-CS-http.json",
+      "bytes": 218,
+      "sha256": "17deb2c8fe2d471a3cf55f32cdd57284b8e12ffd83788f66d046735ceb9f6f18"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-F26-CS.json",
+      "bytes": 46145,
+      "sha256": "b2fbd7e7ce6ce1c506f5d1d0c1cc5bff795e452e029f8259d65cc0cb53cfeca4"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-active-terms-http.json",
+      "bytes": 214,
+      "sha256": "134a2fb8c45231eb90c7d0dd492648c4de161e8b509d4004482fef7d2c65296c"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-active-terms.json",
+      "bytes": 3115,
+      "sha256": "1c7d9b393cc33168f287d850273594558dd180488850ebc4705e0e3232444c7b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-archive-app-http.json",
+      "bytes": 332,
+      "sha256": "78325aedb1533efab809a6a8bb2008e9a7eba0b099704e32c1aba896ac92391c"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-archive-app.js",
+      "bytes": 573898,
+      "sha256": "15403a90e37f60dac5a4d93874f62bd065eb14bd62b04fe6ee1e09898467ad7c"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-archive-http.json",
+      "bytes": 266,
+      "sha256": "a7217f53b11524e08fe8e00d63a2e068215782c6d9fcf4ef28a9f398d355bffb"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-archive-shell.html",
+      "bytes": 1924,
+      "sha256": "23647bc857ad764f7921c278ba7cc6bc8b2c5925dda1a546c3196394e5cc2680"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/AA.json.xz",
+      "bytes": 1344,
+      "sha256": "bf842fd3ea726f96b5cb26b010cf3bee65a28e2ae37338fbe6e50b06574a981b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ACCT.json.xz",
+      "bytes": 600,
+      "sha256": "9258f812dfcfbfc32430f098c3de1c6a8b20bb5340c25123096a11214727e09b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/AFRICAAM.json.xz",
+      "bytes": 2176,
+      "sha256": "6424061dd09fcb4f4f7bb7b1a3de3648798ce3b56bcdb53f274ed37cfa099b17"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/AFRICAST.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ALP.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/AMELANG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/AMHRLANG.json.xz",
+      "bytes": 384,
+      "sha256": "0c9f61d8d6145a2802c35975d984abda6c435a8b785883151188a054109bf9de"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/AMSTUD.json.xz",
+      "bytes": 2332,
+      "sha256": "4533c9a403f53a024c5cc1d359575782d5573cc0980ff72e0bca9b3aacbbcd07"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ANES.json.xz",
+      "bytes": 1632,
+      "sha256": "cbc3dcd79a041c7a609d9aa2ebf96093b97ec75022783e76b0ab2a97ee03c006"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ANTHRO.json.xz",
+      "bytes": 1768,
+      "sha256": "dcedec3cfd894454d724d5a8f060e39e1dd7f01b94a3dba40b148c067122f13b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ANTHSCI.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/APPLLING.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/APPPHYS.json.xz",
+      "bytes": 956,
+      "sha256": "bc93d9a8c2a08cfe39af48a77a72972f2b5435590bdcaab627c42cc7f9b130ab"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ARABLANG.json.xz",
+      "bytes": 592,
+      "sha256": "4a9371fd6c65f38ab29a2dad2ab80dede8b2306bd235a5cc8dd0215046fb7011"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ARCHLGY.json.xz",
+      "bytes": 1068,
+      "sha256": "56f0c338142aec1658aee3e39e09ebf6fe4822d43f4de4595f1787caa4130139"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ARMELANG.json.xz",
+      "bytes": 432,
+      "sha256": "2d9b595bcb43aacf6c798f6d462936b2e87ec1c22f69e8faddfeedea61decfde"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ARTHIST.json.xz",
+      "bytes": 1652,
+      "sha256": "3da73ff971d1f7c8bac71a5de7f36a963b868a34c3f48d783284c536a4608405"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ARTSINST.json.xz",
+      "bytes": 540,
+      "sha256": "5b68ef1519ffb5162d425e8dc71668c830a60da50a7d3446473eaecb8d3c50db"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ARTSTUDI.json.xz",
+      "bytes": 1724,
+      "sha256": "ff1420f0821f3e84734e0bb7855794ab4b39a2c4eb9ca28989235460dc8ce6be"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ASLLANG.json.xz",
+      "bytes": 464,
+      "sha256": "1ba280ec30e27afc1106ada784674870185bec75b016ca78e0d9c757183645a5"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ASNAMST.json.xz",
+      "bytes": 916,
+      "sha256": "b2c07afb8e2ee20afb7fc99f0588b960b219d8b377c91488c401e7c5d2e5dfdc"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ASNLANG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ATHLETIC.json.xz",
+      "bytes": 1036,
+      "sha256": "5e3247727d968d2556bcd8efa3c31fd3b6d0fc9f3e4897758977f3e9cc1e5f4a"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BIO.json.xz",
+      "bytes": 2932,
+      "sha256": "ba6ed78b799b4a3f377537bdcdc549be0ac22d09b10a5aa2ee53db4a9b741860"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BIOC.json.xz",
+      "bytes": 812,
+      "sha256": "4d245da15784f975f623f25bd52ee056fa3f01786081996537efce5a5fe2d712"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BIODS.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BIOE.json.xz",
+      "bytes": 2024,
+      "sha256": "6e8b599f7270c6d9eecc8c74c8039c67649f5ddd9b243e4be470a9afeb98b531"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BIOHOPK.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BIOMEDIN.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BIOPHYS.json.xz",
+      "bytes": 600,
+      "sha256": "25f73b3413786e81d1d5e55fbaba5691d430fa627add778ea4edc2d6f21fcc05"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BIOS.json.xz",
+      "bytes": 2476,
+      "sha256": "8fece2dd970ca29e2d6133a1490e3eb3bca26519a5788a24ddddc975f8b68f0e"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BIOSCI.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BMDS.json.xz",
+      "bytes": 1360,
+      "sha256": "522ea68eb613c2843c1df6ed29cd90ac7b3dfa0783535eda09c0a86b8a1286e0"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BMP.json.xz",
+      "bytes": 676,
+      "sha256": "5f9858efbed5482c26af25380fb4012b0aff1a0056742b076ac2bc5ebd75d371"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BUSGEN.json.xz",
+      "bytes": 452,
+      "sha256": "76dc2a818a880cd54862fd02769d7984bbdece5b19e47409d8dd662e6862c8a6"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/BUSINESS.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CASA.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CATLANG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CBIO.json.xz",
+      "bytes": 564,
+      "sha256": "d2f2e91bc2e4ab1c4a27671e9fb672956ac16adc942b4eb00831044bb87ff298"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CEE.json.xz",
+      "bytes": 3016,
+      "sha256": "fa47aef8e914cc4ee47dfe034fa952bf1bbe5fda808361c39d785bb034a81531"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CHEM.json.xz",
+      "bytes": 1408,
+      "sha256": "4cb8a35e5e5e4a749cf1740dea29c0f3a5d1f3c1aecffda4bd975a94fb2235a7"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CHEMENG.json.xz",
+      "bytes": 1292,
+      "sha256": "77f951e8be2dfa00ed8f1f3d098a9e5c172c09dc6d3017c7ba97d02166f8f9c6"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CHICANST.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CHILATST.json.xz",
+      "bytes": 492,
+      "sha256": "5c4474cb0e7a11f571e50ad4a106385f4332c40a4ab8f2747cd71902fc2b12c9"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CHINA.json.xz",
+      "bytes": 792,
+      "sha256": "0a5b79aaf430ac8398853407b2994d3e660332a7c5fc8625ae88e8d293890702"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CHINGEN.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CHINLANG.json.xz",
+      "bytes": 1496,
+      "sha256": "1c65e3e4de91d42894d6febcac57d65aa80b62a34acd2046cae48b6a55f01c2d"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CHINLIT.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CHPR.json.xz",
+      "bytes": 1032,
+      "sha256": "1fcbd46975e075c8293d49384efc5808987d3411556f2932599d0cbf3737a49b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CHRKELNG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CIM.json.xz",
+      "bytes": 524,
+      "sha256": "f966e37791f835239768d694dfb12a2aee227b7a9ee489a69c954e4308ea3cb0"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CIVIC.json.xz",
+      "bytes": 976,
+      "sha256": "b24b6d981627a2087ff4d24a85b7bcafa60fbca49ee583a9f838c49f16e25c92"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CLASSART.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CLASSGEN.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CLASSGRK.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CLASSHIS.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CLASSICS.json.xz",
+      "bytes": 1988,
+      "sha256": "ea8149d2e56965568c8aec2713eb6a6377e3a3c7887c8976bdbfd6c74c636305"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CLASSLAT.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CME.json.xz",
+      "bytes": 1472,
+      "sha256": "2bc47aa67a63b9f7e53754bc83359abc79b4f04d3dbecff1c515c63717ede9bb"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/COLLEGE.json.xz",
+      "bytes": 1908,
+      "sha256": "3db1cea989cb887a6cf073ba9df67fde36f311c87a20344c59e4a74397385783"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/COMM.json.xz",
+      "bytes": 1468,
+      "sha256": "3a8d8baba1ed58f69bdbadb8afa9fa197f4a5791da45ae2358fd427611ee64c0"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/COMPLIT.json.xz",
+      "bytes": 2304,
+      "sha256": "dc37fef42d2449f8e9ffa9fd247568e40153cd3564be3da347557da5deeb3527"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/COMPMED.json.xz",
+      "bytes": 812,
+      "sha256": "3f2be64622d01f989358c41c4723ee90b2b879268170805d5b1ad25514a39206"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CSB.json.xz",
+      "bytes": 676,
+      "sha256": "bc82257f730cef02466e3ba380749cee06a344d565f25dadc858bee54bb6c57c"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CSP.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CSRE.json.xz",
+      "bytes": 2576,
+      "sha256": "796810ad0fde74c5cb3cf584168ef636cd538e5f83d306d6d080d15134952ae3"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CTL.json.xz",
+      "bytes": 416,
+      "sha256": "5d984cb9a90f4a311443dc1faa8f1e51a7a90c91a15294ed9cc9e5a1794d3daa"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CTS.json.xz",
+      "bytes": 772,
+      "sha256": "c080d2f0f53a1a0f10515d8d4985b58b2c2dcc507ead1f49b796047a04694085"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/CZECLANG.json.xz",
+      "bytes": 420,
+      "sha256": "a24c004950dfdc02e0f07150d79f6bd255635dfbdbd356c72460fbe321e7e43c"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/DANCE.json.xz",
+      "bytes": 844,
+      "sha256": "699341e21c2de4f204b82b1394ba2e1756a44d67ecdd2aec91bbad43f9371e80"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/DATASCI.json.xz",
+      "bytes": 400,
+      "sha256": "82dea234cf13d97e71ed9bffde938ada9d1d6b36a3ecfd5fdb2792f83b4d307b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/DBIO.json.xz",
+      "bytes": 652,
+      "sha256": "03188e8e91daada67d5a2f02801ca0f99ba586ebdb583e2453e82d106ca8ff5c"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/DDRL.json.xz",
+      "bytes": 428,
+      "sha256": "6ed92e2980e1aa8dd98519f1b2f395b227331902039de96f97314d2ee5c2cc1f"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/DERM.json.xz",
+      "bytes": 800,
+      "sha256": "8f4f8424bf643067b6f14e2e4eba381085ce330e77d7b3d127d9ed9bee8c3548"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/DESIGN.json.xz",
+      "bytes": 1616,
+      "sha256": "21cc76af7696724fdcac85d98ff2a7b7d6c71a35eb49258d10dcf29d236fbc18"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/DESINST.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/DLCL.json.xz",
+      "bytes": 1064,
+      "sha256": "5973e88300885b3fe82d8dbf7a3d77b2b8dfe0833a2d1169a29b473e52a10024"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/DRAMA.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/DUTCHLNG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EALC.json.xz",
+      "bytes": 788,
+      "sha256": "a2ff479b67597ec7ba886970b4e56c4143530c36986fe613288393724a70239d"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EARTH.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EARTHSCI.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EARTHSYS.json.xz",
+      "bytes": 1932,
+      "sha256": "05232d9e8e6474291caa5397ad0f44c71f6a2e76801a85942dd3f686f0843103"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EASTASN.json.xz",
+      "bytes": 908,
+      "sha256": "1f34e61b0b43c193dff43abec9fea2e160f3fd325f0001bba076722bee5a4bff"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EBS.json.xz",
+      "bytes": 808,
+      "sha256": "4e8039ca1e16f6899a41dcec9c26a761b7cb7a780434bed2f3e246a1d8d0d9c0"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ECON.json.xz",
+      "bytes": 2812,
+      "sha256": "528d1cc475ab14bfe650130db721b649ff2ecf1f4d72d55ab6533fdaa8e275a2"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EDUC.json.xz",
+      "bytes": 5444,
+      "sha256": "4e8c98805c1faaf2d04437c7d90e96657065846bd8ec47bf36684c5874c171bb"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EE.json.xz",
+      "bytes": 2476,
+      "sha256": "583ccac4d1abfda7016beb0b3c4f52783c58e3c056c4018ffc546502f8565299"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EESS.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EFSLANG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EMED.json.xz",
+      "bytes": 1328,
+      "sha256": "ecacbc8d128e97d11d824fda3616c6a5cd9c544b4788db0047048b6cf121f983"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ENERGY.json.xz",
+      "bytes": 1412,
+      "sha256": "29777d5e081fc943fa0c3b999580b4f21eed64907fa4505b4945c8438fafebae"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ENGLISH.json.xz",
+      "bytes": 3276,
+      "sha256": "5234cb31bcd54ff613d0fd7976b47d7dcfacc7aa0a5060e1be9d7bea847fb30c"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ENGR.json.xz",
+      "bytes": 1948,
+      "sha256": "a1747e1d019aad714ea6c57717ea9e228f29979bf25899e9b3e2903b9887695c"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ENVRES.json.xz",
+      "bytes": 724,
+      "sha256": "14ed0643ff1c225ead559aecbf56aa254789d98e147738adedafb3d6be999637"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ENVRINST.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EPI.json.xz",
+      "bytes": 960,
+      "sha256": "9c3b315d7c83e40c5b8068bea2979ad79b8090eaa716a8c85898f93a5aa38442"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/EPS.json.xz",
+      "bytes": 1520,
+      "sha256": "dcb0f18abad46d442fe8bd195b794715692c83bb72151688acd370c7cbf52406"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ESF.json.xz",
+      "bytes": 800,
+      "sha256": "32c628d02ae90a2673a21b04062d14b9c2dc5b004865895830117a6a85dabd61"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ESOLLANG.json.xz",
+      "bytes": 684,
+      "sha256": "71025c9525948e7db8007b02212fe159ae127e8213fd864c21009ead8aa114a7"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ESS.json.xz",
+      "bytes": 1456,
+      "sha256": "927ea9c822ed853741e2340255a954db696f7b590253392c920a2e20e2d0d58b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/ETHICSOC.json.xz",
+      "bytes": 668,
+      "sha256": "3ab8b7144975d2261fc90c2b0b7af39bd8758c0c9131502c273f35e8d67bd3d6"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FAMMED.json.xz",
+      "bytes": 976,
+      "sha256": "dbb14d19f30ce90e8935cc87c6331f0c9aeb42fb80fcc84ff5039665d4c75cd0"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FEMGEN.json.xz",
+      "bytes": 1508,
+      "sha256": "dc47bac3d17780e568f3c53833826abafc94b1660eb64bb512c8333a6b4c63a4"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FEMST.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FENG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FILILANG.json.xz",
+      "bytes": 424,
+      "sha256": "2fdc12d85999748676735b39769dc09a3499c0ec25c71a1a8e94da187d3567c9"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FILMEDIA.json.xz",
+      "bytes": 796,
+      "sha256": "b5b8ee425af646f671871779ba3c98254875eae563473eda6d9d40c2b456f4ab"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FILMPROD.json.xz",
+      "bytes": 628,
+      "sha256": "7b7048bebc31287ea6a3dbc07b332f683780d20cd5c03b70bd7652b9b2d5a5a8"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FILMSTUD.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FINANCE.json.xz",
+      "bytes": 836,
+      "sha256": "8ee936399c0543b97d5e6d046b8d0b0c96d459333619187f1c2123ada9a8ebce"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FINNLANG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FOODRES.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FRENCH.json.xz",
+      "bytes": 908,
+      "sha256": "a7cc4324894ac631b79559099c180ba1875e7d337c27bdbb2826f1d253d6646e"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FRENGEN.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FRENLANG.json.xz",
+      "bytes": 944,
+      "sha256": "fa7dd93116df2b1bca307381a2b9d5fff0687d5bf6250e15f2e5afd1413a98c1"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FRENLIT.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/FRES.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GENE.json.xz",
+      "bytes": 1540,
+      "sha256": "fe6b3e832c0d72ee26e3965c3fc0738dd5c5252b34c100a88bfedd394b491ce5"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GEOLSCI.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GEOPHYS.json.xz",
+      "bytes": 1572,
+      "sha256": "81a9fba449b2a3b4455c54ff30d914a902df0eabbb71f33bc6571f2e3f196885"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GEP.json.xz",
+      "bytes": 624,
+      "sha256": "7e23039fa3fc863d86d76061301b08628172058f8ca519d4b68a163592391061"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GERGEN.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GERLANG.json.xz",
+      "bytes": 596,
+      "sha256": "469d74b2a656efc6f146431fda89c130fab0f24e50a79f3d661c689681b26d2b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GERLIT.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GERMAN.json.xz",
+      "bytes": 1096,
+      "sha256": "fec3bab37404b600f6988aff3032f762f5f055c2ac30eb45afe842962123e990"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GES.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GLOBAL.json.xz",
+      "bytes": 660,
+      "sha256": "dc0466378272d2f0ff57afc7ffc00dfcac9eb47369b96d3a39090c4fe6b2cc6e"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GREELANG.json.xz",
+      "bytes": 384,
+      "sha256": "0e6a7d674a40074904163bff8390c68f2b657f646f80dfc59e2f8c3c417ef29d"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GRXFER.json.xz",
+      "bytes": 316,
+      "sha256": "f7f5cd2c6bd5ac47693184daa9bdd8e190632ec8350513133411179deaafb454"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GS.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GSBGEN.json.xz",
+      "bytes": 1652,
+      "sha256": "ba736d95a9ffe3dcd8d9a8e3286b3585844ebc3dfa1061583ffdcd914ca297ff"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GSBGID.json.xz",
+      "bytes": 744,
+      "sha256": "9017763445b666cb72638966dfee0455e50717db8dc267c1a979730259599b7e"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/GUJARLNG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HAITLANG.json.xz",
+      "bytes": 392,
+      "sha256": "49ab97f6ff6efdb555d40d5cdd845840decb43ea061612ae3eb6df023ff99c21"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HAWALANG.json.xz",
+      "bytes": 384,
+      "sha256": "e1555f472a2d2b16fe6907648cad027b93dfe926bb67f9d3dca620fedcdb7b4b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HEBRLANG.json.xz",
+      "bytes": 440,
+      "sha256": "1d90e30ebc69c0d5903f59bdec61229023b2ebcc6185a762042c56ced94ee621"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HINDLANG.json.xz",
+      "bytes": 436,
+      "sha256": "11ef275e00dc35848f0848f82c950b7dbf98311cab560375a8e97c6be5006570"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HISTORY.json.xz",
+      "bytes": 4048,
+      "sha256": "2a60c8e0c3d270fa0a1a098d56be5e0c3cb49dc4b98e9fb0429349bbc1fcfad3"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HITTLANG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HMN GENE.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HNGRLANG.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HORSE.json.xz",
+      "bytes": 460,
+      "sha256": "3d23f6ed192f39aeaaa923e0d56b4400dc28df226f24ba1409ea440bf5149ab0"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HPS.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HRMGT.json.xz",
+      "bytes": 60,
+      "sha256": "f883ef1056f393cf56f5633425ef04244088503d41157b38292c093ef72a0aad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/HRP.json.xz",
+      "bytes": 928,
+      "sha256": "fb9eb8c14517f7126e300abfb9524b64f5c4b19c0ad57b48d3b6e3db2a3709a0"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-search-F26/manifest.json",
+      "bytes": 216422,
+      "sha256": "1d7714d9c2f7be71bcf6d367f397122424cca0336abbefdb1ef609869383bc65"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-subjects-http.json",
+      "bytes": 212,
+      "sha256": "0520918a62994ed8527e0785115595420ff41ad32bc30e5d0dad74031f1a1744"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/source-captures/stanford-syllabus-subjects.json",
+      "bytes": 15382,
+      "sha256": "117de87a1ecbd715c1ae52ef48b1de4d3ef548017d515bf94ab0d197419c7ee6"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-berkeley-course-materials-2026-27/term-course-offerings.json.xz",
+      "bytes": 101776,
+      "sha256": "02b893f80cc12ce7e6fff830209f7713e863698dac1d62edc152e2f50c0e79fd"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-continuing-courses-2026-10-01/courses.json.xz",
+      "bytes": 11848,
+      "sha256": "0560ea5c66fbf37d803a3d832f0bf1d7e00e824afdd4c71814194e574926fda6"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-continuing-courses-2026-10-01/manifest.json",
+      "bytes": 554,
+      "sha256": "d27a4ef195aa8810391e3a3543336800d0e5536ead53eb670e4deb28700bc847"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-continuing-readings-2026-10-01/candidates.json",
+      "bytes": 39014,
+      "sha256": "239ce1f8917439cbcd9353d0e8c1ce839827dca872314e8d0412c43043f0c1b5"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-continuing-readings-2026-10-01/discovery.json",
+      "bytes": 27237,
+      "sha256": "3c2261bf257a0ea381f5dc5357156889a6f261657b9d885311aae45d8e494e54"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-continuing-readings-2026-10-01/evidence.json",
+      "bytes": 155612,
+      "sha256": "b4c1cf7202743bdd2f56130c93e76cf5bafeeccb0349406bbb9ae03b344c53b5"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-continuing-readings-2026-10-01/manifest.json",
+      "bytes": 934,
+      "sha256": "c5e9c6d0b168e39c23c219451c3c6aa8035d5529e315824fc1b86ab73072ac41"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-continuing-readings-2026-10-01/source-outcomes.json",
+      "bytes": 74439,
+      "sha256": "30c02e837128edda9a7fc9a889c3becc502814fff2549d23dc5ef6d3a0af4d81"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-humanities-course-archives-2026-10-01/courses.json.xz",
+      "bytes": 1388,
+      "sha256": "b9b339c620da2919f418f9934102c90af22925cb6be5f7cf5ae25a3ed71329cb"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-humanities-course-archives-2026-10-01/manifest.json",
+      "bytes": 711,
+      "sha256": "240f9f269965003f933f49e1e45e2d6c327f2467fbd0263add44e407b0a915ea"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-humanities-indexed-readings-2026-10-01/compiled/evidence.json",
+      "bytes": 32438,
+      "sha256": "d1ad95f517da628abc280534cf6a7f9bfb74cccec81fc328fef02a806584acad"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-humanities-indexed-readings-2026-10-01/compiled/manifest.json",
+      "bytes": 681,
+      "sha256": "9633f46f0422538838692d603d0fc909db5e010f4a6335d9fcadbbe75ef4c338"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-humanities-indexed-readings-2026-10-01/indexed-observations.json",
+      "bytes": 11376,
+      "sha256": "bd72852c6457dea4bd0dbe4708e870931b35d18e8451044a41fdf086f0c747ff"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-humanities-next-course-archives-2026-10-01/courses.json.xz",
+      "bytes": 1156,
+      "sha256": "4c84c6394a6daba2c16fdb5c34ca7664bf94534e450b6015216dc052e2205671"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-humanities-next-course-archives-2026-10-01/manifest.json",
+      "bytes": 678,
+      "sha256": "391cafaed872502fc7b52b6f0187637df9df24eccc931723c899b89dc5790be7"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-humanities-next-indexed-readings-2026-10-01/compiled/evidence.json",
+      "bytes": 18923,
+      "sha256": "7d001b6fc818ad8ffe132b164dd4d4b17903855ddb8185dc8f85a5bb1f4879a5"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-humanities-next-indexed-readings-2026-10-01/compiled/manifest.json",
+      "bytes": 686,
+      "sha256": "d4e33565415e81f1328253581557cc2cf0da5963c9d2493d7937a412beaa7863"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-humanities-next-indexed-readings-2026-10-01/indexed-observations.json",
+      "bytes": 5602,
+      "sha256": "6d0ac6f5baf6f455f90d2f6d53710ec780482892c816c188e80cebe1b62c932f"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-law-course-archives-2026-10-01/courses.json.xz",
+      "bytes": 4568,
+      "sha256": "d45044912e217d54d6824d169ec3e22da563b289d22c8e1de8eeecbc645e3305"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-law-course-archives-2026-10-01/manifest.json",
+      "bytes": 664,
+      "sha256": "56ac9f6cf854791d00fba623bcafcd726c2302bb8b0e9c5c81ba2a07e6951877"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-law-indexed-readings-2026-10-01/compiled/evidence.json",
+      "bytes": 216686,
+      "sha256": "7efd1615dfedd0170febd9ab39f686af5a1c74d8e0a937c04b9895bd20b8fb23"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-law-indexed-readings-2026-10-01/compiled/manifest.json",
+      "bytes": 679,
+      "sha256": "62f28ac9247813013faf41d88b1d792912683ccee390c9121a4487b9d8fbb8d1"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-law-indexed-readings-2026-10-01/indexed-observations.json",
+      "bytes": 68580,
+      "sha256": "692a92a2701064553f7cc36b82ffba7a23240963d403d9cd1d9efe7b827e11cf"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-public-course-archives-2026-10-01/courses.json.xz",
+      "bytes": 2128,
+      "sha256": "2402983bccfd47d6566c4b88082ee39bccb95ef52b53ebf47c06591aee58c9ff"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-public-course-archives-2026-10-01/manifest.json",
+      "bytes": 745,
+      "sha256": "d1515b73635d9e1bd0d72dc59390b1409ec2c80ca9b20319ee0b0dd3c17b3323"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-public-readings-2026-10-01/candidates.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-public-readings-2026-10-01/evidence.json",
+      "bytes": 95,
+      "sha256": "7c1ebe2be144d42e1abdcdf5ee4337afb535eb929a26d7eca2bbfaea7d67c12a"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-public-readings-2026-10-01/indexed-observations.json",
+      "bytes": 25971,
+      "sha256": "d5f1a1a8912ecf9d8f03d5c924a71302c5418eac025af06319b7849c28c0c970"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-public-readings-2026-10-01/indexed/evidence.json",
+      "bytes": 96816,
+      "sha256": "c759222726f6875e7aab2ce11b625ec72b9ffa1a5b36ffda89656a8c814251e5"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-public-readings-2026-10-01/indexed/manifest.json",
+      "bytes": 533,
+      "sha256": "3313817fd36a2eace8acfed522c490ddd3eed0bdd5b252564dd94a76d90192a4"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-public-readings-2026-10-01/manifest.json",
+      "bytes": 1480,
+      "sha256": "e0d43e06473417709e07c236a59a2757053c4b3c76e0e0158c5b81b8141bdb1b"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-public-readings-2026-10-01/outcomes.json",
+      "bytes": 12005,
+      "sha256": "18c144707ddd5f40aa1f083de185f7c246a5eae9e7ab9e94677ef10ced802a1f"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-science-course-archives-2026-10-01/courses.json.xz",
+      "bytes": 2304,
+      "sha256": "1ad73483afb7ac9456c215ab24bdd98b0cd0b699a02cd0cc9ce9ab7f0c089101"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-science-course-archives-2026-10-01/manifest.json",
+      "bytes": 739,
+      "sha256": "4fbdc43903fbea1c86f895edf3b518f6f8d8fdb2213f6a8dddd399573c9ce021"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-science-indexed-readings-2026-10-01/compiled/evidence.json",
+      "bytes": 70320,
+      "sha256": "6725e10237731fb8b9d390f0209fc5b8cf207ec53dfe8ea4d7cdba816883d4ae"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-science-indexed-readings-2026-10-01/compiled/manifest.json",
+      "bytes": 682,
+      "sha256": "a24abe007df96e4fdfacdd59923df44bf19d5052627a909ddd67acc709815187"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-science-indexed-readings-2026-10-01/indexed-observations.json",
+      "bytes": 24568,
+      "sha256": "7d5df20f30a7a8d363e6f6821cb38d09f8b6e498f43aba037c34939f960bc224"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-stem-course-archives-2026-10-01/courses.json.xz",
+      "bytes": 2636,
+      "sha256": "b95bc0baa99b1ad27c6fcc57d3c53fdb28bdcb475a6298c0b992250b5c513891"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-stem-course-archives-2026-10-01/manifest.json",
+      "bytes": 763,
+      "sha256": "3b05fef9ce2c4d3e6145441c862edd54ce56685b5c0c45910e051c5456f7a355"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-stem-indexed-readings-2026-10-01/compiled/evidence.json",
+      "bytes": 91197,
+      "sha256": "fe2703f02cd91cfafa81980cea3365788fd455d410a8ff85d908409e57689baf"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-stem-indexed-readings-2026-10-01/compiled/manifest.json",
+      "bytes": 679,
+      "sha256": "01007d4433493cc117d4a59fcc2cd7fd6cb9c7ab8a52ca699b82dd7b646fb7be"
+    },
+    {
+      "scope": "expansion",
+      "path": "stanford-stem-indexed-readings-2026-10-01/indexed-observations.json",
+      "bytes": 25106,
+      "sha256": "8ee6b0a5f5fe45132b99102b18c21c29d0430455ba09180fcd90cbd291b88cfd"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-pa-clinical-year-2026-27/manifest.json",
+      "bytes": 2537,
+      "sha256": "9111c0be9e613538ef1d33d703cfb04b3d0ddd7e12c46c4757cbaae8ba19dee1"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-pa-clinical-year-2026-27/pa-program-requirements.json.xz",
+      "bytes": 672,
+      "sha256": "411baf2e324c5b0811e2ebca21baa7c166b7e8ffa68f94e54f333eb7dc01e9eb"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-pa-clinical-year-2026-27/source-capture.json.xz",
+      "bytes": 580,
+      "sha256": "45c0409bc7eb2b1b8e2ea0631c913929cde4c8f651ef036be5f849654ff008e4"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-pa-clinical-year-2026-27/wcm-pa-clinical-rotations.json.xz",
+      "bytes": 1352,
+      "sha256": "72704dee8557552c42cfdbf0c60518d1c2f246e937e439300fa930a439f8fcf1"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-pa-materials-2026-27/manifest.json",
+      "bytes": 549,
+      "sha256": "eaa42066f476201e28c60b1e80f59ddf2ce0115013056a7cbbaa6f1a08d2a9aa"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-pa-materials-2026-27/materials-ledger.json.xz",
+      "bytes": 876,
+      "sha256": "e00eabf24e4c383100c781ed79f093a419c03d576174f110a40cd7b52a503f08"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-phs-course-catalog-undated/course-catalog-source-captures.json.xz",
+      "bytes": 23536,
+      "sha256": "63c7af261366c0f70de84152f155090e29cd6dc65b4ba4a2b7500099bbc3cc05"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-phs-course-catalog-undated/manifest.json",
+      "bytes": 2096,
+      "sha256": "bd63ede2c498533374511ba41ddf2eff14fb9155d7178623890d469dbb8c5052"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-phs-course-catalog-undated/wcm-phs-courses.json.xz",
+      "bytes": 15820,
+      "sha256": "27f3461a4b2760471591156dcc45667576a72b4dfd8ee1b56f56292694b988ad"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-phs-materials-undated/manifest.json",
+      "bytes": 746,
+      "sha256": "626c3fcb4ab86c75b8e815611d7b2b8625b49d651d621d0751d127244b7556a9"
+    },
+    {
+      "scope": "expansion",
+      "path": "wcm-phs-materials-undated/wcm-phs-materials.json.xz",
+      "bytes": 2412,
+      "sha256": "e066fc2851fee3ac90775d314a365157783ff65dfae1d8f4b9d93259a9a54db1"
+    },
+    {
+      "scope": "expansion",
+      "path": "yale-catalog-2026-27/manifest.json",
+      "bytes": 41493,
+      "sha256": "cbc4c1ac0c0350f6a775c000af4d7d6c2d91e246003a11e92a9559216e98b029"
+    },
+    {
+      "scope": "expansion",
+      "path": "yale-catalog-2026-27/yale.json.xz",
+      "bytes": 583424,
+      "sha256": "04c0ebdd4abb4af93e6970fd4259f56becd45076a773063d9b9e5191cb5dfd33"
+    },
+    {
+      "scope": "expansion",
+      "path": "yale-professional-catalogs-2026-27/manifest.json",
+      "bytes": 41993,
+      "sha256": "58f79bf2966e5657bca909c7350a388a5040cf3352a1f9fc2429035f56863b3d"
+    },
+    {
+      "scope": "expansion",
+      "path": "yale-professional-catalogs-2026-27/yale-professional.json.xz",
+      "bytes": 339540,
+      "sha256": "0c1fc3c452824b0dd3030ffc31b578f76bb7287989f4a0412320b5a6b1e2ce33"
+    },
+    {
+      "scope": "expansion",
+      "path": "yale-professional-materials-2026-27/manifest.json",
+      "bytes": 5646,
+      "sha256": "2d0a77189bacddbf2e9dfb4bd05f4d729cff9a812ec26b5c992cf58e1e1e78e6"
+    },
+    {
+      "scope": "expansion",
+      "path": "yale-professional-materials-2026-27/materials-ledger.json.xz",
+      "bytes": 101484,
+      "sha256": "6c12e8de44d3ec5012632e0acbbc49876bf7ae02147a26d4aadd3c239b76b863"
+    }
+  ],
+  "discovery_facet_summary": {
+    "source_identities": 705,
+    "saved_results": 705,
+    "valid_answers": 705,
+    "invalid_answers": 0,
+    "remaining": 0,
+    "not_validly_classified": 0,
+    "courses_with_supported_facets": 120,
+    "deferred_keys": 0,
+    "failed_keys": 0,
+    "budget_stopped": false,
+    "usage": {
+      "attempts": 5989,
+      "retry_attempts": 6,
+      "attempts_with_input_usage": 5983,
+      "attempts_without_input_usage": 6,
+      "estimated_input_tokens": 90517407,
+      "actual_input_tokens": 74307607,
+      "actual_output_tokens": 31788766,
+      "estimated_cost": 3.8017310939999938,
+      "usage_based_cost_estimate": 3.1209194939999922,
+      "request_states": {
+        "completed": 5983
+      },
+      "provider": "typesafe",
+      "project_id": "topclass-all-course-fields-2026-10-01",
+      "account_mode": "paid",
+      "day": "2026-10-01",
+      "daily_reset_at": 1790899200.0,
+      "provider_remaining_quota": null,
+      "pricing_date": "2026-10-01",
+      "billing_total": null,
+      "cost_basis": "Configured maximum input modality rate; local estimates, not provider billing"
+    },
+    "assessment_method": "local-evidence-revalidation-no-provider-call",
+    "provider_question_version": "course-discovery-facets-jev-v4-72c1d0bf254f",
+    "provider_requests_unchanged": 705
+  }
+}

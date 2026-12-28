@@ -33,9 +33,9 @@ python3 scripts/education_graph.py --db derived_private/education.db refresh
 
 ## Labels and review
 
-Taxonomy 2.0 has 21 broad areas and 37 specialties. It includes health, education, sciences, humanities, languages, arts, environment, and social science, alongside the original technology and business domains. Specialty records point to broad area IDs. These are discovery labels, not verified learning outcomes.
+Taxonomy 2.1 has 21 broad areas and 37 specialties. It includes health, education, sciences, humanities, languages, arts, environment, and social science, alongside the original technology and business domains. Specialty records point to broad area IDs. Rules-v3 adds sourced institutional subject context and more specific title evidence. These are discovery labels, not verified learning outcomes. The [interactive atlas](bubble-map.md) documents the optional all-course Jev field classification and its independent model/source warnings.
 
-Classifier v2 preserves official labels and records the field and phrase behind each match. Official department evidence has greater priority than school, title, or description evidence. Specific subjects can refine a generic interdisciplinary label. Equal-strength primary conflicts remain unresolved, with all candidates visible. A parser warning or conflicting source view stays in the review queue. The 487 Registrar-unverified Princeton bookstore identities remain unmapped.
+Rules-v3 preserves official labels and records the field and phrase behind each match. Specific course content can refine generic program context, and sourced institutional subject prefixes add context without inventing department facts. Equal-strength primary conflicts remain unresolved, with all candidates visible. A parser warning or conflicting source view stays in the review queue. The 487 registrar-unverified Princeton bookstore identities remain unverified even when Jev can propose a subject label.
 
 Reviews require a reviewer, rationale, quoted saved source evidence, and explicit label choices. Each review is bound to course identity, source fingerprint, and classification fingerprint. A changed source or rule result makes the review stale. An unchanged valid review survives refresh. Previous candidate labels and stale reviews remain available for audit.
 
@@ -74,7 +74,7 @@ First establish official source scope. Then review uncertain labels, capture mis
 
 ## Task fit and checks
 
-Specialties and deliverables both drive selection. Matches quote saved course fields. Candidate labels and optional semantic similarity cannot replace source-text support. Normalized word overlap is reported as lexical fit, not educational coverage. Material availability is optional and is only a later tie-breaker.
+Specialties and deliverables both drive selection. Matches quote saved course fields. Candidate labels and optional semantic similarity cannot replace source-text support. Normalized word overlap is reported as lexical fit, not educational coverage. The expert workflow selects only book-backed courses; bookless catalog leads remain research gaps, not usable education.
 
 Briefs can use `institutions`, `academic_areas`, `levels`, `exclude`, `require_reviewed_classifications`, and `require_material_evidence`. Unknown levels do not pass a requested level filter. Child-school filters stay school-specific. Free-form `constraints` remain explicitly unchecked. Prerequisites and core/elective roles stay unmapped unless source evidence supports them against a named program and requirement group.
 
@@ -82,8 +82,13 @@ Briefs can use `institutions`, `academic_areas`, `levels`, `exclude`, `require_r
 python3 scripts/education_graph.py --db derived_private/education.db plan \
   --brief docs/agent-education-brief.json --out derived_private/plan.json
 python3 scripts/verify_education_map.py --db derived_private/education.db
+python3 scripts/verify_education_map.py --db derived_private/education.db --require-supported-fields
 ```
 
 The full-map check validates the 12 university identities, course count, C001-C366 preservation, database integrity, search coverage, and six cross-domain discovery cases. These checks need no supplied books, API keys, or provider calls. They are not a professional-performance benchmark.
+
+The report also counts active academic-scope courses with named book evidence and their universe course groups. It separates empty or invalid supported-field lists from older records with no facet metadata. Explicit nondegree courses are excluded; unknown degree scope remains visible. Bookless leads, chapter-only records, and no-textbook statements do not enter this book-backed check. Multiple supported fields do not require a unique primary label. Raw primary labels cannot fill an empty supported-field list.
+
+Use `--require-supported-fields` for the supported-field release gate. It fails if any book-backed academic source identity or course group lacks a saved taxonomy-valid discovery facet, including records without facet metadata. A supported group cannot hide an unresolved source version. The default keeps older pre-overlay databases usable and reports their gaps. A passing gate establishes discovery metadata availability, not model accuracy, current adoption, learned knowledge, or task fit.
 
 More source coverage and representative source review are still required before Topclass can promise reliable selection for any job.

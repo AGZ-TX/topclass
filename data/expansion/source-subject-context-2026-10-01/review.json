@@ -1,0 +1,292 @@
+{
+  "format": "topclass-source-subject-context-v1-review",
+  "reviewed_on": "2026-10-01",
+  "reviewer": "root-agent-explicit-source-review",
+  "status": "approved-candidate-retrieval-fields",
+  "canonical_gap_input_sha256": "c6d1a24c6007d4fb59b6040d7b91bcb5714e98674772959403ceac26e3d923e5",
+  "reviewed_candidates_input_sha256": "70a9db52fc7d6a9bf82cf6eed30ca9c58ef220021fd493c580dfe39367645f88",
+  "context_version": "source-subject-context-v1-ab588dd296aa",
+  "counts": {
+    "course_keys": 56,
+    "course_groups": 56,
+    "area_links": 68,
+    "course_text_records": 27,
+    "named_department_records": 1,
+    "reading_context_records": 28,
+    "previous_approved_groups": 33,
+    "additional_approved_groups": 23
+  },
+  "evidence_limits": [
+    "Candidate broad-field mapping needs parent review; no representative accuracy claim.",
+    "Named-department context is not a detailed thesis topic.",
+    "Reading-context candidates are not course outcomes or current adoption.",
+    "Princeton bookstore-only identities remain Registrar-unverified.",
+    "Historical/indexed source years and exact assigned editions are preserved, not updated."
+  ],
+  "ambiguity_examples": [
+    {
+      "group_id": "course:3d7b96a3d0786aa1d6567f86",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:cla-250:350885df16"
+      ],
+      "course_code": "CLA 250",
+      "course_title": "Pompeii",
+      "book_titles": [
+        "POMPEII AND HERCULANEUM: A SOURCEBOOK — COOLEY; ALISON (2ND; Routledge; ISBN-13: 9780415666800)",
+        "THE COMPLETE POMPEII — BERRY,JOANNE (Thames & Hudson; ISBN-13: 9780500051504)",
+        "THE FIRES OF VESUVIUS: POMPEII LOST AND FOUND — BEARD, MARY (Belknap Press; ISBN-13: 9780674045866)",
+        "THE WORLD OF POMPEII — PEDAR FOSS; DEPARTMENT OF CLAS (1ST; Routledge; ISBN-13: 9780415475778)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:ed49729747bce5cad17dd337",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:fre-306:3387c68e6b"
+      ],
+      "course_code": "FRE 306",
+      "course_title": "Wandering Utopias: Writing and",
+      "book_titles": [
+        "VENDREDI OU LA VIE SAUVAGE — MICHEL TOURNIER (Schoenhof Foreign Books; ISBN-13: 9782070650644)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:5c4500a2cb9b8f00f8a208ea",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:frs-121:e01feaea00"
+      ],
+      "course_code": "FRS 121",
+      "course_title": "What Makes a Meaningful Life?",
+      "book_titles": [
+        "30 LESSONS FOR LIVING: TRIED AND TRUE ADVICE FROM THE WISEST AMERICANS — PILLEMER, KARL (REPRINT; Avery; ISBN-13: 9780452298484)",
+        "A TESTAMENT OF HOPE: THE ESSENTIAL WRITINGS AND SPEECHES OF MARTIN LUTHER KING, JR. — KING, MARTIN LUTHER, JR. (REPRINT; HarperCollins Publications; ISBN-13: 9780060646912)",
+        "ALONE TOGETHER WHY WE EXPECT MORE FROM TECHNOLOGY AND LESS FROM EACH OTHER — TURKLE, SHERRY (3RD; Basic Books; ISBN-13: 9780465093656)",
+        "DOGS NEVER LIE ABOUT LOVE REFLECTIONS ON THE EMOTIONAL WORLD OF DOGS — JEFFREY MOUSSAIEFF MASSON (Crown; ISBN-13: 9780609802014)",
+        "MAN'S SEARCH FOR MEANING — FRANKL, VIKTOR E. (REPRINT; Penguin Random House; ISBN-13: 9780807014271)",
+        "MEDITATIONS — AURELIUS, MARCUS; HAYS, GREGORY (Modern Library; ISBN-13: 9780812968255)",
+        "THE MYTH OF SISYPHUS — CAMUS, ALBERT (REPRINT; Vintage; ISBN-13: 9780525564454)",
+        "THE NATURE PRINCIPLE — LOUV, RICHARD (REPRINT; INGRAM; ISBN-13: 9781616201418)",
+        "THE SOUND OF A WILD SNAIL EATING — BAILEY, ELISABETH TOVA (REPRINT; Algonquin Books; ISBN-13: 9781616206420)",
+        "THE TAO OF POOH — HOFF, BENJAMIN (PENGUIN; ISBN-13: 9780140067477)",
+        "WINNIE-THE-POOH (PUFFIN MODERN CLASSICS) — MILNE, A. A.; SHEPARD, ERNEST H. (REVISED; Baker and Taylor Distributor; ISBN-13: 9780142404676)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:49439bc746b0b8184ed6e76d",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:frs-143:d1766aacc8"
+      ],
+      "course_code": "FRS 143",
+      "course_title": "Is Politics a Performance?",
+      "book_titles": [
+        "IDEAS ARRANGEMENTS EFFECTS — DESIGN STUDIO FOR SOCIAL INTERVENTION (AK Press; ISBN-13: 9781570273681)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:00bc250aba9b55850e51f11f",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:frs-168:2e704a46d1"
+      ],
+      "course_code": "FRS 168",
+      "course_title": "Rembrandt",
+      "book_titles": [
+        "REMBRANDT — BIKKER, JONATHAN (Two Rivers Distribution; ISBN-13: 9789462084759)",
+        "REMBRANDT — GRASSLIN, MATTHIAS; MAKARIUS, CATHERINE; WESTERMANN, MARIËT (INGRAM; ISBN-13: 9780714838571)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:8feeaeb07acfc8a536d2b2d3",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:lat-320:ceedc0f1e8"
+      ],
+      "course_code": "LAT 320",
+      "course_title": "Tacitus and the Parthians",
+      "book_titles": [
+        "ANNALES I-VI, XI-XVI — TACITUS; FISHER, C. D. (Clarendon Press; ISBN-13: 9780198146339)",
+        "THE ANNALS — TACITUS, CORNELIUS; WOODMAN, A. J.; WOODMAN, A. J. (Hackett Pub Co Inc; ISBN-13: 9780872205581)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:c1ea5205d3f377cadeea8160",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:lin-215:b1924a100c"
+      ],
+      "course_code": "LIN 215",
+      "course_title": "American Deaf Culture",
+      "book_titles": [
+        "THE LANGUAGE OF LIGHT — SHEA, GERALD (Yale Univ Pr; ISBN-13: 9780300215434)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:df26c3a42406a4ea44ec569a",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:nes-241:1e2f3801fe"
+      ],
+      "course_code": "NES 241",
+      "course_title": "Supernatural Histories M.E.",
+      "book_titles": [
+        "ALADDIN A NEW TRANSLATION — HORTA, PAULO LEMOS; SEALE, YASMINE (LIVERIGHT PUBLISHING CORPORATION; ISBN-13: 9781631495168)",
+        "SHUBEIK LUBEIK — MOHAMED, DEENA (Pantheon; ISBN-13: 9781524748418)",
+        "THE CASE OF THE ANIMALS VERSUS MAN BEFORE THE KING OF THE JINN AN ARABIC CRITICAL EDITION AND ENGLISH TRANSLATION OF EPISTLE 22 — GOODMAN, LENN E.; MCGREGOR, RICHARD (REPRINT; OUP in association with the Institute of Ismaili Studies; ISBN-13: 9780199642519)",
+        "TUHAMI — CRAPANZANO, VINCENT (REPRINT; Univ of Chicago Pr; ISBN-13: 9780226118710)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:cadf76ec11f05115c0d4099c",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:phi-208:f6d3b9892c"
+      ],
+      "course_code": "PHI 208",
+      "course_title": "Race, Racism, and Racial Justi",
+      "book_titles": [
+        "ARE PRISONS OBSOLETE? — DAVIS, ANGELA (Seven Stories Press; ISBN-13: 9781583225813)",
+        "COLOR CONSCIOUSNESS — APPIAH, KWAME ANTHONY (REPRINT; Princeton Univ Pr; ISBN-13: 9780691059099)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:abc6250b2ad2ad634ff14fdd",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:phi-221:0c26eb9a18"
+      ],
+      "course_code": "PHI 221",
+      "course_title": "Tools for Thought",
+      "book_titles": [
+        "HOW LOGIC WORKS — HALVORSON, HANS (PRINCETON UNIVERSITY PRESS; ISBN-13: 9780691182223)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:f99fed23513f5258e1743e38",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:spa-250:1c7efccb85"
+      ],
+      "course_code": "SPA 250",
+      "course_title": "Identity in the Spanish-Speak",
+      "book_titles": [
+        "AMAR DESPUES DE LA MUERTE / LOVE AFTER DEATH — CALDERON DE LA BARCA, PEDRO; COENEN, ERIK (Ecampus Direct; ISBN-13: 9788437624655)",
+        "ME LLAMO RIGOBERTA MENCHU Y ASI ME NACIO LA CONCIENCIA — MENCHU, RIGOBERTA; BURGOS, ELIZABETH; BURGOS-DEBRAY, ELISABETH (SCHOENHOF FOREIGN BOOKS INC; ISBN-13: 9789682313158)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:f5e64c7c29853ce90cd89398",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:spi-364:d40e87567e"
+      ],
+      "course_code": "SPI 364",
+      "course_title": "Making Post-Pandemic Worlds",
+      "book_titles": [
+        "THE CHOLERA YEARS: THE UNITED STATES IN 1832, 1849, AND 1866 — ROSENBERG, CHARLES E. (1ST; UNIV OF CHICAGO PRESS; ISBN-13: 9780226726779)",
+        "THE GREAT HANOI RAT HUNT EMPIRE, DISEASE, AND MODERNITY IN FRENCH COLONIAL VIETNAM — VANN, MICHAEL G.; CLARKE, LIZ (1ST; Oxford University Press; ISBN-13: 9780190602697)",
+        "WUHAN DIARY — FANG FANG; MICHAEL BERRY (HarperCollins; ISBN-13: 9780063273542)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:b8546ab0171031449ee2c98f",
+      "source_course_keys": [
+        "princeton:ecampus-fall-2026:spi-490:8fcceb1ed4"
+      ],
+      "course_code": "SPI 490",
+      "course_title": "Policy Advocacy Clinic Seminar",
+      "book_titles": [
+        "JUST MERCY: A STORY OF JUSTICE AND REDEMPTION (10TH ANNIV EDITION) — STEVENSON, BRYAN (ANNIV.; One World; ISBN-13: 9780812984965)"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:cf99518fde0b9d37ac277819",
+      "source_course_keys": [
+        "stanford:public-archive:32056630b90c8475bdb3"
+      ],
+      "course_code": "7821.01",
+      "course_title": "Negotiation",
+      "book_titles": [
+        "Bargaining for Advantage: Negotiation Strategies for Reasonable People",
+        "Difficult Conversations: How to Discuss What Matters Most"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:4c1bed20a38d2c88ca52cdc9",
+      "source_course_keys": [
+        "stanford:public-archive:55813c60c4825cb312a8"
+      ],
+      "course_code": "7821.02",
+      "course_title": "Negotiation",
+      "book_titles": [
+        "Bargaining for Advantage: Negotiation Strategies for Reasonable People",
+        "Difficult Conversations: How to Discuss What Matters Most"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:e0a292705c8db47f0d84f499",
+      "source_course_keys": [
+        "stanford:public-archive:783a76f084a8ec078fba"
+      ],
+      "course_code": "7821.03",
+      "course_title": "Negotiation",
+      "book_titles": [
+        "Bargaining for Advantage: Negotiation Strategies for Reasonable People",
+        "Difficult Conversations: How to Discuss What Matters Most"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    },
+    {
+      "group_id": "course:d183b56a7270bbfba3709451",
+      "source_course_keys": [
+        "stanford:public-archive:3c51a4892ea492fac3cb"
+      ],
+      "course_code": "7849",
+      "course_title": "Mediation Bootcamp",
+      "book_titles": [
+        "How Mediation Works: Theory, Research, and Practice"
+      ],
+      "status": "needs-public-source-subject-evidence",
+      "reason": "No narrow explicit literary genre or unambiguous field-specific reading title selected in this bounded pass. Familiar work/author names, incomplete titles and broad negotiation/mediation topics do not certify a field."
+    }
+  ],
+  "checks": [
+    "Every source quote is an exact substring in one original source field or assigned reading title.",
+    "Every area link has its own exact approved explicit-phrase proof.",
+    "All56 entries revalidated against the exact original source metadata and same-source reading rows.",
+    "All source text, complete source metadata/version/URL context, all readings, taxonomy and policy are fingerprint-bound.",
+    "Raw primary labels and paid model answers/receipts remain unchanged.",
+    "The stricter final language guard added FRE103; its assigned MOTIFS introduction-to-French title supplies reading context only.",
+    "All anchors preserve exact kind, original course key and original source URLs; reading URLs stay reading-specific.",
+    "Revalidated against canonical705 original metadata with restored original source years and exact canonical a1c38de220d9 wrapper readings.",
+    "Additional23 source groups and25 links approved as limited retrieval context before policy expansion.",
+    "Reading quote proofs must occur in the original title core before citation author/publisher separators.",
+    "Scientific novel methods, scientific short-story titles, familiar person names and citation packaging fail literary evidence tests.",
+    "No Stanford Negotiation or Mediation named-unit context is added by this supplement."
+  ],
+  "canonical_source_metadata_sha256": "b4fdf2439aeaa7a8e8943f4a10f768f7d32c29e1b80dad2b3d67a8705b3a4c6b",
+  "canonical_reading_receipts_sha256": "b84d0c954eecae64f4e4ff25e1656ee43f8b2b2a9f8867dcc54684821cf63a57",
+  "additional_candidates_input_sha256": "6a6c394bfa75205e489b98c0a9e5ae356dd3b40fbfb1e041ce9ac2d53831e943",
+  "additional_residual_gap_input_sha256": "d2db8c2a75c70a747b095b01acc66e405398489a28ea5148e2931dc54d44fa7c"
+}

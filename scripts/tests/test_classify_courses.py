@@ -15,6 +15,85 @@ TAXONOMY = json.loads((Path(__file__).resolve().parents[2] /
 
 
 class CourseClassificationTests(unittest.TestCase):
+    def test_mit_hst_uses_official_institution_subject_context(self):
+        result = classify_course({"institution": "MIT", "code": "HST.035",
+                                  "subject_code": "HST", "title": "Principle and Practice of Human Pathology"}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "health-medicine")
+        self.assertEqual(result["classification_evidence"]["official_department_labels"], ["HST"])
+        context = result["classification_evidence"]["institution_subject_context"]
+        self.assertEqual(context["source_url"], "https://catalog.mit.edu/subjects/")
+        self.assertEqual(context["department"], "Health Sciences and Technology")
+
+    def test_mit_numeric_prefix_and_topic_resolve_historical_ocw_rows(self):
+        for code, title, expected in (("18.100A", "Real Analysis", "mathematics-statistics"),
+                                      ("8.033", "Relativity", "natural-physical-sciences"),
+                                      ("6.006", "Introduction to Algorithms", "computing-data-information"),
+                                      ("6.012", "Microelectronic Devices and Circuits", "engineering-applied-technology")):
+            with self.subTest(code=code):
+                result = classify_course({"institution": "Massachusetts Institute of Technology",
+                                          "code": code, "title": title}, TAXONOMY)
+                self.assertEqual(result["primary_academic_area"], expected)
+                self.assertEqual(result["classification_status"], "candidate")
+
+    def test_subject_prefix_is_institution_specific_not_a_universal_guess(self):
+        result = classify_course({"institution": "Unknown University", "code": "18.100A",
+                                  "title": "Advanced Topics"}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "other-academic-subject")
+
+    def test_baseline_berkeley_cs188_has_computing_area_from_specific_title(self):
+        result = classify_course({"institution": "Berkeley", "code": "CS188",
+                                  "title": "Introduction to Artificial Intelligence"}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "computing-data-information")
+        self.assertNotIn("military-security", {r["id"] for r in result["academic_areas"]})
+
+    def test_ambiguous_department_uses_specific_title_not_alphabetic_order(self):
+        result = classify_course({"catalog_department": "Applied & Engineering Physics",
+                                  "title": "Physics II: Electricity and Magnetism"}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "natural-physical-sciences")
+        self.assertEqual(result["primary_selection_basis"], "specific-course-topic-within-department")
+
+    def test_ambiguous_department_stays_unresolved_without_a_distinguishing_topic(self):
+        result = classify_course({"catalog_department": "Chemistry and Sociology",
+                                  "title": "Research Seminar"}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "other-academic-subject")
+        self.assertIn("conflicting-primary-areas", result["review_reasons"])
+
+    def test_school_scope_does_not_override_specific_course_subject(self):
+        result = classify_course({"school": "School of Engineering",
+                                  "title": "Introduction to Artificial Intelligence"}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "computing-data-information")
+
+    def test_generic_topic_collisions_do_not_create_subject_labels(self):
+        result = classify_course({"title": "Operations on Sets and Policy of Research"}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "other-academic-subject")
+        self.assertEqual({r["id"] for r in result["academic_areas"]}, {"other-academic-subject"})
+
+    def test_harvard_general_education_is_program_context_not_course_subject(self):
+        result = classify_course({"institution": "Harvard University", "code": "GENED 1120",
+                                  "catalog_department": "General Education",
+                                  "title": "The Political Economy of Globalization"}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "business-economics-management")
+
+    def test_animal_physiology_title_does_not_assert_human_medical_education(self):
+        result = classify_course({"institution": "Cornell University", "code": "BIOAP 3110",
+                                  "catalog_department": "Animal Physiology",
+                                  "title": "Principles of Animal Physiology"}, TAXONOMY)
+        self.assertNotIn("health-medicine", {r["id"] for r in result["academic_areas"]
+                                             if r["basis"] == "course_title_or_subject_code"})
+
+    def test_mit_ethics_retains_department_and_cross_cutting_course_topics(self):
+        result = classify_course({"institution": "MIT", "code": "10.01",
+                                  "title": "Ethics for Engineers: Artificial Intelligence"}, TAXONOMY)
+        self.assertEqual(result["primary_academic_area"], "engineering-applied-technology")
+        self.assertTrue({"philosophy-religion-ethics", "computing-data-information"}.issubset(
+            {r["id"] for r in result["academic_areas"]}))
+
+    def test_hst_electronics_remains_cross_disciplinary_without_a_forced_primary(self):
+        result = classify_course({"institution": "MIT", "code": "HST.999",
+                                  "title": "Medical Engineering"}, TAXONOMY)
+        self.assertIn("health-medicine", {r["id"] for r in result["academic_areas"]})
+        self.assertIn("engineering-applied-technology", {r["id"] for r in result["academic_areas"]})
+
     def test_uses_official_department_for_area_and_course_text_for_expertise(self):
         course = {
             "catalog_department": "Computer Science",
@@ -104,7 +183,7 @@ class CourseClassificationTests(unittest.TestCase):
     def test_specific_department_phrase_beats_generic_science_word(self):
         result = classify_course({"catalog_department": "Computer Science", "description": "Education methods."}, TAXONOMY)
         self.assertEqual(result["primary_academic_area"], "computing-data-information")
-        self.assertEqual(result["classification_version"], "rules-v2")
+        self.assertEqual(result["classification_version"], "rules-v3")
         self.assertEqual(len(result["source_fingerprint"]), 64)
         self.assertEqual(len(result["classification_fingerprint"]), 64)
 
@@ -208,7 +287,7 @@ class CourseClassificationTests(unittest.TestCase):
             result = rebuild_indexes(root, replace=True)
             self.assertEqual(result[0]["records"], 1)
             self.assertEqual((source / "one.json.xz").read_bytes(), data)
-            self.assertEqual(json.loads((destination / "manifest.json").read_text())["classifier_version"], "rules-v2")
+            self.assertEqual(json.loads((destination / "manifest.json").read_text())["classifier_version"], "rules-v3")
 
     def test_rebuild_refuses_inventory_destination_overlap_or_escape(self):
         with tempfile.TemporaryDirectory() as directory:

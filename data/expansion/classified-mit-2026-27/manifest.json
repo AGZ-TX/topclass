@@ -241,9 +241,9 @@
       "course_blocks": 80
     }
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -251,24 +251,25 @@
       "institution": "Massachusetts Institute of Technology",
       "records": 6004,
       "primary_area_counts": {
-        "architecture-built-environment": 292,
-        "arts-design-media": 558,
-        "business-economics-management": 663,
-        "computing-data-information": 457,
+        "architecture-built-environment": 299,
+        "arts-design-media": 485,
+        "business-economics-management": 661,
+        "computing-data-information": 396,
         "education-learning": 79,
-        "engineering-applied-technology": 766,
-        "environment-earth-climate": 229,
-        "health-medicine": 130,
-        "humanities-history-languages": 574,
+        "engineering-applied-technology": 912,
+        "environment-earth-climate": 293,
+        "health-medicine": 131,
+        "humanities-history-languages": 677,
         "interdisciplinary-general": 2,
         "law-policy-governance": 154,
         "mathematics-statistics": 199,
         "military-security": 23,
-        "natural-physical-sciences": 535,
-        "other-academic-subject": 1067,
+        "natural-physical-sciences": 566,
+        "other-academic-subject": 768,
+        "philosophy-religion-ethics": 48,
         "psychology-cognitive-science": 105,
         "public-service-social-work": 1,
-        "social-sciences": 169,
+        "social-sciences": 204,
         "sports-wellness": 1
       },
       "expertise_tag_counts": {
@@ -310,13 +311,13 @@
         "statistics-research-methods": 306
       },
       "classification_status_counts": {
-        "candidate": 4932,
-        "needs-review": 1072
+        "candidate": 5229,
+        "needs-review": 775
       },
-      "review_needed": 1072,
-      "unmapped_area_count": 1067,
-      "compressed_bytes": 1258412,
-      "compressed_sha256": "ffa180431e7737fb74b481836cc40b1219a29f80264eb0fc14bc360d9bfe6097"
+      "review_needed": 775,
+      "unmapped_area_count": 768,
+      "compressed_bytes": 1255388,
+      "compressed_sha256": "5a630319dd2b0213e52b12032cb648d1f18e79cacf2c9d83b38483fe8d414904"
     }
   ]
 }

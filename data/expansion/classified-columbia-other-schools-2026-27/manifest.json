@@ -250,9 +250,9 @@
   "gsapp_offering_term": "Fall 2026",
   "complete_for_gsapp_fall_2026_all_program_view": true,
   "collection_scope_note": "The courses collection contains annual FAS course descriptions plus GSAPP Fall 2026 course identities; GSAPP term-specific section facts are stored in the separate term_offerings collection within the same payload. GSAPP rows without source-provided description text keep description empty.",
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -261,24 +261,24 @@
       "records": 2630,
       "primary_area_counts": {
         "agriculture-animal-veterinary": 1,
-        "architecture-built-environment": 130,
-        "arts-design-media": 318,
+        "architecture-built-environment": 132,
+        "arts-design-media": 332,
         "business-economics-management": 53,
-        "communication-journalism": 1,
-        "computing-data-information": 120,
+        "communication-journalism": 2,
+        "computing-data-information": 119,
         "education-learning": 26,
-        "environment-earth-climate": 46,
+        "environment-earth-climate": 55,
         "health-medicine": 8,
-        "humanities-history-languages": 922,
-        "interdisciplinary-general": 4,
+        "humanities-history-languages": 927,
+        "interdisciplinary-general": 1,
         "law-policy-governance": 60,
         "mathematics-statistics": 71,
-        "natural-physical-sciences": 245,
-        "other-academic-subject": 204,
-        "philosophy-religion-ethics": 134,
-        "psychology-cognitive-science": 177,
+        "natural-physical-sciences": 250,
+        "other-academic-subject": 166,
+        "philosophy-religion-ethics": 136,
+        "psychology-cognitive-science": 172,
         "public-service-social-work": 1,
-        "social-sciences": 105,
+        "social-sciences": 114,
         "sports-wellness": 4
       },
       "expertise_tag_counts": {
@@ -320,13 +320,13 @@
         "statistics-research-methods": 115
       },
       "classification_status_counts": {
-        "candidate": 2402,
-        "needs-review": 228
+        "candidate": 2436,
+        "needs-review": 194
       },
-      "review_needed": 228,
-      "unmapped_area_count": 204,
-      "compressed_bytes": 847380,
-      "compressed_sha256": "955eedf067b37c38f4b23fb66475152d69892b4101728ef90cfdb6c4b783654f"
+      "review_needed": 194,
+      "unmapped_area_count": 166,
+      "compressed_bytes": 845476,
+      "compressed_sha256": "46b887e78d32845f9897ce8565f77017277ca88205e6f0576f7ea434df8ba8e6"
     }
   ]
 }

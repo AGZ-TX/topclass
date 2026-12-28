@@ -96,7 +96,7 @@ class ExpertEducationTest(unittest.TestCase):
         self.assertIn("forecasting", negative["exclude"])
         self.assertFalse(any("machine learning" in item["description"] for item in negative["capabilities"]))
         health = interpret_description("A public health adviser to evaluate epidemiology and explain uncertainty. Use courses with named readings.")
-        self.assertIn("epidemiology", [item["description"] for item in health["capabilities"]])
+        self.assertIn("evaluate epidemiology", [item["description"] for item in health["capabilities"]])
         self.assertTrue(any("named readings" in constraint for constraint in health["constraints"]))
         self.assertFalse(any("named readings" in item["description"] for item in health["capabilities"]))
         schools = interpret_description("A medieval history specialist. Use Harvard and Yale courses only.")

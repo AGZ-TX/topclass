@@ -13,9 +13,11 @@ from typing import Any, Iterable
 try:
     from .catalog_identity import resolve_institution
     from .classify_courses import bind_merged_fingerprints
+    from .jev_classification_overlay import apply_record, load_overlay, load_discovery_supplements, apply_discovery_supplements
 except ImportError:
     from catalog_identity import resolve_institution
     from classify_courses import bind_merged_fingerprints
+    from jev_classification_overlay import apply_record, load_overlay, load_discovery_supplements, apply_discovery_supplements
 
 ROOT = Path(__file__).resolve().parents[1]
 DATASETS = (
@@ -183,6 +185,12 @@ def load_course_map(root: Path = ROOT / "data" / "expansion",
                 row.get("review_reasons", []) + ["conflicting-source-classifications"]))
         if row.get("source_fingerprint"):
             row.update(bind_merged_fingerprints(row))
+    model_overlay = load_overlay(root)
+    if model_overlay is not None:
+        taxonomy = json.loads((root / "expertise-taxonomy-v1.json").read_text(encoding="utf-8"))
+        rows = [apply_record(row, model_overlay.get(row["course_key"]), taxonomy) for row in rows]
+        supplements = load_discovery_supplements(root, taxonomy)
+        rows = [apply_discovery_supplements(row, model_overlay.get(row["course_key"]), taxonomy, supplements) for row in rows]
     if reviews is not None:
         try:
             from .classification_review import apply_review
@@ -252,8 +260,9 @@ def matches(course: dict[str, Any], *, institution: str = "", area: str = "",
         if not requested["in_scope"] and institution.casefold() not in str(course.get("institution", "")).casefold():
             return False
     if area:
-        areas = course.get("academic_areas", [])
-        values = [course.get("primary_academic_area", "")]
+        supported = "discovery_academic_areas" in course
+        areas = course.get("discovery_academic_areas", []) if supported else course.get("academic_areas", [])
+        values = [] if supported else [course.get("primary_academic_area", "")]
         values.extend(item.get("label", "") for item in areas if isinstance(item, dict))
         values.extend(item.get("id", "") for item in areas if isinstance(item, dict))
         if not any(area.casefold() in value.casefold() for value in values):

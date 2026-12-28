@@ -11,9 +11,9 @@
     "2009",
     "2012"
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -33,8 +33,8 @@
       },
       "review_needed": 4,
       "unmapped_area_count": 4,
-      "compressed_bytes": 2148,
-      "compressed_sha256": "18dfaffaa38e02526646643ba8123496ebd5414aaf5de014bc9d7c01fc734c28"
+      "compressed_bytes": 2184,
+      "compressed_sha256": "e1e5d958f72fc1fa878f53ae72585c0c62c38aa4dac77f58aec59d1740640f6c"
     }
   ]
 }

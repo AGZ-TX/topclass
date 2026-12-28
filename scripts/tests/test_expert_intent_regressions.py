@@ -40,7 +40,7 @@ class ExpertIntentRegressions(unittest.TestCase):
     def test_task_clauses_replace_generic_role_and_keep_scoped_priorities(self):
         rows = self.capabilities("I need an agent to evaluate epidemiology and explain uncertainty, with optional research ethics and history of medicine.")
         self.assertEqual([(row["description"], row["priority"]) for row in rows], [
-            ("epidemiology", "essential"), ("uncertainty", "essential"),
+            ("evaluate epidemiology", "essential"), ("explain uncertainty", "essential"),
             ("research ethics and history of medicine", "supplemental")])
 
     def test_priority_markers_do_not_make_essential_clause_optional(self):
@@ -122,7 +122,7 @@ class ExpertIntentRegressions(unittest.TestCase):
         brief = interpret_description("I already know probability, statistics, required: sensor calibration, optional: engineering ethics. Exclude software architecture, finance, I need to evaluate epidemiology, use MIT courses only.")
         self.assertEqual(brief["existing_knowledge"], ["probability", "statistics"])
         self.assertEqual(brief["exclude"], ["software architecture", "finance"])
-        self.assertEqual([row["description"] for row in brief["capabilities"]], ["sensor calibration", "engineering ethics", "epidemiology"])
+        self.assertEqual([row["description"] for row in brief["capabilities"]], ["sensor calibration", "engineering ethics", "evaluate epidemiology"])
         self.assertEqual(brief["institutions"], ["Massachusetts Institute of Technology"])
 
     def test_metadata_comma_list_ends_at_explicit_role_clause(self):

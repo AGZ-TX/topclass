@@ -7,9 +7,9 @@
   "catalog_url": "https://ocw.mit.edu/sitemap.xml",
   "catalog_year": "mixed historical source years",
   "not_a_term_schedule": true,
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -17,27 +17,24 @@
       "institution": "Massachusetts Institute of Technology",
       "records": 1781,
       "primary_area_counts": {
-        "agriculture-animal-veterinary": 1,
-        "architecture-built-environment": 18,
-        "arts-design-media": 119,
-        "business-economics-management": 82,
-        "communication-journalism": 27,
-        "computing-data-information": 35,
-        "education-learning": 5,
-        "engineering-applied-technology": 71,
-        "environment-earth-climate": 36,
-        "health-medicine": 19,
-        "humanities-history-languages": 114,
-        "interdisciplinary-general": 4,
-        "law-policy-governance": 34,
-        "mathematics-statistics": 26,
-        "military-security": 5,
-        "natural-physical-sciences": 88,
-        "other-academic-subject": 1049,
-        "philosophy-religion-ethics": 7,
-        "psychology-cognitive-science": 15,
-        "public-service-social-work": 3,
-        "social-sciences": 23
+        "architecture-built-environment": 86,
+        "arts-design-media": 104,
+        "business-economics-management": 160,
+        "communication-journalism": 4,
+        "computing-data-information": 44,
+        "education-learning": 1,
+        "engineering-applied-technology": 200,
+        "environment-earth-climate": 87,
+        "health-medicine": 18,
+        "humanities-history-languages": 253,
+        "interdisciplinary-general": 14,
+        "law-policy-governance": 46,
+        "mathematics-statistics": 111,
+        "natural-physical-sciences": 80,
+        "other-academic-subject": 406,
+        "philosophy-religion-ethics": 9,
+        "psychology-cognitive-science": 67,
+        "social-sciences": 91
       },
       "expertise_tag_counts": {
         "ai-data": 17,
@@ -77,13 +74,13 @@
         "statistics-research-methods": 20
       },
       "classification_status_counts": {
-        "candidate": 732,
-        "needs-review": 1049
+        "candidate": 1375,
+        "needs-review": 406
       },
-      "review_needed": 1049,
-      "unmapped_area_count": 1049,
-      "compressed_bytes": 246892,
-      "compressed_sha256": "f2ea830709192c2a82cfe7c4f6f33805fdbde4d0ea9bfda27b17f1155f667449"
+      "review_needed": 406,
+      "unmapped_area_count": 406,
+      "compressed_bytes": 252872,
+      "compressed_sha256": "d696ce89201b8c24e26cfbffc887b8d9ce004a4ada992a7f9fba12af996cbc44"
     }
   ]
 }

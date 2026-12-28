@@ -23,9 +23,9 @@
     "materials_access_note": "Course-specific learning outcomes and syllabi are directed to Canvas; no course-specific materials list was retrieved."
   },
   "knowledge_corpus_processed": false,
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -44,8 +44,8 @@
       },
       "review_needed": 0,
       "unmapped_area_count": 0,
-      "compressed_bytes": 2024,
-      "compressed_sha256": "d9a5910f4542c9c42f865a82fa2e525664cecdfa845ba201eec89d3a40f41ce1"
+      "compressed_bytes": 2076,
+      "compressed_sha256": "bc5c33c0f5e3ca9bdaec78119c24feadbce02120203fa0bec26c0b8b8f2918c1"
     }
   ]
 }

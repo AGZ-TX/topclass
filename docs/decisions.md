@@ -108,3 +108,9 @@ The editable HTML planner preserves original recommendations and authoritative c
 The user clarified that internal Google embedding and Jev use means tools used by maintainers to build and improve Topclass’s saved data. It does not mean a hosted matching/review service. Users clone the repository and their existing agent reviews matches locally from the saved course evidence. No Topclass matching server or maintainer credentials are required or distributed. The default CLI does not construct a provider runtime or make provider calls.
 
 Provider review adapters remain explicit development tools for maintainers. Their development flags retain older internal/provider aliases for compatibility. Users supply their own Google key for optional private book reading/embedding after course selection and source supply. This correction supersedes the earlier provider ownership wording, without changing source evidence, reading roles, or course eligibility.
+
+## Supported discovery fields and maintainer Jev budget, 1 October 2026
+
+The user authorized a maximum total of $4 for Jev classification of public course and assigned-reading metadata. This supersedes the earlier small-credit wording for this classification task. Credentials remain private. Users supply book files later; this authorization does not permit collecting or uploading books.
+
+Every book-backed course in the released discovery map must have at least one evidence-supported academic field. Independent fields can coexist; an uncertain single primary is not grounds to discard supported fields. Conversely, an empty supported field set cannot fall back to an unsupported primary label. Preserve genuine metadata, identity, edition, access, and task-fit uncertainty. Do not fabricate a catch-all label, silently drop a course, or mislabel a fictional plot to pass the zero-gap release check.

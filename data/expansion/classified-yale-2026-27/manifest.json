@@ -1181,9 +1181,9 @@
       "course_blocks": 154
     }
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -1191,24 +1191,24 @@
       "institution": "Yale University",
       "records": 4050,
       "primary_area_counts": {
-        "architecture-built-environment": 30,
-        "arts-design-media": 186,
-        "business-economics-management": 157,
-        "computing-data-information": 146,
+        "architecture-built-environment": 31,
+        "arts-design-media": 201,
+        "business-economics-management": 159,
+        "computing-data-information": 143,
         "education-learning": 45,
-        "engineering-applied-technology": 188,
-        "environment-earth-climate": 68,
-        "health-medicine": 199,
-        "humanities-history-languages": 1221,
+        "engineering-applied-technology": 172,
+        "environment-earth-climate": 75,
+        "health-medicine": 198,
+        "humanities-history-languages": 1308,
         "interdisciplinary-general": 15,
-        "law-policy-governance": 155,
-        "mathematics-statistics": 81,
+        "law-policy-governance": 157,
+        "mathematics-statistics": 108,
         "military-security": 7,
-        "natural-physical-sciences": 407,
-        "other-academic-subject": 599,
-        "philosophy-religion-ethics": 140,
-        "psychology-cognitive-science": 132,
-        "social-sciences": 274
+        "natural-physical-sciences": 429,
+        "other-academic-subject": 436,
+        "philosophy-religion-ethics": 143,
+        "psychology-cognitive-science": 137,
+        "social-sciences": 286
       },
       "expertise_tag_counts": {
         "agriculture-food-animal": 38,
@@ -1249,13 +1249,13 @@
         "statistics-research-methods": 261
       },
       "classification_status_counts": {
-        "candidate": 3395,
-        "needs-review": 655
+        "candidate": 3555,
+        "needs-review": 495
       },
-      "review_needed": 655,
-      "unmapped_area_count": 599,
-      "compressed_bytes": 1090320,
-      "compressed_sha256": "d075d24d773e2623830ed31308afa42328fa3d1b5fc7521a983f993775f947f5"
+      "review_needed": 495,
+      "unmapped_area_count": 436,
+      "compressed_bytes": 1089184,
+      "compressed_sha256": "2b94e6c43264bd15a20840ee14469089863e5190ad5f9468d14c6a24231cdf04"
     }
   ]
 }

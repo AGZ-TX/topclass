@@ -30,9 +30,9 @@
     "No description, academic area, or expertise tag is inferred from a bookstore title.",
     "The seven ambiguous COS 597 title mappings remain excluded from this term-only pair."
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -48,8 +48,8 @@
       },
       "review_needed": 487,
       "unmapped_area_count": 487,
-      "compressed_bytes": 56492,
-      "compressed_sha256": "b4f78c812a820c855c3db6c2e451a9cd076ce2db10e25fc317d19fa47c4b69c9"
+      "compressed_bytes": 56488,
+      "compressed_sha256": "6131e3f124babbaaf24fe308d226de69f5f2424ae5637c65622923b3c69fd989"
     }
   ]
 }

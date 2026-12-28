@@ -8,9 +8,9 @@
   "not_a_current_catalog": true,
   "not_a_term_schedule": true,
   "knowledge_corpus_processed": false,
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -32,8 +32,8 @@
       },
       "review_needed": 0,
       "unmapped_area_count": 0,
-      "compressed_bytes": 4180,
-      "compressed_sha256": "c1fd64959f4513a705814b6a24d121b0d0ccc57e0e7f7604d5a9240c71d6d7fc"
+      "compressed_bytes": 4168,
+      "compressed_sha256": "5ccb3f4e7a4e2601a1a4801b4590d22d90093af8b2ea46b0630cafea8840673c"
     }
   ]
 }

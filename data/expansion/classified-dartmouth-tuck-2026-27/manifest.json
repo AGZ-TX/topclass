@@ -16,9 +16,9 @@
   },
   "catalog_scope": "Public Tuck core curriculum and representative elective-card list. The elective source calls its list representative; neither page is a complete term schedule.",
   "materials_scope": "All 115 public Tuck course-detail pages were checked. They exposed course descriptions and metadata but no explicit book/reading list; Fall 2026 Courses@Dartmouth materials fields are captured separately where courses appear in that timetable.",
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -26,10 +26,12 @@
       "institution": "Dartmouth College",
       "records": 115,
       "primary_area_counts": {
-        "business-economics-management": 82,
+        "arts-design-media": 1,
+        "business-economics-management": 83,
         "communication-journalism": 4,
         "health-medicine": 5,
-        "other-academic-subject": 19,
+        "law-policy-governance": 1,
+        "other-academic-subject": 16,
         "philosophy-religion-ethics": 5
       },
       "expertise_tag_counts": {
@@ -64,13 +66,13 @@
         "statistics-research-methods": 5
       },
       "classification_status_counts": {
-        "candidate": 96,
-        "needs-review": 19
+        "candidate": 99,
+        "needs-review": 16
       },
-      "review_needed": 19,
-      "unmapped_area_count": 19,
-      "compressed_bytes": 67404,
-      "compressed_sha256": "aa631a6b0802a16bd97f2ee1c43c1d4c19b05be14aad5690ef5447a11897243a"
+      "review_needed": 16,
+      "unmapped_area_count": 16,
+      "compressed_bytes": 66904,
+      "compressed_sha256": "ee43d9ad56b9d164d7f96cf86f11c93cc983c201832ae9fa44d4ccc1f9961a2b"
     }
   ]
 }

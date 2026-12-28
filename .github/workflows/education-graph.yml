@@ -20,7 +20,7 @@ jobs:
       - run: python3 -m unittest discover -s scripts/tests -p 'test_pageindex*.py' -v
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,12 +38,27 @@ jobs:
         run: |
           python3 scripts/universe.py --out /tmp/universe.json
           python3 scripts/universe_review.py --input /tmp/universe.json --out /tmp/universe-review.json
+      - name: Verify the fresh covered course atlas
+        run: python3 scripts/bubble_map.py --universe /tmp/universe.json --require-supported-fields --out /tmp/topclass-release-atlas
       - run: python3 scripts/verify_expansion.py
       - name: Report saved scope and coverage gaps
         run: python3 scripts/catalog_coverage.py --as-of 2026-10-01 --out /tmp/catalog-coverage.json
       - name: Build the complete graph from the checked snapshot
         run: python3 scripts/education_graph.py --db /tmp/education.db build
       - name: Check identities and cross-domain discovery
-        run: python3 scripts/verify_education_map.py --db /tmp/education.db --out /tmp/map-checks.json
+        run: python3 scripts/verify_education_map.py --db /tmp/education.db --require-supported-fields --atlas-manifest /tmp/topclass-release-atlas/manifest.json --out /tmp/map-checks.json
       - name: Produce a candidate plan without provider calls
         run: python3 scripts/education_graph.py --db /tmp/education.db plan --brief docs/agent-education-brief.json --out /tmp/education-plan.json
+      - name: Preserve release verification reports
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: education-release-reports
+          path: |
+            /tmp/universe-review.json
+            /tmp/topclass-release-atlas/manifest.json
+            /tmp/catalog-coverage.json
+            /tmp/map-checks.json
+            /tmp/education-plan.json
+          if-no-files-found: warn
+          retention-days: 14

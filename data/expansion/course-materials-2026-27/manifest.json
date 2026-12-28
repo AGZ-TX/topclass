@@ -350,8 +350,8 @@
       "file": "course-materials.json.xz",
       "collection": "entries",
       "records": 97143,
-      "compressed_bytes": 20551644,
-      "compressed_sha256": "a4aad4514e1612a6e1cd51c188a52864d8ddc6040ec1a3b516b77ad03cb32941"
+      "compressed_bytes": 55579860,
+      "compressed_sha256": "f1d88798743e61cbf2da986dcbc8e4f97036e1d64b5b84873e9ef057c0961ea1"
     }
   ]
 }

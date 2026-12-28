@@ -53,9 +53,9 @@
   "course_page_parse_review_needed": 0,
   "degree_requirement_roles_mapped": false,
   "materials_note": "This source is a schedule/course-search feed; it does not establish textbook assignments or prove knowledge use.",
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -63,26 +63,26 @@
       "institution": "Harvard University",
       "records": 8753,
       "primary_area_counts": {
-        "architecture-built-environment": 263,
-        "arts-design-media": 399,
-        "business-economics-management": 400,
-        "communication-journalism": 29,
-        "computing-data-information": 191,
-        "education-learning": 536,
-        "engineering-applied-technology": 239,
-        "environment-earth-climate": 84,
-        "health-medicine": 450,
-        "humanities-history-languages": 1043,
-        "interdisciplinary-general": 40,
-        "law-policy-governance": 944,
-        "mathematics-statistics": 233,
-        "military-security": 8,
-        "natural-physical-sciences": 1151,
-        "other-academic-subject": 2157,
-        "philosophy-religion-ethics": 248,
-        "psychology-cognitive-science": 128,
-        "public-service-social-work": 8,
-        "social-sciences": 201,
+        "architecture-built-environment": 289,
+        "arts-design-media": 317,
+        "business-economics-management": 369,
+        "communication-journalism": 41,
+        "computing-data-information": 233,
+        "education-learning": 390,
+        "engineering-applied-technology": 337,
+        "environment-earth-climate": 126,
+        "health-medicine": 752,
+        "humanities-history-languages": 1214,
+        "interdisciplinary-general": 46,
+        "law-policy-governance": 943,
+        "mathematics-statistics": 280,
+        "military-security": 12,
+        "natural-physical-sciences": 1191,
+        "other-academic-subject": 1582,
+        "philosophy-religion-ethics": 264,
+        "psychology-cognitive-science": 139,
+        "public-service-social-work": 9,
+        "social-sciences": 218,
         "sports-wellness": 1
       },
       "expertise_tag_counts": {
@@ -124,13 +124,13 @@
         "statistics-research-methods": 391
       },
       "classification_status_counts": {
-        "candidate": 6189,
-        "needs-review": 2564
+        "candidate": 6596,
+        "needs-review": 2157
       },
-      "review_needed": 2564,
-      "unmapped_area_count": 2157,
-      "compressed_bytes": 1945652,
-      "compressed_sha256": "e07e2d8ff1fd2fca1fc0764435ae545b7696d75536e5bcf8adac365d27fcbdf3"
+      "review_needed": 2157,
+      "unmapped_area_count": 1582,
+      "compressed_bytes": 1938672,
+      "compressed_sha256": "c0f922c009a6ef3ada36ccc2570a5ee21f64db4d2b52c23cf891837275483636"
     }
   ]
 }

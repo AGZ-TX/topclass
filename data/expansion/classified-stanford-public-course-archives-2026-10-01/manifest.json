@@ -16,9 +16,9 @@
     "2024",
     "2025"
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -26,10 +26,11 @@
       "institution": "Stanford University",
       "records": 16,
       "primary_area_counts": {
+        "computing-data-information": 3,
         "humanities-history-languages": 4,
-        "mathematics-statistics": 1,
+        "mathematics-statistics": 5,
         "natural-physical-sciences": 1,
-        "other-academic-subject": 10
+        "other-academic-subject": 3
       },
       "expertise_tag_counts": {
         "ai-data": 1,
@@ -41,13 +42,13 @@
         "statistics-research-methods": 1
       },
       "classification_status_counts": {
-        "candidate": 6,
-        "needs-review": 10
+        "candidate": 13,
+        "needs-review": 3
       },
-      "review_needed": 10,
-      "unmapped_area_count": 10,
-      "compressed_bytes": 3756,
-      "compressed_sha256": "b261ee34ce506376e6c4aaa6c1ad6af7fb0f238b7c9b27b388b6d1db46b321c5"
+      "review_needed": 3,
+      "unmapped_area_count": 3,
+      "compressed_bytes": 3884,
+      "compressed_sha256": "bcacf7c6001bc489372afccdb4b1999183edb85e8bbc15ee262aefdb15d032ee"
     }
   ]
 }

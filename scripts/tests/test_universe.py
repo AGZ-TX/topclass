@@ -234,6 +234,54 @@ class UniverseTests(unittest.TestCase):
         self.assertEqual(original, before)
         self.assertLess(len(render(result, "json")), 10000)
 
+    def test_provenance_keeps_compact_specialty_facets_without_audit_trees(self):
+        original = source(materials=[book()]) | {"expertise_tags": [
+            {"id": "robotics", "label": "Robotics", "basis": "jev-specialty-candidate", "confidence": .99,
+             "human_reviewed": False, "match_tree": "large" * 10000}, {"id": "invalid-without-label"}],
+            "original_expertise_tags": [{"id": "algorithms", "label": "Algorithms", "match_tree": "large" * 10000}]}
+        record = build_universe([original])["universities"][0]["courses"][0]["source_records"][0]
+        self.assertEqual(record["expertise_tags"], [{"id": "robotics", "label": "Robotics",
+            "basis": "jev-specialty-candidate", "confidence": .99, "human_reviewed": False}])
+        self.assertEqual(record["original_expertise_tags"], [{"id": "algorithms", "label": "Algorithms"}])
+        self.assertLess(len(json.dumps(record)), 10000)
+
+    def test_discovery_facets_keep_bound_quotes_without_raw_model_audit(self):
+        anchor = {"id": "reading_0_title", "kind": "reading", "field": "title", "quote": "Algorithms",
+                  "course_key": "a", "source_urls": ["https://example.edu/readings"], "source_year": "2008",
+                  "source_course_versions": [{"course_version": "2008"}], "match_tree": "large" * 10000}
+        facet = {"id": "computing", "label": "Computing", "basis": "reading-context-candidate", "anchor_candidates": [anchor]}
+        facet["grounding_version"] = "literal-v1"
+        facet["matched_phrases"] = ["algorithms"]
+        anchor["lexical_proofs"] = [{"taxonomy_phrase": "algorithms", "matched_text": "Algorithms", "field": "title", "method": "literal", "heavy_audit": "omit"}]
+        original = source(materials=[book()]) | {"discovery_academic_areas": [facet],
+            "facet_classification": {"resolved_model": "jev-test", "supported_academic_area_ids": ["computing"],
+                "human_reviewed": False, "accepted_facets": [facet], "raw_answers": {"audit": "large" * 10000}}}
+        record = build_universe([original])["universities"][0]["courses"][0]["source_records"][0]
+        projected = record["discovery_academic_areas"][0]["anchor_candidates"][0]
+        self.assertEqual(projected["quote"], anchor["quote"])
+        self.assertEqual(projected["lexical_proofs"][0]["taxonomy_phrase"], "algorithms")
+        self.assertNotIn("heavy_audit", projected["lexical_proofs"][0])
+        self.assertNotIn("match_tree", projected)
+        self.assertEqual(record["discovery_academic_areas"][0]["grounding_version"], "literal-v1")
+        self.assertNotIn("raw_answers", record["facet_classification"])
+        self.assertLess(len(json.dumps(record)), 10000)
+
+    def test_bibliographic_and_source_context_proofs_remain_separate_from_models(self):
+        anchor = {"kind": "reading", "field": "bibliographic_subject", "quote": "English language -- Rhetoric -- Handbooks",
+                  "bibliographic_source_url": "https://openlibrary.org/books/example", "assigned_isbn": "9781319413019",
+                  "source_text_fingerprint": "a" * 64, "heavy_audit": "omit"}
+        facet = {"id": "humanities", "label": "Humanities", "basis": "assigned-reading-bibliographic-subject-candidate",
+                 "anchor_candidates": [anchor], "catalog_metadata_review": "unreviewed-subject-semantics"}
+        original = source(materials=[book()]) | {"discovery_academic_areas": [facet],
+            "bibliographic_subject_evidence": {"policy_version": "subject-v1", "facets": [facet], "heavy_audit": "omit"},
+            "source_subject_context_evidence": {"facets": [facet], "heavy_audit": "omit"}}
+        record = build_universe([original])["universities"][0]["courses"][0]["source_records"][0]
+        self.assertNotIn("heavy_audit", record["bibliographic_subject_evidence"])
+        projected = record["discovery_academic_areas"][0]["anchor_candidates"][0]
+        self.assertEqual(projected["bibliographic_source_url"], anchor["bibliographic_source_url"])
+        self.assertEqual(projected["source_text_fingerprint"], anchor["source_text_fingerprint"])
+        self.assertNotIn("heavy_audit", projected)
+
     def test_reorder_preserves_ids_and_rendering(self):
         rows = [source("b", materials=[book(), book(title="Other")]), source("a", materials=[book()])]
         reversed_rows = copy.deepcopy(list(reversed(rows)))

@@ -10,9 +10,9 @@
   "duplicate_page_records_merged": 0,
   "course_page_parse_review_needed": 0,
   "catalog_term_labels_are_not_section_schedules": true,
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -20,27 +20,27 @@
       "institution": "University of Pennsylvania",
       "records": 13200,
       "primary_area_counts": {
-        "agriculture-animal-veterinary": 17,
+        "agriculture-animal-veterinary": 26,
         "architecture-built-environment": 385,
-        "arts-design-media": 722,
-        "business-economics-management": 768,
-        "communication-journalism": 174,
-        "computing-data-information": 270,
-        "education-learning": 773,
-        "engineering-applied-technology": 453,
-        "environment-earth-climate": 91,
-        "health-medicine": 1219,
-        "humanities-history-languages": 4039,
-        "interdisciplinary-general": 20,
-        "law-policy-governance": 327,
-        "mathematics-statistics": 129,
+        "arts-design-media": 851,
+        "business-economics-management": 802,
+        "communication-journalism": 166,
+        "computing-data-information": 241,
+        "education-learning": 783,
+        "engineering-applied-technology": 460,
+        "environment-earth-climate": 120,
+        "health-medicine": 1394,
+        "humanities-history-languages": 4084,
+        "interdisciplinary-general": 19,
+        "law-policy-governance": 334,
+        "mathematics-statistics": 193,
         "military-security": 32,
-        "natural-physical-sciences": 451,
-        "other-academic-subject": 1856,
-        "philosophy-religion-ethics": 359,
-        "psychology-cognitive-science": 138,
-        "public-service-social-work": 213,
-        "social-sciences": 764
+        "natural-physical-sciences": 463,
+        "other-academic-subject": 1320,
+        "philosophy-religion-ethics": 374,
+        "psychology-cognitive-science": 146,
+        "public-service-social-work": 203,
+        "social-sciences": 804
       },
       "expertise_tag_counts": {
         "agriculture-food-animal": 126,
@@ -82,13 +82,13 @@
         "statistics-research-methods": 707
       },
       "classification_status_counts": {
-        "candidate": 11335,
-        "needs-review": 1865
+        "candidate": 11866,
+        "needs-review": 1334
       },
-      "review_needed": 1865,
-      "unmapped_area_count": 1856,
-      "compressed_bytes": 3845948,
-      "compressed_sha256": "51af5021abe308f4299ed154220587e9297bf5fdcd8ab571078d881067419080"
+      "review_needed": 1334,
+      "unmapped_area_count": 1320,
+      "compressed_bytes": 3826668,
+      "compressed_sha256": "02a716cbf2a670b78631c916110e9839a0c6d3e5b4b667ca619383ed0f153cab"
     }
   ]
 }

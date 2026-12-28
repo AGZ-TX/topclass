@@ -16,12 +16,24 @@ from typing import Any
 try:
     from .catalog import load_catalog
     from .course_map import load_course_map
+    from .classify_courses import classify_course
+    from .jev_classification_overlay import apply_record, load_overlay, load_discovery_supplements, apply_discovery_supplements
 except ImportError:
     from catalog import load_catalog
     from course_map import load_course_map
+    from classify_courses import classify_course
+    from jev_classification_overlay import apply_record, load_overlay, load_discovery_supplements, apply_discovery_supplements
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_NAME = "course-materials-2026-27"
+CLASSIFICATION_FIELDS = (
+    "academic_areas", "primary_candidates", "primary_resolution", "classification_status", "classification_method",
+    "classification_version", "taxonomy_version", "taxonomy_fingerprint", "source_fingerprint",
+    "classification_fingerprint", "classification_evidence", "review_reasons", "classification_variants",
+    "primary_selection_basis", "original_primary_academic_area", "rule_classification", "model_classification",
+    "primary_expertise", "original_expertise_tags", "discovery_academic_areas", "facet_classification",
+    "literal_facet_classification", "public_subject_evidence", "bibliographic_subject_evidence", "source_subject_context_evidence",
+)
 VALID_STATUS = {
     "found", "searched-no-public-material", "source-access-limited",
     "ambiguous", "not-researched", "has-saved-reference-records",
@@ -281,6 +293,7 @@ def material_entry(course: dict[str, Any], supplemental: list[dict[str, Any]] | 
         "school": str(course.get("school") or ""),
         "primary_academic_area": course.get("primary_academic_area", ""),
         "expertise_tags": course.get("expertise_tags", []),
+        **{field: course[field] for field in CLASSIFICATION_FIELDS if field in course},
         "status": status,
         "evidence_statuses": explicit_statuses,
         "materials": materials,
@@ -292,8 +305,14 @@ def material_entry(course: dict[str, Any], supplemental: list[dict[str, Any]] | 
     }
 
 
-def baseline_material_entries(root: Path = ROOT) -> list[dict[str, Any]]:
+def baseline_material_entries(root: Path = ROOT, *, taxonomy: dict[str, Any] | None = None,
+                              expansion_root: Path | None = None) -> list[dict[str, Any]]:
     data, _, manifest = load_catalog()
+    if taxonomy is None:
+        taxonomy = json.loads((root / "data/expansion/expertise-taxonomy-v1.json").read_text(encoding="utf-8"))
+    model_overlay = load_overlay(expansion_root or root / "data/expansion", taxonomy)
+    evidence_root = expansion_root or root / "data/expansion"
+    supplements = load_discovery_supplements(evidence_root, taxonomy) if model_overlay is not None else {}
     courses = {row["course_id"]: row for row in data["courses"]}
     coverage = {row["course_id"]: row for row in data["book_coverage"]}
     books_by_course: dict[str, list[dict[str, Any]]] = defaultdict(list)
@@ -302,6 +321,18 @@ def baseline_material_entries(root: Path = ROOT) -> list[dict[str, Any]]:
             books_by_course[course_id].append(book)
     result = []
     for course_id, course in courses.items():
+        classification_source = {**course, "course_key": f"topclass-v0.4:{course_id}",
+                                 "institution": course.get("school", ""), "code": course.get("course_code", ""),
+                                 "source_urls": [course["source_url"]] if course.get("source_url") else []}
+        classification = classify_course(classification_source, taxonomy)
+        if model_overlay is not None:
+            classification_source["classification_evidence"] = classification["classification_evidence"]
+            classification_source["source_records"] = [{"inventory": "exports/v0.4", "course_version": course.get("version", "")}]
+            classification = apply_record(classification_source | classification,
+                                          model_overlay.get(classification_source["course_key"]), taxonomy)
+            urls = [book.get("source_url") for book in books_by_course.get(course_id, []) if book.get("source_url")]
+            classification = apply_discovery_supplements(classification, model_overlay.get(classification_source["course_key"]),
+                taxonomy, supplements, source_urls=urls)
         books = books_by_course.get(course_id, [])
         raw_status = coverage[course_id].get("book_research_status", "")
         policy = coverage[course_id].get("explicit_textbook_policy", "")
@@ -339,8 +370,9 @@ def baseline_material_entries(root: Path = ROOT) -> list[dict[str, Any]]:
             "code": course.get("course_code", ""),
             "title": course.get("title", ""),
             "school": course.get("school", ""),
-            "primary_academic_area": "",
-            "expertise_tags": [],
+            "primary_academic_area": classification["primary_academic_area"],
+            "expertise_tags": classification["expertise_tags"],
+            **{field: classification[field] for field in CLASSIFICATION_FIELDS if field in classification},
             "status": status,
             "evidence_statuses": [raw_status, policy],
             "materials": material_rows,
@@ -653,7 +685,8 @@ def build_material_index(root: Path = ROOT / "data" / "expansion") -> tuple[dict
     courses = load_course_map(root, include_materials=False)
     source_ledgers = read_source_rows(root)
     entries = [material_entry(course, source_ledgers.get(course["course_key"], [])) for course in courses]
-    entries.extend(baseline_material_entries())
+    taxonomy = json.loads((root / "expertise-taxonomy-v1.json").read_text(encoding="utf-8"))
+    entries.extend(baseline_material_entries(taxonomy=taxonomy, expansion_root=root))
     entries.sort(key=lambda row: (row["institution"].casefold(), row["code"].casefold(), row["course_key"]))
     overlaps = recurrence(entries)
     book_summary = book_metrics(entries)

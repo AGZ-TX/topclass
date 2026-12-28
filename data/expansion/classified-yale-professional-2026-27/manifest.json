@@ -1080,9 +1080,9 @@
       "source_records": 33
     }
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -1090,16 +1090,25 @@
       "institution": "Yale University",
       "records": 2034,
       "primary_area_counts": {
-        "architecture-built-environment": 42,
-        "arts-design-media": 533,
-        "business-economics-management": 228,
-        "environment-earth-climate": 96,
-        "health-medicine": 157,
-        "humanities-history-languages": 48,
-        "law-policy-governance": 329,
-        "natural-physical-sciences": 20,
-        "other-academic-subject": 240,
-        "philosophy-religion-ethics": 341
+        "agriculture-animal-veterinary": 4,
+        "architecture-built-environment": 40,
+        "arts-design-media": 521,
+        "business-economics-management": 219,
+        "communication-journalism": 5,
+        "computing-data-information": 16,
+        "education-learning": 4,
+        "engineering-applied-technology": 1,
+        "environment-earth-climate": 77,
+        "health-medicine": 197,
+        "humanities-history-languages": 109,
+        "law-policy-governance": 333,
+        "mathematics-statistics": 7,
+        "natural-physical-sciences": 24,
+        "other-academic-subject": 221,
+        "philosophy-religion-ethics": 249,
+        "psychology-cognitive-science": 1,
+        "public-service-social-work": 1,
+        "social-sciences": 5
       },
       "expertise_tag_counts": {
         "agriculture-food-animal": 10,
@@ -1140,13 +1149,13 @@
         "statistics-research-methods": 54
       },
       "classification_status_counts": {
-        "candidate": 1521,
-        "needs-review": 513
+        "candidate": 1565,
+        "needs-review": 469
       },
-      "review_needed": 513,
-      "unmapped_area_count": 240,
-      "compressed_bytes": 493868,
-      "compressed_sha256": "9f0891380670ecffb4f59d1c3c796bb75362d143170155442960dc4d1e70a570"
+      "review_needed": 469,
+      "unmapped_area_count": 221,
+      "compressed_bytes": 492352,
+      "compressed_sha256": "2a71c3deaac84454b755e852be434169c5d5f54cf5b7f15b405668df47108661"
     }
   ]
 }

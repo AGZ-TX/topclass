@@ -966,9 +966,9 @@
       ]
     }
   ],
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -977,22 +977,23 @@
       "records": 1250,
       "primary_area_counts": {
         "architecture-built-environment": 53,
-        "arts-design-media": 16,
-        "business-economics-management": 90,
-        "computing-data-information": 106,
-        "engineering-applied-technology": 59,
-        "environment-earth-climate": 20,
-        "health-medicine": 4,
-        "humanities-history-languages": 246,
-        "law-policy-governance": 119,
-        "mathematics-statistics": 61,
+        "arts-design-media": 26,
+        "business-economics-management": 103,
+        "computing-data-information": 100,
+        "education-learning": 10,
+        "engineering-applied-technology": 80,
+        "environment-earth-climate": 33,
+        "health-medicine": 6,
+        "humanities-history-languages": 286,
+        "law-policy-governance": 46,
+        "mathematics-statistics": 62,
         "military-security": 2,
-        "natural-physical-sciences": 84,
-        "other-academic-subject": 252,
-        "philosophy-religion-ethics": 60,
-        "psychology-cognitive-science": 14,
-        "public-service-social-work": 15,
-        "social-sciences": 49
+        "natural-physical-sciences": 92,
+        "other-academic-subject": 211,
+        "philosophy-religion-ethics": 63,
+        "psychology-cognitive-science": 16,
+        "public-service-social-work": 11,
+        "social-sciences": 50
       },
       "expertise_tag_counts": {
         "agriculture-food-animal": 3,
@@ -1032,13 +1033,13 @@
         "statistics-research-methods": 81
       },
       "classification_status_counts": {
-        "candidate": 912,
-        "needs-review": 338
+        "candidate": 927,
+        "needs-review": 323
       },
-      "review_needed": 338,
-      "unmapped_area_count": 252,
-      "compressed_bytes": 294276,
-      "compressed_sha256": "2ff0b16a2c72c65df09b223a26eafccb06467540ab30871bc4a6a5c3a046b174"
+      "review_needed": 323,
+      "unmapped_area_count": 211,
+      "compressed_bytes": 295760,
+      "compressed_sha256": "7908e7846b4952d230b7923a8986612e1483c2b20f9f9f5266c538c83416ecfd"
     }
   ]
 }

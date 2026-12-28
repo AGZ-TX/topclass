@@ -18,9 +18,9 @@
   "unique_course_records": 4454,
   "rate_limit_seconds": 0.0,
   "source_url": "https://classes.cornell.edu/",
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -28,26 +28,26 @@
       "institution": "Cornell University",
       "records": 4454,
       "primary_area_counts": {
-        "agriculture-animal-veterinary": 205,
+        "agriculture-animal-veterinary": 193,
         "architecture-built-environment": 180,
-        "arts-design-media": 187,
-        "business-economics-management": 466,
-        "communication-journalism": 37,
-        "computing-data-information": 228,
+        "arts-design-media": 198,
+        "business-economics-management": 465,
+        "communication-journalism": 40,
+        "computing-data-information": 215,
         "education-learning": 32,
-        "engineering-applied-technology": 248,
-        "environment-earth-climate": 86,
-        "health-medicine": 8,
-        "humanities-history-languages": 633,
-        "interdisciplinary-general": 11,
-        "law-policy-governance": 342,
-        "mathematics-statistics": 180,
+        "engineering-applied-technology": 302,
+        "environment-earth-climate": 136,
+        "health-medicine": 77,
+        "humanities-history-languages": 710,
+        "interdisciplinary-general": 9,
+        "law-policy-governance": 341,
+        "mathematics-statistics": 161,
         "military-security": 9,
-        "natural-physical-sciences": 229,
-        "other-academic-subject": 792,
+        "natural-physical-sciences": 266,
+        "other-academic-subject": 529,
         "philosophy-religion-ethics": 81,
-        "psychology-cognitive-science": 81,
-        "social-sciences": 282,
+        "psychology-cognitive-science": 79,
+        "social-sciences": 294,
         "sports-wellness": 137
       },
       "expertise_tag_counts": {
@@ -90,13 +90,13 @@
         "statistics-research-methods": 221
       },
       "classification_status_counts": {
-        "candidate": 3631,
-        "needs-review": 823
+        "candidate": 3889,
+        "needs-review": 565
       },
-      "review_needed": 823,
-      "unmapped_area_count": 792,
-      "compressed_bytes": 1058232,
-      "compressed_sha256": "da7f12d486cc8a8de254f642f9ef19640a0611fdc299c44317d3fa54416914f1"
+      "review_needed": 565,
+      "unmapped_area_count": 529,
+      "compressed_bytes": 1053608,
+      "compressed_sha256": "a86b8c18ecf270049c45f9eacb30971e740227df87dcbebf488e0b883d13cdee"
     }
   ]
 }

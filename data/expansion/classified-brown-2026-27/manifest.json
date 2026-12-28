@@ -564,9 +564,9 @@
     "compressed_sha256": "a12c7a66325477f9cdc8f8f0b6776f4dd6f8d2acbcba0723d7beddd90df6e250",
     "knowledge_corpus_processed": false
   },
-  "classification_version": "2.0",
-  "classifier_version": "rules-v2",
-  "taxonomy_fingerprint": "d450f30b8f660b26b3166e1780bb8a083c72f5e878be09b8bd2c74ebfbd790aa",
+  "classification_version": "2.1",
+  "classifier_version": "rules-v3",
+  "taxonomy_fingerprint": "402152817d42b46483d577a60193da04d389c2a6871e8af2724356db11e10c52",
   "classification_note": "Keep the university's subject code and department as source facts. Rule-matched labels are candidates for human review, not claims of verified course outcomes.",
   "files": [
     {
@@ -574,24 +574,25 @@
       "institution": "Brown University",
       "records": 2754,
       "primary_area_counts": {
-        "arts-design-media": 218,
-        "business-economics-management": 111,
+        "architecture-built-environment": 6,
+        "arts-design-media": 225,
+        "business-economics-management": 112,
         "communication-journalism": 1,
-        "computing-data-information": 131,
+        "computing-data-information": 127,
         "education-learning": 56,
         "engineering-applied-technology": 148,
-        "environment-earth-climate": 88,
-        "health-medicine": 83,
-        "humanities-history-languages": 750,
+        "environment-earth-climate": 89,
+        "health-medicine": 124,
+        "humanities-history-languages": 790,
         "interdisciplinary-general": 2,
         "law-policy-governance": 86,
-        "mathematics-statistics": 102,
-        "natural-physical-sciences": 237,
-        "other-academic-subject": 376,
-        "philosophy-religion-ethics": 102,
-        "psychology-cognitive-science": 50,
+        "mathematics-statistics": 112,
+        "natural-physical-sciences": 241,
+        "other-academic-subject": 247,
+        "philosophy-religion-ethics": 107,
+        "psychology-cognitive-science": 59,
         "public-service-social-work": 74,
-        "social-sciences": 139
+        "social-sciences": 148
       },
       "expertise_tag_counts": {
         "agriculture-food-animal": 18,
@@ -632,13 +633,13 @@
         "statistics-research-methods": 179
       },
       "classification_status_counts": {
-        "candidate": 2373,
-        "needs-review": 381
+        "candidate": 2498,
+        "needs-review": 256
       },
-      "review_needed": 381,
-      "unmapped_area_count": 376,
-      "compressed_bytes": 778120,
-      "compressed_sha256": "5c26404d921885529e2a21954921db829837cf74a3944fc88b62d316d8bd98f1"
+      "review_needed": 256,
+      "unmapped_area_count": 247,
+      "compressed_bytes": 776992,
+      "compressed_sha256": "929ff43f8ce1e12bf44c4d02527d70624d02a771e5dddf47c30c1bbd8173a1a2"
     }
   ]
 }
